@@ -30,7 +30,7 @@ faq:
   - q: "Is de Nokia 2660 Flip nog te koop?"
     a: "Bij HMD niet meer. Op de pagina van de Nokia 2660 Flip staat dat het toestel is stopgezet. De HMD 2660 Flip 4G is de opvolger, met een buitenscherm en een noodtoets. Voor een hoortoestel is dat een punt: HMD geeft voor de nieuwe versie geen hoortoestelklasse op."
   - q: "Welke klaptelefoon werkt het best met een hoortoestel?"
-    a: "Zeven van de acht klaptelefoons op deze pagina hebben de hoogste klasse, M4/T4. Alleen bij de HMD 2660 Flip 4G is de klasse niet bekend. Kiest u tussen die zeven, let dan op iets anders: de verlichte toetsen van de Emporia SIMPLICITYglam.4G, of de locatie bij de noodknop van de Doro Leva L30."
+    a: "Vijf van de acht klaptelefoons op deze pagina hebben de hoogste klasse, M4/T4. Bij de Doro Leva L20 en L30 noemt de productpagina T4/M4, maar de handleiding M3/T4: in de gewone stand een stap lager. Bij de HMD 2660 Flip 4G is de klasse niet bekend. Kiest u tussen die vijf, let dan op iets anders, zoals de verlichte toetsen van de Emporia SIMPLICITYglam.4G of het buitenscherm van de Doro Leva E30."
   - q: "Neemt een klaptelefoon vanzelf op als je hem openklapt?"
     a: "Dat hangt af van een instelling. Bij de Emporia SIMPLICITYglam.4G staat die volgens de handleiding standaard uit. Bij de Doro Leva L30 heet hij Antwoordmodus en zet u hem aan in het menu Oproepen. Zet dit dus aan bij het instellen, anders moet uw vader of moeder na het openklappen nog op de groene toets drukken."
   - q: "Werken deze klaptelefoons op 4G?"
@@ -42,6 +42,8 @@ sources:
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v40_r23786_ua.pdf"
   - label: "Doro Leva L20, productpagina Doro"
     url: "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l20-5166a9b8/"
+  - label: "Doro Leva L20, handleiding (hoortoestel M3/T4)"
+    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v40_r23786_ua.pdf"
   - label: "Doro Leva E30, productpagina Doro"
     url: "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e30/"
   - label: "Doro Leva E22, productpagina Doro"
@@ -69,11 +71,13 @@ sources:
   - label: "WhatsApp: ondersteunde apparaten"
     url: "https://faq.whatsapp.com/1150261202542208/"
 published: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-30
 panel_tested: false
 changelog:
   - datum: 2026-11-05
     wat: "Eerste versie"
+  - datum: 2026-11-30
+    wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf."
 vergeleken_met:
   - url: "https://mijnzorgwinkel.nl/klaptelefoon-of-smartphone-senioren/"
     gelezen: 2026-11-05
@@ -85,7 +89,7 @@ vergeleken_met:
     gelezen: 2026-11-05
     heeft: "Featurephones algemeen, Nokia en HMD 2660 Flip als klapmodel genoemd, geen HAC, geen oplaadschaal, geen noodknop-uitleg, geen seniorenmodellen van Doro of Emporia."
 informatiewinst:
-  - wat: "Telling over alle acht klaptelefoons in products.json: 5 met oplaadschaal in de doos, 7 met HAC-klasse M4/T4, 2 met locatie bij de noodknop, 4 met buitenscherm, 0 met WhatsApp. Geen van de drie geeft zo'n overzicht."
+  - wat: "Telling over alle acht klaptelefoons in products.json: 5 met oplaadschaal in de doos, 5 met HAC-klasse M4/T4 (bij de Leva L20 en L30 zegt de handleiding M3/T4), 2 met locatie bij de noodknop, 4 met buitenscherm, 0 met WhatsApp. Geen van de drie geeft zo'n overzicht."
     soort: vergelijkingsdata
     sectie: "Wat hebben de acht klaptelefoons wel en niet?"
     bron: "products.json"
@@ -118,7 +122,7 @@ Wij vergeleken acht klaptelefoons van Doro, Emporia en HMD op papier. Op een paa
 De verschillen zitten ergens anders:
 
 - **Oplaadschaal in de doos: 5 van de 8.** Leva E22, E30, L20, L30 en SIMPLICITYglam.4G.
-- **Hoortoestelklasse M4/T4 opgegeven: 7 van de 8.** Alle, behalve de HMD 2660 Flip.
+- **Hoortoestelklasse M4/T4: 5 van de 8.** Leva E20, E22, E30, SIMPLICITYglam.4G en JOY-LTE. Bij de Leva L20 en L30 noemt de handleiding M3/T4 en de productpagina T4/M4. Bij de HMD 2660 Flip staat geen klasse.
 - **Locatie mee bij de noodknop: 2 van de 8.** Leva L20 en L30.
 - **Buitenscherm: 4 van de 8.** Leva E30, L30, JOY-LTE en HMD 2660 Flip.
 - **WhatsApp: 0 van de 8.**
@@ -132,7 +136,7 @@ Op onze pagina [zo vergelijken wij](/zo-vergelijken-wij/) staan alle punten. Bij
 - **Ziet u wie er belt?** Met een buitenscherm leest u het nummer of de naam terwijl de telefoon dicht op tafel ligt.
 - **Wat doet de noodknop?** Bij de Doro's en de glam stuurt hij een bericht en belt hij vaste mensen; bij de JOY-LTE en de HMD is dat niet uitgelegd. Alleen bij twee gaat de plek mee.
 - **Hoe laadt hij op?** Met een oplaadschaal zet uw vader of moeder hem neer, zonder stekkertje.
-- **Werkt hij met een hoortoestel?** Zeven van de acht hebben de hoogste klasse. Meer daarover op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+- **Werkt hij met een hoortoestel?** Vijf van de acht hebben de hoogste klasse. Bij de L20 en L30 noemt de handleiding M3/T4, in de gewone stand een stap lager. Meer daarover op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
 ## Hoe werkt de noodknop op een klaptelefoon?
 
@@ -150,11 +154,11 @@ Bij de Leva L20 en L30 kan er een sms met de plek mee. Die functie heet Positie 
 
 <div data-product="doro-leva-l30,doro-leva-l20"></div>
 
-Loopt uw vader of moeder dagelijks alleen naar de winkel of het park, dan is de L30 de klaptelefoon met het meeste vangnet. Bij nood krijgen de helpers een sms met de plek erin. Ze hoeven dus niet eerst te bellen om te vragen waar hij of zij is. Thuis ligt de telefoon dicht op het aanrecht, en het buitenscherm laat zien wie er belt.
+Loopt uw vader of moeder dagelijks alleen naar de winkel of het park, dan is de L30 de klaptelefoon met het meeste vangnet. Als Positie SMS en mobiele data aanstaan, kan de L30 bij nood de plek meesturen. Lukt het bepalen van de plek niet, dan krijgen helpers de laatst bekende plek. Kijk daarom ook naar de datum en tijd in de sms. Thuis ligt de telefoon dicht op het aanrecht, en het buitenscherm laat zien wie er belt.
 
 De L20 heeft dezelfde knop met locatie, maar geen buitenscherm. Wie altijd opneemt zonder te kijken wie er belt, mist dat niet.
 
-**Voor wie wel:** wie alleen woont en vaak buiten de deur is. **Voor wie niet:** wie geen mobiele data op de simkaart wil, want de locatie-sms gebruikt data.
+**Voor wie wel:** wie alleen woont en vaak buiten de deur is. **Voor wie niet:** wie geen mobiele data op de simkaart wil, want de locatie-sms gebruikt data. En wie een hoortoestel draagt zonder T-stand: de handleiding van de L20 en L30 noemt M3/T4, de E30 en E22 hebben M4/T4.
 
 ## Emporia SIMPLICITYglam.4G: voor wie de toetsen goed wil zien
 

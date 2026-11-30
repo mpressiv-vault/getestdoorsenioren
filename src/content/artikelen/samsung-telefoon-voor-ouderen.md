@@ -34,14 +34,16 @@ faq:
   - q: "Wat is de beste simpele smartphone?"
     a: "Er is niet één beste. Wie al een Samsung kent, redt zich vaak met de eenvoudige modus. Wie snel in de war raakt van meldingen en menu's, heeft meer aan een seniorensmartphone met een vast startscherm. Op onze pagina over de beste smartphone voor senioren staan ze per situatie naast elkaar."
   - q: "Hoe zet ik de eenvoudige modus aan op een Samsung?"
-    a: "Open Instellingen, kies Scherm en tik op Eenvoudige modus. Zet de schakelaar aan. Letters en pictogrammen worden dan groter. De naam van het menu kan per model en softwareversie iets verschillen."
+    a: "Open Instellingen, kies Display en tik op Eenvoudige stand. Zet de schakelaar aan. Letters en pictogrammen worden dan groter. De naam van het menu kan per model en softwareversie iets verschillen."
   - q: "Kan ik de eenvoudige modus weer uitzetten?"
     a: "Ja. U zet de schakelaar op dezelfde plek in de instellingen weer uit. De telefoon gaat dan terug naar het gewone scherm."
 sources:
   - label: "Samsung support: Easy Mode gebruiken (samsung.com, Australië)"
     url: "https://www.samsung.com/au/support/mobile-devices/using-easy-mode/"
-  - label: "Samsung support: SOS-berichten instellen (samsung.com, VK)"
-    url: "https://www.samsung.com/uk/support/mobile-devices/activating-sos-messages/"
+  - label: "Samsung Galaxy A17 en A17 5G gebruikershandleiding, Nederlands (SM-A175F, SM-A176B)"
+    url: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
+  - label: "Samsung Galaxy A18 gebruikershandleiding, Nederlands (SM-A185F)"
+    url: "https://downloadcenter.samsung.com/content/UM/202610/20261001184405381/SM-A185F_DS_UG_Open_17_Dut_Rev.1.0_261001.pdf"
   - label: "How-To Geek: Samsung Galaxy Easy Mode (extra instellingen)"
     url: "https://www.howtogeek.com/736539/psa-samsung-galaxy-phones-have-easy-mode-for-better-accessibility/"
   - label: "Samsung Galaxy A18 productpagina (samsung.com)"
@@ -51,12 +53,14 @@ sources:
   - label: "SeniorenTab S616 bij MediaMarkt"
     url: "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-128-gb-zwart-156983192.html"
 published: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 panel_tested: false
 order: 28
 changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
+  - datum: 2026-11-30
+    wat: "Menupad van de Eenvoudige stand gecorrigeerd naar Instellingen > Display; noodfuncties (SOS noodgeval, Delen in noodgeval, Noodoproep) herschreven volgens de Nederlandse handleidingen"
 ---
 
 Heeft u nog een Samsung liggen, of overweegt u er een voor uw vader of moeder? Dan is de eenvoudige modus een goed begin. Die maakt letters en pictogrammen groter, maar de telefoon blijft een gewone smartphone met alle meldingen en menu's. Wie daar snel van in de war raakt, heeft meer aan een seniorensmartphone met een vast startscherm.
@@ -65,7 +69,7 @@ Hieronder leest u hoe u de eenvoudige modus instelt, wat die wel en niet doet, e
 
 ## Wat is de eenvoudige modus van Samsung?
 
-Samsung-telefoons hebben een stand die Eenvoudige modus heet. In het Engels heet die Easy Mode. Volgens Samsung worden de pictogrammen en de letters dan groter. De apps zelf blijven dezelfde.
+Op de Galaxy A17, A17 5G en A18 heet de eenvoudige modus in het menu Eenvoudige stand. In het Engels heet die Easy Mode. Volgens Samsung worden de pictogrammen en de letters dan groter. De apps zelf blijven dezelfde.
 
 Na het aanzetten verschijnen er een paar extra instellingen. Zo stelt u in hoe lang u op het scherm moet drukken voordat de telefoon dat als lang indrukken ziet. Dat voorkomt dat er per ongeluk iets opengaat. Er is ook een toetsenbord met extra contrast, zwart op geel.
 
@@ -74,26 +78,30 @@ Na het aanzetten verschijnen er een paar extra instellingen. Zo stelt u in hoe l
 Het kost een paar minuten. Zo gaat het op een recente Samsung:
 
 1. Open **Instellingen** (het tandwieltje).
-2. Tik op **Scherm**.
-3. Tik op **Eenvoudige modus** en zet de schakelaar aan.
+2. Tik op **Display**.
+3. Tik op **Eenvoudige stand** en zet de schakelaar aan. Zo heet de eenvoudige modus in het Nederlandse menu.
 4. Kies eventueel een langere tijd voor lang indrukken en het toetsenbord met contrast.
 5. Zet daarna de belangrijkste contacten op het startscherm.
 
-De namen kunnen per model en softwareversie iets verschillen. Samsung beschrijft het op zijn Engelstalige supportpagina's; een Nederlandse modelpagina met deze stappen vonden we niet.
+De namen kunnen per model en softwareversie iets verschillen. De Nederlandse handleidingen van de Galaxy A17, A17 5G en A18 noemen dit menupad: Instellingen > Display > Eenvoudige stand.
 
-## Hoe stelt u SOS-berichten in op een Samsung?
+## Hoe stelt u de noodfuncties in op een Samsung?
 
-Een Samsung heeft geen aparte SOS-knop. Wel kunt u SOS-berichten instellen. Drukt uw vader of moeder drie keer snel op de zijknop, dan gaat er een bericht naar gekozen contacten. Volgens Samsung kan dat bericht de locatie, foto's en een geluidsopname bevatten.
+Een Samsung heeft geen aparte SOS-knop. De Nederlandse handleidingen van de Galaxy A17, A17 5G en A18 noemen twee functies die u los instelt. **SOS noodgeval** belt een vooraf ingesteld nummer als iemand een aantal keer op de zijknop drukt. **Delen in noodgeval** stuurt een tijd lang informatie naar uw contacten voor noodgevallen, zoals de locatie of een melding dat de batterij bijna leeg is.
 
-Zo zet u het aan, volgens de supportpagina van Samsung:
+Hoe vaak u moet drukken en welk nummer er gebeld wordt, staat op het instellingenscherm van SOS noodgeval. De handleiding noemt dat aantal niet, en zegt ook niet of het om 112 gaat. Kijk dus samen op dat scherm wat er staat.
+
+Zo vindt u het, volgens de handleidingen:
 
 1. Open **Instellingen**.
-2. Tik op **Geavanceerde functies**. Op nieuwere modellen heet dit **Veiligheid en noodgevallen**.
-3. Tik op **SOS-berichten verzenden** en zet de schakelaar aan.
-4. Tik de eerste keer op **Start** en geef de gevraagde toestemmingen.
-5. Tik op **Toevoegen** en kies tot vier contacten die het bericht krijgen.
+2. Tik op **Veiligheid en noodsituaties**.
+3. Tik op **Contacten noodgevallen** en voeg de mensen toe die het moeten weten.
+4. Tik op **SOS noodgeval**. Lees welk nummer de telefoon belt en hoe vaak u op de zijknop drukt.
+5. Tik op **Delen in noodgeval** als de telefoon een tijd lang informatie met die contacten moet delen.
 
-De namen kunnen per model en softwareversie iets verschillen. Oefen het samen een keer. Drie keer snel drukken is in een spannend moment niet voor iedereen makkelijk.
+Er is nog een weg. Houd de zijknop en de knop Volume omlaag tegelijk ingedrukt en tik op **Noodoproep**. Welk nummer de telefoon dan belt, staat niet in de handleiding.
+
+Oefen samen alleen het vinden van deze instellingen. Druk bij het uitproberen niet een aantal keer snel op de zijknop en tik niet op Noodoproep: dan belt de telefoon echt. Samsung schrijft ook dat niet elke functie op elk model of in elke regio werkt.
 
 ## Wat stelt u verder in voor gemak?
 
@@ -111,13 +119,13 @@ Hier zit het grootste verschil met een seniorentoestel. De eenvoudige modus maak
 - **Meldingen en pop-ups blijven.** Updates, reclame in apps en vragen om toestemming komen gewoon binnen.
 - **Instellingen staan open.** Met een verkeerde veeg is het scherm anders dan gisteren.
 - **Hulp op afstand voor familie noemt Samsung niet.** Senifone, Doro en SeniorenTab noemen dat wel.
-- **Geen fysieke SOS-knop.** Alleen de zijknop, drie keer drukken.
+- **Geen fysieke SOS-knop.** SOS noodgeval werkt met een aantal keer drukken op de zijknop.
 
 Voor wie al jaren een smartphone gebruikt, is dat geen probleem. Voor wie net begint of geheugenklachten heeft, wel. Kijk dan ook bij een [telefoon bij dementie](/telefoon-voor-dementie/).
 
 ## Welke Samsung past het best bij ouderen?
 
-Drie betaalbare Samsungs zetten we op papier naast elkaar. Ze hebben alle drie een scherm van 6,7 inch, de eenvoudige modus en SOS-berichten via de zijknop.
+Drie betaalbare Samsungs zetten we op papier naast elkaar. Ze hebben alle drie een scherm van 6,7 inch, de eenvoudige modus en SOS noodgeval via de zijknop.
 
 De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) is de nieuwste. Hij krijgt beveiligingsupdates tot eind oktober 2032, het langst van de drie. Hij stuurt geluid naar Bluetooth-hoortoestellen met ASHA, een techniek die het geluid van de telefoon rechtstreeks naar het hoortoestel stuurt. Een geheugenkaart past erin voor veel foto's.
 
@@ -143,6 +151,6 @@ Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/):
 
 - **Gebruikt uw vader of moeder al een smartphone?** Dan is de eigen Samsung met eenvoudige modus vaak genoeg.
 - **Kunt u vaak langskomen om te helpen?** Zo niet, dan is hulp op afstand veel waard. Senifone, Doro en SeniorenTab noemen hulp op afstand; Samsung noemt het niet.
-- **Is een SOS-knop nodig?** Een knop die u voelt, is makkelijker dan drie keer drukken.
+- **Is een SOS-knop nodig?** Een knop die u voelt, is makkelijker dan een aantal keer snel op de zijknop drukken.
 
 Wil uw vader of moeder vooral WhatsApp en foto's? Kijk dan bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).

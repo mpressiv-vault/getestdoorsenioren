@@ -1,11 +1,11 @@
 ---
 title: "Senifone S1: voor wie hij past en voor wie niet"
-seo_title: "Senifone S1: voor wie past deze seniorensmartphone?"
-description: "Senifone S1 op papier bekeken: scherm, SOS-knop, WhatsApp en de Companion App. Voor wie de S1 past, voor wie niet, en waar hij te koop is."
+seo_title: "Senifone S1: voor wie hij past en waar u hem koopt"
+description: "Senifone S1 op papier bekeken, met wat kopers op Trustpilot schrijven. Voor wie hij past, en wat u koopt bij MediaMarkt, bol of senifone.nl."
 type: product
 hub: telefoons
 primary_kw: "senifone s1 review"
-secondary_kws: ["senifone", "senifone s1", "senifone review", "senifone s1 senioren smartphone", "senifone s1 waar te koop", "senifone waar te koop", "senifone s1 aanbieding", "senifone kopen", "senifone s1 kopen", "senifone s1 senioren smartphone review", "senifone ervaringen"]
+secondary_kws: ["senifone", "senifone s1", "senifone review", "senifone s1 mediamarkt", "senifone s1 senioren smartphone", "senifone s1 waar te koop", "senifone waar te koop", "senifone s1 aanbieding", "senifone kopen", "senifone s1 kopen", "senifone s1 senioren smartphone review", "senifone ervaringen"]
 products: ["senifone-s1", "doro-aurora-a30", "emporia-smart-8"]
 picks:
   - situatie: "Voor wie een groot scherm, WhatsApp en hulp van familie op afstand wil"
@@ -28,6 +28,10 @@ faq:
     a: "De S1 draait Android 13 met de eigen schil SeniOS, volgens senifone.nl."
   - q: "Waar is de Senifone te koop?"
     a: "Bij senifone.nl, MediaMarkt en bol. De actuele prijzen staan in het prijsblok op deze pagina."
+  - q: "Is de Senifone S1 bij MediaMarkt te koop?"
+    a: "Ja, op mediamarkt.nl, in beide uitvoeringen in zwart. Artikel 180770099 is de 32 GB-uitvoering en artikel 180770098 de 64 GB-uitvoering, al staat in het webadres van die laatste ook 32 GB. Kijk dus naar de titel van de pagina. De tekst daar komt van Senifone, als verkoper op de site van MediaMarkt."
+  - q: "Welke Senifone S1 kiest u: 32 GB of 64 GB?"
+    a: "Kijk naar wat er binnenkomt. Krijgt uw vader of moeder veel foto's en filmpjes in de familie-app, neem dan 64 GB, met ook twee keer zoveel werkgeheugen. Voor bellen en af en toe een bericht noemt Senifone 32 GB genoeg."
   - q: "Wat is Senifone?"
     a: "Senifone is een merk dat een smartphone voor senioren verkoopt: de Senifone S1. Het is een Android-toestel met grote knoppen, contactfoto's, een SOS-knop en een app waarmee familie meekijkt en helpt."
 sources:
@@ -43,15 +47,36 @@ sources:
     url: "https://manual.senifone.com/nl/docs/settings/customer-support/"
   - label: "Trustpilot: reviews van Senifone (geraadpleegd 4 november 2026)"
     url: "https://nl.trustpilot.com/review/senifone.nl"
-  - label: "MediaMarkt: Senifone S1"
+  - label: "Smartphone.expert: Senifone S1 64 GB (geraadpleegd 30 november 2026)"
+    url: "https://smartphone.expert/smartphones/senifone/s1/64gb/"
+  - label: "MediaMarkt: Senifone S1, 32 GB zwart (artikel 180770099)"
     url: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770099.html"
+  - label: "MediaMarkt: Senifone S1, 64 GB zwart (artikel 180770098)"
+    url: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770098.html"
 published: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 panel_tested: false
 order: 13
 changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
+  - datum: 2026-11-30
+    wat: "Nieuwe sectie over de verschillen tussen MediaMarkt, bol en senifone.nl; twee vragen over MediaMarkt en de keuze tussen 32 en 64 GB. MediaMarkt verkoopt beide uitvoeringen."
+vergeleken_met:
+  - url: "https://senifone.nl/products/senioren-smartphone"
+    gelezen: 2026-11-30
+    heeft: "Beide uitvoeringen met advies 32 of 64 GB; noemt MediaMarkt en bol niet, geen HAC-klasse"
+  - url: "https://smartphone.expert/smartphones/senifone/s1/64gb/"
+    gelezen: 2026-11-30
+    heeft: "Automatische specpagina; alleen bol als winkel (32 en 64 GB), geen MediaMarkt, geen SOS of Companion App, geen HAC-klasse"
+  - url: "https://www.testbericht.de/produkte/senifone-s1-32gb"
+    gelezen: 2026-11-30
+    heeft: "Duitse prijs- en specpagina zonder test of oordeel; twee winkels (Senifone, Kaufland), noemt een oudere Android-versie dan senifone.nl, geen Companion App, geen MediaMarkt of bol"
+informatiewinst:
+  - wat: "Welke uitvoering u per winkel vindt, welke artikelnummers MediaMarkt gebruikt en wat de verkoper daar over accuduur en hoortoestellen schrijft; geen van de drie pagina's noemt dat"
+    soort: onbekend-benoemd
+    sectie: "Wat verschilt er tussen MediaMarkt, bol en senifone.nl?"
+    bron: "products.json"
 ---
 
 De Senifone S1 is een gewone Android-smartphone met een eenvoudige schil erover. Hij past bij uw vader of moeder als die WhatsApp wil, foto's wil zien en familie wil laten meehelpen op afstand. Hij past minder goed bij wie een hoortoestel draagt of alleen wil bellen.
@@ -67,7 +92,7 @@ Omdat de Google Play Store erop staat, werkt WhatsApp. U zet het er zelf op via 
 ## Wat zit erop, volgens de fabrikant?
 
 - **Scherm:** 6,53 inch, groot genoeg voor grote letters en videobellen.
-- **Accu:** 5000 mAh (milliampère-uur: hoe hoger, hoe langer de accu meegaat). Senifone noemt 2 tot 4 dagen. MediaMarkt noemt in de verkopertekst "ruim een dag".
+- **Accu:** 5000 mAh (milliampère-uur: hoe hoger, hoe langer de accu meegaat). Senifone noemt 2 tot 4 dagen.
 - **Camera:** 13 MP achter en 5 MP voor.
 - **Opslag:** twee uitvoeringen, 32 GB met 2 GB werkgeheugen en 64 GB met 4 GB. Een geheugenkaart tot 512 GB past erbij.
 - **Netwerk:** 4G, twee simkaarten, zonder simlock.
@@ -121,8 +146,20 @@ Twijfelt u tussen de S1 en een Doro? Lees [Senifone of Doro](/senifone-vs-doro/)
 
 ## Waar is de Senifone S1 te koop?
 
-De S1 is te koop bij senifone.nl, MediaMarkt en bol. De actuele prijzen ziet u in het prijsblok op deze pagina. De 32 GB-uitvoering is de goedkoopste. Senifone noemt de 64 GB-uitvoering de populairste keuze.
+De S1 is te koop bij senifone.nl, MediaMarkt en bol. De actuele prijzen ziet u in het prijsblok op deze pagina. Er zijn twee uitvoeringen: 32 GB met 2 GB werkgeheugen en 64 GB met 4 GB.
 
-Kijk bij aankoop in de voorwaarden van de winkel hoe lang u de telefoon mag terugsturen. Op de S1 zit 2 jaar garantie op defecten die u niet zelf veroorzaakt.
+Welke kiest u? Belt uw vader of moeder vooral en stuurt die af en toe een bericht, dan is 32 GB genoeg. Komen er veel WhatsApp-foto's en filmpjes binnen, neem dan 64 GB. Senifone noemt die de populairste keuze en zegt zelf dat de 32 GB-uitvoering langzamer is en sneller vol raakt.
+
+Op de S1 zit 2 jaar garantie op defecten die u niet zelf veroorzaakt. Kijk bij aankoop in de voorwaarden van de winkel hoe lang u de telefoon mag terugsturen.
+
+## Wat verschilt er tussen MediaMarkt, bol en senifone.nl?
+
+Wat verschilt, is de uitvoering die u vindt en de tekst op de winkelpagina.
+
+- **senifone.nl** verkoopt beide uitvoeringen. Daar vindt u ook de Companion App. De handleiding zet Senifone online op manual.senifone.com.
+- **MediaMarkt:** verkoopt beide uitvoeringen in zwart. Artikel 180770099 is 32 GB, artikel 180770098 is 64 GB. Let op: in het webadres van de 64 GB-pagina staat ook 32 GB, dus kijk naar de titel. De tekst komt van Senifone als verkoper. Daarin staat dat de accu "ruim een dag" meegaat, terwijl senifone.nl 2 tot 4 dagen noemt. Ook staat er dat de S1 geschikt is voor een hoortoestel, maar zonder HAC-klasse.
+- **bol:** volgens prijsvergelijker Smartphone.expert staan hier beide uitvoeringen. De pagina van bol zelf konden we niet openen.
+
+Wij gaan uit van wat senifone.nl en de handleiding zeggen. Draagt uw vader of moeder een hoortoestel, reken dan niet op de belofte in de winkeltekst. Lees eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
 Alle seniorentelefoons naast elkaar vindt u op [seniorentelefoons vergelijken](/seniorentelefoons/).

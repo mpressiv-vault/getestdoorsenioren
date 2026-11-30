@@ -18,7 +18,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant, Doro Secure Button)",
+  "sos_detail": "ja (Doro Secure Button op de achterkant; werkt alleen via internet en de app Response by Doro: helpers met de app en een account krijgen een alarm met de laatst bekende plek. De telefoon belt niet zelf; de helper die het alarm als eerste bevestigt, kan terugbellen)",
   "oplaadschaal": false,
   "oplaadschaal_detail": "nee (geen oplaadpinnen; draadloze laadstandaard los te koop, 69,99 euro)",
   "hac": "ja, T4/M3",
@@ -29,7 +29,7 @@
   "netwerk": "4G",
   "camera": "13 MP achter, 5 MP voor",
   "batterij_mah": 3000,
-  "bijzonderheden": "Compacte bar-smartphone met aanraaktoetsen. 4 GB RAM, 64 GB opslag, IP54, USB-C, draadloos opladen, NFC. ClearSound, spraakbediening via Google Assistant/Gemini. Lader niet inbegrepen.",
+  "bijzonderheden": "Compacte bar-smartphone met aanraaktoetsen. 4 GB RAM, 64 GB opslag, IP54, USB-C, draadloos opladen, NFC. ClearSound, spraakbediening via Google Assistant/Gemini. Nummerweergave voorlezen: de telefoon zegt bij een inkomende oproep het nummer van de beller hardop (aan te zetten in de Telefoon-app, Toegankelijkheidsopties); verder een Vergrootglas-app. Lader niet inbegrepen.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a10-827c4b20/",
   "omschrijving": "Compacte Android-smartphone met vereenvoudigde interface en een SOS-knop op de achterkant die helpers waarschuwt. Geschikt voor senioren die WhatsApp en apps willen gebruiken en hulp op afstand van familie willen kunnen krijgen.",
@@ -84,7 +84,7 @@
   "voor_wie": "Voor wie een kleine smartphone wil die goed in de hand ligt, met WhatsApp en hulp van familie op afstand.",
   "niet_voor": "Minder geschikt als uw vader of moeder slecht ziet en een groot scherm nodig heeft. Dan past de Aurora A30 beter.",
   "sterk": [
-   "SOS-knop op de achterkant: helpers krijgen direct een seintje",
+   "SOS-knop op de achterkant: helpers met de app krijgen een alarm met de plek",
    "Response by Doro-app: familie ziet de status en past instellingen aan",
    "Hoortoestelklasse T4/M3: geschikt voor gebruik met een hoortoestel",
    "USB-C en draadloos opladen: geen gedoe met de stekker"
@@ -93,7 +93,8 @@
    "Klein scherm van 4,5 inch: minder prettig bij slecht zicht",
    "Geen oplaadschaal; een draadloze laadstandaard koopt u los",
    "Lader zit niet in de doos",
-   "Hoe luid het gesprek klinkt, is niet bekend"
+   "Hoe luid het gesprek klinkt, is niet bekend",
+   "Noodknop werkt alleen met internet en minstens één helper met de app Response by Doro"
   ]
  },
  {
@@ -115,7 +116,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant, Doro Secure Button)",
+  "sos_detail": "ja (Doro Secure Button op de achterkant; werkt alleen via internet en de app Response by Doro: helpers met de app en een account krijgen een alarm met de laatst bekende plek. De telefoon belt niet zelf; de helper die het alarm als eerste bevestigt, kan terugbellen)",
   "oplaadschaal": false,
   "oplaadschaal_detail": "nee (geen oplaadpinnen; draadloze laadstandaard los te koop, 69,99 euro)",
   "hac": "ja, T4/M3",
@@ -126,7 +127,7 @@
   "netwerk": "4G",
   "camera": "13 MP achter, 5 MP voor",
   "batterij_mah": 3000,
-  "bijzonderheden": "Klapmodel (clamshell) smartphone met touchscreen en inklapbaar toetsenbord met verlichting. 4 GB RAM, 64 GB opslag, IP54, USB-C, draadloos opladen, NFC. Lader niet inbegrepen.",
+  "bijzonderheden": "Klapmodel (clamshell) smartphone met touchscreen en inklapbaar toetsenbord met verlichting. 4 GB RAM, 64 GB opslag, IP54, USB-C, draadloos opladen, NFC. Nummerweergave voorlezen: de telefoon zegt bij een inkomende oproep het nummer van de beller hardop; opnemen door open te klappen is in te stellen (beide in de Telefoon-app, Toegankelijkheidsopties); verder een Vergrootglas-app. Lader niet inbegrepen.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a20-659c1e61/",
   "omschrijving": "Android-smartphone in klapvorm met fysiek toetsenbord en touchscreen, plus een SOS-knop op de achterkant. Geschikt voor senioren die vertrouwd zijn met een klaptelefoon maar wel WhatsApp en apps willen gebruiken.",
@@ -181,8 +182,8 @@
   "voor_wie": "Voor wie gewend is aan een klaptelefoon met toetsen, maar nu ook WhatsApp en apps wil gebruiken.",
   "niet_voor": "Minder geschikt als u een groot scherm zoekt voor foto's en beeldbellen. Het scherm is 4,5 inch.",
   "sterk": [
-   "Verlicht toetsenbord om in te klappen: vertrouwd typen en bellen",
-   "SOS-knop op de achterkant: helpers krijgen direct een seintje",
+   "Met het verlichte cijferblok toetst u telefoonnummers in. Letters typt u op het scherm",
+   "SOS-knop op de achterkant: helpers met de app krijgen een alarm met de plek",
    "Response by Doro-app: familie helpt op afstand met instellingen",
    "Hoortoestelklasse T4/M3: geschikt voor gebruik met een hoortoestel"
   ],
@@ -190,7 +191,8 @@
    "Scherm van 4,5 inch: klein voor foto's en videobellen",
    "Geen oplaadschaal; een draadloze laadstandaard koopt u los",
    "Lader zit niet in de doos",
-   "Hoe luid het gesprek klinkt, is niet bekend"
+   "Hoe luid het gesprek klinkt, is niet bekend",
+   "Noodknop werkt alleen met internet en minstens één helper met de app Response by Doro"
   ]
  },
  {
@@ -212,7 +214,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant, Doro Secure Button)",
+  "sos_detail": "ja (Doro Secure Button op de achterkant; werkt alleen via internet en de app Response by Doro: helpers met de app en een account krijgen een alarm met de laatst bekende plek. De telefoon belt niet zelf; de helper die het alarm als eerste bevestigt, kan terugbellen)",
   "oplaadschaal": false,
   "oplaadschaal_detail": "nee (geen oplaadpinnen; draadloze laadstandaard los te koop, 69,99 euro)",
   "hac": "ja, T4/M4",
@@ -223,7 +225,7 @@
   "netwerk": "4G",
   "camera": "50 MP + 5 MP achter, 5 MP voor",
   "batterij_mah": 5000,
-  "bijzonderheden": "Grootste Aurora, bar-model met dubbele camera. IP54, USB-C, draadloos opladen, NFC. Lader niet inbegrepen.",
+  "bijzonderheden": "Grootste Aurora, bar-model met dubbele camera. IP54, USB-C, draadloos opladen, NFC. Nummerweergave voorlezen: de telefoon zegt bij een inkomende oproep het nummer van de beller hardop (aan te zetten in de Telefoon-app, Toegankelijkheidsopties); verder een Vergrootglas-app. Lader niet inbegrepen.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a30-a4af12c0/",
   "omschrijving": "Android-smartphone met groot 6,1-inch scherm, vereenvoudigde interface en SOS-knop op de achterkant. Geschikt voor senioren die vooral een groot scherm willen voor WhatsApp, foto's en beeldbellen.",
@@ -291,13 +293,14 @@
   "sterk": [
    "Scherm van 6,1 inch: letters en foto's zijn goed te zien",
    "Batterij van 5000 mAh: de grootste van de Aurora-reeks",
-   "SOS-knop op de achterkant: helpers krijgen direct een seintje",
+   "SOS-knop op de achterkant: helpers met de app krijgen een alarm met de plek",
    "Hoortoestelklasse T4/M4: de hoogste klasse voor gebruik met hoortoestel"
   ],
   "zwak": [
    "Geen oplaadschaal; een draadloze laadstandaard koopt u los",
    "Lader zit niet in de doos",
-   "Hoe luid het gesprek klinkt, is niet bekend"
+   "Hoe luid het gesprek klinkt, is niet bekend",
+   "Noodknop werkt alleen met internet en minstens één helper met de app Response by Doro"
   ]
  },
  {
@@ -319,23 +322,23 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant)",
-  "oplaadschaal": null,
-  "oplaadschaal_detail": "ja (meegeleverd)",
-  "hac": "onbekend",
+  "sos_detail": "ja (No-panic-button op de achterkant; staat af fabriek op Noodoproep. In de eenvoudige modus van Emporia start die de noodoproep van Emporia, in de Android-modus die van Google. Via Instellingen, Favorietenfunctie kan de knop ook iets anders doen, zoals zaklamp of camera. Staat het noodsysteem aan zonder opgeslagen noodcontact, dan belt de knop 112)",
+  "oplaadschaal": true,
+  "oplaadschaal_detail": "ja (meegeleverd: oplaadstation TL-E6-LT volgens de handleiding van de versie met Android 16)",
+  "hac": "ja, M4/T4",
   "volume": "beltoon 80,9 dB(A) op 1 m; luidspreker 80,1 dB(A) op 5 cm (versterking onbekend)",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "onbekend",
+  "beheer_detail": "niet genoemd in de handleiding (versie met Android 16); de app Xplora Senior, waarmee familie het scherm ziet, kondigt Emporia alleen aan voor de SMART.8",
   "netwerk": "4G",
   "camera": "13 + 0,3 + 2 MP achter, 8 MP voor",
   "batterij_mah": 3500,
-  "bijzonderheden": "Fysieke no-panic-button met favorietenfunctie; smartcover; zelf te vervangen accu (1000 laadcycli); belofte van updates naar minimaal vijf volgende Android-generaties; NFC en vingerafdruksensor; IP54; geen netadapter meegeleverd.",
+  "bijzonderheden": "Fysieke no-panic-button, af fabriek ingesteld op Noodoproep (andere functie te kiezen via Favorietenfunctie); smartcover en oplaadstation in de doos; zelf te vervangen accu (1000 laadcycli); belofte van updates naar minimaal vijf volgende Android-generaties; NFC en vingerafdruksensor; IP54; geen netadapter meegeleverd.",
   "garantie": "2 jaar (accu 6 maanden)",
   "product_url": "https://www.emporia.eu/nl-nl/products/smart-7lite",
   "omschrijving": "Een compacte 4G-seniorensmartphone met 5,45-inch scherm, Android 16 en een noodknop op de achterkant, met oplaadstation in de doos. Bedoeld voor senioren die een kleinere smartphone met WhatsApp en een vereenvoudigde bediening willen.",
   "onzeker": [
-   "Oplaadstation, SOS-positie, WhatsApp en HAC M4/T4 komen uit de handleiding van de SMART.7lite v1 (2025, Android 15); de site verkoopt nu de '2026'-versie met Android 16",
+   "Op 30-11-2026 bijgewerkt: de handleiding van de huidige versie met Android 16 (E7LT_BDA-V2, de versie die de productpagina linkt) noemt in de verpakking een oplaadstation TL-E6-LT en in de technische gegevens M4/T4, net als de handleiding van de vorige versie met Android 15. De oude handleidinglink op reseller.emporia.at (V1) gaf een 404.",
    "Belsimpel noemt 249,99 euro als adviesprijs Emporia, emporia.eu vraagt 299,99 euro; onduidelijk of Belsimpel de 2026-versie levert",
    "Garantie op productpagina staat als '2 Jahre' (Duitse tekst)",
    "Controle 04-11 door integrator: Belsimpel-pagina (149 euro) vermeldt Android 15, dus vermoedelijk de 2025-versie, niet de 2026-versie met Android 16. Laagste prijs geldt dan niet voor dit model."
@@ -360,8 +363,12 @@
     "url": "https://www.emporia.eu/nl-nl/products/smart-7lite"
    },
    {
-    "label": "reseller.emporia.at (oplaadschaal, hac, sos_knop, whatsapp)",
-    "url": "https://reseller.emporia.at/Products/MOBILES/E7LT%20emporiaSMART.7lite/DOC/MANUAL/E7Lite_BDA-V1_18006-001-NL.pdf"
+    "label": "reseller.emporia.at, handleiding versie met Android 16 (oplaadschaal, hac, sos_knop, whatsapp; gelezen 30-11-2026)",
+    "url": "https://reseller.emporia.at/Products/MOBILES/E7LT%20emporiaSMART.7lite/DOC/MANUAL/E7LT_BDA-V2_18006-NED_WEB.pdf"
+   },
+   {
+    "label": "emporiamobile.com, handleiding vorige versie met Android 15",
+    "url": "https://www.emporiamobile.com/cdn/shop/files/E7Lite_BDA-V1_18006-001-NL.pdf"
    },
    {
     "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
@@ -373,16 +380,18 @@
   "panel_test": null,
   "kort": "Compacte 4G-seniorensmartphone met een 5,45 inch scherm, Android 16 en een noodknop op de achterkant.",
   "voor_wie": "Voor wie een kleinere smartphone wil met WhatsApp, een eenvoudige bediening en een noodknop.",
-  "niet_voor": "Minder geschikt als u een groot scherm zoekt of als familie het toestel op afstand wil beheren. Dat laatste is niet bekend.",
+  "niet_voor": "Minder geschikt als u een groot scherm zoekt of als familie het toestel op afstand wil beheren. Hulp op afstand noemt de handleiding niet.",
   "sterk": [
-   "Noodknop op de achterkant met favorietenfunctie: snel hulp of familie bellen",
+   "Noodknop op de achterkant, af fabriek ingesteld op noodoproep",
+   "Oplaadstation in de doos: neerzetten is genoeg om op te laden",
+   "Hoortoestelklasse M4/T4 volgens de handleiding",
    "Accu zelf te vervangen: het toestel gaat langer mee",
    "Emporia belooft updates voor minimaal vijf volgende Android-versies"
   ],
   "zwak": [
    "Netadapter zit niet in de doos",
    "Garantie op de accu is 6 maanden",
-   "Beheer op afstand door familie: niet bekend"
+   "Hulp op afstand door familie: niet genoemd in de handleiding"
   ]
  },
  {
@@ -399,28 +408,30 @@
    "datum": "4 november 2026"
   },
   "scherm_inch": 6.36,
-  "scherm": "6,36 inch (OLED, 120 Hz)",
+  "scherm": "6,36 inch (OLED, 120 Hz; de handleiding noemt AMOLED, 1200 x 2670 px)",
   "os": "Android 16 (met emporia-bediening)",
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant)",
+  "sos_detail": "ja (No-panic-button op de achterkant; staat af fabriek op Noodoproep. In de eenvoudige modus van Emporia start die de noodoproep van Emporia, in de Android-modus die van Google. Via Instellingen, Favorietenfunctie kan de knop ook iets anders doen, zoals zaklamp of camera. Staat het noodsysteem aan zonder opgeslagen noodcontact, dan belt de knop 112)",
   "oplaadschaal": false,
   "oplaadschaal_detail": "nee (niet meegeleverd; wel draadloos/inductief opladen 15 W)",
   "hac": "ja, M4/T4",
   "volume": "beltoon 81 dB(A) op 1 m; luidspreker 68 dB(A) op 5 cm (versterking onbekend)",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "onbekend",
+  "beheer_detail": "nog niet: de handleiding (V1 en V2) noemt geen hulp op afstand. Emporia kondigt voor dit toestel de app Xplora Senior aan vanaf 4 december 2026, waarmee familie het scherm ziet en helpt; of familie daarmee instellingen kan wijzigen, zegt Emporia niet",
   "netwerk": "5G",
   "camera": "50 + 8 MP achter, 32 MP voor",
   "batterij_mah": 3880,
-  "bijzonderheden": "Fysieke no-panic-button met favorietenfunctie; 12 maanden gratis displaygarantie; smartcover en rubberen bumpers meegeleverd; verwisselbare accu (1000 laadcycli); ASHA-streaming naar hoortoestel; eSIM + nano-sim; NFC; IP54; geen netadapter meegeleverd.",
+  "bijzonderheden": "Fysieke no-panic-button, af fabriek ingesteld op Noodoproep (andere functie te kiezen via Favorietenfunctie); 12 maanden gratis displaygarantie; smartcover in de doos; rubberen randbescherming (bumpers) op de hoeken van het toestel zelf; verwisselbare accu (1000 laadcycli); ASHA-streaming naar hoortoestel; eSIM + nano-sim; NFC; IP54; geen netadapter meegeleverd.",
   "garantie": "2 jaar (accu 6 maanden)",
   "product_url": "https://www.emporia.eu/nl-nl/products/smart-8",
   "omschrijving": "Een 5G-seniorensmartphone met Android 16, de eenvoudige emporia-bediening en een fysieke noodknop op de achterkant. Geschikt voor senioren die WhatsApp, foto's en apps willen gebruiken en een groot scherm en hoortoestelcompatibiliteit (M4/T4) zoeken.",
   "onzeker": [
    "HAC M4/T4 staat in de Nederlandse handleiding (E8.5G.v1), niet op de productpagina",
+   "Bumpers (30-11-2026): de paklijst in de handleiding (V1 en V2) noemt smartphone, smartcover, simkaartpinnetje, USB-kabel en gebruiksaanwijzing. De productpagina beschrijft de bumpers als rubberen randbescherming op de hoeken van het toestel, dus geen los onderdeel in de doos.",
+   "Handleidinglink: de V1-link op reseller.emporia.at gaf op 30-11-2026 een 404. De productpagina linkt nu V2; V1 staat op emporiamobile.com.",
    "Coolblue, bol en MediaMarkt verkochten dit model op 04-11-2026 niet (bol-zoekresultaat toonde alleen accessoires; MediaMarkt-zoekresultaat had geen SMART.8)"
   ],
   "koop": [
@@ -443,8 +454,20 @@
     "url": "https://www.emporia.eu/nl-nl/products/smart-8"
    },
    {
-    "label": "reseller.emporia.at (hac, oplaadschaal, sos_knop, whatsapp)",
-    "url": "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
+    "label": "emporiamobile.com, handleiding V1 (hac, oplaadschaal, sos_knop, whatsapp)",
+    "url": "https://www.emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
+   },
+   {
+    "label": "reseller.emporia.at, handleiding V2 (paklijst, Favorietenfunctie, noodoproep, scherm; gelezen 30-11-2026)",
+    "url": "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V2_11803-NED_WEB.pdf"
+   },
+   {
+    "label": "emporiamobile.com, productpagina (bumpers; gelezen 30-11-2026)",
+    "url": "https://www.emporiamobile.com/nl-nl/products/smart-8"
+   },
+   {
+    "label": "emporiamobile.com, Xplora Senior (beheer_op_afstand; gelezen 30-11-2026)",
+    "url": "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
    },
    {
     "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
@@ -456,18 +479,18 @@
   "panel_test": null,
   "kort": "5G-seniorensmartphone met een 6,36 inch OLED-scherm, Android 16 en de eenvoudige emporia-bediening. Op de achterkant zit een noodknop.",
   "voor_wie": "Voor wie een groot, scherp scherm wil voor WhatsApp en foto's, en een hoortoestel draagt.",
-  "niet_voor": "Minder geschikt als u een oplaadschaal wilt of als familie het toestel op afstand moet beheren. Dat laatste is niet bekend.",
+  "niet_voor": "Minder geschikt als u een oplaadschaal wilt of als familie het toestel nu al op afstand moet beheren. Emporia kondigt die hulp aan vanaf 4 december 2026.",
   "sterk": [
    "Hoortoestelklasse M4/T4 en ASHA: geluid rechtstreeks naar het hoortoestel",
-   "Noodknop op de achterkant met favorietenfunctie: snel hulp bellen",
-   "Smartcover en rubberen bumpers meegeleverd: extra bescherming",
+   "Noodknop op de achterkant, af fabriek ingesteld op noodoproep",
+   "Smartcover in de doos en rubberen hoeken: extra bescherming",
    "Verwisselbare accu: het toestel gaat langer mee"
   ],
   "zwak": [
    "Geen oplaadschaal; wel draadloos opladen",
    "Netadapter zit niet in de doos",
    "Garantie op de accu is 6 maanden",
-   "Beheer op afstand door familie: niet bekend"
+   "Hulp op afstand door familie: nog niet, aangekondigd vanaf 4 december 2026"
   ]
  },
  {
@@ -708,7 +731,7 @@
   "volume": "onbekend (HAC-tabel Apple: conversational gain 16 dB met / 22 dB zonder hoortoestel)",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "onbekend",
+  "beheer_detail": "deels: in een FaceTime-gesprek kan uw ouder het scherm delen, zodat u meekijkt; het scherm op afstand bedienen is volgens Apple momenteel niet beschikbaar in de Europese Unie",
   "netwerk": "5G",
   "camera": "48 MP achter, 12 MP voor",
   "batterij_mah": null,
@@ -763,6 +786,10 @@
    {
     "label": "support.apple.com (bijzonderheden)",
     "url": "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
+   },
+   {
+    "label": "support.apple.com, bediening op afstand in FaceTime (beheer_op_afstand: 'momenteel niet beschikbaar in de Europese Unie'; gelezen 30-11-2026)",
+    "url": "https://support.apple.com/nl-nl/guide/iphone/iph5d70f34a3/ios"
    },
    {
     "label": "apple.com (garantie)",
@@ -831,7 +858,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": false,
-  "sos_detail": "nee (geen aparte knop; SOS-berichten door 3x op de zijknop te drukken)",
+  "sos_detail": "nee (geen aparte knop; met SOS noodgeval belt de telefoon een vooraf ingesteld nummer als u meerdere keren op de zijknop drukt, hoe vaak stelt u in; Delen in noodgeval stuurt een tijd lang uw locatie naar uw noodcontacten)",
   "oplaadschaal": null,
   "oplaadschaal_detail": "onbekend",
   "hac": "onbekend",
@@ -842,15 +869,16 @@
   "netwerk": "4G",
   "camera": "50 + 5 + 2 MP achter, 13 MP voor",
   "batterij_mah": 5000,
-  "bijzonderheden": "Eenvoudige modus (grotere iconen en letters) in de instellingen; SOS-berichten sturen locatie, foto's en geluidsopname naar gekozen contacten; beveiligingsupdates tot 30 september 2031; 4 GB RAM, 128 GB opslag; dual-sim; NFC.",
+  "bijzonderheden": "Eenvoudige modus (in het menu Eenvoudige stand, onder Instellingen, Display: grotere tekst en items); SOS noodgeval belt via de zijknop een vooraf ingesteld nummer en Delen in noodgeval stuurt een tijd lang de locatie naar noodcontacten; beveiligingsupdates tot 30 september 2031; 4 GB RAM, 128 GB opslag; dual-sim; NFC.",
   "garantie": "2 jaar (fabrieksgarantie volgens Samsung NL)",
   "product_url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbbeub/",
   "omschrijving": "Een gewone Android-smartphone met groot 6,7-inch scherm en lange software-ondersteuning, zonder speciale seniorenhardware. Geschikt voor senioren die een volwaardige smartphone met WhatsApp willen en de Eenvoudige modus en SOS-berichten zelf of met hulp instellen.",
   "onzeker": [
    "HAC: Samsung publiceert voor het EU-model geen M/T-rating die ik vond; HAC-lijsten van Amerikaanse providers gaan over VS-modellen (SM-A17xU)",
-   "Eenvoudige modus (Easy Mode) en SOS-berichten komen uit Samsung-supportpagina's van Australie en het VK, niet uit een NL-modelpagina",
+   "30-11-2026: Eenvoudige modus en SOS komen nu uit de Nederlandse gebruikershandleiding van oktober 2026 in plaats van Samsung-supportpagina's van Australie en het VK. In het Nederlandse menu heet de modus Eenvoudige stand (Instellingen, Display) en de SOS-functie SOS noodgeval (Instellingen, Veiligheid en noodsituaties). Dat het SOS-bericht ook foto's en een geluidsopname meestuurt, staat alleen op de buitenlandse supportpagina en niet in de Nederlandse handleiding.",
    "Adviesprijs = prijs op samsung.com/nl vandaag; Belsimpel noemt een lagere 'adviesprijs Samsung'",
-   "OS bij introductie: Samsung NL noemt Android 16.0, bol noemt Android 15"
+   "OS bij introductie: Samsung NL noemt Android 16.0, bol noemt Android 15",
+   "De Nederlandse handleiding (p. 103) noemt de instelling Compatibiliteit gehoorapparaat alleen voor de A16 4G en de A16 5G en A17 5G, niet voor dit model (SM-A175F)."
   ],
   "koop": [
    {
@@ -878,12 +906,8 @@
     "url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbbeub/"
    },
    {
-    "label": "samsung.com (sos_knop, bijzonderheden)",
-    "url": "https://www.samsung.com/uk/support/mobile-devices/activating-sos-messages/"
-   },
-   {
-    "label": "samsung.com (bijzonderheden)",
-    "url": "https://www.samsung.com/au/support/mobile-devices/using-easy-mode/"
+    "label": "samsung.com, Nederlandse gebruikershandleiding A15/A16/A17, okt 2026 (sos_knop, bijzonderheden: Veiligheid en noodsituaties p. 78, Display p. 68; gelezen 30-11-2026)",
+    "url": "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
    },
    {
     "label": "faq.whatsapp.com (whatsapp)",
@@ -915,11 +939,11 @@
   "sterk": [
    "Groot Super AMOLED-scherm van 6,7 inch en batterij van 5000 mAh",
    "Beveiligingsupdates tot 30 september 2031: lang veilig te gebruiken",
-   "SOS-bericht via zijknop stuurt locatie, foto's en geluid naar contacten",
+   "SOS via de zijknop belt een vooraf ingesteld nummer; de locatie kan naar noodcontacten",
    "Eenvoudige modus: grotere iconen en letters"
   ],
   "zwak": [
-   "Geen aparte SOS-knop: drie keer op de zijknop drukken",
+   "Geen aparte SOS-knop: meerdere keren op de zijknop drukken",
    "Hoortoestelklasse is niet bekend voor het EU-model",
    "Geen speciale seniorenfuncties zoals een vaste noodknop",
    "Eenvoudige modus moet u zelf aanzetten"
@@ -944,7 +968,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": false,
-  "sos_detail": "nee (geen aparte knop; SOS-berichten door 3x op de zijknop te drukken)",
+  "sos_detail": "nee (geen aparte knop; met SOS noodgeval belt de telefoon een vooraf ingesteld nummer als u meerdere keren op de zijknop drukt, hoe vaak stelt u in; Delen in noodgeval stuurt een tijd lang uw locatie naar uw noodcontacten)",
   "oplaadschaal": null,
   "oplaadschaal_detail": "onbekend",
   "hac": "onbekend",
@@ -955,13 +979,13 @@
   "netwerk": "5G",
   "camera": "50 + 5 + 2 MP achter, 13 MP voor",
   "batterij_mah": 5000,
-  "bijzonderheden": "Eenvoudige modus in de instellingen; SOS-berichten via zijknop; ondersteunt ASHA-streaming naar Bluetooth-hoortoestellen; beveiligingsupdates tot 31 augustus 2031; 4 GB RAM, 128 GB opslag; dual-sim.",
+  "bijzonderheden": "Eenvoudige modus (in het menu Eenvoudige stand, onder Instellingen, Display); SOS noodgeval via de zijknop belt een vooraf ingesteld nummer; instelling Compatibiliteit gehoorapparaat onder Toegankelijkheid; ondersteunt ASHA-streaming naar Bluetooth-hoortoestellen; beveiligingsupdates tot 31 augustus 2031; 4 GB RAM, 128 GB opslag; dual-sim.",
   "garantie": "2 jaar (fabrieksgarantie volgens Samsung NL)",
   "product_url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-5g-gray-128gb-sm-a176bzaaeub/",
   "omschrijving": "De 5G-variant van de Galaxy A17: een gewone Android-smartphone met 6,7-inch scherm en streaming naar Bluetooth-hoortoestellen (ASHA). Geschikt voor senioren die een betaalbare volwaardige smartphone willen en de Eenvoudige modus gebruiken.",
   "onzeker": [
    "HAC: Samsung publiceert voor het EU-model geen M/T-rating die ik vond; HAC-lijsten van Amerikaanse providers gaan over VS-modellen (SM-A17xU)",
-   "Eenvoudige modus (Easy Mode) en SOS-berichten komen uit Samsung-supportpagina's van Australie en het VK, niet uit een NL-modelpagina",
+   "30-11-2026: Eenvoudige modus en SOS komen nu uit de Nederlandse gebruikershandleiding van oktober 2026 in plaats van Samsung-supportpagina's van Australie en het VK. In het Nederlandse menu heet de modus Eenvoudige stand (Instellingen, Display) en de SOS-functie SOS noodgeval (Instellingen, Veiligheid en noodsituaties). Dat het SOS-bericht ook foto's en een geluidsopname meestuurt, staat alleen op de buitenlandse supportpagina en niet in de Nederlandse handleiding.",
    "Adviesprijs = prijs op samsung.com/nl vandaag; Belsimpel noemt een lagere 'adviesprijs Samsung'",
    "Garantie: de uitspraak '2 jaar standaard fabrieksgarantie' staat op de Samsung NL-pagina van de Galaxy A17 (4G), niet op deze pagina",
    "VS-variant SM-A176U staat bij Amerikaanse providers als HAC M3/T3; geldt niet aantoonbaar voor het EU-model SM-A176B"
@@ -996,12 +1020,8 @@
     "url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbbeub/"
    },
    {
-    "label": "samsung.com (sos_knop)",
-    "url": "https://www.samsung.com/uk/support/mobile-devices/activating-sos-messages/"
-   },
-   {
-    "label": "samsung.com (bijzonderheden)",
-    "url": "https://www.samsung.com/au/support/mobile-devices/using-easy-mode/"
+    "label": "samsung.com, Nederlandse gebruikershandleiding A15/A16/A17, okt 2026 (sos_knop, bijzonderheden: Veiligheid en noodsituaties p. 78, Display p. 68, Ondersteuning gehoorapparaten p. 103; gelezen 30-11-2026)",
+    "url": "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
    },
    {
     "label": "faq.whatsapp.com (whatsapp)",
@@ -1037,7 +1057,7 @@
    "5G en dual-sim"
   ],
   "zwak": [
-   "Geen aparte SOS-knop: drie keer op de zijknop drukken",
+   "Geen aparte SOS-knop: meerdere keren op de zijknop drukken",
    "Hoortoestelklasse is niet bekend voor het EU-model",
    "Geen speciale seniorenfuncties zoals een vaste noodknop",
    "Eenvoudige modus moet u zelf aanzetten"
@@ -1062,7 +1082,7 @@
   "whatsapp": true,
   "whatsapp_detail": "ja",
   "sos_knop": false,
-  "sos_detail": "nee (geen aparte knop; SOS-berichten door 3x op de zijknop te drukken)",
+  "sos_detail": "nee (geen aparte knop; met SOS noodgeval belt de telefoon een vooraf ingesteld nummer als u meerdere keren op de zijknop drukt, hoe vaak stelt u in; Delen in noodgeval stuurt een tijd lang uw locatie naar uw noodcontacten)",
   "oplaadschaal": null,
   "oplaadschaal_detail": "onbekend",
   "hac": "onbekend",
@@ -1073,13 +1093,13 @@
   "netwerk": "4G",
   "camera": "50 + 5 + 2 MP achter, 13 MP voor",
   "batterij_mah": 5000,
-  "bijzonderheden": "Opvolger van de A16/A17-lijn; tot 6 OS-upgrades en beveiligingsupdates tot 31 oktober 2032; ASHA-streaming naar Bluetooth-hoortoestellen; Eenvoudige modus; 4 GB RAM, 128 GB opslag, microSD tot 2 TB; NFC.",
+  "bijzonderheden": "Opvolger van de A16/A17-lijn; tot 6 OS-upgrades en beveiligingsupdates tot 31 oktober 2032; ASHA-streaming naar Bluetooth-hoortoestellen; instelling Compatibiliteit gehoorapparaat onder Toegankelijkheid; Eenvoudige modus (in het menu Eenvoudige stand, onder Instellingen, Display); SOS noodgeval via de zijknop belt een vooraf ingesteld nummer; 4 GB RAM, 128 GB opslag, microSD tot 2 TB; NFC.",
   "garantie": "2 jaar (fabrieksgarantie volgens Samsung NL)",
   "product_url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185flbdeub/",
   "omschrijving": "Het nieuwste 4G-model in Samsungs goedkoopste A-lijn, met 6,7-inch scherm en software-ondersteuning tot eind 2032. Geschikt voor senioren die een volwaardige smartphone lang willen gebruiken en hoortoestellen via Bluetooth koppelen.",
   "onzeker": [
    "HAC: Samsung publiceert voor het EU-model geen M/T-rating die ik vond; HAC-lijsten van Amerikaanse providers gaan over VS-modellen (SM-A17xU)",
-   "Eenvoudige modus (Easy Mode) en SOS-berichten komen uit Samsung-supportpagina's van Australie en het VK, niet uit een NL-modelpagina",
+   "30-11-2026: Eenvoudige modus en SOS komen nu uit de Nederlandse gebruikershandleiding van oktober 2026 in plaats van Samsung-supportpagina's van Australie en het VK. In het Nederlandse menu heet de modus Eenvoudige stand (Instellingen, Display) en de SOS-functie SOS noodgeval (Instellingen, Veiligheid en noodsituaties). Dat het SOS-bericht ook foto's en een geluidsopname meestuurt, staat alleen op de buitenlandse supportpagina en niet in de Nederlandse handleiding.",
    "Adviesprijs = prijs op samsung.com/nl vandaag; Belsimpel noemt een lagere 'adviesprijs Samsung'",
    "Garantie: de uitspraak '2 jaar standaard fabrieksgarantie' staat op de Samsung NL-pagina van de Galaxy A17 (4G), niet op deze pagina"
   ],
@@ -1113,12 +1133,8 @@
     "url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbbeub/"
    },
    {
-    "label": "samsung.com (sos_knop)",
-    "url": "https://www.samsung.com/uk/support/mobile-devices/activating-sos-messages/"
-   },
-   {
-    "label": "samsung.com (bijzonderheden)",
-    "url": "https://www.samsung.com/au/support/mobile-devices/using-easy-mode/"
+    "label": "samsung.com, Nederlandse gebruikershandleiding SM-A185F, okt 2026 (sos_knop, bijzonderheden: Veiligheid en noodsituaties p. 66, Display p. 57, Ondersteuning gehoorapparaten p. 90; gelezen 30-11-2026)",
+    "url": "https://downloadcenter.samsung.com/content/UM/202610/20261001184405381/SM-A185F_DS_UG_Open_17_Dut_Rev.1.0_261001.pdf"
    },
    {
     "label": "faq.whatsapp.com (whatsapp)",
@@ -1154,7 +1170,7 @@
    "NFC en microSD tot 2 TB voor foto's"
   ],
   "zwak": [
-   "Geen aparte SOS-knop: drie keer op de zijknop drukken",
+   "Geen aparte SOS-knop: meerdere keren op de zijknop drukken",
    "Hoortoestelklasse is niet bekend voor het EU-model",
    "Geen speciale seniorenfuncties zoals een vaste noodknop",
    "Eenvoudige modus moet u zelf aanzetten"
@@ -1186,15 +1202,16 @@
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v40) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. De kaart met de plek geldt volgens de handleiding niet voor dit toestel. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "0,3 MP (geïnterpoleerd)",
   "batterij_mah": 1150,
-  "bijzonderheden": "Instap-klaptelefoon met contrastrijke toetsen en HD Voice. Oplaadschaal niet meegeleverd (wel bij de verder gelijke E22). Verwisselbare batterij, FM-radio.",
+  "bijzonderheden": "Instap-klaptelefoon met contrastrijke toetsen en HD Voice. Oplaadschaal niet meegeleverd (wel bij de verder gelijke E22); in de doos volgens doro.com alleen toestel en USB-kabel. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). Verwisselbare batterij, FM-radio.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e20/",
   "omschrijving": "Eenvoudige klaptelefoon met grote toetsen, HD Voice en een assistentieknop die vertrouwde contacten waarschuwt. Geschikt voor senioren die een goedkope klaptelefoon voor bellen en sms'en zoeken.",
   "onzeker": [
+   "Xplora Senior (30-11-2026): de huidige handleiding (v40, gelinkt op de productpagina) beschrijft deze betaalde dienst. Alleen gekoppelde helpers (Guardians) met de Xplora-app krijgen een pushmelding bij de assistentieknop; de gewone belronde met sms werkt zonder. Over de plek is de handleiding niet eenduidig: bij de assistentieknop staat dat de waarschuwing 'en uw locatie' meegaat, bij de app staat dat de kaart en de laatst bekende locatie niet gelden voor de E20. Wij houden 'geen locatie' aan. doro.com noemt de dienst niet op de productpagina; of hij in Nederland al af te sluiten is, is niet nagegaan, daarom blijft beheer_op_afstand leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
@@ -1213,6 +1230,10 @@
    {
     "label": "doro.com (schermgrootte, os, sos_knop, hac)",
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e20/"
+   },
+   {
+    "label": "doro.com, huidige handleiding v40 (Xplora Senior, beheer_op_afstand, sos_detail, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e20_nl_v40_r24438_ua.pdf"
    },
    {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
@@ -1267,20 +1288,21 @@
   "sos_knop": true,
   "sos_detail": "ja (assistentieknop, stuurt hulpbericht; geen locatie)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
   "hac": "ja, M4/T4",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v40) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. De kaart met de plek geldt volgens de handleiding niet voor dit toestel. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "0,3 MP (geïnterpoleerd)",
   "batterij_mah": 1150,
-  "bijzonderheden": "Zelfde toestel als de E20 (modelnaam DFC-0610), maar met oplaadschaal in de doos. HD Voice, verwisselbare batterij, FM-radio.",
+  "bijzonderheden": "Zelfde toestel als de E20 (modelnaam DFC-0610), maar met oplaadschaal in de doos. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). HD Voice, verwisselbare batterij, FM-radio.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e22-0b338e63/",
   "omschrijving": "Eenvoudige klaptelefoon met grote toetsen, HD Voice, oplaadschaal en een assistentieknop die vertrouwde contacten waarschuwt. Geschikt voor senioren die een klaptelefoon willen die makkelijk op te laden is.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor de E20 zonder houder. De huidige handleiding (v40, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
@@ -1299,6 +1321,10 @@
    {
     "label": "doro.com (schermgrootte, os, sos_knop, hac)",
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e22-0b338e63/"
+   },
+   {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v40 (Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e22_nl_v40_r24438_ua.pdf"
    },
    {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
@@ -1348,20 +1374,21 @@
   "sos_knop": true,
   "sos_detail": "ja (assistentieknop, stuurt hulpbericht; geen locatie)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
   "hac": "ja, M4/T4",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v40) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. De kaart met de plek geldt volgens de handleiding niet voor dit toestel. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "0,3 MP (geïnterpoleerd)",
   "batterij_mah": 1150,
-  "bijzonderheden": "Klaptelefoon met extern scherm voor nummerweergave en meldingen; opnemen door open te klappen. HD Voice, verwisselbare batterij, FM-radio.",
+  "bijzonderheden": "Klaptelefoon met extern scherm voor nummerweergave en meldingen; opnemen door open te klappen. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). HD Voice, verwisselbare batterij, FM-radio.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e30/",
   "omschrijving": "Klaptelefoon met buitenscherm dat toont wie belt, grote toetsen en een assistentieknop die vertrouwde contacten waarschuwt. Geschikt voor senioren die een betaalbare klaptelefoon met nummerweergave zoeken.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor modellen zonder houder. De huidige handleiding (v40, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
@@ -1386,6 +1413,10 @@
    {
     "label": "doro.com (schermgrootte, os, sos_knop, hac)",
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e30/"
+   },
+   {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v40 (Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e30_nl_v40_r24438_ua.pdf"
    },
    {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
@@ -1437,27 +1468,29 @@
   "whatsapp": false,
   "whatsapp_detail": "nee",
   "sos_knop": true,
-  "sos_detail": "ja (assistentieknop, stuurt hulpbericht met GPS-locatie)",
+  "sos_detail": "ja (assistentieknop: belt de helpers na elkaar en stuurt een hulp-sms. De plek gaat alleen mee als Positie SMS aanstaat (menu Assistance); dat gebruikt mobiele data, en lukt het bepalen niet, dan staat de laatst bekende plek in de sms)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
-  "hac": "ja, T4/M4",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
+  "hac": "ja, M3/T4 (handleiding; de productpagina van Doro noemt T4/M4)",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v50) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus en de laatst bekende plek, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "2 MP",
   "batterij_mah": 1150,
-  "bijzonderheden": "Klaptelefoon met grote contrastrijke toetsen, HD Voice, verwisselbare batterij, FM-radio, 3,5 mm-aansluiting.",
+  "bijzonderheden": "Klaptelefoon met grote contrastrijke toetsen, HD Voice, verwisselbare batterij, FM-radio, 3,5 mm-aansluiting. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon).",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l20-5166a9b8/",
-  "omschrijving": "Klaptelefoon met groot scherm, contrastrijke toetsen en een assistentieknop die vertrouwde contacten waarschuwt met GPS-locatie. Geschikt voor senioren die een eenvoudige klaptelefoon voor bellen en sms'en zoeken.",
+  "omschrijving": "Klaptelefoon met groot scherm, contrastrijke toetsen en een assistentieknop die vertrouwde contacten waarschuwt en de plek kan meesturen. Geschikt voor senioren die een eenvoudige klaptelefoon voor bellen en sms'en zoeken.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor modellen zonder houder. De plek bij de assistentieknop gaat volgens de handleiding alleen mee met Positie SMS aan, via mobiele data, en kan de laatst bekende plek zijn; de productpagina noemt alleen een GPS-ontvanger. De huidige handleiding (v50, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "MediaMarkt-aanbod van 116 euro is van een marketplace-verkoper (HardwareXL by Informatique)."
+   "MediaMarkt-aanbod van 116 euro is van een marketplace-verkoper (HardwareXL by Informatique).",
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T4-niveau'; de productpagina van Doro noemt T4/M4 (handleiding gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
   ],
   "koop": [
    {
@@ -1485,6 +1518,10 @@
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l20-5166a9b8/"
    },
    {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v50 (Positie SMS, Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v50_r24438_ua.pdf"
+   },
+   {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v40_r23786_ua.pdf"
    },
@@ -1499,24 +1536,29 @@
    {
     "label": "mediamarkt.nl (prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-l20-4g-senior-flip-phone-met-sos-button-17-mb-zwart-1884463.html"
+   },
+   {
+    "label": "doro.com, handleiding (hac M3/T4, gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v40_r23786_ua.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
   "leverbaar": true,
   "panel_test": null,
-  "kort": "Klaptelefoon met contrastrijke toetsen en een assistentieknop die de GPS-locatie meestuurt. Bedoeld voor bellen en sms'en.",
+  "kort": "Klaptelefoon met contrastrijke toetsen en een assistentieknop die de plek kan meesturen. Bedoeld voor bellen en sms'en.",
   "voor_wie": "Voor wie een eenvoudige klaptelefoon wil, terwijl familie bij nood ook weet waar hij of zij is.",
   "niet_voor": "Minder geschikt als uw vader of moeder WhatsApp of videobellen wil, of wil zien wie belt zonder open te klappen.",
   "sterk": [
-   "Assistentieknop stuurt hulpbericht met GPS-locatie naar vertrouwde contacten",
+   "Assistentieknop belt en sms't helpers; met Positie SMS aan gaat de plek mee (via mobiele data)",
    "Oplaadschaal in de doos: neerzetten is genoeg om op te laden",
-   "Hoortoestelklasse T4/M4: de hoogste klasse voor gebruik met hoortoestel",
+   "Geschikt voor een hoortoestel: klasse M3/T4 volgens de handleiding",
    "Grote contrastrijke toetsen en HD Voice"
   ],
   "zwak": [
    "Geen buitenscherm: openklappen om te zien wie belt",
    "Geen WhatsApp of andere apps",
-   "Beheer op afstand wordt niet genoemd"
+   "Hulp op afstand alleen met het betaalde abonnement Xplora Senior (volgens de handleiding)",
+   "Hoortoestelklasse onzeker: de handleiding zegt M3/T4, de productpagina T4/M4"
   ]
  },
  {
@@ -1538,27 +1580,29 @@
   "whatsapp": false,
   "whatsapp_detail": "nee",
   "sos_knop": true,
-  "sos_detail": "ja (assistentieknop, stuurt hulpbericht met GPS-locatie)",
+  "sos_detail": "ja (assistentieknop: belt de helpers na elkaar en stuurt een hulp-sms. De plek gaat alleen mee als Positie SMS aanstaat (menu Assistance); dat gebruikt mobiele data, en lukt het bepalen niet, dan staat de laatst bekende plek in de sms)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
-  "hac": "ja, T4/M4",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
+  "hac": "ja, M3/T4 (handleiding; de productpagina van Doro noemt T4/M4)",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v50) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus en de laatst bekende plek, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "2 MP",
   "batterij_mah": 1150,
-  "bijzonderheden": "Klaptelefoon met extern scherm voor nummerweergave en meldingen; opnemen door open te klappen. HD Voice, verwisselbare batterij, FM-radio.",
+  "bijzonderheden": "Klaptelefoon met extern scherm voor nummerweergave en meldingen; opnemen door open te klappen. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). HD Voice, verwisselbare batterij, FM-radio.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l30-e845f699/",
-  "omschrijving": "Klaptelefoon met buitenscherm dat toont wie belt, grote toetsen en een assistentieknop die vertrouwde contacten waarschuwt met GPS-locatie. Geschikt voor senioren die een klaptelefoon willen en willen zien wie er belt zonder open te klappen.",
+  "omschrijving": "Klaptelefoon met buitenscherm dat toont wie belt, grote toetsen en een assistentieknop die vertrouwde contacten waarschuwt en de plek kan meesturen. Geschikt voor senioren die een klaptelefoon willen en willen zien wie er belt zonder open te klappen.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor modellen zonder houder. De plek bij de assistentieknop gaat volgens de handleiding alleen mee met Positie SMS aan, via mobiele data, en kan de laatst bekende plek zijn; de productpagina noemt alleen een GPS-ontvanger. De huidige handleiding (v50, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "Laagste prijs geldt voor de rode uitvoering (116 euro); zwart kost bij MediaMarkt 117 euro."
+   "Laagste prijs geldt voor de rode uitvoering (116 euro); zwart kost bij MediaMarkt 117 euro.",
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T4-niveau'; de productpagina van Doro noemt T4/M4 (handleiding gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
   ],
   "koop": [
    {
@@ -1586,6 +1630,10 @@
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l30-e845f699/"
    },
    {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v50 (Positie SMS, Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v50_r24438_ua.pdf"
+   },
+   {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v40_r23786_ua.pdf"
    },
@@ -1604,23 +1652,28 @@
    {
     "label": "belsimpel.nl (prijzen_gezien)",
     "url": "https://www.belsimpel.nl/doro-leva-l30/zwart"
+   },
+   {
+    "label": "doro.com, handleiding (hac M3/T4, gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v40_r23786_ua.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
   "leverbaar": true,
   "panel_test": null,
-  "kort": "Klaptelefoon met een buitenscherm, grote toetsen en een assistentieknop die de GPS-locatie meestuurt.",
+  "kort": "Klaptelefoon met een buitenscherm, grote toetsen en een assistentieknop die de plek kan meesturen.",
   "voor_wie": "Voor wie wil zien wie er belt zonder open te klappen, en wil dat familie bij nood de locatie krijgt.",
   "niet_voor": "Minder geschikt als uw vader of moeder WhatsApp, foto's delen of videobellen wil.",
   "sterk": [
-   "Assistentieknop stuurt hulpbericht met GPS-locatie naar vertrouwde contacten",
+   "Assistentieknop belt en sms't helpers; met Positie SMS aan gaat de plek mee (via mobiele data)",
    "Buitenscherm van 1,4 inch: zien wie belt zonder open te klappen",
    "Oplaadschaal in de doos: neerzetten is genoeg om op te laden",
-   "Hoortoestelklasse T4/M4: de hoogste klasse voor gebruik met hoortoestel"
+   "Geschikt voor een hoortoestel: klasse M3/T4 volgens de handleiding"
   ],
   "zwak": [
    "Geen WhatsApp of andere apps",
-   "Beheer op afstand wordt niet genoemd"
+   "Hulp op afstand alleen met het betaalde abonnement Xplora Senior (volgens de handleiding)",
+   "Hoortoestelklasse onzeker: de handleiding zegt M3/T4, de productpagina T4/M4"
   ]
  },
  {
@@ -1642,9 +1695,9 @@
   "whatsapp": false,
   "whatsapp_detail": "nee",
   "sos_knop": true,
-  "sos_detail": "ja (noodoproepknop)",
+  "sos_detail": "ja (noodoproepknop op de achterkant, werkt ook dichtgeklapt; belt tot 5 noodcontacten na elkaar en stuurt een sms. Eerst noodcontacten opslaan en dan het noodsysteem aanzetten; volgens de handleiding van de V228i-LTE staat de knop af fabriek uit. Zonder opgeslagen noodcontact belt de knop 112)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (los te koop: emporia laadkom, op emporia.eu 04-11-2026 niet op voorraad)",
+  "oplaadschaal_detail": "ja (meegeleverd: tafellader TL-V227 volgens de handleidingen van de V228i-LTE en de V228.LTE.v3; Emporia verkoopt de laadkom ook los)",
   "hac": "ja, M4/T4",
   "volume": "beltoon 82,4 dB(A) op 1 m; luidspreker 79,8 dB(A) op 5 cm (versterking onbekend)",
   "valdetectie": null,
@@ -1653,14 +1706,15 @@
   "netwerk": "4G",
   "camera": "2 MP",
   "batterij_mah": 1300,
-  "bijzonderheden": "Drie snelkeuzetoetsen; automatisch opnemen bij openklappen; buitendisplay voor nummerweergave; IP44; geen netadapter meegeleverd.",
+  "bijzonderheden": "Drie snelkeuzetoetsen; opnemen door open te klappen kan, maar staat af fabriek uit (aanzetten onder Menu, Instellingen, Openklappen om oproep aan te nemen); buitendisplay voor nummerweergave; tafellader in de doos; IP44; geen netadapter meegeleverd.",
   "garantie": "2 jaar (accu 6 maanden)",
   "product_url": "https://www.emporia.eu/nl-nl/products/joy-lte",
   "omschrijving": "Een 4G-klaptelefoon met grote toetsen, drie snelkeuzetoetsen en een noodoproepknop. Geschikt voor senioren die vooral willen bellen en sms'en en een hoortoestel dragen (M4/T4).",
   "onzeker": [
    "WhatsApp 'nee' is afgeleid: eigen besturingssysteem (Proprietary OS), WhatsApp ondersteunt volgens de WhatsApp-FAQ Android en iOS; geen expliciete uitspraak van Emporia",
-   "Positie van de noodknop staat niet op de productpagina",
-   "Laadkom-compatibiliteit (JOY-LTE V228-LTE) komt van de laadkom-pagina; de productpagina noemt geen oplaadstation in de doos, de handleiding was niet op te halen",
+   "Positie van de noodknop staat niet op de productpagina; de handleidingen zetten hem op de achterkant",
+   "Op 30-11-2026 rechtgezet: beide handleidingen (V228i-LTE en V228.LTE.v3, de laatste gelinkt op de productpagina) noemen in de verpakking een tafellader TL-V227. Eerder stond hier 'los te koop'; de laadkom-pagina van Emporia verkoopt de lader ook als extra of vervanging.",
+   "Alleen de handleiding van de V228i-LTE noemt een extra accudeksel zonder noodknop en zegt dat de noodknop af fabriek uit staat; die van de V228.LTE.v3 zegt alleen dat u het noodsysteem pas aanzet na het opslaan van noodcontacten. Welke uitvoering een winkel levert, is niet na te gaan.",
    "Garantie op productpagina staat als '2 Jahre'; beschrijving noemt 'garantie van twee jaar'"
   ],
   "koop": [
@@ -1693,6 +1747,14 @@
     "url": "https://www.emporia.eu/nl-nl/products/tischlader"
    },
    {
+    "label": "reseller.emporia.at, handleiding V228.LTE.v3 (oplaadschaal, sos_knop, opnemen bij openklappen; gelezen 30-11-2026)",
+    "url": "https://reseller.emporia.at/Products/MOBILES/V228-LTE%20emporiaJOY/DOC/MANUAL/V228.LTE.v3_BDA_V10/V228%C2%B7LTE%C2%B7v3_BDA-V10_11106-NED_WEB.pdf"
+   },
+   {
+    "label": "emporiamobile.com, handleiding V228i-LTE (oplaadschaal, sos_knop; gelezen 30-11-2026)",
+    "url": "https://emporiamobile.com/cdn/shop/files/V228i-LTE_BDA-V5_11106-NL_WEB.pdf"
+   },
+   {
     "label": "faq.whatsapp.com (whatsapp)",
     "url": "https://faq.whatsapp.com/1150261202542208/"
    },
@@ -1718,15 +1780,16 @@
   "panel_test": null,
   "kort": "4G-klaptelefoon met grote toetsen, drie snelkeuzetoetsen en een noodoproepknop. Een buitenscherm laat zien wie belt.",
   "voor_wie": "Voor wie vooral wil bellen en sms'en, een hoortoestel draagt en vaste contacten snel wil bereiken.",
-  "niet_voor": "Minder geschikt als u een oplaadschaal in de doos wilt, of als uw vader of moeder WhatsApp wil.",
+  "niet_voor": "Minder geschikt als uw vader of moeder WhatsApp wil.",
   "sterk": [
    "Drie snelkeuzetoetsen: vaste contacten bellen met één druk",
-   "Automatisch opnemen bij openklappen en buitenscherm voor nummerweergave",
+   "Buitenscherm voor nummerweergave; opnemen door open te klappen is in te stellen",
    "Hoortoestelklasse M4/T4: de hoogste klasse voor gebruik met hoortoestel",
+   "Tafellader in de doos: neerzetten is genoeg om op te laden",
    "Noodoproepknop om snel hulp in te schakelen"
   ],
   "zwak": [
-   "Oplaadschaal zit niet in de doos; de laadkom koopt u los",
+   "Noodknop en opnemen bij openklappen moet u eerst zelf aanzetten",
    "Netadapter zit niet in de doos",
    "Garantie op de accu is 6 maanden",
    "Geen WhatsApp of andere apps"
@@ -1762,14 +1825,15 @@
   "netwerk": "4G",
   "camera": "geen",
   "batterij_mah": 1300,
-  "bijzonderheden": "Extra grote, verlichte en verhoogde toetsen; drie snelkeuzetoetsen; automatisch opnemen bij openklappen; LED-statuslampjes; verwisselbare accu; Bluetooth 5.0; IP44; geen netadapter meegeleverd.",
+  "bijzonderheden": "Extra grote, verlichte en verhoogde toetsen; drie snelkeuzetoetsen; opnemen door open te klappen kan, maar staat volgens de handleiding af fabriek uit (aanzetten onder Menu, Instellingen); LED-statuslampjes; verwisselbare accu; Bluetooth 5.0; IP44; geen netadapter meegeleverd.",
   "garantie": "2 jaar (accu 6 maanden)",
   "product_url": "https://www.emporia.eu/nl-nl/products/simplicityglam-4g",
   "omschrijving": "Een witte 4G-klaptelefoon met grote verlichte toetsen, een noodknop op de achterkant en een oplaadstation in de doos. Bedoeld voor senioren die eenvoudig willen bellen en een hoortoestel gebruiken (M4/T4).",
   "onzeker": [
    "Camera 'geen': de specificatielijst op emporia.eu noemt geen camera; niet expliciet uitgesloten",
    "WhatsApp 'nee' is afgeleid uit het eigen besturingssysteem (zie WhatsApp-FAQ: Android en iOS)",
-   "Garantie op productpagina staat als '2 Jahre' (Duitse tekst)"
+   "Garantie op productpagina staat als '2 Jahre' (Duitse tekst)",
+   "Opnemen bij openklappen (30-11-2026): de productpagina noemt automatisch aannemen bij het openen als kenmerk; de handleiding (V227.LTE.v3, hoofdstuk 4.1) zegt dat dit standaard uitgeschakeld is. Wij volgen de handleiding: eerst aanzetten."
   ],
   "koop": [
    {
@@ -1986,25 +2050,27 @@
   "sos_knop": true,
   "sos_detail": "ja (assistentieknop, stuurt hulpbericht; geen locatie)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
-  "hac": "ja, M4/T4",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
+  "hac": "ja, M3/T3 (handleiding; de productpagina van Doro noemt M4/T4)",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v40) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. De kaart met de plek geldt volgens de handleiding niet voor dit toestel. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "0,3 MP (geïnterpoleerd)",
   "batterij_mah": 1150,
-  "bijzonderheden": "Instapmodel bar-telefoon met ver uit elkaar geplaatste contrastrijke toetsen en breed scherm. Verwisselbare batterij, FM-radio, 3,5 mm-aansluiting.",
+  "bijzonderheden": "Instapmodel bar-telefoon met ver uit elkaar geplaatste contrastrijke toetsen en breed scherm. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). Verwisselbare batterij, FM-radio, 3,5 mm-aansluiting.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e10/",
   "omschrijving": "Eenvoudige toetsentelefoon met breed scherm, grote toetsen en een assistentieknop die vertrouwde contacten waarschuwt. Geschikt voor senioren die alleen willen bellen en sms'en.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor modellen zonder houder. De huidige handleiding (v40, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "MediaMarkt rode uitvoering (79,99 euro) is online niet leverbaar (alleen winkelvoorraad) en is daarom niet als prijs opgenomen."
+   "MediaMarkt rode uitvoering (79,99 euro) is online niet leverbaar (alleen winkelvoorraad) en is daarom niet als prijs opgenomen.",
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T3-niveau'; de productpagina van Doro noemt onder Toegankelijkheid M4/T4 (beide gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
   ],
   "koop": [
    {
@@ -2032,6 +2098,10 @@
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e10/"
    },
    {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v40 (Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v40_r24438_ua.pdf"
+   },
+   {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v30_r23786_ua.pdf"
    },
@@ -2046,6 +2116,10 @@
    {
     "label": "belsimpel.nl (prijzen_gezien)",
     "url": "https://www.belsimpel.nl/doro-leva-e10/zwart"
+   },
+   {
+    "label": "doro.com, handleiding (hac M3/T3, gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v30_r23786_ua.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
@@ -2057,13 +2131,14 @@
   "sterk": [
    "Ver uit elkaar geplaatste, contrastrijke toetsen: minder snel misdrukken",
    "Oplaadschaal in de doos: neerzetten is genoeg om op te laden",
-   "Hoortoestelklasse M4/T4: de hoogste klasse voor gebruik met hoortoestel",
-   "Assistentieknop: vertrouwde contacten krijgen een hulpbericht"
+   "Assistentieknop: vertrouwde contacten krijgen een hulpbericht",
+   "Geschikt voor een hoortoestel: klasse M3/T3 volgens de handleiding"
   ],
   "zwak": [
    "Hulpbericht stuurt geen locatie mee",
    "Geen WhatsApp of andere apps",
-   "Zeer eenvoudige camera van 0,3 MP"
+   "Zeer eenvoudige camera van 0,3 MP",
+   "Hoortoestelklasse onzeker: de handleiding zegt M3/T3, de productpagina M4/T4"
   ]
  },
  {
@@ -2085,27 +2160,29 @@
   "whatsapp": false,
   "whatsapp_detail": "nee",
   "sos_knop": true,
-  "sos_detail": "ja (assistentieknop, stuurt hulpbericht met GPS-locatie)",
+  "sos_detail": "ja (assistentieknop: belt de helpers na elkaar en stuurt een hulp-sms. De plek gaat alleen mee als Positie SMS aanstaat (menu Assistance); dat gebruikt mobiele data, en lukt het bepalen niet, dan staat de laatst bekende plek in de sms)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
-  "hac": "ja, T4/M4",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt bij dit model onder 'In de doos' een laadhouder; de handleiding, die ook geldt voor modellen zonder houder, noemt de laadhouder optioneel)",
+  "hac": "ja, M3/T3 (handleiding; de productpagina van Doro noemt T4/M4)",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "geen beheer op afstand vermeld in specs of handleiding",
+  "beheer_detail": "deels, met een betaald abonnement: de huidige handleiding (v50) beschrijft de dienst Xplora Senior. Gekoppelde helpers (Guardians) met de Xplora-app zien de batterijstatus en de laatst bekende plek, passen geluid en weergave aan, voegen vertrouwde contacten toe en krijgen een pushmelding als de assistentieknop wordt ingedrukt. Vraagt mobiele data; de productpagina van doro.com noemt de dienst niet",
   "netwerk": "4G",
   "camera": "2 MP",
   "batterij_mah": 1150,
-  "bijzonderheden": "Bar-model met grote, ver uit elkaar geplaatste toetsen en breed liggend scherm. Verwisselbare batterij, FM-radio, 3,5 mm-aansluiting, HD Voice.",
+  "bijzonderheden": "Bar-model met grote, ver uit elkaar geplaatste toetsen en breed liggend scherm. Pratende toetsen: de telefoon zegt elk ingedrukt cijfer hardop (instelling bij Toetstoon). Verwisselbare batterij, FM-radio, 3,5 mm-aansluiting, HD Voice.",
   "garantie": "2 jaar (24 maanden fabrieksgarantie)",
   "product_url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l10-dc36f727/",
-  "omschrijving": "Eenvoudige toetsentelefoon met breed scherm, camera en een assistentieknop die vertrouwde contacten waarschuwt met GPS-locatie. Geschikt voor senioren die vooral willen bellen en sms'en.",
+  "omschrijving": "Eenvoudige toetsentelefoon met breed scherm, camera en een assistentieknop die vertrouwde contacten waarschuwt en de plek kan meesturen. Geschikt voor senioren die vooral willen bellen en sms'en.",
   "onzeker": [
+   "30-11-2026: doro.com noemt onder 'In de doos' een laadhouder; de handleiding noemt hem 'optioneel', omdat die ook geldt voor modellen zonder houder. De plek bij de assistentieknop gaat volgens de handleiding alleen mee met Positie SMS aan, via mobiele data, en kan de laatst bekende plek zijn; de productpagina noemt alleen een GPS-ontvanger. De huidige handleiding (v50, gelinkt op de productpagina) beschrijft de betaalde dienst Xplora Senior voor hulp op afstand; doro.com noemt die dienst niet op de productpagina en of hij in Nederland al af te sluiten is, is niet nagegaan. beheer_op_afstand blijft daarom leeg.",
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "Belsimpel toont de L10 als 'Discontinued'."
+   "Belsimpel toont de L10 als 'Discontinued'.",
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T3-niveau'; de productpagina van Doro noemt onder Toegankelijkheid T4/M4 (beide gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
   ],
   "koop": [
    {
@@ -2127,6 +2204,10 @@
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l10-dc36f727/"
    },
    {
+    "label": "doro.com, productpagina 'In de doos' (oplaadschaal) en huidige handleiding v50 (Positie SMS, Xplora Senior, beheer_op_afstand, pratende toetsen; gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v50_r24438_ua.pdf"
+   },
+   {
     "label": "doro.com (garantie, beheer_op_afstand, valdetectie)",
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v40_r23786_ua.pdf"
    },
@@ -2137,23 +2218,28 @@
    {
     "label": "mediamarkt.nl (laagste_prijs, prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-l10-4g-senior-barphone-met-sos-button-17-mb-zwart-1884461.html"
+   },
+   {
+    "label": "doro.com, handleiding (hac M3/T3, gelezen 30-11-2026)",
+    "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v40_r23786_ua.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
   "leverbaar": true,
   "panel_test": null,
-  "kort": "Eenvoudige toetsentelefoon met een breed scherm, camera en een assistentieknop die de GPS-locatie meestuurt.",
+  "kort": "Eenvoudige toetsentelefoon met een breed scherm, camera en een assistentieknop die de plek kan meesturen.",
   "voor_wie": "Voor wie vooral wil bellen en sms'en, terwijl familie bij nood weet waar hij of zij is.",
   "niet_voor": "Minder geschikt als uw vader of moeder WhatsApp of videobellen wil.",
   "sterk": [
-   "Assistentieknop stuurt hulpbericht met GPS-locatie naar vertrouwde contacten",
+   "Assistentieknop belt en sms't helpers; met Positie SMS aan gaat de plek mee (via mobiele data)",
    "Grote, ver uit elkaar geplaatste toetsen en breed liggend scherm",
    "Oplaadschaal in de doos: neerzetten is genoeg om op te laden",
-   "Hoortoestelklasse T4/M4 en HD Voice: goed verstaanbaar"
+   "HD Voice en geschikt voor een hoortoestel: klasse M3/T3 volgens de handleiding"
   ],
   "zwak": [
    "Geen WhatsApp of andere apps",
-   "Beheer op afstand wordt niet genoemd"
+   "Hulp op afstand alleen met het betaalde abonnement Xplora Senior (volgens de handleiding)",
+   "Hoortoestelklasse onzeker: de handleiding zegt M3/T3, de productpagina T4/M4"
   ]
  },
  {
@@ -2175,14 +2261,14 @@
   "whatsapp": false,
   "whatsapp_detail": "nee",
   "sos_knop": true,
-  "sos_detail": "ja (achterkant, assistentieknop: sms, oproep en GPS-locatie naar max. 5 contacten)",
+  "sos_detail": "ja (achterkant, assistentieknop: sms en oproep naar helpers, volgens Doro max. 5 contacten. De plek gaat alleen mee als Positie SMS aanstaat in het menu Beheer; dat gebruikt mobiele data, en lukt het bepalen niet, dan staat de laatst bekende plek in de sms)",
   "oplaadschaal": true,
-  "oplaadschaal_detail": "ja (meegeleverd)",
+  "oplaadschaal_detail": "ja (meegeleverd: doro.com noemt onder 'In de doos' een laadhouder, en de landingspagina zegt dat een laadstation en laadkabel in de doos zitten, geen netadapter)",
   "hac": "ja, T3/M3",
   "volume": "gespreksvolume 35 dB; beltoon >83 dB op 1 m",
   "valdetectie": null,
   "beheer_op_afstand": null,
-  "beheer_detail": "deels: helpers kunnen de GPS-positie op afstand opvragen per sms; instellingen via beveiligd beheerdersmenu op het toestel",
+  "beheer_detail": "deels: helpers kunnen de plek op afstand opvragen met een sms met #GPS#, als Positie opvragen in het menu Beheer aanstaat en zij als helper zijn opgeslagen (gebruikt mobiele data); instellingen via beveiligd beheerdersmenu op het toestel",
   "netwerk": "4G",
   "camera": "geen",
   "batterij_mah": 1150,
@@ -2194,7 +2280,8 @@
    "WhatsApp: niet expliciet genoemd; 'nee' afgeleid uit het gesloten Mocor RTOS zonder appwinkel en zonder e-mail/videobellen in de specs.",
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
-   "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro)."
+   "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
+   "Locatie (30-11-2026): de landingspagina van Doro zegt dat de knop de gps-locatie deelt. De handleiding (v12, Positie SMS en Positie opvragen) zegt dat de plek alleen meegaat als die functies in het menu Beheer aanstaan, dat ze mobiele data gebruiken en dat de sms de laatst bekende plek kan bevatten. Wij volgen de strengere voorwaarde uit de handleiding."
   ],
   "koop": [
    {
@@ -2245,13 +2332,13 @@
   "opgehaald_op": "4 november 2026",
   "leverbaar": true,
   "panel_test": null,
-  "kort": "Vereenvoudigde telefoon met vier snelkeuzetoetsen, een beller-filter en een assistentieknop die de locatie deelt. Volgens Doro bedoeld voor mensen met cognitieve problemen zoals dementie.",
+  "kort": "Vereenvoudigde telefoon met vier snelkeuzetoetsen, een beller-filter en een assistentieknop die de locatie kan delen. Volgens Doro bedoeld voor mensen met cognitieve problemen zoals dementie.",
   "voor_wie": "Voor wie zorgt voor een ouder met geheugenproblemen en wil dat de telefoon simpel en veilig blijft.",
   "niet_voor": "Minder geschikt voor wie zelf alles wil instellen, apps wil of foto's wil maken. Er zit geen camera op.",
   "sterk": [
    "Alleen vertrouwde bellers toestaan: minder kans op ongewenste telefoontjes",
-   "Assistentieknop stuurt sms, oproep en GPS-locatie naar max. 5 contacten",
-   "Helpers vragen de GPS-positie op afstand op per sms",
+   "Assistentieknop stuurt sms en oproep naar max. 5 contacten; met Positie SMS aan gaat de plek mee",
+   "Helpers vragen de plek op afstand op per sms, als familie dat in het beheermenu aanzet",
    "Medicatieherinnering en instellingen beveiligd in een beheerdersmenu"
   ],
   "zwak": [
@@ -2291,14 +2378,15 @@
   "netwerk": "4G",
   "camera": "geen",
   "batterij_mah": 1200,
-  "bijzonderheden": "Extra grote, verlichte en verhoogde toetsen; drie snelkeuzetoetsen; instelbare lettergrootte; koptelefoon en oplaadstation meegeleverd; LED-zaklamp en radio; IP44; geen netadapter meegeleverd.",
+  "bijzonderheden": "Extra grote, verlichte en verhoogde toetsen; drie snelkeuzetoetsen; instelbare lettergrootte; tafellader (TL-V27) meegeleverd, een koptelefoon niet volgens de paklijst van de handleiding; LED-zaklamp en radio (radio alleen met aangesloten headset); IP44; geen netadapter meegeleverd.",
   "garantie": "2 jaar (accu 6 maanden)",
   "product_url": "https://www.emporia.eu/nl-nl/products/simplicity-lte",
   "omschrijving": "Een 4G-toetsentelefoon zonder camera met extra grote verlichte toetsen, een noodknop op de achterkant en een oplaadstation. Geschikt voor senioren die alleen willen bellen en een hoortoestel gebruiken (M4/T4).",
   "onzeker": [
    "Op 04-11-2026 alleen bij emporia.eu gezien; bol-pagina 'Emporia Simplicity 4G' toonde niet leverbaar, niet gevonden bij Belsimpel, Coolblue en MediaMarkt",
    "Opgenomen als actuele Emporia-toetsentelefoon in plaats van de ACTIVEglam, die niet meer op emporia.eu staat",
-   "WhatsApp 'nee' is afgeleid uit het eigen besturingssysteem (zie WhatsApp-FAQ: Android en iOS)"
+   "WhatsApp 'nee' is afgeleid uit het eigen besturingssysteem (zie WhatsApp-FAQ: Android en iOS)",
+   "30-11-2026: de handleiding (V27.LTE.v3) noemt in de verpakking toestel, accu, USB-kabel, tafellader TL-V27 en gebruiksaanwijzing, geen koptelefoon; 'koptelefoon meegeleverd' is daarom geschrapt. De productpagina op emporia.eu stuurt door naar de homepage en emporiamobile.com/nl-nl/products/simplicity-lte gaf een 404; of het toestel nog bij Emporia te koop is, is niet bevestigd."
   ],
   "koop": [
    {
@@ -2320,12 +2408,16 @@
    {
     "label": "bol.com (onzeker)",
     "url": "https://www.bol.com/nl/nl/p/emporia-simplicity-4g-senioren-mobiele-telefoon-sos-knop-werkt-met-gehoorapparaat-zwart/9300000120519767/"
+   },
+   {
+    "label": "emporiamobile.com, handleiding V27.LTE.v3 (inhoud verpakking, hac, oplaadschaal; gelezen 30-11-2026)",
+    "url": "https://www.emporiamobile.com/cdn/shop/files/V27.LTE.v3_BDA-V7_55816-NED.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
   "leverbaar": true,
   "panel_test": null,
-  "kort": "4G-toetsentelefoon zonder camera, met extra grote verlichte toetsen en een noodknop op de achterkant. Oplaadschaal en koptelefoon zitten in de doos.",
+  "kort": "4G-toetsentelefoon zonder camera, met extra grote verlichte toetsen en een noodknop op de achterkant. Er zit een oplaadschaal in de doos.",
   "voor_wie": "Voor wie alleen wil bellen, een hoortoestel draagt en vooral grote toetsen nodig heeft.",
   "niet_voor": "Minder geschikt als uw vader of moeder slecht ziet en een groter scherm wil. Het scherm is 2,0 inch.",
   "sterk": [
@@ -2458,7 +2550,7 @@
    "datum": "4 november 2026"
   },
   "scherm_inch": null,
-  "scherm": "onbekend",
+  "scherm": "geen (geen uitleesvenster en geen nummerweergave volgens Alecto)",
   "os": "n.v.t.",
   "whatsapp": null,
   "whatsapp_detail": "n.v.t.",
@@ -2474,14 +2566,15 @@
   "netwerk": "vast netwerk (analoog)",
   "camera": "geen",
   "batterij_mah": null,
-  "bijzonderheden": "Snoertelefoon (geen DECT) met extra grote toetsen en 6 fototoetsen voor directe nummers, plus 10 indirecte geheugens. Toonregeling hoog/laag, rood knipperend bellampje, nummerherhaling. Neer te zetten of aan de muur te hangen (wandbeugel meegeleverd). Afmetingen 8,2 x 17,5 x 17,5 cm.",
+  "bijzonderheden": "Snoertelefoon (geen DECT) zonder netadapter: werkt op de telefoonaansluiting met extra grote toetsen en 6 fototoetsen voor directe nummers, plus 10 indirecte geheugens. Toonregeling hoog/laag, rood knipperend bellampje, nummerherhaling. Neer te zetten of aan de muur te hangen (wandbeugel meegeleverd). Afmetingen 8,2 x 17,5 x 17,5 cm.",
   "garantie": "wettelijke garantie, plus 1 jaar extra na productregistratie (alectohome.nl)",
   "product_url": "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart",
   "omschrijving": "Vaste snoertelefoon met grote toetsen en zes fototoetsen waarmee je met één druk een vast contact belt. Geschikt voor ouderen die liever op foto dan op nummer kiezen en een luider gespreksvolume nodig hebben.",
   "onzeker": [
-   "Bron noemt geen SOS-knop en geen display; niet als 'nee' ingevuld",
-   "Of de telefoon netvoeding nodig heeft, staat niet in de bron",
-   "Alleen bij de merkwebshop gezien; geen retailerprijs gecontroleerd"
+   "Bron noemt geen SOS-knop; niet als 'nee' ingevuld",
+   "Alleen bij de merkwebshop gezien; geen retailerprijs gecontroleerd",
+   "Voeding (30-11-2026): in de doos zit volgens alectohome.nl geen netadapter (telefoon, telefoonkabel, handset met krulsnoer, wandbeugel, handleiding), en Alecto schrijft 'Sluit hem eenvoudig aan op je telefoonaansluiting ... en je kunt bellen'. Hij werkt dus zonder stopcontact op de telefoonaansluiting. De handleiding (cdn.nedis.com) gaf bij controle een 403; het schrijfrapport van 11-11 noemt daaruit 'voeding via de telefoonaansluiting'.",
+   "Display (30-11-2026): de specificaties op alectohome.nl zeggen 'Naam- en nummerweergave: Nee' en 'Afmeting uitleesvenster: Niet van toepassing'. Er is dus geen scherm en geen nummerweergave. In dezelfde tabel staat 'Extra luid gespreksvolume voor slechthorenden: Nee', terwijl de tekst +24 dB noemt."
   ],
   "koop": [
    {
@@ -2494,6 +2587,10 @@
   "bronnen": [
    {
     "label": "alectohome.nl (adviesprijs_eur, laagste_prijs, hac, max_volume_db)",
+    "url": "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
+   },
+   {
+    "label": "alectohome.nl, specificaties en inhoud van de doos (voeding, display, gelezen 30-11-2026)",
     "url": "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
    }
   ],
@@ -2512,7 +2609,7 @@
   "zwak": [
    "Snoertelefoon: niet mee door het huis",
    "Een noodknop wordt niet genoemd",
-   "Of er een display is, is niet bekend",
+   "Geen scherm en geen nummerweergave: u ziet niet wie er belt",
    "Werkt op een analoge vaste lijn"
   ]
  },
@@ -2534,8 +2631,8 @@
   "os": "n.v.t.",
   "whatsapp": null,
   "whatsapp_detail": "n.v.t.",
-  "sos_knop": true,
-  "sos_detail": "ja (alarmeringsfunctie: elke toets belt 1 voorgeprogrammeerd nummer, bv. 112 of familie)",
+  "sos_knop": false,
+  "sos_detail": "nee (geen aparte noodknop volgens Fysic; wel een alarmeringsfunctie: staat die aan, dan belt elke toets 1 voorgeprogrammeerd nummer, bv. 112 of familie)",
   "oplaadschaal": true,
   "oplaadschaal_detail": "ja (meegeleverd)",
   "hac": "ja (geschikt voor hoorapparaten, rating onbekend)",
@@ -2554,7 +2651,8 @@
    "Schermgrootte niet vermeld",
    "Versterking van +8 dB is beperkt; Fysic-datasheet van de verwante FX-6020 noemt +9 dB, niet van toepassing op dit model",
    "Garantietermijn afgeleid uit algemene garantiepagina fysic.nl, niet per product vermeld",
-   "MediaMarkt-aanbod is via marketplace-verkoper, niet MediaMarkt zelf"
+   "MediaMarkt-aanbod is via marketplace-verkoper, niet MediaMarkt zelf",
+   "sos_knop op 30-11-2026 rechtgezet van true naar false: de productpagina van Fysic noemt bij de nadelen 'Heeft geen noodknop' en in de specificaties 'Geintegreerde SOS noodknop: Nee'. De alarmeringsfunctie (elke toets belt één nummer) blijft in sos_detail staan."
   ],
   "koop": [
    {
@@ -2582,6 +2680,10 @@
    {
     "label": "fysic.nl (garantie)",
     "url": "https://www.fysic.nl/pages/garantie"
+   },
+   {
+    "label": "fysic.nl, productpagina: nadelen en specificaties (sos_knop, gelezen 30-11-2026)",
+    "url": "https://www.fysic.nl/products/fysic-fx-9000-senioren-dect-telefoon-met-grote-toetsen-en-1-handset-wit"
    }
   ],
   "opgehaald_op": "4 november 2026",
@@ -2591,12 +2693,13 @@
   "voor_wie": "Voor wie thuis een eenvoudige telefoon wil waarmee hij of zij in nood met één toets een vast nummer belt.",
   "niet_voor": "Minder geschikt als uw vader of moeder slecht hoort en veel versterking nodig heeft. De versterking is +8 dB.",
   "sterk": [
-   "Alarmeringsfunctie: elke toets belt in nood één vast nummer",
+   "Alarmeringsfunctie: staat die aan, dan belt elke toets één vast nummer",
    "Kamerbewaking: de handset belt automatisch bij geluid",
    "Grote verlichte toetsen en vier snelkiestoetsen",
    "Oplaadschaal in de doos, uit te breiden tot 5 telefoons"
   ],
   "zwak": [
+   "Geen aparte noodknop; de alarmeringsfunctie belt één nummer, geen reeks",
    "Gespreksversterking van +8 dB: minder dan sommige andere huistelefoons",
    "Schermgrootte is niet bekend",
    "Hoortoestelklasse is niet bekend"
@@ -2621,7 +2724,7 @@
   "whatsapp": null,
   "whatsapp_detail": "n.v.t.",
   "sos_knop": true,
-  "sos_detail": "ja (snelkiestoets A als SOS-toets, belt vooraf ingestelde noodnummers na elkaar)",
+  "sos_detail": "ja (SOS-toets: belt tot 4 SOS-nummers na elkaar. De gebelde hoort een melding en drukt op 5 om te praten; neemt niemand op, staat er een antwoordapparaat aan of is het bezet, dan belt hij na 60 seconden het volgende nummer, hoogstens 5 rondes. Nummers van politie, ambulance of brandweer mogen er niet in. Werkt ook met toetsblokkering, niet bij een stroomstoring)",
   "oplaadschaal": true,
   "oplaadschaal_detail": "ja (meegeleverd)",
   "hac": "ja (geschikt voor hoortoestel; Bluetooth 4.2 naar hoortoestellen met HSP/HFP; HAC-rating/T-spoel onbekend)",
@@ -2632,16 +2735,17 @@
   "netwerk": "n.v.t. (DECT)",
   "camera": "geen",
   "batterij_mah": null,
-  "bijzonderheden": "Extra grote verlichte toetsen, 4 snelkiestoetsen (A-D), sprekend toetsenbord en gesproken nummerweergave, bellerblokkering, automatische volumeaanpassing bij omgevingslawaai, 2 akoestische profielen. Uitbreidbaar tot 6 handsets. Geen antwoordapparaat (variant E720A heeft er wel een, 30 min opnametijd). Accu: 2x NiMH AAA, spreektijd tot 14 uur, stand-by tot 300 uur. Aansluiting analoog; Coolblue noemt nummerweergave voor gewone vaste lijn en kabeltelefonie.",
-  "garantie": "onbekend",
+  "bijzonderheden": "Extra grote verlichte toetsen, 4 snelkiestoetsen (A-D), automatische volumeaanpassing bij omgevingslawaai, 2 akoestische profielen. Menu Toegankelijkheid: Gesproken toets (cijfers worden voorgelezen bij het intoetsen), Beller voorlezen (nummer of ingesproken naam van de beller), Contacten oplezen en een knipperend lampje bij een oproep. Autom. aanname: opnemen door de handset uit de lader te nemen. Tegen ongewenste bellers: blokkeerlijst, anonieme oproepen stil en de stand Alleen vrienden (alleen bellers uit Contacten gaan over). Direct doorkiezen bij noodsituatie: tot 15 vrijgegeven nummers kunnen met een pincode direct handsfree doorverbonden worden, zonder dat iemand opneemt; dit staat los van de SOS-toets. Uitbreidbaar tot 6 handsets. Geen antwoordapparaat (variant E720A heeft er wel een, 30 min opnametijd). Accu: 2x NiMH AAA, spreektijd tot 14 uur, stand-by tot 300 uur. Aansluiting analoog; Coolblue noemt nummerweergave voor gewone vaste lijn en kabeltelefonie.",
+  "garantie": "24 maanden in Nederland (garantiecertificaat in de handleiding); op de meegeleverde accu's 6 maanden",
   "product_url": "https://www.gigaset.com/nl_nl/gigaset-e720/",
   "omschrijving": "Draadloze DECT-huistelefoon met grote toetsen, een SOS-toets en een Bluetooth-koppeling naar hoortoestellen. Geschikt voor ouderen die thuis vast willen bellen en in een noodgeval met één toets familie of buren willen bereiken.",
   "onzeker": [
-   "SOS-functie: gigaset.com noemt op dezelfde pagina zowel 'maximaal 15 nummers' als 'tot vier SOS-nummers'; vier SOS-nummers op toets A is de specifiekste vermelding",
+   "SOS-functie: gigaset.com noemt op dezelfde pagina zowel 'maximaal 15 nummers' als 'tot vier SOS-nummers'. De handleiding (E720/E720A BE-NL, p. 42-45) lost dit op: de SOS-toets belt maximaal vier SOS-nummers; de 15 nummers horen bij Direct doorkiezen bij noodsituatie (Supervisiegesprek), een aparte functie waarbij vrijgegeven bellers met een pincode handsfree worden doorverbonden.",
    "Versterking in dB niet gevonden",
-   "Garantietermijn niet gevonden",
    "Coolblue-specificatie 'Antwoordapparaat' staat in de lijst, maar Coolblue zegt bij de minpunten 'geen antwoordapparaat'; Gigaset bevestigt dat alleen de E720A er een heeft",
-   "Gigaset-tekst over Bluetooth noemt de E720HX; de specificatietabel van de E720 noemt Bluetooth als feature"
+   "Bluetooth: de handleiding E720/E720A (p. 62-63) beschrijft Bluetooth op de handset voor een headset of hoortoestel met het headset- of handsfreeprofiel; de eerdere twijfel (Gigaset-tekst noemt de E720HX) is daarmee opgelost. Dezelfde handleiding waarschuwt dat de handset bij analoge hoortoestellen brom of piep kan geven (p. 8); een HAC-klasse of T-spoel noemt hij niet.",
+   "Stroomstoring: volgens de veiligheidsinstructies in de handleiding werkt het toestel niet tijdens een stroomstoring, ook geen noodoproepen.",
+   "Garantie op 30-11-2026 aangevuld uit de handleiding E720/E720A (BE-NL), 'Garantiecertificaat voor Nederland': 24 maanden vanaf aankoop, accu's maximaal 6 maanden."
   ],
   "koop": [
    {
@@ -2665,6 +2769,10 @@
    {
     "label": "coolblue.nl (laagste_prijs, oplaadschaal, hac, bijzonderheden)",
     "url": "https://www.coolblue.nl/product/868664/gigaset-e720.html"
+   },
+   {
+    "label": "gigaset.com, handleiding E720/E720A (garantie; sos_detail p. 42-45, toegankelijkheid p. 46, Alleen vrienden p. 54, Bluetooth p. 62-63, Autom. aanname p. 74; gelezen 30-11-2026)",
+    "url": "https://gse.gigaset.com/fileadmin/gigaset/images/CustomerCare/Manuals/E72x/E720-E720A/A31008-M2903-M201-1-3F19_nl_BE-NL.pdf"
    }
   ],
   "opgehaald_op": "4 november 2026",
@@ -2674,15 +2782,15 @@
   "voor_wie": "Voor wie thuis vast wil bellen en in nood met één toets familie of buren wil bereiken.",
   "niet_voor": "Minder geschikt als u een antwoordapparaat wilt. Dat heeft alleen de variant E720A.",
   "sterk": [
-   "SOS-toets belt vooraf ingestelde noodnummers na elkaar",
+   "SOS-toets belt tot vier noodnummers na elkaar, ook met toetsblokkering",
    "Bluetooth 4.2 naar hoortoestellen; Boost-toets maakt de luidspreker luider",
-   "Sprekend toetsenbord en gesproken nummerweergave",
-   "Bellerblokkering tegen ongewenste telefoontjes"
+   "Sprekend toetsenbord en de beller wordt voorgelezen",
+   "Stand Alleen vrienden: alleen bellers uit Contacten gaan over"
   ],
   "zwak": [
+   "Werkt niet bij een stroomstoring, ook de SOS-toets niet",
    "Geen antwoordapparaat",
-   "Gespreksversterking in dB is niet bekend",
-   "Garantie is niet bekend"
+   "Gespreksversterking in dB is niet bekend"
   ]
  }
 ]
