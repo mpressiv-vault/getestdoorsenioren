@@ -11,7 +11,7 @@ products: ["doro-leva-l30", "doro-leva-l20", "emporia-simplicityglam-4g", "doro-
 picks:
   - situatie: "Voor wie vaak alleen op pad gaat"
     product: "doro-leva-l30"
-    reden: "De assistentieknop kan een sms met de locatie sturen, het buitenscherm toont wie belt en de oplaadschaal zit in de doos."
+    reden: "De assistentieknop kan een sms met de locatie sturen als Positie SMS en mobiele data aanstaan. Het buitenscherm toont wie belt en de oplaadschaal zit in de doos."
   - situatie: "Voor wie de toetsen goed wil zien en voelen"
     product: "emporia-simplicityglam-4g"
     reden: "Extra grote, verlichte toetsen, klasse M4/T4 en een oplaadschaal in de doos. De noodknop zit volgens de handleiding op de achterkant."
@@ -56,8 +56,10 @@ sources:
     url: "https://reseller.emporia.at/Products/MOBILES/V227-4G%20emporiaSiMPLiCiTYglam4G/DOC/MANUAL/V227.LTE.v3_BDA-V7_55916/V227.LTE.v3_BDA-V7_55916-NED_WEB.pdf"
   - label: "Emporia JOY-LTE, productpagina Emporia"
     url: "https://www.emporia.eu/nl-nl/products/joy-lte"
-  - label: "Emporia laadkom, productpagina Emporia"
-    url: "https://www.emporia.eu/nl-nl/products/tischlader"
+  - label: "Emporia JOY-LTE, handleiding V228.LTE.v3 (noodknop, openklappen, tafellader in de doos)"
+    url: "https://reseller.emporia.at/Products/MOBILES/V228-LTE%20emporiaJOY/DOC/MANUAL/V228.LTE.v3_BDA_V10/V228%C2%B7LTE%C2%B7v3_BDA-V10_11106-NED_WEB.pdf"
+  - label: "Emporia JOY-LTE, handleiding V228i-LTE (noodknop af fabriek uit, tafellader in de doos)"
+    url: "https://emporiamobile.com/cdn/shop/files/V228i-LTE_BDA-V5_11106-NL_WEB.pdf"
   - label: "HMD 2660 Flip, productpagina HMD"
     url: "https://www.hmd.com/nl_nl/hmd-2660-flip"
   - label: "HMD 2660 Flip, gebruikershandleiding"
@@ -77,7 +79,7 @@ changelog:
   - datum: 2026-11-05
     wat: "Eerste versie"
   - datum: 2026-11-30
-    wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf."
+    wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf. De handleidingen van de Emporia JOY-LTE gevonden: er zit een tafellader in de doos (nu zes van de acht met schaal), en de noodknop belt tot vijf nummers en moet eerst aan. Bij de plek in de noodsms van de L30 staan de voorwaarden erbij."
 vergeleken_met:
   - url: "https://mijnzorgwinkel.nl/klaptelefoon-of-smartphone-senioren/"
     gelezen: 2026-11-05
@@ -89,7 +91,7 @@ vergeleken_met:
     gelezen: 2026-11-05
     heeft: "Featurephones algemeen, Nokia en HMD 2660 Flip als klapmodel genoemd, geen HAC, geen oplaadschaal, geen noodknop-uitleg, geen seniorenmodellen van Doro of Emporia."
 informatiewinst:
-  - wat: "Telling over alle acht klaptelefoons in products.json: 5 met oplaadschaal in de doos, 5 met HAC-klasse M4/T4 (bij de Leva L20 en L30 zegt de handleiding M3/T4), 2 met locatie bij de noodknop, 4 met buitenscherm, 0 met WhatsApp. Geen van de drie geeft zo'n overzicht."
+  - wat: "Telling over alle acht klaptelefoons in products.json: 6 met oplaadschaal in de doos, 5 met HAC-klasse M4/T4 (bij de Leva L20 en L30 zegt de handleiding M3/T4), 2 met locatie bij de noodknop (als Positie SMS aanstaat), 4 met buitenscherm, 0 met WhatsApp. Geen van de drie geeft zo'n overzicht."
     soort: vergelijkingsdata
     sectie: "Wat hebben de acht klaptelefoons wel en niet?"
     bron: "products.json"
@@ -101,10 +103,10 @@ informatiewinst:
     soort: onbekend-benoemd
     sectie: "HMD 2660 Flip 4G: voor wie een gewone klaptelefoon zoekt, zonder seniorenlook"
     bron: "https://www.hmd.com/nl_nl/support/api/pdf/hmd-2660-flip-user-guide"
-  - wat: "Wat we niet konden vinden: de handleiding van de Emporia JOY-LTE, en dus hoe en waar de noodknop werkt."
-    soort: onbekend-benoemd
-    sectie: "Ook goed, maar niet onze keuze"
-    bron: "https://www.emporia.eu/nl-nl/products/joy-lte"
+  - wat: "Uit de handleidingen van de Emporia JOY-LTE: een tafellader in de doos, en een noodknop op de achterkant die ook dichtgeklapt werkt, tot vijf nummers belt en eerst aan moet; de helper hangt op en belt terug. Geen van de drie noemt dit."
+    soort: handleiding
+    sectie: "Hoe werkt de noodknop op een klaptelefoon?"
+    bron: "https://reseller.emporia.at/Products/MOBILES/V228-LTE%20emporiaJOY/DOC/MANUAL/V228.LTE.v3_BDA_V10/V228%C2%B7LTE%C2%B7v3_BDA-V10_11106-NED_WEB.pdf"
   - wat: "Beslisboom per situatie: alleen op pad, thuis, hoortoestel, toetsen zien, toch WhatsApp."
     soort: beslisboom
     sectie: "Kies zo"
@@ -121,20 +123,20 @@ Wij vergeleken acht klaptelefoons van Doro, Emporia en HMD op papier. Op een paa
 
 De verschillen zitten ergens anders:
 
-- **Oplaadschaal in de doos: 5 van de 8.** Leva E22, E30, L20, L30 en SIMPLICITYglam.4G.
+- **Oplaadschaal in de doos: 6 van de 8.** Leva E22, E30, L20, L30, SIMPLICITYglam.4G en JOY-LTE.
 - **Hoortoestelklasse M4/T4: 5 van de 8.** Leva E20, E22, E30, SIMPLICITYglam.4G en JOY-LTE. Bij de Leva L20 en L30 noemt de handleiding M3/T4 en de productpagina T4/M4. Bij de HMD 2660 Flip staat geen klasse.
-- **Locatie mee bij de noodknop: 2 van de 8.** Leva L20 en L30.
+- **Locatie mee bij de noodknop: 2 van de 8.** Leva L20 en L30, als Positie SMS en mobiele data aanstaan.
 - **Buitenscherm: 4 van de 8.** Leva E30, L30, JOY-LTE en HMD 2660 Flip.
 - **WhatsApp: 0 van de 8.**
 
-Bij de Leva E20, de JOY-LTE en de HMD 2660 Flip koopt u de oplaadschaal los. Bij de JOY-LTE was die laadkom op 4 november 2026 niet op voorraad bij Emporia.
+Bij de Leva E20 en de HMD 2660 Flip koopt u de oplaadschaal los. Bij de JOY-LTE zit volgens beide handleidingen een tafellader in de doos.
 
 ## Waar let u op bij een klaptelefoon?
 
 Op onze pagina [zo vergelijken wij](/zo-vergelijken-wij/) staan alle punten. Bij een klapmodel tellen er vier het zwaarst:
 
 - **Ziet u wie er belt?** Met een buitenscherm leest u het nummer of de naam terwijl de telefoon dicht op tafel ligt.
-- **Wat doet de noodknop?** Bij de Doro's en de glam stuurt hij een bericht en belt hij vaste mensen; bij de JOY-LTE en de HMD is dat niet uitgelegd. Alleen bij twee gaat de plek mee.
+- **Wat doet de noodknop?** Bij de Doro's, de glam en de JOY-LTE stuurt hij een bericht en belt hij vaste mensen; bij de HMD is dat niet uitgelegd. Alleen bij twee kan de plek mee.
 - **Hoe laadt hij op?** Met een oplaadschaal zet uw vader of moeder hem neer, zonder stekkertje.
 - **Werkt hij met een hoortoestel?** Vijf van de acht hebben de hoogste klasse. Bij de L20 en L30 noemt de handleiding M3/T4, in de gewone stand een stap lager. Meer daarover op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
@@ -147,6 +149,8 @@ Een noodknop werkt pas als hij is ingesteld. Dat staat in de handleidingen van D
 Bij de Leva L20 en L30 kan er een sms met de plek mee. Die functie heet Positie SMS en staat niet vanzelf aan. Hij gebruikt mobiele data, dus vraag bij uw provider wat dat kost.
 
 **Bij Emporia (SIMPLICITYglam.4G).** De knop zit op de achterkant en werkt ook als de telefoon dicht is. De telefoon belt vijf vaste nummers op volgorde en stuurt een sms mee. De helper moet ophangen en direct terugbellen. De telefoon neemt dat gesprek vanzelf aan. Hangt de helper niet op, dan stopt het gesprek na een minuut en wordt de volgende gebeld. Staat er geen nummer in, dan belt de knop 112.
+
+**Bij Emporia (JOY-LTE).** Ook hier zit de knop op de achterkant en werkt hij als de telefoon dicht is. Hij belt tot vijf nummers na elkaar en stuurt een sms. Net als bij de glam moet de helper ophangen en terugbellen. Sla eerst de noodcontacten op en zet daarna de noodknop aan. Zonder opgeslagen noodcontact, bij opgebruikt beltegoed of zonder bereik op het eigen netwerk probeert de ingeschakelde knop 112 te bellen. Volgens de handleiding van de V228i-LTE staat de knop bij levering uit.
 
 **Bij HMD (2660 Flip).** De handleiding noemt de noodoproeptoets op de tekening, maar legt niet uit wat hij doet. Op de seniorenpagina van HMD staat dat zo'n knop tot vijf contacten kan bereiken.
 
@@ -210,7 +214,7 @@ Reken wel op meer instellen dan bij de acht klapmodellen hierboven. Een lader zi
 
 ## Ook goed, maar niet onze keuze
 
-- **Emporia JOY-LTE:** wel een buitenscherm, maar de schaal koopt u los en een handleiding vonden we niet. De glam heeft dezelfde drie snelkeuzetoetsen plus de schaal.
+- **Emporia JOY-LTE:** buitenscherm, M4/T4 en een tafellader in de doos, net als de Leva E30. Wij kiezen de E30, omdat een helper daar alleen hoeft op te nemen; bij de JOY-LTE moet hij ophangen en terugbellen.
 
 ## Kies zo
 

@@ -68,6 +68,8 @@ sources:
     url: "https://www.emporia.eu/nl-nl/products/smart-8"
   - label: "Emporia SMART.8, handleiding (M4/T4, ASHA)"
     url: "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V2_11803-NED_WEB.pdf"
+  - label: "Emporia SMART.7lite, handleiding versie met Android 16 (M4/T4)"
+    url: "https://reseller.emporia.at/Products/MOBILES/E7LT%20emporiaSMART.7lite/DOC/MANUAL/E7LT_BDA-V2_18006-NED_WEB.pdf"
   - label: "Apple: hoortoestelcompatibiliteit iPhone (support.apple.com)"
     url: "https://support.apple.com/en-us/106349"
   - label: "Uitleg M- en T-waarden (Phone Scoop, woordenlijst)"
@@ -84,7 +86,7 @@ changelog:
   - datum: 2026-11-23
     wat: "Hoortoestelwaarde van alle 24 mobiele telefoons naast elkaar gezet; uitleg hoe u de huidige telefoon beter hoorbaar maakt; vraag over vergoeding toegevoegd."
   - datum: 2026-11-30
-    wat: "Hoortoestelwaarden nagekeken in de handleidingen van Doro: de Leva E10 en L10 hebben M3/T3, bij de L20 en L30 noemt de handleiding M3/T4. Daarom is de keuze voor een mobiel met toetsen nu de Doro Leva E22, waar ook de handleiding M4/T4 zegt. Antwoord over vergoeding volgt nu Vilans, en de handleidingen staan bij de bronnen."
+    wat: "Hoortoestelwaarden nagekeken in de handleidingen van Doro: de Leva E10 en L10 hebben M3/T3, bij de L20 en L30 noemt de handleiding M3/T4. Daarom is de keuze voor een mobiel met toetsen nu de Doro Leva E22, waar ook de handleiding M4/T4 zegt. Antwoord over vergoeding volgt nu Vilans, en de handleidingen staan bij de bronnen. De handleiding van de Emporia SMART.7lite met Android 16 noemt M4/T4: nu negen toestellen met M4/T4, waarvan drie smartphones, en zes zonder waarde."
 vergeleken_met:
   - url: "https://www.hulpmiddelenwijzer.nl/hulpmiddelen/mobiele-telefoons-bij-slechthorendheid"
     gelezen: 2026-11-23
@@ -96,11 +98,11 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Koopgids van een winkel met vijf toestellen. Noemt M4/T4 alleen bij de Emporia SIMPLICITYglam.4G, en 'compatibel met je hoortoestel' bij de JOY. Geen gespreksvolume, geen ASHA, geen waarde per toestel voor de rest."
 informatiewinst:
-  - wat: "Hoortoestelwaarde van alle 24 mobiele telefoons in products.json: 8 met M4/T4 (waarvan maar 2 smartphones), 2 waarover de bronnen het oneens zijn (Leva L20 en L30: handleiding M3/T4, productpagina T4/M4), 2 met T4/M3, 3 met M3/T3. Geen van de drie pagina's noemt een waarde per toestel."
+  - wat: "Hoortoestelwaarde van alle 24 mobiele telefoons in products.json: 9 met M4/T4 (waarvan maar 3 smartphones), 2 waarover de bronnen het oneens zijn (Leva L20 en L30: handleiding M3/T4, productpagina T4/M4), 2 met T4/M3, 3 met M3/T3. Geen van de drie pagina's noemt een waarde per toestel."
     soort: vergelijkingsdata
     sectie: "Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?"
     bron: "products.json"
-  - wat: "Wat we niet konden vinden: zeven toestellen noemen geen hoortoestelwaarde (Senifone S1, Emporia SMART.7lite, Samsung Galaxy A17, A17 5G en A18, HMD 2660 Flip 4G en HMD 3210 4G); SeniorenTab S616 en iPhone 17e alleen zonder cijfer."
+  - wat: "Wat we niet konden vinden: zes toestellen noemen geen hoortoestelwaarde (Senifone S1, Samsung Galaxy A17, A17 5G en A18, HMD 2660 Flip 4G en HMD 3210 4G); SeniorenTab S616 en iPhone 17e alleen zonder cijfer."
     soort: onbekend-benoemd
     sectie: "Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?"
     bron: "products.json"
@@ -129,19 +131,19 @@ Niet elke fabrikant noemt deze waarden. Bij de vaste toestellen staat alleen dat
 
 ## Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?
 
-We zochten de waarde op van alle 24 mobiele telefoons in onze vergelijking. Acht hebben de hoogste waarde, M4/T4, zonder dat de bronnen elkaar tegenspreken. Bijna allemaal zijn het toets- of klaptelefoons:
+We zochten de waarde op van alle 24 mobiele telefoons in onze vergelijking. Negen hebben de hoogste waarde, M4/T4, zonder dat de bronnen elkaar tegenspreken. De meeste zijn toets- of klaptelefoons:
 
 - Doro Leva E20, E22 en E30.
 - Emporia SIMPLICITY-LTE, SIMPLICITYglam.4G en JOY-LTE.
-- Van de smartphones alleen de [Doro Aurora A30](/producten/doro-aurora-a30/) en de [Emporia SMART.8](/producten/emporia-smart-8/).
+- Van de smartphones alleen de [Doro Aurora A30](/producten/doro-aurora-a30/), de [Emporia SMART.7lite](/producten/emporia-smart-7lite/) en de [Emporia SMART.8](/producten/emporia-smart-8/).
 
-Bij de E20, E22 en E30, de SIMPLICITY-LTE en de SMART.8 staat M4/T4 ook in de handleiding. Twee toestellen tellen we niet mee: bij de Doro Leva L20 en L30 noemt de productpagina T4/M4, maar de handleiding M3/T4. Dat is in de gewone stand een stap lager. Wij volgen de handleiding.
+Bij de E20, E22 en E30, de SIMPLICITY-LTE, de SMART.7lite en de SMART.8 staat M4/T4 ook in de handleiding. Bij de SMART.7lite zeggen de handleidingen van beide versies dat, met Android 15 en met Android 16. Twee toestellen tellen we niet mee: bij de Doro Leva L20 en L30 noemt de productpagina T4/M4, maar de handleiding M3/T4. Dat is in de gewone stand een stap lager. Wij volgen de handleiding.
 
 De Doro Aurora A10 en A20 hebben T4/M3. In de T-stand zitten ze dus op het hoogste niveau, in de gewone stand een stap lager. De Doro Leva X10, E10 en L10 hebben M3/T3 volgens de handleiding, en dat geldt nog als geschikt. Bij de E10 en L10 noemt de productpagina M4/T4.
 
-Van zeven toestellen vonden we geen waarde. Dat zijn de Senifone S1, de Emporia SMART.7lite, de drie Samsungs en de twee HMD-toestellen. Soms is er wel een spoor. De handleiding van de SMART.7lite uit 2025 noemt M4/T4, maar te koop is nu de versie van 2026. Het Amerikaanse model van de Galaxy A17 5G heeft M3/T3, het Europese noemt Samsung niet. Voor de voorganger van de HMD 2660 Flip noemt een winkel M4/T4. Bij de SeniorenTab S616 staat alleen "geschikt voor gehoorapparaat". Apple noemt bij de iPhone 17e de T-stand, maar geen cijfer.
+Van zes toestellen vonden we geen waarde. Dat zijn de Senifone S1, de drie Samsungs en de twee HMD-toestellen. Soms is er wel een spoor. Het Amerikaanse model van de Galaxy A17 5G heeft M3/T3, het Europese noemt Samsung niet. Voor de voorganger van de HMD 2660 Flip noemt een winkel M4/T4. Bij de SeniorenTab S616 staat alleen "geschikt voor gehoorapparaat". Apple noemt bij de iPhone 17e de T-stand, maar geen cijfer.
 
-Draagt uw vader of moeder een hoortoestel en wilt u zekerheid? Kies dan een toestel met M4/T4. Moet WhatsApp erop, dan blijven de Aurora A30 en de SMART.8 over.
+Draagt uw vader of moeder een hoortoestel en wilt u zekerheid? Kies dan een toestel met M4/T4. Moet WhatsApp erop, dan blijven de Aurora A30, de SMART.7lite en de SMART.8 over.
 
 ## Vaste telefoon of mobiel?
 

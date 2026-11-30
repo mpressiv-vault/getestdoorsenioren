@@ -20,19 +20,19 @@ picks:
     reden: "Volgens de handleiding klasse M4/T4, en geluid rechtstreeks naar een Bluetooth-hoortoestel."
   - situatie: "Voor wie een gewone smartphone lang wil gebruiken"
     product: "samsung-galaxy-a18"
-    reden: "Eenvoudige modus in de instellingen en volgens Samsung beveiligingsupdates tot eind oktober 2032."
+    reden: "Eenvoudige stand in de instellingen en volgens Samsung beveiligingsupdates tot eind oktober 2032."
   - situatie: "Voor wie in een iPhone-gezin wil meedoen"
     product: "apple-iphone-17e"
     reden: "De modus Assistive Access maakt het scherm eenvoudig. Een helper stelt die modus in."
 faq:
   - q: "Wat is de beste simpele smartphone?"
-    a: "Voor wie weinig ervaring heeft, werkt een seniorensmartphone met een vast, eenvoudig startscherm het best. Denk aan een Doro Aurora, de Senifone S1 of een Emporia SMART. Wie al een beetje met een smartphone kan, redt zich ook met een Samsung Galaxy A18 in de Eenvoudige modus."
+    a: "Voor wie weinig ervaring heeft, werkt een seniorensmartphone met een vast, eenvoudig startscherm het best. Denk aan een Doro Aurora, de Senifone S1 of een Emporia SMART. Wie al een beetje met een smartphone kan, redt zich ook met een Samsung Galaxy A18 in de Eenvoudige stand."
   - q: "Wat is de makkelijkste senioren telefoon?"
     a: "Wie alleen wil bellen, heeft het makkelijkst met een toetsen- of klaptelefoon met grote toetsen. Wie ook WhatsApp wil, kiest een seniorensmartphone met grote knoppen en foto's van contacten op het startscherm. Kan familie helpen op afstand, dan wordt het nog makkelijker."
   - q: "Welke makkelijke telefoon is geschikt voor ouderen met WhatsApp?"
     a: "Alle smartphones in dit overzicht kunnen WhatsApp gebruiken. Toetsen- en klaptelefoons zonder apps kunnen geen WhatsApp."
   - q: "Welke Android-telefoons zijn geschikt voor ouderen?"
-    a: "Seniorensmartphones met Android zijn de Doro Aurora A10, A20 en A30, de Senifone S1, de Emporia SMART.7lite en SMART.8 en de SeniorenTab S616. Een gewone Samsung Galaxy A17 of A18 kan ook, met de Eenvoudige modus aan."
+    a: "Seniorensmartphones met Android zijn de Doro Aurora A10, A20 en A30, de Senifone S1, de Emporia SMART.7lite en SMART.8 en de SeniorenTab S616. Een gewone Samsung Galaxy A17 of A18 kan ook, met de Eenvoudige stand aan."
   - q: "Wat is het verschil tussen een seniorensmartphone en een gewone smartphone?"
     a: "Een seniorensmartphone heeft een vast, eenvoudig startscherm en vaak een SOS-knop. Bij de meeste kan familie op afstand helpen. Een gewone smartphone maakt u eenvoudiger met een instelling, maar de meldingen en menu's blijven. Een echte SOS-knop heeft een gewone smartphone niet."
   - q: "Welke smartphone voor senioren heeft de grootste accu?"
@@ -54,24 +54,32 @@ sources:
     url: "https://www.emporia.eu/nl-nl/products/smart-8"
   - label: "Emporia SMART.8, handleiding (HAC)"
     url: "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
+  - label: "Emporia SMART.7lite, handleiding versie met Android 16 (M4/T4, oplaadstation)"
+    url: "https://reseller.emporia.at/Products/MOBILES/E7LT%20emporiaSMART.7lite/DOC/MANUAL/E7LT_BDA-V2_18006-NED_WEB.pdf"
+  - label: "Emporia, Xplora Senior (aangekondigd voor de SMART.8 vanaf 4 december 2026)"
+    url: "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
   - label: "Emporia SMART.7lite, productpagina Emporia"
     url: "https://www.emporia.eu/nl-nl/products/smart-7lite"
   - label: "SeniorenTab S616 Knox, MediaMarkt"
     url: "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-knox-128-gb-zwart-156983168.html"
   - label: "Samsung Galaxy A18, productpagina Samsung"
     url: "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185flbdeub/"
-  - label: "Samsung: Eenvoudige modus gebruiken"
-    url: "https://www.samsung.com/au/support/mobile-devices/using-easy-mode/"
+  - label: "Samsung Galaxy A18, Nederlandse gebruiksaanwijzing (Eenvoudige stand, SOS noodgeval)"
+    url: "https://downloadcenter.samsung.com/content/UM/202610/20261001184405381/SM-A185F_DS_UG_Open_17_Dut_Rev.1.0_261001.pdf"
+  - label: "Doro Aurora A30, handleiding (Response by Doro, SOS-knop)"
+    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
   - label: "Apple: Assistive Access instellen"
     url: "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
 published: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 panel_tested: false
 changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
   - datum: 2026-11-04
     wat: "Sectie over een gewone smartphone eenvoudiger maken toegevoegd, plus vragen over het verschil met een seniorensmartphone, de accu en spatwater"
+  - datum: 2026-11-30
+    wat: "Volgens de Nederlandse handleiding vindt u Eenvoudige stand onder Instellingen > Display. SOS noodgeval belt een vooraf ingesteld nummer na het aantal drukken dat op het instellingenscherm staat. De Emporia SMART.7lite heeft volgens de handleiding M4/T4 en een oplaadstation in de doos. Voor de SMART.8 kondigt Emporia hulp op afstand aan vanaf 4 december 2026. De SOS-knop van de Doro Aurora werkt via internet en de app Response by Doro."
 ---
 
 De beste smartphone voor senioren is er een met een rustig startscherm en hulp als het even niet lukt. Voor de meeste mensen is dat een seniorensmartphone met een SOS-knop. Wie al wat gewend is, redt zich ook met een gewone smartphone in eenvoudige stand.
@@ -95,7 +103,7 @@ Wilt u eerst weten of een smartphone wel de juiste keuze is? Lees dan onze [gids
 
 <div data-product="doro-aurora-a30,doro-aurora-a20,doro-aurora-a10"></div>
 
-Alle drie de Aurora's hebben een SOS-knop op de achterkant. Ze draaien Android 14 met een vereenvoudigd scherm. Familie helpt op afstand met de app Response by Doro: helpers zien de status en passen basisinstellingen aan. Daarvoor hebben de gebruiker en de helpers wel een account nodig.
+Alle drie de Aurora's hebben een SOS-knop op de achterkant. Ze draaien Android 14 met een vereenvoudigd scherm. Familie helpt op afstand met de app Response by Doro: helpers zien de status en passen basisinstellingen aan. Daarvoor hebben de gebruiker en de helpers wel een account nodig. Ook de SOS-knop werkt via die app en via internet. De telefoon belt zelf niemand: helpers krijgen een alarm met de laatst bekende plek, en wie het eerst bevestigt, kan terugbellen.
 
 De [Doro Aurora A30](/producten/doro-aurora-a30/) heeft het grootste scherm: 6,1 inch. Hij heeft een batterij van 5000 mAh (milliampère-uur: hoe hoger, hoe langer de accu meegaat) en hoortoestelklasse T4/M4. De [Aurora A20](/producten/doro-aurora-a20/) is een klapmodel met verlichte toetsen en een touchscreen. De [Aurora A10](/producten/doro-aurora-a10/) is een compact recht model met een scherm van 4,5 inch. De A10 en A20 hebben klasse T4/M3.
 
@@ -117,9 +125,9 @@ Ook Doro biedt hulp op afstand. De Companion App van Senifone gaat verder: famil
 
 De [Emporia SMART.8](/producten/emporia-smart-8/) heeft een OLED-scherm van 6,36 inch, een scherm met diepe kleuren en scherp contrast. Hij werkt op 5G, het snelste mobiele netwerk. Volgens de handleiding heeft hij klasse M4/T4. Het geluid gaat ook rechtstreeks naar een Bluetooth-hoortoestel. Op de achterkant zit een noodknop. De accu kunt u zelf vervangen.
 
-De [Emporia SMART.7lite](/producten/emporia-smart-7lite/) is kleiner, met een scherm van 5,45 inch. Hij heeft ook een noodknop op de achterkant.
+De [Emporia SMART.7lite](/producten/emporia-smart-7lite/) is kleiner, met een scherm van 5,45 inch. Hij heeft ook een noodknop op de achterkant, en volgens de handleiding ook klasse M4/T4. Een oplaadstation zit in de doos, wat bij de SMART.8 niet zo is.
 
-**Voor wie wel:** wie een hoortoestel draagt of een stevige noodknop wil. **Voor wie niet:** wie in een gewone winkel wil kopen. Op 4 november 2026 verkochten Coolblue, bol en MediaMarkt de SMART.8 niet. Bij de SMART.7lite is niet zeker welke versie winkels leveren. Of familie op afstand kan helpen, noemt Emporia niet.
+**Voor wie wel:** wie een hoortoestel draagt of een stevige noodknop wil. **Voor wie niet:** wie in een gewone winkel wil kopen. Op 4 november 2026 verkochten Coolblue, bol en MediaMarkt de SMART.8 niet. Bij de SMART.7lite is niet zeker welke versie winkels leveren. Hulp op afstand staat in geen van beide handleidingen. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan vanaf 4 december 2026.
 
 ## SeniorenTab S616: voor wie een servicedesk wil
 
@@ -133,9 +141,9 @@ De [SeniorenTab S616](/producten/seniorentab-s616/) is een Samsung Galaxy A16 me
 
 <div data-product="samsung-galaxy-a18"></div>
 
-De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) is een gewone smartphone met een scherm van 6,7 inch. In de instellingen zet u de Eenvoudige modus aan, met grotere iconen en letters. Samsung belooft beveiligingsupdates tot eind oktober 2032. Hij stuurt geluid naar Bluetooth-hoortoestellen.
+De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) is een gewone smartphone met een scherm van 6,7 inch. Onder Instellingen, Display zet u de Eenvoudige stand aan, met grotere iconen en letters. Samsung belooft beveiligingsupdates tot eind oktober 2032. Hij stuurt geluid naar Bluetooth-hoortoestellen.
 
-**Voor wie wel:** wie al wat ervaring heeft en een toestel lang wil gebruiken. **Voor wie niet:** wie een echte SOS-knop wil. SOS-berichten gaan hier door drie keer op de zijknop te drukken. Een HAC-klasse voor het Europese model is niet bekend. Meer leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
+**Voor wie wel:** wie al wat ervaring heeft en een toestel lang wil gebruiken. **Voor wie niet:** wie een echte SOS-knop wil. Met SOS noodgeval belt de telefoon een vooraf ingesteld nummer als u meerdere keren op de zijknop drukt. Kijk op het instellingenscherm van SOS noodgeval hoeveel keer. Een HAC-klasse voor het Europese model is niet bekend. Meer leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 
 ## Apple iPhone 17e: voor wie in een iPhone-gezin wil meedoen
 
@@ -149,7 +157,7 @@ De [iPhone 17e](/producten/apple-iphone-17e/) heeft een scherm van 6,1 inch. Met
 
 Ja, tot op zekere hoogte. Heeft uw vader of moeder al een smartphone, of krijgt hij er een van de familie? Dan kunt u het scherm eenvoudiger maken. Een SOS-knop op de achterkant krijgt u er niet bij.
 
-Op een Samsung opent u Instellingen, kiest u Scherm en zet u de Eenvoudige modus aan. Letters en pictogrammen worden dan groter. SOS-berichten stuurt u daar door drie keer op de zijknop te drukken. Hoe u dat stap voor stap instelt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
+Op een Samsung opent u Instellingen, kiest u Display en zet u de Eenvoudige stand aan. Letters en pictogrammen worden dan groter. Voor nood is er SOS noodgeval: na een aantal keer drukken op de zijknop belt de telefoon een vooraf ingesteld nummer. Hoe vaak, ziet u op het instellingenscherm. Hoe u dat stap voor stap instelt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 
 Op een iPhone heet de eenvoudige stand Assistive Access. Een vertrouwde helper stelt die in en helpt kiezen welke apps op het scherm staan. Die apps verschijnen dan als grote knoppen.
 

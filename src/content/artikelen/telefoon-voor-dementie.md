@@ -41,6 +41,8 @@ sources:
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v50_r24438_ua.pdf"
   - label: "Doro Leva L30, handleiding versie 5 (Xplora Senior: hulp op afstand en plek bekijken)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v50_r24438_ua.pdf"
+  - label: "Doro Leva L10, handleiding versie 5 (Xplora Senior: hulp op afstand en plek bekijken)"
+    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v50_r24438_ua.pdf"
   - label: "Doro Leva X10, handleiding (witte lijst, beheer, snelkiezen, assistentie, positie opvragen)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_x10_nl_v12_r23986_ua.pdf"
   - label: "Doro Leva X10, productpagina Doro"
@@ -80,7 +82,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd van gids naar koopadvies: oordeel per toestel bij dementie, uit de handleidingen hoe het bellerfilter en het beheermenu werken, en wat we niet konden vinden"
   - datum: 2026-11-30
-    wat: "Toegevoegd: welke toets- en klaptelefoons de plek meesturen bij nood, en vragen over vanzelf opnemen en de Wonderfoon. De Fysic FX-9000 heeft volgens Fysic geen aparte noodknop. Uit de handleiding van de Gigaset E720: de stand Alleen vrienden en vanzelf opnemen bij nood. Weer toegevoegd: samen oefenen, en wat er kan als telefoneren niet meer lukt."
+    wat: "Toegevoegd: welke toets- en klaptelefoons de plek meesturen bij nood, en vragen over vanzelf opnemen en de Wonderfoon. De Fysic FX-9000 heeft volgens Fysic geen aparte noodknop. Uit de handleiding van de Gigaset E720: de stand Alleen vrienden en vanzelf opnemen bij nood. Weer toegevoegd: samen oefenen, en wat er kan als telefoneren niet meer lukt. Ook de Doro Leva L10 toont volgens de handleiding de laatst bekende plek in Xplora Senior."
 vergeleken_met:
   - url: "https://nursepoint.nl/beste-telefoon-senioren"
     gelezen: 2026-11-11
@@ -193,7 +195,7 @@ Het blijft een touchscreen met meldingen en een Play Store. Dat wordt later in h
 
 Gaat uw vader of moeder nog alleen naar buiten, dan helpt het als de noodknop de plek meestuurt. We keken bij alle 13 toets- en klaptelefoons in onze vergelijking wat de fabrikant daarover zegt.
 
-- **Plek in het noodbericht:** de Doro Leva X10, L10, L20 en L30. Bij de X10 kan een helper de plek per sms opvragen. Bij de L20 en L30 kan familie de plek in de Xplora-app bekijken als u dit toestaat, mobiele data aanzet en een Xplora Senior-abonnement afsluit.
+- **Plek in het noodbericht:** de Doro Leva X10, L10, L20 en L30. Bij de X10 kan een helper de plek per sms opvragen. Bij de L10, L20 en L30 kan familie de laatst bekende plek in de Xplora-app bekijken als u dit toestaat, mobiele data aanzet en een Xplora Senior-abonnement afsluit.
 - **Wel een hulpbericht, geen plek:** de Doro Leva E10, E20, E22 en E30. Doro schrijft dat er geen locatie meegaat.
 - **Niet vermeld:** bij de drie Emporia's en de HMD 2660 Flip noemt de fabrikant geen plek. Reken er dan niet op. Van de HMD 3210 is niet eens een noodknop bekend.
 

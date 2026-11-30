@@ -38,12 +38,14 @@ sources:
   - label: "Doro Aurora A30 handleiding (WhatsApp, Response by Doro)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
 published: 2026-11-04
-updated: 2026-11-04
+updated: 2026-11-30
 panel_tested: false
 order: 14
 changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
+  - datum: 2026-11-30
+    wat: "Uitgelegd hoe de SOS-knop van de Doro Aurora werkt volgens de handleiding: via internet en de app Response by Doro, de telefoon belt zelf niemand."
 ---
 
 Kiest u tussen een Senifone en een Doro? Dan vergelijkt u bijna altijd de Senifone S1 met een Doro Aurora. Beide zijn Android-smartphones met WhatsApp, een SOS-knop en hulp op afstand voor familie.
@@ -87,6 +89,8 @@ Senifone vermeldt geen klasse. De fabrikant schrijft alleen dat veel hoortoestel
 ## Hoe werkt de SOS-knop bij elk merk?
 
 Bij de Doro Aurora zit de SOS-knop op de achterkant. Doro noemt die de Secure Button. U voelt hem zonder te kijken.
+
+Volgens de handleiding belt de Aurora bij een druk op die knop zelf niemand. Het alarm gaat via internet naar helpers die de app Response by Doro hebben, met de laatst bekende plek van de telefoon. De helper die het alarm als eerste bevestigt, kan terugbellen. Zonder internet of zonder een helper met de app komt het alarm dus niet aan.
 
 Bij de Senifone staat een rode SOS-knop op het startscherm. Volgens de handleiding werkt ook vijf keer drukken op de aan/uit-knop. Geen van beide merken noemt valdetectie.
 

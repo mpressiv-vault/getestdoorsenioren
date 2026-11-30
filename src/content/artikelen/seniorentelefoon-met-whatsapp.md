@@ -17,7 +17,7 @@ picks:
     reden: "Een SOS-knop achterop die via Response by Doro familie waarschuwt, klasse T4/M4 voor spraakberichten met een hoortoestel, en helpers die op afstand geluid en weergave regelen."
   - situatie: "Voor wie veel videobelt"
     product: "emporia-smart-8"
-    reden: "Voorcamera van 32 MP, klasse M4/T4 en geluid via Bluetooth naar het hoortoestel. Hulp op afstand noemt Emporia niet."
+    reden: "Voorcamera van 32 MP, klasse M4/T4 en geluid via Bluetooth naar het hoortoestel. Hulp op afstand staat niet in de handleiding; Emporia kondigt die aan vanaf 4 december 2026."
   - situatie: "Voor wie WhatsApp kant-en-klaar wil"
     product: "seniorentab-s616"
     reden: "Bij het Knox Voordeelpakket staat WhatsApp er volgens MediaMarkt al op. Na het eerste jaar is een abonnement verplicht."
@@ -53,6 +53,8 @@ sources:
     url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a30-a4af12c0/"
   - label: "Emporia SMART.8, handleiding (apps installeren, app-pagina)"
     url: "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V2_11803-NED_WEB.pdf"
+  - label: "Emporia, Xplora Senior (aangekondigd voor de SMART.8 vanaf 4 december 2026)"
+    url: "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
   - label: "Emporia SMART.7lite, handleiding"
     url: "https://www.emporiamobile.com/cdn/shop/files/E7Lite_BDA-V1_18006-001-NL.pdf"
   - label: "SeniorenTab S616 Knox Voordeelpakket, MediaMarkt"
@@ -78,7 +80,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd tot koopadvies: per toestel een oordeel voor WhatsApp, uit de handleidingen hoe WhatsApp op het startscherm komt, minimale Android- en iOS-versie, en wat we niet konden vinden"
   - datum: 2026-11-30
-    wat: "Toegevoegd: hoe lang WhatsApp per toestel blijft werken, met nieuwe Android-versies en beveiligingsupdates per fabrikant, en hoe u WhatsApp veilig instelt. Keuze voor de Doro Aurora A30 scherper onderbouwd. Minimumversie voor de iPhone bijgewerkt naar iOS 15.5."
+    wat: "Toegevoegd: hoe lang WhatsApp per toestel blijft werken, met nieuwe Android-versies en beveiligingsupdates per fabrikant, en hoe u WhatsApp veilig instelt. Keuze voor de Doro Aurora A30 scherper onderbouwd. Minimumversie voor de iPhone bijgewerkt naar iOS 15.5. Bij de Emporia SMART.8: hulp op afstand staat niet in de handleiding, maar Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Bij de Doro Aurora: de SOS-knop werkt via internet en belt zelf niemand."
 vergeleken_met:
   - url: "https://senifone.nl/blogs/nieuws/mobiele-telefoon-voor-ouderen-met-whatsapp"
     gelezen: 2026-11-16
@@ -112,7 +114,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Een seniorentelefoon met WhatsApp is altijd een smartphone. Het korte antwoord: leest uw vader of moeder vooral mee in de familie-app en helpt de familie graag op afstand, kies dan de Senifone S1. Wilt u ook een echte knop voor nood, een goede klasse voor het hoortoestel en helpers die op afstand meekijken, kies de Doro Aurora A30. Dat meekijken via Response by Doro is het verschil met de Emporia SMART.8, die verder ook goed past.
+Een seniorentelefoon met WhatsApp is altijd een smartphone. Het korte antwoord: leest uw vader of moeder vooral mee in de familie-app en helpt de familie graag op afstand, kies dan de Senifone S1. Wilt u ook een echte knop voor nood, een goede klasse voor het hoortoestel en helpers die op afstand meekijken, kies de Doro Aurora A30. Dat meekijken via Response by Doro is het verschil met de Emporia SMART.8, die verder ook goed past. Voor de SMART.8 kondigt Emporia zulke hulp pas aan vanaf 4 december 2026.
 
 Op bijna geen van deze toestellen staat WhatsApp er al op. Het installeren en op het startscherm zetten is werk voor de eerste middag. Hieronder staat per toestel hoe dat volgens de handleiding gaat.
 
@@ -161,7 +163,7 @@ De familie heeft er de meeste grip op. Via de Companion App zetten zij contacten
 
 Na het installeren zet u WhatsApp bij Apps organiseren met een tik op het plusje vast op het startscherm, volgens de handleiding van de A30. Spraakberichten luisteren met een hoortoestel gaat op papier goed, want Doro geeft klasse T4/M4 op.
 
-Wat de A30 onderscheidt van de Emporia SMART.8, is de hulp op afstand. Drukt uw vader of moeder op de knop achterop, dan krijgen helpers een alarm in de app Response by Doro. Ze zien daar ook hoe het toestel ervoor staat en passen basisinstellingen aan, zoals geluid en weergave. Is een klaptelefoon vertrouwd, dan is de A20 dezelfde familie in klapvorm. Het scherm is dan wel kleiner voor foto's, en de klasse is T4/M3.
+Wat de A30 onderscheidt van de Emporia SMART.8, is de hulp op afstand. Drukt uw vader of moeder op de knop achterop, dan krijgen helpers een alarm in de app Response by Doro. Dat gaat via internet; de telefoon belt zelf niemand. Wie het alarm als eerste bevestigt, kan terugbellen. Helpers zien in de app ook hoe het toestel ervoor staat en passen basisinstellingen aan, zoals geluid en weergave. Is een klaptelefoon vertrouwd, dan is de A20 dezelfde familie in klapvorm. Het scherm is dan wel kleiner voor foto's, en de klasse is T4/M3.
 
 **Voor wie wel:** wie appt, een hoortoestel draagt en een knop op de achterkant wil voor nood. **Voor wie niet:** wie geen account wil aanmaken voor zichzelf en de helpers, want dat vraagt Response by Doro.
 
@@ -171,9 +173,9 @@ Wat de A30 onderscheidt van de Emporia SMART.8, is de hulp op afstand. Drukt uw 
 
 Belt uw vader of moeder op zondag met beeld naar de kleinkinderen? Dan zijn de voorcamera en het geluid het belangrijkst. De SMART.8 heeft de scherpste voorcamera van de seniorensmartphones hier, en het gesprek gaat via Bluetooth rechtstreeks het hoortoestel in.
 
-Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp op afstand noemt Emporia nergens. Iemand moet het dus bij uw vader of moeder thuis instellen. De SMART.7lite werkt op dezelfde manier, met een kleiner scherm.
+Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp op afstand staat niet in de handleiding. Emporia kondigt voor de SMART.8 wel de app Xplora Senior aan, vanaf 4 december 2026. Volgens Emporia kijkt familie daarmee op afstand mee op het scherm. Tot die werkt, moet iemand het bij uw vader of moeder thuis instellen. De SMART.7lite werkt op dezelfde manier, met een kleiner scherm. Voor dat toestel kondigt Emporia Xplora Senior niet aan.
 
-**Voor wie wel:** wie vaak videobelt en een hoortoestel met Bluetooth heeft. **Voor wie niet:** wie ver van de familie woont en hulp op afstand verwacht.
+**Voor wie wel:** wie vaak videobelt en een hoortoestel met Bluetooth heeft. **Voor wie niet:** wie ver van de familie woont en nu al hulp op afstand nodig heeft.
 
 ## SeniorenTab S616: voor wie WhatsApp kant-en-klaar wil
 
@@ -219,7 +221,7 @@ Twee instellingen helpen. Zet ze de eerste keer samen aan.
 
 - **Samsung:** hoe u een app toevoegt in de Eenvoudige modus staat niet op samsung.com/nl.
 - **Senifone:** de handleiding legt uit hoe u een tegel aanpast, maar noemt WhatsApp niet bij naam. En op de pagina over de Companion App staat WhatsApp niet.
-- **Emporia:** of familie op afstand kan helpen, staat niet in de handleiding of op de productpagina.
+- **Emporia:** hulp op afstand staat niet in de handleidingen van de SMART.8 en SMART.7lite. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan vanaf 4 december 2026. Wat familie daarmee precies kan instellen, zegt Emporia niet.
 
 ## Kies zo
 

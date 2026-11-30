@@ -45,6 +45,8 @@ sources:
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_x10_nl_v12_r23986_ua.pdf"
   - label: "Emporia SIMPLICITY-LTE, handleiding (data, noodknop, inhoud doos, HAC)"
     url: "https://reseller.emporia.at/Products/MOBILES/V27.LTE.v3%20emporiaSIMPLICITY-LTE/DOC/MANUAL/BDA-V7%20WEB/V27.LTE.v3_BDA-V7_55816-NED.pdf"
+  - label: "Emporia JOY-LTE, handleiding (tafellader in de doos, noodknop)"
+    url: "https://reseller.emporia.at/Products/MOBILES/V228-LTE%20emporiaJOY/DOC/MANUAL/V228.LTE.v3_BDA_V10/V228%C2%B7LTE%C2%B7v3_BDA-V10_11106-NED_WEB.pdf"
   - label: "Doro Leva L30, productpagina Doro"
     url: "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l30-e845f699/"
   - label: "Emporia SIMPLICITYglam.4G, productpagina Emporia"
@@ -72,7 +74,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd tot koopadvies: oordeel per toestel voor alleen bellen, uit de handleidingen wat deze toestellen aan internet doen, het stoppen van 2G, en een tegenstrijdige hoortoestelklasse bij Doro"
   - datum: 2026-11-30
-    wat: "Nagekeken in de handleidingen: welke toestellen data gebruiken, de plek in de noodsms van de L30, het stoppen van 3G en de hoortoestelklasse van de Leva E10 en L10. Emporia JOY-LTE en HMD 2660 Flip opnieuw ingedeeld. Wat er na het stoppen van 2G met 112 gebeurt, en wat de handleidingen over een browser zeggen, preciezer beschreven."
+    wat: "Nagekeken in de handleidingen: welke toestellen data gebruiken, de plek in de noodsms van de L30, het stoppen van 3G en de hoortoestelklasse van de Leva E10 en L10. Emporia JOY-LTE en HMD 2660 Flip opnieuw ingedeeld. Wat er na het stoppen van 2G met 112 gebeurt, en wat de handleidingen over een browser zeggen, preciezer beschreven. De Emporia JOY-LTE heeft volgens beide handleidingen een tafellader in de doos; de zin dat de laadkom los te koop is en er geen handleiding was, is vervangen."
 vergeleken_met:
   - url: "https://langerthuisinhuis.nl/senioren-smartphone/"
     gelezen: 2026-11-11
@@ -190,8 +192,8 @@ Wat ontbreekt, is wat de andere toestellen hier juist hebben. HMD noemt geen noo
 ## Ook goed, maar niet onze keuze
 
 - **Doro Leva E22:** het eenvoudigste Doro-klapmodel met schaal, maar zonder buitenscherm en zonder plek in de noodsms. Wie dat niet mist, is er goed mee.
-- **Emporia JOY-LTE:** klasse M4/T4, een buitenscherm en opnemen door open te klappen. Toch niet onze keuze: de laadkom koopt u los en was op 4 november 2026 niet op voorraad, en een handleiding vonden we niet.
-- **HMD 2660 Flip 4G:** een klapmodel zonder seniorenlook, wel met noodtoets. Ook hier koopt u de laadschaal los, HMD noemt geen hoortoestelklasse, en een garantietermijn vonden we niet. Voor wie goed hoort en geen seniorentoestel wil.
+- **Emporia JOY-LTE:** de JOY-LTE heeft klasse M4/T4, een buitenscherm en een tafellader in de doos. Wilt u opnemen door de telefoon open te klappen, zet dan onder Menu > Instellingen de optie 'Openklappen om oproep aan te nemen' aan. Toch niet onze keuze: wie een Emporia met klep zoekt, heeft aan de SIMPLICITYglam.4G verlichte, verhoogde toetsen. Bij de JOY-LTE zet u bovendien de noodknop zelf aan, nadat de nummers erin staan.
+- **HMD 2660 Flip 4G:** een klapmodel zonder seniorenlook, wel met noodtoets. De laadschaal koopt u los, HMD noemt geen hoortoestelklasse, en een garantietermijn vonden we niet. Voor wie goed hoort en geen seniorentoestel wil.
 
 ## Wat raden we niet aan?
 
