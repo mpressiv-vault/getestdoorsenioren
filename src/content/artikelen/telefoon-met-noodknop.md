@@ -271,4 +271,4 @@ Dat vraagt meer dan bij een gewone noodknop. Uw vader of moeder heeft internet o
 - Een smartphone, en de helpers hebben er geen? Kies de **Emporia SMART.8** in de emporia-stand.
 - Een smartphone, en iedereen in de familie gebruikt een app? Kies de **Doro Aurora A30**.
 
-Moet er bij nood altijd iemand opnemen, ook 's nachts? Vraag dan naar personenalarmering met een meldkamer. Meer over eenvoudige toestellen staat op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Alle soorten naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).
+Moet er bij nood altijd iemand opnemen, ook 's nachts? Vraag dan naar personenalarmering met een meldkamer. Hoe u noodcontacten invult, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Alle Doro-reeksen naast elkaar vindt u bij [Doro telefoon](/doro-telefoon/). Meer over eenvoudige toestellen staat op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Alle soorten naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).

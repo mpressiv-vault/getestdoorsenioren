@@ -133,7 +133,7 @@ Zet u alle elf naast elkaar, dan valt dit op:
 
 ## Hoe werkt de noodknop bij elke Doro-reeks?
 
-Elke Doro heeft een knop op de achterkant. Maar een Aurora en een Leva doen bij nood iets anders. Dat staat in de handleidingen, en het bepaalt welke reeks bij uw familie past.
+Elke Doro heeft een knop op de achterkant. Maar een Aurora en een Leva doen bij nood iets anders. Dat staat in de handleidingen, en het bepaalt welke reeks bij uw familie past. Hoe de noodknop bij andere merken werkt, leest u bij [telefoon met noodknop](/telefoon-met-noodknop/).
 
 **Aurora: alarm via een app.** De knop met de groene ring heet de Doro Secure Button. Hij werkt alleen als minstens één helper de app Response by Doro op de eigen smartphone heeft. Uw ouder en elke helper maken een account aan, en de Aurora moet internet hebben. Drukt uw ouder drie seconden, dan krijgen alle helpers na vijf seconden een alarm met de laatst bekende plek. Wie het alarm als eerste bevestigt, neemt het over en kan uw ouder bellen. Een gesprek komt dus niet vanzelf tot stand: de handleiding beschrijft geen oproep die de Aurora zelf start. Spreek vooraf af wie er belt.
 
@@ -260,4 +260,4 @@ De E20 is hetzelfde toestel zonder schaal. Doro verkoopt de bureaulader voor de 
 - Alleen bellen, thuis en met een hoortoestel? **Leva E30**, of de **E22** als het buitenscherm niet hoeft.
 - Geen klep? **Leva E10**, of de **L10** als de plek mee moet.
 
-Twijfelt u tussen Doro en een ander merk? Op [Senifone of Doro](/senifone-vs-doro/) staan de Aurora's naast de Senifone S1. Alle soorten seniorentelefoons ziet u in ons [overzicht van seniorentelefoons](/seniorentelefoons/).
+Twijfelt u tussen Doro en een ander merk? Op [Senifone of Doro](/senifone-vs-doro/) staan de Aurora's naast de Senifone S1. Doro naast Emporia staat bij [Doro of Emporia](/doro-vs-emporia/), en alle Emporia-modellen bij [Emporia telefoon](/emporia-telefoon/). Alle soorten seniorentelefoons ziet u in ons [overzicht van seniorentelefoons](/seniorentelefoons/).

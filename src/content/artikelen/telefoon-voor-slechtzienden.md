@@ -176,9 +176,9 @@ Google en Apple beschrijven deze functies voor Android en de iPhone. In de handl
 
 **Letters (Android).** Bij Lettergrootte gaat de schuif volgens Google tot 200%. Sommige apps volgen die instelling niet.
 
-**VoiceOver (iPhone).** Ga naar Instellingen, Toegankelijkheid, VoiceOver, of vraag het aan Siri. Apple heeft een oefenscherm. Daar probeert uw vader of moeder de gebaren uit, zonder dat er echt iets gebeurt.
+**VoiceOver (iPhone).** Ga naar Instellingen, Toegankelijkheid, VoiceOver, of vraag het aan Siri. Apple heeft een oefenscherm. Daar probeert uw vader of moeder de gebaren uit, zonder dat er echt iets gebeurt. Meer over de eenvoudige stand van de iPhone leest u bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
-**Zoomen (iPhone).** Zet Zoomen aan bij Toegankelijkheid. Tik daarna met drie vingers twee keer op het scherm om in te zoomen.
+**Zoomen (iPhone).** Zet Zoomen aan bij Toegankelijkheid. Tik daarna met drie vingers twee keer op het scherm om in te zoomen. Letters groter zetten en andere instellingen staan stap voor stap bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/).
 
 Zet een schermlezer aan terwijl u naast uw vader of moeder zit. Wie hem per ongeluk aanzet, krijgt de telefoon vaak niet meer bediend. Google heeft daar een aparte uitleg voor: hoe u TalkBack weer uitzet.
 
@@ -247,4 +247,4 @@ Wilt u dezelfde soort toetsen in een klapmodel, kijk dan naar de SIMPLICITYglam.
 - Alleen bellen, ook onderweg? Kies de **Doro Leva L10** met pratende toetsen.
 - Moeite met kleine toetsen als het licht tegenvalt? Kies de **Emporia SIMPLICITY LTE**.
 
-Hoort uw vader of moeder ook minder goed, lees dan [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/). Een Samsung stap voor stap eenvoudiger maken staat bij [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/). Meer vaste toestellen vindt u bij [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/), en alle soorten op een rij in ons [overzicht van seniorentelefoons](/seniorentelefoons/).
+Hoort uw vader of moeder ook minder goed, lees dan [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/). Gaat het vooral om de toetsen, kijk dan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Een Samsung stap voor stap eenvoudiger maken staat bij [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/). Meer vaste toestellen vindt u bij [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/), en alle soorten op een rij in ons [overzicht van seniorentelefoons](/seniorentelefoons/).

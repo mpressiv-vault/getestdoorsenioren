@@ -79,7 +79,7 @@ changelog:
   - datum: 2026-11-04
     wat: "Sectie over een gewone smartphone eenvoudiger maken toegevoegd, plus vragen over het verschil met een seniorensmartphone, de accu en spatwater"
   - datum: 2026-11-30
-    wat: "Volgens de Nederlandse handleiding vindt u Eenvoudige stand onder Instellingen > Display. SOS noodgeval belt een vooraf ingesteld nummer na het aantal drukken dat op het instellingenscherm staat. De Emporia SMART.7lite heeft volgens de handleiding M4/T4 en een oplaadstation in de doos. Voor de SMART.8 kondigt Emporia hulp op afstand aan vanaf 4 december 2026. De SOS-knop van de Doro Aurora werkt via internet en de app Response by Doro."
+    wat: "Volgens de Nederlandse handleiding vindt u Eenvoudige stand onder Instellingen > Display. SOS noodgeval belt een vooraf ingesteld nummer na het aantal drukken dat op het instellingenscherm staat. De Emporia SMART.7lite heeft volgens de handleiding M4/T4 en een oplaadstation in de doos. Voor de SMART.8 kondigt Emporia hulp op afstand aan vanaf 4 december 2026. De SOS-knop van de Doro Aurora werkt via internet en de app Response by Doro. Interne links naar nieuwe artikelen."
 ---
 
 De beste smartphone voor senioren is er een met een rustig startscherm en hulp als het even niet lukt. Voor de meeste mensen is dat een seniorensmartphone met een SOS-knop. Wie al wat gewend is, redt zich ook met een gewone smartphone in eenvoudige stand.
@@ -159,7 +159,7 @@ Ja, tot op zekere hoogte. Heeft uw vader of moeder al een smartphone, of krijgt 
 
 Op een Samsung opent u Instellingen, kiest u Display en zet u de Eenvoudige stand aan. Letters en pictogrammen worden dan groter. Voor nood is er SOS noodgeval: na een aantal keer drukken op de zijknop belt de telefoon een vooraf ingesteld nummer. Hoe vaak, ziet u op het instellingenscherm. Hoe u dat stap voor stap instelt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 
-Op een iPhone heet de eenvoudige stand Assistive Access. Een vertrouwde helper stelt die in en helpt kiezen welke apps op het scherm staan. Die apps verschijnen dan als grote knoppen.
+Op een iPhone heet de eenvoudige stand Assistive Access. Een vertrouwde helper stelt die in en helpt kiezen welke apps op het scherm staan. Die apps verschijnen dan als grote knoppen. Hoe u dat stap voor stap doet, leest u bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
 Raakt uw vader of moeder snel in de war van meldingen of menu's? Dan helpt een eenvoudige stand vaak niet genoeg. Een seniorensmartphone met een vast startscherm past dan beter.
 
@@ -167,4 +167,4 @@ Raakt uw vader of moeder snel in de war van meldingen of menu's? Dan helpt een e
 
 Twijfelt u nog? Dan helpt deze vuistregel. Wilt u een groot scherm, een echte SOS-knop en hulp van familie, kies dan de Doro Aurora A30. Wil familie ook de locatie zien en contacten beheren, dan past de Senifone S1. Draagt iemand een hoortoestel, kijk dan eerst naar Emporia. Heeft iemand al wat ervaring, dan is een Samsung Galaxy A18 een goede keuze.
 
-Wil uw vader of moeder eigenlijk alleen bellen? Dan is een smartphone misschien te veel. Lees dan [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/).
+Wil uw vader of moeder eigenlijk alleen bellen? Dan is een smartphone misschien te veel. Lees dan [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Twijfelt u tussen Senifone en Emporia, dan helpt [Senifone of Emporia](/senifone-vs-emporia/). Wat de Consumentenbond over seniorentelefoons zegt, leest u bij [seniorentelefoon en de Consumentenbond](/seniorentelefoon-consumentenbond/).

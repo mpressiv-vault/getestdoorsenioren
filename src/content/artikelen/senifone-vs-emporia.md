@@ -155,4 +155,4 @@ Kies de **Emporia SMART.8** als uw vader of moeder een hoortoestel draagt of de 
 
 Kies de **Emporia SMART.7lite** als een kleinere telefoon prettiger in de hand ligt en u hem jaren wilt gebruiken.
 
-Wilt u ook Doro naast Senifone zien, lees dan [Senifone of Doro](/senifone-vs-doro/). Meer smartphones per situatie staan bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Alle soorten telefoons vindt u in het [overzicht van seniorentelefoons](/seniorentelefoons/).
+Wilt u ook Doro naast Senifone zien, lees dan [Senifone of Doro](/senifone-vs-doro/). Emporia tegen Doro staat in [Doro of Emporia](/doro-vs-emporia/), alle Emporia-modellen bij [Emporia telefoon](/emporia-telefoon/). Overweegt u een gewone Samsung, kijk dan bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Meer smartphones per situatie staan bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Alle soorten telefoons vindt u in het [overzicht van seniorentelefoons](/seniorentelefoons/).

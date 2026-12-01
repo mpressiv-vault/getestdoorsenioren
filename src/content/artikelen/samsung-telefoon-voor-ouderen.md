@@ -60,7 +60,7 @@ changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
   - datum: 2026-11-30
-    wat: "Menupad van de Eenvoudige stand gecorrigeerd naar Instellingen > Display; noodfuncties (SOS noodgeval, Delen in noodgeval, Noodoproep) herschreven volgens de Nederlandse handleidingen"
+    wat: "Menupad van de Eenvoudige stand gecorrigeerd naar Instellingen > Display; noodfuncties (SOS noodgeval, Delen in noodgeval, Noodoproep) herschreven volgens de Nederlandse handleidingen; interne links naar nieuwe artikelen"
 ---
 
 Heeft u nog een Samsung liggen, of overweegt u er een voor uw vader of moeder? Dan is de eenvoudige modus een goed begin. Die maakt letters en pictogrammen groter, maar de telefoon blijft een gewone smartphone met alle meldingen en menu's. Wie daar snel van in de war raakt, heeft meer aan een seniorensmartphone met een vast startscherm.
@@ -143,7 +143,7 @@ Een seniorensmartphone werkt met Android, net als een Samsung. Het verschil zit 
 
 **Doro Aurora A30.** De [Doro Aurora A30](/producten/doro-aurora-a30/) heeft een echte SOS-knop op de achterkant, en familie helpt op afstand met de app Response by Doro.
 
-Wilt u Senifone en Doro naast elkaar zien? Lees dan [Senifone of Doro](/senifone-vs-doro/).
+Wilt u Senifone en Doro naast elkaar zien? Lees dan [Senifone of Doro](/senifone-vs-doro/). Senifone tegenover een Samsung in de eenvoudige modus staat bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/).
 
 ## Eigen Samsung of nieuw toestel: hoe kiest u?
 
@@ -153,4 +153,4 @@ Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/):
 - **Kunt u vaak langskomen om te helpen?** Zo niet, dan is hulp op afstand veel waard. Senifone, Doro en SeniorenTab noemen hulp op afstand; Samsung noemt het niet.
 - **Is een SOS-knop nodig?** Een knop die u voelt, is makkelijker dan een aantal keer snel op de zijknop drukken.
 
-Wil uw vader of moeder vooral WhatsApp en foto's? Kijk dan bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Wil uw vader of moeder vooral WhatsApp en foto's? Kijk dan bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Wat u regelt voordat u de telefoon geeft, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Hoe de Consumentenbond gewone smartphones test, leest u bij [seniorentelefoon en de Consumentenbond](/seniorentelefoon-consumentenbond/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).

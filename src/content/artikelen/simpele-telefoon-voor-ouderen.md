@@ -74,7 +74,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd tot koopadvies: oordeel per toestel voor alleen bellen, uit de handleidingen wat deze toestellen aan internet doen, het stoppen van 2G, en een tegenstrijdige hoortoestelklasse bij Doro"
   - datum: 2026-11-30
-    wat: "Nagekeken in de handleidingen: welke toestellen data gebruiken, de plek in de noodsms van de L30, het stoppen van 3G en de hoortoestelklasse van de Leva E10 en L10. Emporia JOY-LTE en HMD 2660 Flip opnieuw ingedeeld. Wat er na het stoppen van 2G met 112 gebeurt, en wat de handleidingen over een browser zeggen, preciezer beschreven. De Emporia JOY-LTE heeft volgens beide handleidingen een tafellader in de doos; de zin dat de laadkom los te koop is en er geen handleiding was, is vervangen."
+    wat: "Nagekeken in de handleidingen: welke toestellen data gebruiken, de plek in de noodsms van de L30, het stoppen van 3G en de hoortoestelklasse van de Leva E10 en L10. Emporia JOY-LTE en HMD 2660 Flip opnieuw ingedeeld. Wat er na het stoppen van 2G met 112 gebeurt, en wat de handleidingen over een browser zeggen, preciezer beschreven. De Emporia JOY-LTE heeft volgens beide handleidingen een tafellader in de doos; de zin dat de laadkom los te koop is en er geen handleiding was, is vervangen. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://langerthuisinhuis.nl/senioren-smartphone/"
     gelezen: 2026-11-11
@@ -129,7 +129,7 @@ Data uitzetten kan in het menu. Bij Doro staat in de handleiding dat dit datakos
 
 Dat hangt af van de netwerken die het toestel kan gebruiken. 3G is bij KPN en VodafoneZiggo al uit, schrijft de ACM. Odido zette het 2G-netwerk in juni 2023 uit. KPN stopt er volgens de eigen site op 1 december 2027 mee. VodafoneZiggo liet de ACM eind 2024 weten 2G niet voor eind 2026 uit te zetten; een einddatum noemt de ACM niet. Volgens de ACM krijgen vooral oudere toestellen die alleen bellen en sms'en hier last van.
 
-Werkt het toestel alleen op 2G of 3G, dan kan het vanaf 1 december 2027 niet meer op het netwerk van KPN. Of uw vader of moeder dan nog 112 kan bellen, hangt af van een ander netwerk in de buurt dat het toestel nog ondersteunt. Reken daar niet op. KPN noemt nog een valkuil: een toestel dat wel 4G-internet heeft, maar niet via 4G belt, kan dan ook niet meer bellen via KPN. Alle toestellen op deze pagina werken op 4G. Let bij een Doro wel op het menu Type netwerk. Kiest u "Alleen 2G" of "3G/2G", dan kunt u zonder dat netwerk niet bellen, ook geen noodoproep. Laat de stand op "4G/3G/2G (Auto)".
+Werkt het toestel alleen op 2G of 3G, dan kan het vanaf 1 december 2027 niet meer op het netwerk van KPN. Of uw vader of moeder dan nog 112 kan bellen, hangt af van een ander netwerk in de buurt dat het toestel nog ondersteunt. Reken daar niet op. KPN noemt nog een valkuil: een toestel dat wel 4G-internet heeft, maar niet via 4G belt, kan dan ook niet meer bellen via KPN. Alle toestellen op deze pagina werken op 4G. Let bij een Doro wel op het menu Type netwerk. Kiest u "Alleen 2G" of "3G/2G", dan kunt u zonder dat netwerk niet bellen, ook geen noodoproep. Laat de stand op "4G/3G/2G (Auto)". Hoe u nagaat of een toestel via 4G belt, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/).
 
 ## Doro Leva E10: voor wie alleen wil bellen, met een recht toestel
 
@@ -213,4 +213,4 @@ Wat ontbreekt, is wat de andere toestellen hier juist hebben. HMD noemt geen noo
 - Een klapmodel en vaak alleen op pad? Kies de **Doro Leva L30**.
 - Geen seniorenlook en geen noodknop nodig? Kies de **HMD 3210 4G**.
 
-Belt uw vader of moeder vooral thuis? Dan is een vast toestel misschien prettiger, zie [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/), en alle smartphones op [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
+Belt uw vader of moeder vooral thuis? Dan is een vast toestel misschien prettiger, zie [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/). Gaat het vooral om grote, goed leesbare toetsen, kijk dan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Welke toestellen KPN verkoopt, en of u er een abonnement bij nodig hebt, staat bij [seniorentelefoon met abonnement](/seniorentelefoon-met-abonnement/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/), en alle smartphones op [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).

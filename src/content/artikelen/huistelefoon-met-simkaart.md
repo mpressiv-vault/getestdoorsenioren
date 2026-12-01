@@ -113,11 +113,11 @@ Nee. De drie huistelefoons in ons overzicht, de Gigaset E720, de Alecto CW30 en 
 
 ## Welke simkaart moet erin?
 
-Neem een simkaart waarmee u kunt bellen: een bundel met belminuten of prepaid met beltegoed. Let daarna op twee dingen.
+Neem een simkaart waarmee u kunt bellen: een bundel met belminuten of prepaid met beltegoed. Wat KPN daarvoor aanbiedt, leest u bij [seniorentelefoon met abonnement](/seniorentelefoon-met-abonnement/). Let daarna op twee dingen.
 
 **Het formaat.** Kijk eerst in de handleiding welk formaat het toestel neemt, en druk pas dan een kaart uit. Bij een tafeltoestel gaat het hier snel mis. De Doro 4100H neemt volgens de snelstartgids alleen een mini-simkaart, het oudere formaat dat groter is dan een nano-simkaart. Doro waarschuwt dat een kaart die niet past, de kaart of het toestel kan beschadigen. De mobiele toestellen in ons overzicht waarvan we het nakeken, van Doro, Emporia, HMD, Senifone en Apple, nemen juist een nano-simkaart. Odido levert een 3-in-1-kaart, waaruit u zelf het formaat drukt dat past.
 
-**Bellen via 4G.** KPN stopt op 1 december 2027 met 2G, en een toestel dat niet via 4G belt, komt dan niet meer op het KPN-netwerk. De snelstartgids van de 4100H noemt 4G, 3G en 2G, maar zegt niets over bellen via 4G. Vraag dat na bij de verkoper of de provider voor u koopt. Zit uw vader of moeder bij KPN, dan kan hij of zij met het toestel gratis 1204 bellen; KPN controleert dan live of het blijft werken.
+**Bellen via 4G.** [KPN stopt op 1 december 2027 met 2G](/2g-netwerk-stopt/), en een toestel dat niet via 4G belt, komt dan niet meer op het KPN-netwerk. De snelstartgids van de 4100H noemt 4G, 3G en 2G, maar zegt niets over bellen via 4G. Vraag dat na bij de verkoper of de provider voor u koopt. Zit uw vader of moeder bij KPN, dan kan hij of zij met het toestel gratis 1204 bellen; KPN controleert dan live of het blijft werken.
 
 ## Hoe zet u een tafeltoestel met simkaart neer?
 
@@ -191,4 +191,4 @@ Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan 
 - Ook appen aan tafel? Kies de **Emporia SMART.7lite**.
 - Is er wel een vaste aansluiting of modem? Dan is een gewone huistelefoon eenvoudiger.
 
-Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/). Toestellen om alleen mee te bellen staan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/). Mobiele en vaste toestellen met grote toetsen staan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Toestellen om alleen mee te bellen staan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).

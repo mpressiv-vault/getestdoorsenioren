@@ -53,7 +53,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd tot koopadvies: uit de handleidingen hoe de SOS-toets werkt en welk toestel werkt bij stroomuitval; de alarmering van de Fysic belt één vast nummer"
   - datum: 2026-11-30
-    wat: "Nagekeken bij de fabrikanten: de Fysic FX-9000 heeft geen aparte noodknop, de Alecto CW30 heeft geen netadapter en geen scherm, en de Gigaset E720 heeft 24 maanden garantie. Bij stroomuitval kan een mobiel werken zolang het mobiele netwerk werkt; de Alecto CW30 heeft geen SOS-knop."
+    wat: "Nagekeken bij de fabrikanten: de Fysic FX-9000 heeft geen aparte noodknop, de Alecto CW30 heeft geen netadapter en geen scherm, en de Gigaset E720 heeft 24 maanden garantie. Bij stroomuitval kan een mobiel werken zolang het mobiele netwerk werkt; de Alecto CW30 heeft geen SOS-knop. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://senifone.nl/blogs/advies/keuzehulp-draadloze-senioren-telefoons"
     gelezen: 2026-11-11
@@ -160,4 +160,4 @@ Daarnaast is er kamerbewaking: de handset belt een ander toestel of een nummer z
 - Maar één persoon om te bellen? Kies de **Fysic FX-9000** en zet de alarmeringsfunctie aan.
 - Welke u ook kiest: houd een opgeladen mobiel in huis voor als de stroom uitvalt. Die werkt zolang het mobiele netwerk werkt.
 
-Zoekt u die mobiel erbij? Op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) staan toestellen met grote toetsen. Speelt geheugen een rol, kijk dan op [telefoon voor dementie](/telefoon-voor-dementie/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
+Zoekt u die mobiel erbij? Op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) staan toestellen met grote toetsen. Speelt geheugen een rol, kijk dan op [telefoon voor dementie](/telefoon-voor-dementie/). Is er thuis geen vaste aansluiting, dan vindt u een toestel met simkaart bij [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Ook mobiele toestellen met grote toetsen staan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).

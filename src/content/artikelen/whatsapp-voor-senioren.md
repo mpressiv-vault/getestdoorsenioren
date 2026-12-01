@@ -102,7 +102,7 @@ Bij het aanmelden stuurt WhatsApp een sms of belt het naar het nummer, om dat te
 
 ## Hoe maakt u de letters in WhatsApp groter?
 
-**Op Android** kan het in de app zelf. Tik op de drie puntjes rechtsboven, dan Instellingen, Chats en Lettergrootte. U kiest klein, gemiddeld of groot. Dit geldt alleen voor de berichten. De rest van WhatsApp volgt de lettergrootte van de telefoon.
+**Op Android** kan het in de app zelf. Tik op de drie puntjes rechtsboven, dan Instellingen, Chats en Lettergrootte. U kiest klein, gemiddeld of groot. Dit geldt alleen voor de berichten. De rest van WhatsApp volgt de lettergrootte van de telefoon. Hoe u die groter zet, leest u bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/).
 
 **Op een iPhone** zit er geen knop in WhatsApp. De app volgt de tekstgrootte van de iPhone. Let op: in de iPhone-instellingen staat bij Toegankelijkheid, Weergave en tekstgrootte, Grotere tekst de schakelaar Grotere tekstgroottes. Zet u die aan, dan ziet u volgens WhatsApp geen profielfoto's en groepsafbeeldingen meer.
 
@@ -112,7 +112,7 @@ Dat is een echte afweging. Herkent uw moeder mensen vooral aan hun foto, kies da
 
 **Op Android** kunt u een snelkoppeling naar één gesprek maken. Houd het gesprek in de lijst ingedrukt, tik op de drie puntjes en kies Snelkoppeling maken voor chat. Zo beschrijft Androidplanet het; WhatsApp zelf noemt het in zijn hulp niet. De naam van de knop kan per versie iets anders zijn.
 
-**Op een iPhone** vonden wij geen snelkoppeling naar één gesprek in de hulp van WhatsApp. Wel kunt u tot drie gesprekken vastzetten bovenaan de lijst. Houd het gesprek ingedrukt, tik op Meer en kies Zet vast. Kies bijvoorbeeld de familiegroep en de kinderen.
+**Op een iPhone** vonden wij geen snelkoppeling naar één gesprek in de hulp van WhatsApp. Wel kunt u tot drie gesprekken vastzetten bovenaan de lijst. Houd het gesprek ingedrukt, tik op Meer en kies Zet vast. Kies bijvoorbeeld de familiegroep en de kinderen. Hoe u de iPhone zelf eenvoudiger maakt, staat bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
 Raakt uw ouder snel de weg kwijt tussen apps? Dan helpt een seniorensmartphone met een vast startscherm. Kijk voor de verschillen bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Wil uw ouder eigenlijk alleen bellen, lees dan [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/).
 
@@ -159,4 +159,4 @@ WhatsApp heeft ook een Scamwaarschuwing die u in de instellingen aanzet. Die waa
 
 ## Welke telefoon maakt WhatsApp makkelijker?
 
-WhatsApp werkt op elke smartphone met Android 6.0 of nieuwer en op een iPhone met iOS 15.5 of nieuwer. Het verschil zit in hoe rustig het scherm is en of familie op afstand kan helpen. Dat vergelijken wij per toestel op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle soorten telefoons op een rij staan bij [alle seniorentelefoons](/seniorentelefoons/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+WhatsApp werkt op elke smartphone met Android 6.0 of nieuwer en op een iPhone met iOS 15.5 of nieuwer. Het verschil zit in hoe rustig het scherm is en of familie op afstand kan helpen. Dat vergelijken wij per toestel op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Wil uw ouder een klep houden, kijk dan bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). Alle soorten telefoons op een rij staan bij [alle seniorentelefoons](/seniorentelefoons/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).

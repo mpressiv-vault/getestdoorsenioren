@@ -192,4 +192,4 @@ Alle dertien klap- en toetsentelefoons in ons overzicht. Ze zijn goed voor belle
 - Liever een kleine Doro zonder klep? Kies de **Doro Aurora A10**.
 - Is WhatsApp eigenlijk niet nodig? Houd dan een klaptelefoon; die is eenvoudiger.
 
-Meer smartphones met een eenvoudig scherm staan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).
+Meer smartphones met een eenvoudig scherm staan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Hoe WhatsApp zelf werkt, en hoe u oplichters herkent, leest u bij [WhatsApp voor senioren](/whatsapp-voor-senioren/). Houdt uw ouder de oude klaptelefoon, lees dan wat [de stop van 2G bij KPN](/2g-netwerk-stopt/) betekent. Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).

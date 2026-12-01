@@ -107,7 +107,7 @@ Wij vergelijken 27 toestellen. Bij de Consumentenbond vonden wij op 30 november 
 
 Voor de gewone Galaxy A17 en de Galaxy A18 vonden wij geen pagina. Voor de 23 seniorentoestellen, klap- en toetsentelefoons en huistelefoons in ons overzicht ook niet.
 
-Geeft de Consumentenbond de A17 5G of de iPhone 17e een goed cijfer? Dan weet u dat het toestel als gewone smartphone sterk is. Of uw vader of moeder er goed mee overweg kan, staat er niet in. Hoe u een gewone Samsung eenvoudiger maakt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
+Geeft de Consumentenbond de A17 5G of de iPhone 17e een goed cijfer? Dan weet u dat het toestel als gewone smartphone sterk is. Of uw vader of moeder er goed mee overweg kan, staat er niet in. Hoe u een gewone Samsung eenvoudiger maakt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/). Voor de iPhone staat dat bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
 ## Wat zegt Stiftung Warentest over seniorentelefoons?
 
@@ -125,7 +125,7 @@ Geen van die 15 toestellen staat in ons overzicht. Een nieuwere Duitse test van 
 
 ## Wat zeggen Test-Aankoop en SeniorWeb?
 
-Test-Aankoop, de Belgische consumentenorganisatie, heeft een uitleg over smartphones voor senioren van augustus 2025. Die noemt Doro en Emporia als merken en somt kenmerken op, zoals een noodknop en een oplaadstation. Uitslagen van seniorentoestellen staan er niet in.
+Test-Aankoop, de Belgische consumentenorganisatie, heeft een uitleg over smartphones voor senioren van augustus 2025. Die noemt Doro en Emporia als merken en somt kenmerken op, zoals een noodknop en een oplaadstation. Uitslagen van seniorentoestellen staan er niet in. Hoe die twee merken van elkaar verschillen, leest u bij [Doro of Emporia](/doro-vs-emporia/).
 
 SeniorWeb helpt senioren met digitale vaardigheden. De aankoophulp voor smartphones legt uit hoe u kiest tussen iPhone en Android, en let op geheugen, camera en formaat. Een test of een lijst met seniorentoestellen vonden wij daar niet.
 
@@ -135,7 +135,7 @@ Hier zit de bruikbaarste les uit de Duitse tests. Bij de test van januari 2017 s
 
 In de handleiding van de Doro Leva L30 staat dat nog steeds zo. Neemt een voicemail de hulpoproep aan, dan telt die als bevestigd en stopt de reeks. Kies dus helpers die vaak opnemen. Hoe de knop op Doro- en Emporia-klaptelefoons verder werkt, leest u bij [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/).
 
-De Doro Aurora A30 werkt anders. Volgens de handleiding gaat het alarm met de laatst bekende locatie naar de app Response by Doro van alle helpers. Wie het alarm als eerste bevestigt, neemt het over. Daarvoor hebben de toestellen van uw ouder en van de helpers internet nodig.
+De Doro Aurora A30 werkt anders. Volgens de handleiding gaat het alarm met de laatst bekende locatie naar de app Response by Doro van alle helpers. Wie het alarm als eerste bevestigt, neemt het over. Daarvoor hebben de toestellen van uw ouder en van de helpers internet nodig. Alle noodknoppen naast elkaar staan bij [telefoon met noodknop](/telefoon-met-noodknop/).
 
 Stel daarom eerst de helpers in. Oefen daarna alleen de oproep naar die helpers, met iemand die weet dat het een oefening is. Doro noemt zo'n proefalarm bij de Aurora A30 zelf als manier om de dienst te testen. Kan de knop op een toestel ook 112 bellen, oefen dan niet met de knop. Loop dan samen de instellingen door.
 

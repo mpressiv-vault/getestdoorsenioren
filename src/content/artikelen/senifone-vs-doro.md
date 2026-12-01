@@ -45,7 +45,7 @@ changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
   - datum: 2026-11-30
-    wat: "Uitgelegd hoe de SOS-knop van de Doro Aurora werkt volgens de handleiding: via internet en de app Response by Doro, de telefoon belt zelf niemand."
+    wat: "Uitgelegd hoe de SOS-knop van de Doro Aurora werkt volgens de handleiding: via internet en de app Response by Doro, de telefoon belt zelf niemand. Interne links naar nieuwe artikelen."
 ---
 
 Kiest u tussen een Senifone en een Doro? Dan vergelijkt u bijna altijd de Senifone S1 met een Doro Aurora. Beide zijn Android-smartphones met WhatsApp, een SOS-knop en hulp op afstand voor familie.
@@ -62,7 +62,7 @@ Senifone maakt één toestel: de [Senifone S1](/senifone-s1/). Doro heeft drie A
 - **Aurora A20:** klaptelefoon met toetsen en een touchscreen van 4,5 inch.
 - **Aurora A30:** het grootste model, met een scherm van 6,1 inch.
 
-Doro maakt daarnaast de Leva-telefoons. Dat zijn eenvoudige toetsen- en klaptelefoons zonder WhatsApp. Die vergelijkt u beter met andere [simpele telefoons voor ouderen](/simpele-telefoon-voor-ouderen/).
+Doro maakt daarnaast de Leva-telefoons. Dat zijn eenvoudige toetsen- en klaptelefoons zonder WhatsApp. Die vergelijkt u beter met andere [simpele telefoons voor ouderen](/simpele-telefoon-voor-ouderen/). Alle Doro-reeksen op een rij staan bij [Doro telefoon](/doro-telefoon/).
 
 ## Wat zijn de grootste verschillen?
 
@@ -119,4 +119,4 @@ Kies de **Doro Aurora A30** als uw ouder een hoortoestel draagt of een SOS-knop 
 
 Kies de **Doro Aurora A20** als uw ouder jarenlang een klaptelefoon had. De vertrouwde vorm maakt de overstap naar WhatsApp kleiner.
 
-Meer toestellen naast elkaar vindt u bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/) en in het [overzicht van seniorentelefoons](/seniorentelefoons/).
+Senifone tegen Emporia leest u bij [Senifone of Emporia](/senifone-vs-emporia/); Senifone tegen een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Meer toestellen naast elkaar vindt u bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/) en in het [overzicht van seniorentelefoons](/seniorentelefoons/).

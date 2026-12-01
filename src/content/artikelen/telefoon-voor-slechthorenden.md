@@ -86,7 +86,7 @@ changelog:
   - datum: 2026-11-23
     wat: "Hoortoestelwaarde van alle 24 mobiele telefoons naast elkaar gezet; uitleg hoe u de huidige telefoon beter hoorbaar maakt; vraag over vergoeding toegevoegd."
   - datum: 2026-11-30
-    wat: "Hoortoestelwaarden nagekeken in de handleidingen van Doro: de Leva E10 en L10 hebben M3/T3, bij de L20 en L30 noemt de handleiding M3/T4. Daarom is de keuze voor een mobiel met toetsen nu de Doro Leva E22, waar ook de handleiding M4/T4 zegt. Antwoord over vergoeding volgt nu Vilans, en de handleidingen staan bij de bronnen. De handleiding van de Emporia SMART.7lite met Android 16 noemt M4/T4: nu negen toestellen met M4/T4, waarvan drie smartphones, en zes zonder waarde."
+    wat: "Hoortoestelwaarden nagekeken in de handleidingen van Doro: de Leva E10 en L10 hebben M3/T3, bij de L20 en L30 noemt de handleiding M3/T4. Daarom is de keuze voor een mobiel met toetsen nu de Doro Leva E22, waar ook de handleiding M4/T4 zegt. Antwoord over vergoeding volgt nu Vilans, en de handleidingen staan bij de bronnen. De handleiding van de Emporia SMART.7lite met Android 16 noemt M4/T4: nu negen toestellen met M4/T4, waarvan drie smartphones, en zes zonder waarde. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://www.hulpmiddelenwijzer.nl/hulpmiddelen/mobiele-telefoons-bij-slechthorendheid"
     gelezen: 2026-11-23
@@ -193,7 +193,7 @@ De assistentieknop stuurt een hulpbericht naar vaste contacten, maar zonder loca
 
 De [Emporia SMART.8](/producten/emporia-smart-8/) is een seniorensmartphone met een noodknop op de achterkant. De handleiding noemt hoortoestelwaarde M4/T4. Hij ondersteunt ASHA. Dat is een manier om geluid via Bluetooth naar hoortoestellen te sturen die dat kunnen.
 
-De beltoon is volgens Emporia 81 dB(A) op een meter. Hoeveel het gesprek versterkt wordt, staat er niet bij.
+De beltoon is volgens Emporia 81 dB(A) op een meter. Hoeveel het gesprek versterkt wordt, staat er niet bij. Alle vijf Emporia's staan bij [Emporia telefoon](/emporia-telefoon/).
 
 **Past bij:** wie WhatsApp wil en een hoortoestel met Bluetooth draagt.
 
@@ -238,4 +238,4 @@ Met een hoortoestel kan het signaal van een mobiele telefoon storen. Volgens Vil
 
 Dan helpt een luidere telefoon weinig. Berichten en videobellen zijn dan vaak de betere weg. Op een smartphone met WhatsApp kan uw vader of moeder typen, of in gebarentaal videobellen. Kijk daarvoor bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
 
-Hoe wij toestellen naast elkaar zetten, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Gaat ook het zien achteruit, kijk dan bij [telefoon voor slechtzienden](/telefoon-voor-slechtzienden/). Hoe wij toestellen naast elkaar zetten, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).

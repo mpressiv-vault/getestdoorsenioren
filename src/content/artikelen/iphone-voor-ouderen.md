@@ -86,7 +86,7 @@ Apple noemt de stand in het Nederlands Hulpbedieningstoegang. In het Engels heet
 
 Apple maakte de stand voor mensen met een cognitieve beperking. In de praktijk is hij ook bruikbaar voor wie van gewone menu's in de war raakt. Knoppen en tekst worden groter, en er staan alleen apps op het scherm die een helper heeft gekozen.
 
-Zeven apps heeft Apple er speciaal voor aangepast: Oproepen, Camera, Berichten, Muziek, Foto's, Vergrootglas en Apple TV. Oproepen is de gewone Telefoon-app en FaceTime samen. Andere apps, zoals WhatsApp, voegt u toe in hun gewone vorm. Die worden dus niet groter of eenvoudiger.
+Zeven apps heeft Apple er speciaal voor aangepast: Oproepen, Camera, Berichten, Muziek, Foto's, Vergrootglas en Apple TV. Oproepen is de gewone Telefoon-app en FaceTime samen. Andere apps, zoals WhatsApp, voegt u toe in hun gewone vorm. Die worden dus niet groter of eenvoudiger. Hoe u de letters in de rest van de telefoon groter zet, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/).
 
 ## Hoe stelt u de eenvoudige stand in?
 
@@ -158,7 +158,7 @@ Drie situaties waarin we eerder een ander toestel kiezen:
 - **De kinderen wonen ver weg.** Bij de [Senifone S1](/senifone-s1/) regelt familie contacten en volume op afstand met een app.
 - **Uw vader of moeder draagt een hoortoestel.** De [Emporia SMART.8](/producten/emporia-smart-8/) heeft klasse M4/T4. Meer daarover op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
-Liever Android maar geen seniorentoestel? Dan heeft een Samsung ook een eenvoudige modus, zie [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
+Liever Android maar geen seniorentoestel? Dan heeft een Samsung ook een eenvoudige modus, zie [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/). Die Samsung naast de Senifone S1 staat bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Ziet uw vader of moeder slecht, lees dan over VoiceOver bij [telefoon voor slechtzienden](/telefoon-voor-slechtzienden/). Wat de Consumentenbond over de iPhone 17e openbaar maakt, staat bij [seniorentelefoon en de Consumentenbond](/seniorentelefoon-consumentenbond/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
 
 ## Kies zo
 

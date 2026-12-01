@@ -61,7 +61,7 @@ changelog:
   - datum: 2026-11-04
     wat: "Eerste versie"
   - datum: 2026-11-30
-    wat: "Nieuwe sectie over de verschillen tussen MediaMarkt, bol en senifone.nl; twee vragen over MediaMarkt en de keuze tussen 32 en 64 GB. MediaMarkt verkoopt beide uitvoeringen."
+    wat: "Nieuwe sectie over de verschillen tussen MediaMarkt, bol en senifone.nl; twee vragen over MediaMarkt en de keuze tussen 32 en 64 GB. MediaMarkt verkoopt beide uitvoeringen. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://senifone.nl/products/senioren-smartphone"
     gelezen: 2026-11-30
@@ -162,4 +162,4 @@ Wat verschilt, is de uitvoering die u vindt en de tekst op de winkelpagina.
 
 Wij gaan uit van wat senifone.nl en de handleiding zeggen. Draagt uw vader of moeder een hoortoestel, reken dan niet op de belofte in de winkeltekst. Lees eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
-Alle seniorentelefoons naast elkaar vindt u op [seniorentelefoons vergelijken](/seniorentelefoons/).
+De S1 naast Emporia staat bij [Senifone of Emporia](/senifone-vs-emporia/), en naast een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Alle seniorentelefoons naast elkaar vindt u op [seniorentelefoons vergelijken](/seniorentelefoons/).

@@ -79,7 +79,7 @@ changelog:
   - datum: 2026-11-05
     wat: "Eerste versie"
   - datum: 2026-11-30
-    wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf. De handleidingen van de Emporia JOY-LTE gevonden: er zit een tafellader in de doos (nu zes van de acht met schaal), en de noodknop belt tot vijf nummers en moet eerst aan. Bij de plek in de noodsms van de L30 staan de voorwaarden erbij."
+    wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf. De handleidingen van de Emporia JOY-LTE gevonden: er zit een tafellader in de doos (nu zes van de acht met schaal), en de noodknop belt tot vijf nummers en moet eerst aan. Bij de plek in de noodsms van de L30 staan de voorwaarden erbij. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://mijnzorgwinkel.nl/klaptelefoon-of-smartphone-senioren/"
     gelezen: 2026-11-05
@@ -115,11 +115,11 @@ informatiewinst:
 
 Een klaptelefoon is voor veel ouderen het vertrouwde model: dichtklappen en er wordt niets per ongeluk ingedrukt. Het korte antwoord: gaat uw vader of moeder vaak alleen de deur uit, kies dan de Doro Leva L30, want die kan bij nood de locatie meesturen. Wie vooral de toetsen goed wil zien, heeft meer aan de Emporia SIMPLICITYglam.4G.
 
-Geen van deze klaptelefoons kan WhatsApp. Moet dat wel, lees dan het stuk over de Doro Aurora A20 verderop.
+Geen van deze klaptelefoons kan WhatsApp. Moet dat wel, lees dan het stuk over de Doro Aurora A20 verderop. Meer over appen op een klapmodel leest u bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ## Wat hebben de acht klaptelefoons wel en niet?
 
-Wij vergeleken acht klaptelefoons van Doro, Emporia en HMD op papier. Op een paar punten lijken ze sterk op elkaar. Alle acht hebben een binnenscherm van 2,8 inch, een noodknop en 4G. Geen enkele kan WhatsApp.
+Wij vergeleken acht klaptelefoons van Doro, Emporia en HMD op papier. Op een paar punten lijken ze sterk op elkaar. Alle acht hebben een binnenscherm van 2,8 inch, een noodknop en 4G. Geen enkele kan WhatsApp. Waarom 4G telt, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/).
 
 De verschillen zitten ergens anders:
 
@@ -224,4 +224,4 @@ Reken wel op meer instellen dan bij de acht klapmodellen hierboven. Een lader zi
 - Geen seniorenlook en geen hoortoestel? Kies de **HMD 2660 Flip 4G**.
 - Toch WhatsApp, maar wel dichtklappen? Kies de **Doro Aurora A20**.
 
-Twijfelt u of een klapmodel wel past? Een recht toestel staat op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Bij geheugenproblemen is [telefoon voor dementie](/telefoon-voor-dementie/) een betere start. Alle soorten naast elkaar staan in onze [gids over seniorentelefoons](/seniorentelefoons/).
+Twijfelt u of een klapmodel wel past? Een recht toestel staat op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Bij geheugenproblemen is [telefoon voor dementie](/telefoon-voor-dementie/) een betere start. Alle Doro's, ook zonder klep, staan bij [Doro telefoon](/doro-telefoon/). Alle soorten naast elkaar staan in onze [gids over seniorentelefoons](/seniorentelefoons/).

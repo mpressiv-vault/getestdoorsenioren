@@ -82,7 +82,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd van gids naar koopadvies: oordeel per toestel bij dementie, uit de handleidingen hoe het bellerfilter en het beheermenu werken, en wat we niet konden vinden"
   - datum: 2026-11-30
-    wat: "Toegevoegd: welke toets- en klaptelefoons de plek meesturen bij nood, en vragen over vanzelf opnemen en de Wonderfoon. De Fysic FX-9000 heeft volgens Fysic geen aparte noodknop. Uit de handleiding van de Gigaset E720: de stand Alleen vrienden en vanzelf opnemen bij nood. Weer toegevoegd: samen oefenen, en wat er kan als telefoneren niet meer lukt. Ook de Doro Leva L10 toont volgens de handleiding de laatst bekende plek in Xplora Senior."
+    wat: "Toegevoegd: welke toets- en klaptelefoons de plek meesturen bij nood, en vragen over vanzelf opnemen en de Wonderfoon. De Fysic FX-9000 heeft volgens Fysic geen aparte noodknop. Uit de handleiding van de Gigaset E720: de stand Alleen vrienden en vanzelf opnemen bij nood. Weer toegevoegd: samen oefenen, en wat er kan als telefoneren niet meer lukt. Ook de Doro Leva L10 toont volgens de handleiding de laatst bekende plek in Xplora Senior. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://nursepoint.nl/beste-telefoon-senioren"
     gelezen: 2026-11-11
@@ -226,4 +226,4 @@ De Hulpmiddelenwijzer van Vilans noemt dan beeldbellen dat de familie zelf start
 - Vooral thuis, en zelf nog bellen? Kies de **Alecto CW30**.
 - Vooral thuis, met veel onbekende bellers? Kies de **Gigaset E720**.
 
-Zoekt u een eenvoudig toestel zonder dementie in het spel? Kijk dan op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
+Zoekt u een eenvoudig toestel zonder dementie in het spel? Kijk dan op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Hoe de noodknop per toestel werkt, leest u bij [telefoon met noodknop](/telefoon-met-noodknop/). Alle Doro-modellen, ook de X10, staan bij [Doro telefoon](/doro-telefoon/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).

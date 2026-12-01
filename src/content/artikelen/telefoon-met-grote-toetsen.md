@@ -188,4 +188,4 @@ Het is een telefoon met snoer, dus zonder accu die leeg raakt. Verlichte toetsen
 - Thuis, en ziet hij of zij slecht? Kies de **Gigaset E720**.
 - Thuis, en zijn nummers het probleem? Kies de **Alecto CW30**.
 
-Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).
+Ziet uw vader of moeder ook het scherm slecht, lees dan [telefoon voor slechtzienden](/telefoon-voor-slechtzienden/). Een vast toestel zonder vaste aansluiting staat bij [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Wat de noodknop per toestel doet, leest u bij [telefoon met noodknop](/telefoon-met-noodknop/). Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).

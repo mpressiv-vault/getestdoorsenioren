@@ -108,7 +108,7 @@ Er is dus geen beste merk. Het hangt af van de soort telefoon en van wie er help
 
 ## Welke toestellen staan tegenover elkaar?
 
-In ons overzicht staan elf Doro's en vijf Emporia's. Per soort ziet dat er zo uit:
+In ons overzicht staan [elf Doro's](/doro-telefoon/) en [vijf Emporia's](/emporia-telefoon/). Per soort ziet dat er zo uit:
 
 - **Smartphone:** Doro Aurora A10, A20 en A30, tegenover Emporia SMART.7lite en SMART.8.
 - **Klaptelefoon:** Doro Leva E20, E22, E30, L20 en L30, tegenover Emporia SIMPLICITYglam.4G en JOY-LTE.
@@ -178,4 +178,4 @@ Een paar punten verschillen niet per toestel, maar per merk:
 - **Slecht zien, vooral thuis:** Emporia SIMPLICITYglam.4G.
 - **Geheugenproblemen:** Doro Leva X10.
 
-Past geen van beide? Dan helpt [beste smartphone voor senioren](/beste-smartphone-voor-senioren/) met andere merken, zoals Senifone en Samsung. Alle soorten toestellen staan in ons [overzicht van seniorentelefoons](/seniorentelefoons/).
+Past geen van beide? Dan helpt [beste smartphone voor senioren](/beste-smartphone-voor-senioren/) met andere merken, zoals Senifone en Samsung. Senifone naast Emporia staat bij [Senifone of Emporia](/senifone-vs-emporia/). Alle soorten toestellen staan in ons [overzicht van seniorentelefoons](/seniorentelefoons/).

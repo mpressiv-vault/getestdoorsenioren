@@ -187,7 +187,7 @@ Let op waar u hem koopt: bij de grote winkels vonden wij hem op 4 november 2026 
 ## Wanneer past een ander merk beter?
 
 - **Als u bij nood een sms met de plek wilt.** Bij Emporia is dat per model niet beschreven. Bij de Doro Leva L20 en L30 kan dat als Positie SMS aanstaat en mobiele data beschikbaar zijn. Soms bevat de sms de laatst bekende plek. Kijk dan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) naar een Doro Leva L.
-- **Als familie nu al op afstand moet kunnen helpen.** Bij Emporia kan dat op 30 november 2026 nog niet. Een Doro Aurora of de Senifone S1 kan het wel.
+- **Als familie nu al op afstand moet kunnen helpen.** Bij Emporia kan dat op 30 november 2026 nog niet. Een [Doro Aurora](/doro-telefoon/) of de Senifone S1 kan het wel.
 
 ## Kies zo
 
@@ -196,4 +196,4 @@ Let op waar u hem koopt: bij de grote winkels vonden wij hem op 4 november 2026 
 - Wil zien wie er belt, of af en toe een foto? **JOY-LTE.**
 - Geen klep en geen camera? **SIMPLICITY LTE.**
 
-Twijfelt u over het klapmodel? Op [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/) staan de Emporia's naast Doro en HMD. Voor horen is [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/) de beste plek. Alle soorten ziet u in ons [overzicht van seniorentelefoons](/seniorentelefoons/).
+Twijfelt u over het klapmodel? Op [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/) staan de Emporia's naast Doro en HMD. Voor horen is [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/) de beste plek. Emporia en Doro per soort tegen elkaar: [Doro of Emporia](/doro-vs-emporia/). Twijfelt u tussen Emporia en Senifone, lees dan [Senifone of Emporia](/senifone-vs-emporia/). Alle soorten ziet u in ons [overzicht van seniorentelefoons](/seniorentelefoons/).

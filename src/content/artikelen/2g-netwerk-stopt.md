@@ -178,7 +178,7 @@ Heeft uw vader of moeder een alarmknop of personenalarm met een eigen simkaart? 
 
 Vaak niet. Volgens Odido gebruiken oude 2G-toestellen vaak een grote standaardsimkaart. Nieuwe toestellen willen een kleine nano-simkaart. De Doro Leva E10 vraagt volgens de handleiding een nano-simkaart. Bij de HMD 2660 Flip en de Emporia JOY-LTE, SMART.7lite en SMART.8 staat dat op de productpagina.
 
-Odido levert een 3-in-1-simkaart, waaruit u zelf het goede formaat drukt. Past de kaart niet, dan stuurt Odido gratis een nieuwe. Bij andere providers vraagt u het na voordat u de nieuwe telefoon geeft.
+Odido levert een 3-in-1-simkaart, waaruit u zelf het goede formaat drukt. Past de kaart niet, dan stuurt Odido gratis een nieuwe. Bij andere providers vraagt u het na voordat u de nieuwe telefoon geeft. Is de telefoon een cadeau, lees dan ook [cadeau voor opa en oma](/cadeau-voor-opa-en-oma/).
 
 ## Welke telefoon past als de oude niet meer werkt?
 
@@ -188,7 +188,7 @@ Wie jaren met een eenvoudig 2G-toestel belde, wil meestal niets anders dan belle
 - **[Doro Leva L20](/producten/doro-leva-l20/).** Klapmodel met een noodknop die ook de plek kan meesturen. Past bij wie vaak alleen de deur uit gaat.
 - **[Emporia SIMPLICITYglam.4G](/producten/emporia-simplicityglam-4g/).** Klapmodel met grote, verlichte toetsen, en VoLTE staat op de productpagina. Past bij wie slecht ziet.
 
-Wil uw vader of moeder later ook appen, kijk dan niet naar deze drie; geen van drieën kan WhatsApp. Meer keus voor alleen bellen staat bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) en bij de [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
+Wil uw vader of moeder later ook appen, kijk dan niet naar deze drie; geen van drieën kan WhatsApp. Wil het een klapmodel met WhatsApp worden, lees dan [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). Meer keus voor alleen bellen staat bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) en bij de [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
 
 ## Wat konden we niet vinden?
 
@@ -205,4 +205,4 @@ Wil uw vader of moeder later ook appen, kijk dan niet naar deze drie; geen van d
 - Zit uw vader of moeder bij VodafoneZiggo? Een 2G-toestel werkt daar nog, zonder bekende einddatum. Alle Nederlandse aanbieders ondersteunen 112 via 4G. Uw toestel moet daarvoor geschikt zijn en ter plaatse een geschikt netwerk kunnen bereiken.
 - Kies een nieuw toestel waarvan de fabrikant 4G-bellen noemt, of controleer het voordat u het geeft.
 
-Hoe wij toestellen vergelijken, staat op [zo vergelijken wij](/zo-vergelijken-wij/). Thuis een vast toestel erbij? Kijk bij de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
+Hoe wij toestellen vergelijken, staat op [zo vergelijken wij](/zo-vergelijken-wij/). Thuis een vast toestel erbij? Kijk bij de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/). Is er geen vaste lijn meer, zie dan [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Bestelt u een nieuw toestel bij KPN, lees dan eerst [seniorentelefoon bij KPN](/seniorentelefoon-met-abonnement/).

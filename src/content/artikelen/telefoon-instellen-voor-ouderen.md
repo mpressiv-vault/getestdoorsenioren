@@ -82,7 +82,7 @@ informatiewinst:
     bron: "https://www.emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
 ---
 
-Stel de telefoon in voordat u hem geeft, en doe het samen. Zet de letters groter, maak het startscherm rustiger, vul de noodcontacten in en regel hoe u later op afstand kunt helpen. Dat laatste scheelt u later ritjes.
+Stel de telefoon in voordat u hem geeft, en doe het samen. Zet de letters groter, maak het startscherm rustiger, vul de noodcontacten in en regel hoe u later op afstand kunt helpen. Dat laatste scheelt u later ritjes. Geeft u de telefoon als cadeau, kijk dan ook bij [cadeau voor opa en oma](/cadeau-voor-opa-en-oma/).
 
 Hieronder staan de stappen voor een iPhone, een gewone Android-telefoon en de seniorentoestellen van Doro, Emporia en Senifone. Welke telefoon past, leest u bij [alle seniorentelefoons](/seniorentelefoons/).
 
@@ -120,7 +120,7 @@ Elk merk heeft hier een eigen naam voor. Een algemene eenvoudige modus voor alle
 
 **Op een iPhone heet het Hulpbedieningstoegang.** In het Engels heet het Assistive Access. Apple raadt aan het samen te doen met een vertrouwde helper. U opent Instellingen, Toegankelijkheid, Hulpbedieningstoegang. Daarna kiest u rijen of een raster en welke apps erop komen.
 
-Hulpbedieningstoegang krijgt een eigen toegangscode, naast de gewone code van de iPhone. Maak bij het instellen ook een Apple Account voor herstel aan. Volgens Apple moet u de iPhone anders opnieuw instellen als die code kwijt is. Stoppen gaat zo: druk drie keer op de zijknop (iPhone met Face ID) of op de thuisknop (andere iPhones). Tik dan op Stop hulpbedieningstoegang en voer de code van hulpbedieningstoegang in.
+Hulpbedieningstoegang krijgt een eigen toegangscode, naast de gewone code van de iPhone. Maak bij het instellen ook een Apple Account voor herstel aan. Volgens Apple moet u de iPhone anders opnieuw instellen als die code kwijt is. Stoppen gaat zo: druk drie keer op de zijknop (iPhone met Face ID) of op de thuisknop (andere iPhones). Tik dan op Stop hulpbedieningstoegang en voer de code van hulpbedieningstoegang in. Wat de eenvoudige stand wel en niet doet, leest u bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
 ## Hoe zet u de belangrijkste mensen voorop?
 
@@ -132,11 +132,11 @@ Zet drie tot zes mensen op een plek waar uw vader of moeder ze snel bereikt. Lie
 - **iPhone met Hulpbedieningstoegang:** maak de belangrijkste mensen favoriet in de app Oproepen. Ze staan dan op het eerste scherm. Uw ouder tikt op de persoon en daarna op Bel.
 - **Andere Android-telefoons:** dit verschilt per merk. Een uitleg die voor alle merken geldt, vonden wij niet.
 
-Wilt u ook WhatsApp makkelijker maken? Kijk dan bij [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
+Wilt u ook WhatsApp makkelijker maken? Kijk dan bij [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). De stappen in WhatsApp zelf staan bij [WhatsApp voor senioren](/whatsapp-voor-senioren/).
 
 ## Hoe stelt u noodcontacten en de noodknop in?
 
-Hier gaat het vaak mis. Elk merk werkt anders, en een knop kan iets anders doen dan u verwacht. Op sommige toestellen belt hij 112. Werk daarom in deze volgorde: eerst de contacten erin, dan uitzoeken wat de knop doet, en pas daarna oefenen.
+Hier gaat het vaak mis. Elk merk werkt anders, en een knop kan iets anders doen dan u verwacht. Op sommige toestellen belt hij 112. Werk daarom in deze volgorde: eerst de contacten erin, dan uitzoeken wat de knop doet, en pas daarna oefenen. Wie de knop per toestel bereikt, staat bij [telefoon met noodknop](/telefoon-met-noodknop/).
 
 **Android.** Staat de app Veiligheid op de telefoon, dan vult u daarin medische gegevens en contacten voor noodgevallen in. Met Tonen indien vergrendeld kan een hulpverlener ze zien zonder code. SOS stelt u in via Instellingen, Veiligheid en noodgevallen, SOS. Dat kan vanaf Android 12.
 

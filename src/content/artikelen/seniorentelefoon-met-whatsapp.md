@@ -80,7 +80,7 @@ changelog:
   - datum: 2026-11-11
     wat: "Omgebouwd tot koopadvies: per toestel een oordeel voor WhatsApp, uit de handleidingen hoe WhatsApp op het startscherm komt, minimale Android- en iOS-versie, en wat we niet konden vinden"
   - datum: 2026-11-30
-    wat: "Toegevoegd: hoe lang WhatsApp per toestel blijft werken, met nieuwe Android-versies en beveiligingsupdates per fabrikant, en hoe u WhatsApp veilig instelt. Keuze voor de Doro Aurora A30 scherper onderbouwd. Minimumversie voor de iPhone bijgewerkt naar iOS 15.5. Bij de Emporia SMART.8: hulp op afstand staat niet in de handleiding, maar Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Bij de Doro Aurora: de SOS-knop werkt via internet en belt zelf niemand."
+    wat: "Toegevoegd: hoe lang WhatsApp per toestel blijft werken, met nieuwe Android-versies en beveiligingsupdates per fabrikant, en hoe u WhatsApp veilig instelt. Keuze voor de Doro Aurora A30 scherper onderbouwd. Minimumversie voor de iPhone bijgewerkt naar iOS 15.5. Bij de Emporia SMART.8: hulp op afstand staat niet in de handleiding, maar Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Bij de Doro Aurora: de SOS-knop werkt via internet en belt zelf niemand. Interne links naar nieuwe artikelen."
 vergeleken_met:
   - url: "https://senifone.nl/blogs/nieuws/mobiele-telefoon-voor-ouderen-met-whatsapp"
     gelezen: 2026-11-16
@@ -230,4 +230,4 @@ Twee instellingen helpen. Zet ze de eerste keer samen aan.
 - Veel videobellen? Kies de **Emporia SMART.8**.
 - Niemand die het komt instellen? Kies de **SeniorenTab S616 Knox Voordeelpakket**, en reken op het abonnement.
 
-Twijfelt u of WhatsApp echt nodig is? Op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) staan toestellen voor alleen bellen. Alle soorten naast elkaar vindt u op [seniorentelefoons](/seniorentelefoons/), en alle smartphones op [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
+Twijfelt u of WhatsApp echt nodig is? Op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) staan toestellen voor alleen bellen. Moet het toestel dichtklappen, lees dan [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). Uitleg over WhatsApp zelf, met tips tegen oplichting, vindt u bij [WhatsApp voor senioren](/whatsapp-voor-senioren/). Wordt het een cadeau, kijk dan bij [cadeau voor opa en oma](/cadeau-voor-opa-en-oma/). Alle soorten naast elkaar vindt u op [seniorentelefoons](/seniorentelefoons/), en alle smartphones op [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).

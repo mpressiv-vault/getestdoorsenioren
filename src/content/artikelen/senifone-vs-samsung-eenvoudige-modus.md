@@ -173,4 +173,4 @@ ASHA is een manier om geluid van een Android-telefoon draadloos naar een hoortoe
 - **Moet de telefoon vijf jaar of langer mee?** Kies de **Galaxy A18**. Samsung belooft er updates voor tot 31 oktober 2032; voor de S1 is geen termijn bekend.
 - **Wilt u een echte noodknop om te voelen?** Dan past geen van beide. Kijk naar de Doro Aurora in [Senifone of Doro](/senifone-vs-doro/).
 
-Alle smartphones per situatie staan bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Andere soorten telefoons vindt u in het [overzicht van seniorentelefoons](/seniorentelefoons/).
+Alle smartphones per situatie staan bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Senifone naast Emporia vindt u bij [Senifone of Emporia](/senifone-vs-emporia/). Hoe u een telefoon klaarzet voordat u hem geeft, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Heeft de familie iPhones, lees dan [iPhone voor ouderen](/iphone-voor-ouderen/). Andere soorten telefoons vindt u in het [overzicht van seniorentelefoons](/seniorentelefoons/).

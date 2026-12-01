@@ -225,4 +225,4 @@ Valt de 14e dag in een weekend of op een feestdag? Dan loopt de bedenktijd volge
 - Bellen opa en oma vooral samen thuis via de vaste lijn, en hoort een van beiden slecht? Kies de **Gigaset E720**.
 - Werkt de oude telefoon prima? Geef dan geen nieuwe, maar tijd: een middag samen, of samen de telefoon instellen.
 
-Meer smartphones met WhatsApp staan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).
+Meer smartphones met WhatsApp staan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Hoe opa en oma WhatsApp gebruiken, staat bij [WhatsApp voor senioren](/whatsapp-voor-senioren/). Wordt het een iPhone, lees dan [iPhone voor ouderen](/iphone-voor-ouderen/). Liever een toestel met grote toetsen? Kijk bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Alle soorten telefoons naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).
