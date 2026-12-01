@@ -165,6 +165,16 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
   )}
   {keuze && <StickyBuy product={keuze} label={d.picks[0] ? 'Onze keuze' : undefined} />}
   <script>
+    // Tabellen in de lopende tekst: in een schuifbaar kader dat met het toetsenbord bereikbaar is.
+    document.querySelectorAll<HTMLTableElement>('.prose table').forEach((t) => {
+      const kader = document.createElement('div');
+      kader.className = 'tabel-scroll';
+      kader.tabIndex = 0;
+      kader.setAttribute('role', 'region');
+      kader.setAttribute('aria-label', 'Tabel. Schuif opzij om alles te zien.');
+      t.parentNode!.insertBefore(kader, t);
+      kader.appendChild(t);
+    });
     // Inhoudsopgave op desktop: markeer het onderdeel dat in beeld is.
     const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc-d a')];
     const doelen = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean) as HTMLElement[];

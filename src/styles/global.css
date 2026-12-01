@@ -408,7 +408,10 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .prose li::marker { color: var(--amber); font-weight: 700; }
 .prose strong { color: var(--ink); }
 .prose blockquote { margin: 1.5rem 0; padding: 0.75rem 1.25rem; border-left: 4px solid var(--cta); background: var(--paper); border-radius: 0 var(--radius-s) var(--radius-s) 0; }
-.prose table { border-collapse: collapse; width: 100%; font-size: 1.0625rem; margin: 1rem 0 1.5rem; background: #fff; display: block; overflow-x: auto; }
+.prose table { border-collapse: collapse; width: 100%; font-size: 1.0625rem; margin: 0; background: #fff; }
+.prose .tabel-scroll { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.prose .tabel-scroll:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+.prose > table { display: block; overflow-x: auto; margin: 1rem 0 1.5rem; }
 .prose th, .prose td { border: 1px solid var(--line); padding: 0.6rem 0.8rem; text-align: left; vertical-align: top; }
 .prose thead th { background: var(--paper); }
 .prose img { border-radius: var(--radius-s); }
