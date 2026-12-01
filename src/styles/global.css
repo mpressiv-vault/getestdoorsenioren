@@ -932,5 +932,5 @@ h1, h2, h3 { overflow-wrap: anywhere; }
 @font-face { font-family: "Atkinson Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Nimbus Sans Bold"), local("NimbusSans-Bold"), local("Liberation Sans Bold"); size-adjust: 99.3%; }
 .checks .deels::before { content: "○ "; color: var(--ink-soft); font-weight: 700; }
 /* Tikdoelen minstens 48 px hoog. */
-.pick-anker a { min-height: 48px; display: inline-flex; align-items: center; }
+.pick-anker a { display: inline-block; padding: 0.75rem 0; line-height: 1.4; }
 .cel-link { min-height: 44px; display: flex; align-items: center; }
