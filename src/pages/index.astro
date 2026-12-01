@@ -11,7 +11,7 @@ const opDatum = [...all].sort((a, b) => +b.data.published - +a.data.published ||
 // Hoofdverhaal: het nieuwste koopadvies of de nieuwste gids; de pillar staat al in de categorieblokken.
 const lead = opDatum.find((e) => ['vergelijking', 'gids', 'vs'].includes(e.data.type)) ?? opDatum[0];
 const nieuw = opDatum.filter((e) => e !== lead).slice(0, 4);
-const meer = opDatum.filter((e) => e !== lead && !nieuw.includes(e)).slice(0, 6);
+const meer = opDatum.filter((e) => e !== lead && !nieuw.includes(e)).slice(0, 9);
 const hubs = actieveHubs(all).map((h) => {
   const items = all.filter((e) => e.data.hub === h.key && e.id !== h.pillar).sort((a, b) => a.data.order - b.data.order);
   return { ...h, url: hubUrl(h), items, beeld: beeldVoor(h.beeld) ?? (items[0] ? artikelBeeld(items[0]) : null) };
@@ -102,7 +102,7 @@ hubs.forEach((h) => h.beeld && gebruikt.add(h.beeld.src));
 
   {meer.length > 0 && (
     <section class="wrap home-more" aria-labelledby="meer-title">
-      <div class="sec-head"><h2 id="meer-title" class="sec-h">Meer koopadvies en gidsen</h2></div>
+      <div class="sec-head"><h2 id="meer-title" class="sec-h">Meer koopadvies en gidsen</h2><p class="more"><a href="/artikelen/">Alle {all.length} artikelen <span aria-hidden="true">→</span></a></p></div>
       <ArticleCards items={meer} toonHub gebruikt={gebruikt} />
     </section>
   )}

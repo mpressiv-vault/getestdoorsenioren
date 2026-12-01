@@ -66,10 +66,10 @@ export function beeldVoor(id?: string): KaartBeeld | null {
   if (heeftThema(id)) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: 'Sfeerbeeld, met AI gemaakt.' };
   return null;
 }
-/** Kaartbeeld van een artikel: hero, anders eerste keuze of toestel, anders koppeling in beelden.json, anders beeld van de hub. */
+/** Kaartbeeld van een artikel: vaste koppeling in beelden.json, anders hero, eerste keuze of toestel, anders beeld van de hub. */
 export function artikelBeeld(e: any, gebruikt?: Set<string>): KaartBeeld | null {
   const d = e.data;
-  const kandidaten = [d.hero, ...(d.picks ?? []).map((p: any) => p.product), ...(d.products ?? []), (beeldenData as any).artikel?.[e.id], hubVan(d.hub).beeld].filter(Boolean);
+  const kandidaten = [(beeldenData as any).artikel?.[e.id], d.hero, ...(d.picks ?? []).map((p: any) => p.product), ...(d.products ?? []), hubVan(d.hub).beeld].filter(Boolean);
   let eerste: KaartBeeld | null = null;
   for (const k of kandidaten) {
     const b = beeldVoor(k);

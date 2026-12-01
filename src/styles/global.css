@@ -721,5 +721,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .compare td, .compare thead th:not(.corner) { min-width: 9.5rem; max-width: 11.5rem; }
 .compare td .btn-buy { white-space: normal; }
 .compare tbody th { min-width: 10rem; max-width: 12rem; }
-/* Secties onder de vouw pas opbouwen als ze in beeld komen (minder rekenwerk bij het laden) */
-.home-picks, .home-more, .band-paper, .werkwijze, .site-footer, .related-band, .alt-sec, .hub-groep + .hub-groep { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+/* Weggeschoven koopbalk: niet zichtbaar en niet bereikbaar met het toetsenbord */
+.stickybuy:not(.on) { visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s; }
+.stickybuy.on { visibility: visible; transition: transform .25s ease, visibility 0s; }
