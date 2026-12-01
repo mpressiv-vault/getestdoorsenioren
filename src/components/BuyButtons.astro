@@ -1,18 +1,25 @@
 ---
 import { koopLinks, koopLinksOpPrijs, euro } from '../lib';
-interface Props { product: any; compact?: boolean; max?: number; prijs?: boolean; opPrijs?: boolean }
-const { product, compact = false, max, prijs = true, opPrijs = false } = Astro.props;
+interface Props { product: any; compact?: boolean; max?: number; prijs?: boolean; opPrijs?: boolean; mobielMax?: number }
+// mobielMax: op smalle schermen alleen zoveel knoppen, de rest als één regel "Ook bij" (minder herhaling in lange gidsen).
+const { product, compact = false, max, prijs = true, opPrijs = false, mobielMax } = Astro.props;
 const alle = opPrijs ? koopLinksOpPrijs(product) : koopLinks(product);
 const links = max ? alle.slice(0, max) : alle;
 const overig = max ? alle.slice(max) : [];
+const mobielOverig = mobielMax != null && links.length > mobielMax ? links.slice(mobielMax) : [];
 ---
 {alle.length > 0 && (
   <div class:list={['buy', { compact }]}>
     {links.map((l, i) => (
-      <a class:list={['btn-buy', { 'btn-buy-2': i > 0 }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
+      <a class:list={['btn-buy', { 'btn-buy-2': i > 0, 'alleen-breed': mobielMax != null && i >= mobielMax }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
         <span class="buy-l">Bekijk bij {l.label}</span>{prijs && l.prijs != null && <span class="buy-p">{euro(l.prijs)}</span>}<span class="sr-only"> (opent een andere website)</span><span class="buy-arrow" aria-hidden="true">→</span>
       </a>
     ))}
+    {mobielOverig.length > 0 && (
+      <p class="buy-more alleen-smal">Ook bij {mobielOverig.map((l, i) => (
+        <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{prijs && l.prijs != null && ` (${euro(l.prijs)})`}<span class="sr-only"> (opent een andere website)</span></a>{i < mobielOverig.length - 2 ? ', ' : i === mobielOverig.length - 2 ? ' en ' : ''}</>
+      ))}</p>
+    )}
     {overig.length > 0 && (
       <p class="buy-more">Ook bij {overig.map((l, i) => (
         <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{l.prijs != null && ` (${euro(l.prijs)})`}</a>{i < overig.length - 2 ? ', ' : i === overig.length - 2 ? ' en ' : ''}</>

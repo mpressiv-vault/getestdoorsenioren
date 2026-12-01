@@ -71,7 +71,7 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
         <p class="lede">{d.description}</p>
         <ul class="byline">
           <li>Bijgewerkt<span class="b-lang"> op</span> <time datetime={iso(d.updated)}><span class="b-lang">{datum(d.updated)}</span><span class="b-kort">{datumKort(d.updated)}</span></time></li>
-          <li><span class="b-lang">Redactie: </span>{redacteur}</li>
+          <li><span class="b-lang">Redactie: </span><strong>{redacteur}</strong></li>
           <li class="b-lees">{leestijd(entry)} min. lezen</li>
         </ul>
         {!d.panel_tested && (d.products.length > 0 || d.picks.length > 0) && (

@@ -1,1 +1,5 @@
-{ "hero": "doro-leva-l30" }
+{
+  "hero": "doro-leva-l30",
+  "_uitleg": "hoofdverhaal: slug van het artikel dat bovenaan de voorpagina staat (seizoensstuk). Leeg of niet gepubliceerd: het nieuwste koopadvies of de nieuwste gids uit het onderwerp met de meeste artikelen.",
+  "hoofdverhaal": "cadeau-voor-opa-en-oma"
+}

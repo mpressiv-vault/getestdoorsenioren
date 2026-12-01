@@ -5,11 +5,16 @@ import ArticleCards from '../components/ArticleCards.astro';
 import ProductImg from '../components/ProductImg.astro';
 import Werkwijze from '../components/Werkwijze.astro';
 import { getCollection } from 'astro:content';
+import home from '../data/home.json';
 import { allProducts, byId, datum, euro, iso, artikelBeeld, actieveHubs, hubUrl, hubVan, typeLabel, beeldVoor, kortType } from '../lib';
 const all = (await getCollection('artikelen', (e) => !e.data.draft));
 const opDatum = [...all].sort((a, b) => +b.data.published - +a.data.published || +b.data.updated - +a.data.updated || a.data.order - b.data.order);
-// Hoofdverhaal: het nieuwste koopadvies of de nieuwste gids; de pillar staat al in de categorieblokken.
-const lead = opDatum.find((e) => ['vergelijking', 'gids', 'vs'].includes(e.data.type)) ?? opDatum[0];
+// Hoofdverhaal: vast in home.json (seizoensstuk), anders het nieuwste koopadvies of de nieuwste gids uit het grootste onderwerp.
+const telHub = new Map<string, number>();
+all.forEach((e) => telHub.set(e.data.hub, (telHub.get(e.data.hub) ?? 0) + 1));
+const grootste = [...telHub.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+const vast = (home as any).hoofdverhaal ? all.find((e) => e.id === (home as any).hoofdverhaal) : undefined;
+const lead = vast ?? opDatum.find((e) => e.data.hub === grootste && ['vergelijking', 'gids', 'vs'].includes(e.data.type)) ?? opDatum[0];
 const nieuw = opDatum.filter((e) => e !== lead).slice(0, 4);
 const meer = opDatum.filter((e) => e !== lead && !nieuw.includes(e)).slice(0, 9);
 const hubs = actieveHubs(all).map((h) => {
@@ -28,8 +33,8 @@ const uitgelicht = [...allProducts].sort((a, b) => (telling.get(b.id) ?? 0) - (t
 // Directe ingangen op het eerste scherm: elk onderwerp plus alle toestellen.
 const telArt = (n: number) => `${n} ${n === 1 ? 'artikel' : 'artikelen'}`;
 const ingangen = [
-  ...hubs.map((h) => ({ label: h.label, href: h.url, icoon: h.key, n: telArt(all.filter((e) => e.data.hub === h.key).length) })),
-  { label: 'Toestellen', href: '/producten/', icoon: 'toestellen', n: `Alle ${allProducts.length}` },
+  ...hubs.map((h) => ({ label: h.nav ?? h.label, href: h.url, icoon: h.key, n: telArt(all.filter((e) => e.data.hub === h.key).length) })),
+  { label: `Alle ${allProducts.length} toestellen`, href: '/producten/', icoon: 'toestellen', n: 'Met prijs' },
 ];
 const svg = (d: string) => `<svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" focusable="false">${d}</svg>`;
 const ICOON: Record<string, string> = {
@@ -40,7 +45,13 @@ const ICOON: Record<string, string> = {
 };
 const gebruikt = new Set<string>();
 const leadBeeld = artikelBeeld(lead, gebruikt);
-hubs.forEach((h) => h.beeld && gebruikt.add(h.beeld.src));
+// Geen twee keer hetzelfde beeld bovenaan: valt het onderwerpbeeld samen met het hoofdverhaal, neem dan dat van een artikel uit het onderwerp.
+hubs.forEach((h) => {
+  if (h.beeld && h.beeld.src === leadBeeld?.src) {
+    for (const e of h.items) { const b = artikelBeeld(e); if (b && !gebruikt.has(b.src)) { h.beeld = b; break; } }
+  }
+  if (h.beeld) gebruikt.add(h.beeld.src);
+});
 ---
 <Base title="Getest door senioren: eerlijk vergelijken voor senioren en hun familie" description="Welke telefoon, scootmobiel of traplift past bij uw vader of moeder? Getest door senioren vergelijkt in gewone taal, met een duidelijke keuze per situatie.">
   <section class="home-intro">

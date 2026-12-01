@@ -3,7 +3,7 @@ import Head from '../components/Head.astro';
 import Logo from '../components/Logo.astro';
 import site from '../data/site.json';
 import { getCollection } from 'astro:content';
-import { actieveHubs, hubUrl } from '../lib';
+import { actieveHubs, hubUrl, allProducts } from '../lib';
 import '@fontsource/atkinson-hyperlegible-next/400.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '@fontsource-variable/source-serif-4/wght.css';
@@ -21,9 +21,10 @@ const isHier = (h: any) => props.hub === h.key || path === h.url;
 const bestaat = (href: string) => href === '/producten/' || artikelen.some((e) => `/${e.id}/` === href) || hubs.some((h) => h.url === href);
 const huidig = hubs.find((h) => isHier(h));
 const subnav = huidig ? (huidig.menu?.filter((m) => bestaat(m.href)) ?? [{ label: 'Overzicht', href: huidig.url }, ...huidig.items.slice(0, 5).map((e) => ({ label: e.data.title.split(':')[0], href: `/${e.id}/` }))]) : [];
+// Navigatielabels zeggen wat je er doet: kiezen (koopadvies) of een toestel opzoeken (productoverzicht).
 const vast = [
   { label: 'Alle artikelen', href: '/artikelen/' },
-  { label: 'Alle toestellen', href: '/producten/' },
+  { label: `Alle ${allProducts.length} toestellen`, href: '/producten/' },
 ];
 const over = [
   { label: 'Zo vergelijken wij', href: '/zo-vergelijken-wij/' },
@@ -74,7 +75,7 @@ const over = [
         <ul class="wrap catbar-list">
           {hubs.map((h) => (
             <li class="cat-item-nav">
-              <a href={h.url} aria-current={path === h.url ? 'page' : isHier(h) ? 'true' : undefined}>{h.label}</a>
+              <a href={h.url} aria-current={path === h.url ? 'page' : isHier(h) ? 'true' : undefined}>{h.nav ?? h.label}</a>
               {h.items.length > 0 && (
                 <div class="mega">
                   <div class="mega-inner">

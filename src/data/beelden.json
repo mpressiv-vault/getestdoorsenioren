@@ -8,5 +8,529 @@
     "seniorentelefoon-consumentenbond": "thema-vergelijken",
     "scootmobiel-wmo": "thema-scootmobiel",
     "wat-kost-een-traplift": "thema-traplift"
+  },
+  "_aanzichten": "Gemaakt door scripts/aanzichten.py: vrij = strak om het toestel; aanzichten = close-up en extra fabrieksfoto per toestel.",
+  "vrij": {
+    "doro-aurora-a10": {
+      "w": 531,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/doro-aurora-a10-266.webp 266w",
+        "/img/vrij/doro-aurora-a10-531.webp 531w"
+      ]
+    },
+    "doro-aurora-a20": {
+      "w": 354,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/doro-aurora-a20-177.webp 177w",
+        "/img/vrij/doro-aurora-a20-354.webp 354w"
+      ]
+    },
+    "doro-aurora-a30": {
+      "w": 491,
+      "h": 1041,
+      "srcset": [
+        "/img/vrij/doro-aurora-a30-245.webp 245w",
+        "/img/vrij/doro-aurora-a30-491.webp 491w"
+      ]
+    },
+    "emporia-smart-7lite": {
+      "w": 736,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/emporia-smart-7lite-368.webp 368w",
+        "/img/vrij/emporia-smart-7lite-736.webp 736w"
+      ]
+    },
+    "emporia-smart-8": {
+      "w": 525,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/emporia-smart-8-263.webp 263w",
+        "/img/vrij/emporia-smart-8-525.webp 525w"
+      ]
+    },
+    "senifone-s1": {
+      "w": 532,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/senifone-s1-266.webp 266w",
+        "/img/vrij/senifone-s1-532.webp 532w"
+      ]
+    },
+    "seniorentab-s616": {
+      "w": 531,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/seniorentab-s616-266.webp 266w",
+        "/img/vrij/seniorentab-s616-531.webp 531w"
+      ]
+    },
+    "apple-iphone-17e": {
+      "w": 536,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/apple-iphone-17e-268.webp 268w",
+        "/img/vrij/apple-iphone-17e-536.webp 536w"
+      ]
+    },
+    "samsung-galaxy-a17": {
+      "w": 524,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/samsung-galaxy-a17-262.webp 262w",
+        "/img/vrij/samsung-galaxy-a17-524.webp 524w"
+      ]
+    },
+    "samsung-galaxy-a17-5g": {
+      "w": 524,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/samsung-galaxy-a17-5g-262.webp 262w",
+        "/img/vrij/samsung-galaxy-a17-5g-524.webp 524w"
+      ]
+    },
+    "samsung-galaxy-a18": {
+      "w": 523,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/samsung-galaxy-a18-262.webp 262w",
+        "/img/vrij/samsung-galaxy-a18-523.webp 523w"
+      ]
+    },
+    "doro-leva-e20": {
+      "w": 347,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/doro-leva-e20-173.webp 173w",
+        "/img/vrij/doro-leva-e20-347.webp 347w"
+      ]
+    },
+    "doro-leva-e22": {
+      "w": 350,
+      "h": 1035,
+      "srcset": [
+        "/img/vrij/doro-leva-e22-176.webp 176w",
+        "/img/vrij/doro-leva-e22-350.webp 350w"
+      ]
+    },
+    "doro-leva-e30": {
+      "w": 350,
+      "h": 1037,
+      "srcset": [
+        "/img/vrij/doro-leva-e30-176.webp 176w",
+        "/img/vrij/doro-leva-e30-350.webp 350w"
+      ]
+    },
+    "doro-leva-l20": {
+      "w": 346,
+      "h": 1041,
+      "srcset": [
+        "/img/vrij/doro-leva-l20-173.webp 173w",
+        "/img/vrij/doro-leva-l20-346.webp 346w"
+      ]
+    },
+    "doro-leva-l30": {
+      "w": 328,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/doro-leva-l30-164.webp 164w",
+        "/img/vrij/doro-leva-l30-328.webp 328w"
+      ]
+    },
+    "emporia-joy-lte": {
+      "w": 341,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/emporia-joy-lte-171.webp 171w",
+        "/img/vrij/emporia-joy-lte-341.webp 341w"
+      ]
+    },
+    "emporia-simplicityglam-4g": {
+      "w": 349,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/emporia-simplicityglam-4g-174.webp 174w",
+        "/img/vrij/emporia-simplicityglam-4g-349.webp 349w"
+      ]
+    },
+    "hmd-2660-flip-4g": {
+      "w": 391,
+      "h": 1041,
+      "srcset": [
+        "/img/vrij/hmd-2660-flip-4g-195.webp 195w",
+        "/img/vrij/hmd-2660-flip-4g-391.webp 391w"
+      ]
+    },
+    "doro-leva-e10": {
+      "w": 572,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/doro-leva-e10-286.webp 286w",
+        "/img/vrij/doro-leva-e10-572.webp 572w"
+      ]
+    },
+    "doro-leva-l10": {
+      "w": 572,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/doro-leva-l10-286.webp 286w",
+        "/img/vrij/doro-leva-l10-572.webp 572w"
+      ]
+    },
+    "doro-leva-x10": {
+      "w": 579,
+      "h": 1035,
+      "srcset": [
+        "/img/vrij/doro-leva-x10-291.webp 291w",
+        "/img/vrij/doro-leva-x10-579.webp 579w"
+      ]
+    },
+    "emporia-simplicity-lte": {
+      "w": 438,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/emporia-simplicity-lte-219.webp 219w",
+        "/img/vrij/emporia-simplicity-lte-438.webp 438w"
+      ]
+    },
+    "hmd-3210-4g": {
+      "w": 471,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/hmd-3210-4g-235.webp 235w",
+        "/img/vrij/hmd-3210-4g-471.webp 471w"
+      ]
+    },
+    "alecto-cw30": {
+      "w": 919,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/alecto-cw30-459.webp 459w",
+        "/img/vrij/alecto-cw30-919.webp 919w"
+      ]
+    },
+    "fysic-fx-9000": {
+      "w": 555,
+      "h": 1040,
+      "srcset": [
+        "/img/vrij/fysic-fx-9000-278.webp 278w",
+        "/img/vrij/fysic-fx-9000-555.webp 555w"
+      ]
+    },
+    "gigaset-e720": {
+      "w": 477,
+      "h": 1039,
+      "srcset": [
+        "/img/vrij/gigaset-e720-239.webp 239w",
+        "/img/vrij/gigaset-e720-477.webp 477w"
+      ]
+    }
+  },
+  "aanzichten": {
+    "doro-aurora-a10": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 501,
+        "bronbreedte": 457,
+        "srcset": [
+          "/img/aanzicht/doro-aurora-a10-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-aurora-a30": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 499,
+        "bronbreedte": 419,
+        "srcset": [
+          "/img/aanzicht/doro-aurora-a30-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      },
+      {
+        "soort": "achter",
+        "w": 800,
+        "h": 1000,
+        "bronbreedte": 848,
+        "srcset": [
+          "/img/aanzicht/doro-aurora-a30-achter-400.webp 400w",
+          "/img/aanzicht/doro-aurora-a30-achter-800.webp 800w"
+        ],
+        "bijschrift": "Achter- en voorkant, met de SOS-knop achterop. Fabrieksfoto."
+      }
+    ],
+    "emporia-smart-7lite": [
+      {
+        "soort": "scherm",
+        "w": 800,
+        "h": 1001,
+        "bronbreedte": 1175,
+        "srcset": [
+          "/img/aanzicht/emporia-smart-7lite-scherm-400.webp 400w",
+          "/img/aanzicht/emporia-smart-7lite-scherm-800.webp 800w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "emporia-smart-8": [
+      {
+        "soort": "achter",
+        "w": 400,
+        "h": 499,
+        "bronbreedte": 435,
+        "srcset": [
+          "/img/aanzicht/emporia-smart-8-achter-400.webp 400w"
+        ],
+        "bijschrift": "Achterkant met de rode noodknop. Fabrieksfoto."
+      }
+    ],
+    "senifone-s1": [
+      {
+        "soort": "scherm",
+        "w": 800,
+        "h": 999,
+        "bronbreedte": 1034,
+        "srcset": [
+          "/img/aanzicht/senifone-s1-scherm-400.webp 400w",
+          "/img/aanzicht/senifone-s1-scherm-800.webp 800w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "seniorentab-s616": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 536,
+        "srcset": [
+          "/img/aanzicht/seniorentab-s616-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "apple-iphone-17e": [
+      {
+        "soort": "achter",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 667,
+        "srcset": [
+          "/img/aanzicht/apple-iphone-17e-achter-400.webp 400w"
+        ],
+        "bijschrift": "Achterkant en zijknoppen, in drie kleuren. Fabrieksfoto."
+      }
+    ],
+    "samsung-galaxy-a18": [
+      {
+        "soort": "achter",
+        "w": 800,
+        "h": 1000,
+        "bronbreedte": 1042,
+        "srcset": [
+          "/img/aanzicht/samsung-galaxy-a18-achter-400.webp 400w",
+          "/img/aanzicht/samsung-galaxy-a18-achter-800.webp 800w"
+        ],
+        "bijschrift": "Achter- en voorkant. Fabrieksfoto."
+      }
+    ],
+    "doro-leva-e20": [
+      {
+        "soort": "scherm",
+        "w": 328,
+        "h": 410,
+        "bronbreedte": 328,
+        "srcset": [
+          "/img/aanzicht/doro-leva-e20-scherm-328.webp 328w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-e22": [
+      {
+        "soort": "scherm",
+        "w": 324,
+        "h": 405,
+        "bronbreedte": 324,
+        "srcset": [
+          "/img/aanzicht/doro-leva-e22-scherm-324.webp 324w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-e30": [
+      {
+        "soort": "scherm",
+        "w": 324,
+        "h": 405,
+        "bronbreedte": 324,
+        "srcset": [
+          "/img/aanzicht/doro-leva-e30-scherm-324.webp 324w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-l20": [
+      {
+        "soort": "scherm",
+        "w": 323,
+        "h": 404,
+        "bronbreedte": 323,
+        "srcset": [
+          "/img/aanzicht/doro-leva-l20-scherm-323.webp 323w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-l30": [
+      {
+        "soort": "scherm",
+        "w": 322,
+        "h": 402,
+        "bronbreedte": 322,
+        "srcset": [
+          "/img/aanzicht/doro-leva-l30-scherm-322.webp 322w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "emporia-joy-lte": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 424,
+        "srcset": [
+          "/img/aanzicht/emporia-joy-lte-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "emporia-simplicityglam-4g": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 668,
+        "srcset": [
+          "/img/aanzicht/emporia-simplicityglam-4g-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "hmd-2660-flip-4g": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 787,
+        "srcset": [
+          "/img/aanzicht/hmd-2660-flip-4g-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-e10": [
+      {
+        "soort": "scherm",
+        "w": 392,
+        "h": 490,
+        "bronbreedte": 392,
+        "srcset": [
+          "/img/aanzicht/doro-leva-e10-scherm-392.webp 392w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-l10": [
+      {
+        "soort": "scherm",
+        "w": 392,
+        "h": 490,
+        "bronbreedte": 392,
+        "srcset": [
+          "/img/aanzicht/doro-leva-l10-scherm-392.webp 392w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "doro-leva-x10": [
+      {
+        "soort": "scherm",
+        "w": 384,
+        "h": 479,
+        "bronbreedte": 384,
+        "srcset": [
+          "/img/aanzicht/doro-leva-x10-scherm-384.webp 384w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "emporia-simplicity-lte": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 762,
+        "srcset": [
+          "/img/aanzicht/emporia-simplicity-lte-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "hmd-3210-4g": [
+      {
+        "soort": "scherm",
+        "w": 800,
+        "h": 1000,
+        "bronbreedte": 940,
+        "srcset": [
+          "/img/aanzicht/hmd-3210-4g-scherm-400.webp 400w",
+          "/img/aanzicht/hmd-3210-4g-scherm-800.webp 800w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "alecto-cw30": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 501,
+        "bronbreedte": 525,
+        "srcset": [
+          "/img/aanzicht/alecto-cw30-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "fysic-fx-9000": [
+      {
+        "soort": "scherm",
+        "w": 400,
+        "h": 500,
+        "bronbreedte": 741,
+        "srcset": [
+          "/img/aanzicht/fysic-fx-9000-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "gigaset-e720": [
+      {
+        "soort": "scherm",
+        "w": 375,
+        "h": 468,
+        "bronbreedte": 375,
+        "srcset": [
+          "/img/aanzicht/gigaset-e720-scherm-375.webp 375w"
+        ],
+        "bijschrift": "Toetsen van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ]
   }
 }

@@ -28,7 +28,7 @@
   --radius-s: 8px;
   --shadow: 0 1px 2px rgba(20, 32, 46, 0.06), 0 8px 24px rgba(20, 32, 46, 0.07);
   --shadow-h: 0 2px 4px rgba(20, 32, 46, 0.08), 0 14px 32px rgba(20, 32, 46, 0.12);
-  --font-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", "Atkinson Fallback", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-head: "Source Serif 4 Variable", "Source Serif 4", "Source Serif Fallback", Georgia, "Times New Roman", serif;
   --fs: 1.25rem;
   --fs-s: 1.0625rem;
@@ -159,7 +159,7 @@ li { margin-bottom: 0.4em; }
 /* ---------- Beeld ---------- */
 .kimg, .pimg { display: block; background: var(--photo); }
 /* Tijdens het laden: een rustig vak met een vaag merkteken, nooit een leeg vlak. Het beeld zelf dekt het af. */
-.kimg, .pimg, .acard-img, .lead-img, .hubtile-img, .gal-main { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23E3D8C6' stroke-width='3'/%3E%3Cpath d='M23.5 32.5l6 6 11-12.5' fill='none' stroke='%23E3D8C6' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: center; background-size: 44px; }
+.kimg, .pimg, .acard-img, .lead-img, .hubtile-img, .gvak { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23E3D8C6' stroke-width='3'/%3E%3Cpath d='M23.5 32.5l6 6 11-12.5' fill='none' stroke='%23E3D8C6' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: center; background-size: 44px; }
 .pimg-studio { aspect-ratio: 1; object-fit: contain; border-radius: var(--radius-s); }
 figure { margin: 0; }
 figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; line-height: 1.4; }
@@ -255,6 +255,7 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .ww-steps li strong { color: #fff; }
 .ww-steps li::before { content: counter(s); position: absolute; left: 0; top: 0.05rem; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--cta); color: var(--cta-ink); font-weight: 700; display: grid; place-items: center; font-size: 1.125rem; }
 .ww-more { margin: 0; font-weight: 700; }
+.ww-more a { gap: 0.4rem; }
 .werkwijze a, .werkwijze a:visited { color: #fff; }
 .werkwijze a:hover { color: var(--cta); }
 .werkwijze :focus-visible { outline-color: #fff; box-shadow: none; }
@@ -310,15 +311,15 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .art-hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
 .art-hero h1 { margin-bottom: 0.9rem; font-size: clamp(2.125rem, 1.5rem + 2vw, 3rem); }
 .lede { font-size: 1.375rem; line-height: 1.5; color: var(--ink-soft); margin-bottom: 1.25rem; max-width: 40rem; }
-.byline { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 0; font-size: var(--fs-s); color: var(--ink-soft); }
+.byline { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 0; font-size: 1.125rem; color: var(--ink); }
 .byline li { margin: 0; }
 .byline li { white-space: nowrap; }
 .b-kort { display: none; }
 .nowrap { white-space: nowrap; }
 .art-fig-m { display: none; }
 .byline li:not(:last-child)::after { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: var(--muted); margin: 0 0.7rem; vertical-align: middle; }
-.papier { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0 0; font-size: var(--fs-s); color: var(--ink-soft); line-height: 1.45; }
-.papier-ico { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid var(--navy); color: var(--navy); font-weight: 700; font-family: var(--font-head); display: grid; place-items: center; font-size: 1rem; line-height: 1; margin-top: 0.05rem; }
+.papier { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0 0; font-size: 1.125rem; color: var(--ink); line-height: 1.45; }
+.papier-ico { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid var(--navy); color: var(--navy); font-weight: 700; font-family: var(--font-head); display: grid; place-items: center; font-size: 1.0625rem; line-height: 1; margin-top: 0.1rem; }
 .art-hero-img .kimg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
 .art-hero-img .kimg-studio { object-fit: contain; padding: 1.5rem; }
 /* Vs-kop */
@@ -378,7 +379,10 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .pick-reden { margin-bottom: 0.5rem; color: var(--ink-soft); font-size: 1.125rem; line-height: 1.5; }
 .pick-price { font-weight: 700; font-size: 1.5rem; margin: 0 0 0.6rem; font-variant-numeric: tabular-nums; }
 .pick-anker { margin: 0.25rem 0 0; font-weight: 700; font-size: var(--fs-s); }
-.pick-anker a { display: inline-flex; align-items: center; min-height: 44px; }
+.pick-anker a { display: inline-block; padding: 0.55rem 0; line-height: 1.4; }
+/* Leestijd weg uit de redactieregel: dan past datum en redactie op één regel zonder los scheidingspunt. */
+.byline .b-lees { display: none; }
+.byline li:nth-child(2)::after { display: none; }
 
 /* Checks */
 .checks { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: var(--fs-s); margin: 0 0 0.25rem; }
@@ -466,6 +470,8 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .pblok-foot .buy { margin: 0; }
 .pblok-meer { margin: 0; font-weight: 700; font-size: var(--fs-s); }
 .pblok-meer a { display: inline-flex; align-items: center; min-height: 48px; }
+.pblok-terug { margin: 0; font-weight: 700; font-size: var(--fs-s); }
+.pblok-terug a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 48px; }
 .pblok-serie { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 0.75rem; }
 .pblok-serie ul { display: grid; gap: 0.25rem; margin: 0; list-style: none; }
 .pblok-serie li { margin: 0; }
@@ -500,31 +506,10 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 /* ---------- Productpagina ---------- */
 /* Volgorde: naam en omschrijving, één hoofdfoto met miniaturen, prijs met koopknop, dan "Voor wie past". */
 .prod-hero { background: var(--paper); border-bottom: 1px solid var(--line); padding: 1.25rem 0 2.5rem; }
-.prod-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-areas: "gal kop" "gal koop"; grid-template-rows: auto 1fr; gap: 0 3.5rem; align-items: start; }
-.prod-kop { grid-area: kop; }
-.galerij { grid-area: gal; }
-.prod-koopkol { grid-area: koop; }
 .prod-kop h1 { margin-bottom: 0.6rem; }
-.prod-kop .lede { margin-bottom: 1rem; }
-.gal-main { background: var(--photo); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; }
-.gal-panel { width: 100%; height: 100%; }
-.gal-panel[hidden] { display: none; }
-.gal-panel .pimg { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
-.gal-studio .pimg { object-fit: contain; padding: 0.75rem 0; }
-.gal-sfeer .pimg { object-fit: cover; }
-.galerij { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 1rem; }
-.gal-main { grid-column: 1 / -1; }
-.gal-thumbs { list-style: none; padding: 0; margin: 0.75rem 0 0; display: flex; gap: 0.6rem; }
-.gal-thumbs li { margin: 0; }
-.gal-thumb { display: block; width: 5.5rem; height: 4.25rem; padding: 0; border: 2px solid var(--line-2); border-radius: var(--radius-s); background: var(--photo); overflow: hidden; cursor: pointer; }
-.gal-thumb .pimg { width: 100%; height: 100%; object-fit: cover; border-radius: 0; aspect-ratio: auto; }
-.gal-thumb .pimg-studio { object-fit: contain; }
-.gal-thumb:hover { border-color: var(--ink-soft); }
-.gal-thumb[aria-pressed="true"] { border-color: var(--navy); box-shadow: 0 0 0 2px var(--navy); }
-.gal-cap { font-size: var(--fs-s); color: var(--muted); margin: 0.75rem 0 0; line-height: 1.4; }
-.gal-main + .gal-cap { grid-column: 1 / -1; }
-.gal-cap-n { white-space: nowrap; }
-.prod-koopkol .checks { margin-bottom: 1rem; font-size: 1.125rem; }
+.prod-koopkol { display: flex; flex-direction: column; }
+.prod-koopkol .checks { order: 2; margin: 0.9rem 0 0; font-size: 1.125rem; }
+.prod-koopkol .papier { order: 3; }
 .prod-koop { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.25rem; border: 1px solid var(--line); }
 .prod-prijs { font-size: 2rem; font-weight: 700; margin: 0; font-variant-numeric: tabular-nums; line-height: 1.2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; }
 .pk-label { font-size: var(--fs-s); color: var(--muted); font-weight: 400; }
@@ -576,7 +561,7 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .werkwijze + .site-footer, main:has(> .werkwijze:last-child) + .site-footer { margin-top: 0; }
 .site-footer a, .site-footer a:visited { color: #fff; text-decoration-color: rgba(255,255,255,0.4); }
 .site-footer a:hover { color: var(--cta); }
-.footer-grid { display: grid; gap: 2rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.footer-grid { display: grid; gap: 2rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid li { margin: 0; }
 .footer-grid li a { display: inline-flex; align-items: center; min-height: 44px; line-height: 1.3; }
@@ -619,8 +604,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .prose h2 { scroll-margin-top: 5rem; }
   .home-top { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .art-hero-grid, .ww-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
-  .prod-hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kop" "gal" "koop"; gap: 1rem; }
-  .galerij { max-width: 36rem; width: 100%; }
   .prod-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .prod-side { display: none; }
   .acards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -685,14 +668,17 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .kort-body p:first-child { font-size: 1.1875rem; }
   .kort-body p { font-size: 1.1875rem; }
   .kort-actie .btn-cta { width: 100%; }
-  .pick { grid-template-columns: 6rem minmax(0, 1fr); gap: 0.75rem 1rem; padding: 1rem; }
-  .pick-info { display: contents; }
-  .pick-sit { grid-column: 1 / -1; grid-row: 1; margin: 0; }
-  .pick-img { grid-column: 1; grid-row: 2; }
-  .pick-naam { grid-column: 2; grid-row: 2; align-self: center; font-size: 1.3125rem; margin: 0; }
-  .pick-reden, .pick-info .checks, .pick-anker { grid-column: 1 / -1; margin: 0; }
-  .pick-aside { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 0.75rem; }
-  .pick-price { margin: 0 0 0.5rem; font-size: 1.3125rem; }
+  /* Compacte keuzekaart: situatie, toestel met prijs ernaast, reden, koopknop. */
+  .pick { grid-template-columns: 5rem minmax(0, 1fr); grid-template-areas: "sit sit" "img naam" "img prijs" "reden reden" "koop koop" "anker anker"; gap: 0 0.9rem; padding: 0.9rem 1rem 0.6rem; }
+  .pick-info, .pick-aside { display: contents; }
+  .pick-sit { grid-area: sit; margin: 0 0 0.6rem; }
+  .pick-img { grid-area: img; align-self: start; }
+  .pick-naam { grid-area: naam; align-self: end; font-size: 1.3125rem; margin: 0; }
+  .pick-price { grid-area: prijs; align-self: start; margin: 0.1rem 0 0; font-size: 1.25rem; }
+  .pick-reden { grid-area: reden; margin: 0.6rem 0 0.75rem; }
+  .pick-aside .buy { grid-area: koop; margin: 0; }
+  .pick-anker { grid-area: anker; margin: 0.25rem 0 0; }
+  .pick-anker .pa-lang { display: none; }
   .pick-aside .btn-buy { width: 100%; }
   .pick-info .checks, .pick-aside .buy-more { display: none; }
   .pblok { padding: 1rem; }
@@ -760,7 +746,7 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .ccard-rest > summary::after { content: ""; width: 0.5rem; height: 0.5rem; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: translateY(-25%) rotate(45deg); }
 .ccard-rest[open] > summary { display: none; }
 /* sr-only-teksten in knoppen binnen de scrollende tabel mogen de pagina niet verbreden */
-.table-wrap, .btn-buy, .stickybuy, .gal-thumb, .otegel, .snm-d { position: relative; }
+.table-wrap, .btn-buy, .stickybuy, .otegel, .snm-d { position: relative; }
 .stickybuy { position: fixed; }
 /* Losse links: tikdoel minimaal 44-48px */
 .pick-naam a, .ccard h3 a, .footer-h a, .sources li a, .side-pick-prod, .ww-more a, .footer-about a, .hubtile-title a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -810,6 +796,10 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .byline .b-n, .byline .b-lees, .byline .b-lang { display: none; }
   .byline .b-kort { display: inline; }
   .byline li:nth-child(2)::after { display: none; }
+  /* Datum en redactie op twee eigen regels, zonder losse scheidingspunt aan het eind van de eerste regel. */
+  .byline { flex-direction: column; gap: 0.1rem; }
+  .byline li:not(:last-child)::after { display: none; }
+  .byline li:nth-child(2) .b-lang { display: inline; }
   .art-fig-d { display: none; }
   .art-fig-m { display: block; margin: 0 0 2rem; }
   .art-fig-m .kimg { aspect-ratio: 16 / 9; box-shadow: none; }
@@ -822,11 +812,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 @media (max-width: 640px) {
   .prod-kop .kicker { margin-bottom: 0.25rem; }
   .prod-kop h1 { margin-bottom: 0.35rem; }
-  .prod-kop .lede { font-size: 1.125rem; line-height: 1.45; margin-bottom: 0.25rem; }
-  .gal-main { aspect-ratio: 16 / 10; }
-  .gal-thumbs { margin-top: 0.5rem; gap: 0.5rem; }
-  .gal-thumb { width: 4.25rem; height: 3.25rem; }
-  .gal-cap { margin-top: 0.5rem; }
   .prod-koopkol { display: flex; flex-direction: column; }
   .prod-koopkol .checks { order: 2; margin: 0.9rem 0 0; }
   .prod-koopkol .papier { order: 3; }
@@ -849,6 +834,90 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 h1, h2, h3 { overflow-wrap: anywhere; }
 @media (max-width: 480px) { h1, h2, h3 { hyphens: auto; } }
 
+/* ---------- Productpagina, ronde 3 ----------
+   Volgorde mobiel: naam, voor wie (wel en niet), foto's (voorkant strak + close-up), laagste prijs met koopknop, omschrijving, overige foto's.
+   Desktop: foto's links (voorkant hoog, close-up en ander aanzicht rechts ervan, sfeerbeeld eronder), rechts naam, omschrijving, voor wie, prijs. */
+.prod-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "gal kop" "gal lede" "gal fit" "gal koop" "gal ."; grid-template-rows: auto auto auto auto 1fr; gap: 0 3.5rem; align-items: start; }
+.prod-kop { grid-area: kop; }
+.prod-lede { grid-area: lede; margin: 0 0 1.1rem; }
+.geschikt { grid-area: fit; }
+.galerij { grid-area: gal; }
+.prod-koopkol { grid-area: koop; }
+.geschikt { display: grid; gap: 0.6rem; margin: 0 0 1.25rem; }
+.gs { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: 0 0.6rem; align-items: start; margin: 0; padding: 0.7rem 1rem 0.75rem 0.8rem; border-radius: var(--radius-s); font-size: 1.125rem; line-height: 1.45; }
+.gs-ja { background: var(--pro-bg); }
+.gs-nee { background: var(--con-bg); }
+.gs strong { font-weight: 700; }
+.gs-ico { display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; font-weight: 700; font-size: 1.0625rem; color: #fff; margin-top: 0.05rem; }
+.gs-ja .gs-ico { background: var(--pro); }
+.gs-nee .gs-ico { background: var(--con); }
+.galerij { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "g1 g2" "g1 g3" "g4 g4" "bron bron"; gap: 0.75rem; align-content: start; }
+.galerij.gal-n1, .galerij.gal-n0 { grid-template-columns: minmax(0, 1fr); grid-template-areas: "g1" "bron"; }
+.galerij.gal-n2 { grid-template-areas: "g1 g2" "bron bron"; }
+.galerij.gal-n3 { grid-template-areas: "g1 g2" "g1 g3" "bron bron"; }
+.gi-1 { grid-area: g1; } .gi-2 { grid-area: g2; } .gi-3 { grid-area: g3; } .gi-4 { grid-area: g4; }
+.gal-bron { grid-area: bron; margin: 0; font-size: var(--fs-s); color: var(--muted); line-height: 1.4; }
+.gfoto { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+.gvak { position: relative; background-color: var(--photo); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+/* Beeld ligt absoluut in het vak: de hoogte komt alleen uit de vaste verhouding, nooit uit het (nog ladende) beeld. */
+.gvak img { display: block; width: 100%; height: 100%; position: absolute; inset: 0; }
+.gfoto { position: relative; }
+.gfoto figcaption { margin-top: 0.35rem; font-size: var(--fs-s); color: var(--ink-soft); line-height: 1.35; }
+/* Korte labels liggen als etiket op de foto: geen extra regel onder elk beeld. */
+/* De voorkant heeft geen etiket nodig (de bronregel onder de foto's zegt het al); zo blijft het toestel vrij. */
+.gv-vrij figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gfoto:not(.gv-sfeer):not(.gv-vrij):not(.gfoto-leeg) figcaption { position: absolute; left: 0.5rem; bottom: 0.5rem; margin: 0; padding: 0.15rem 0.55rem; background: rgba(255, 255, 255, 0.94); border-radius: 6px; color: var(--ink); box-shadow: 0 1px 2px rgba(20, 32, 46, 0.12); }
+.g-label { font-weight: 700; }
+.g-bron { color: var(--muted); }
+/* Vaste verhoudingen: niets verspringt tijdens het laden. */
+.gv-scherm .gvak, .gv-achter .gvak { aspect-ratio: 1; }
+.gv-scherm img { object-fit: cover; object-position: 50% 0; }
+.gv-achter img { object-fit: contain; }
+.gv-sfeer .gvak { aspect-ratio: 16 / 9; }
+.gv-sfeer img { object-fit: cover; }
+.gi-2.gv-sfeer .gvak, .gi-3.gv-sfeer .gvak { aspect-ratio: 1; }
+.gi-1 { height: 100%; }
+.gi-1 .gvak { flex: 1 1 auto; min-height: 22rem; }
+.gi-1 img { object-fit: contain; padding: 1.25rem 0.75rem; position: absolute; inset: 0; }
+.galerij.gal-n1 .gi-1 .gvak { aspect-ratio: 4 / 3; min-height: 0; }
+.gfoto-leeg .gvak { display: flex; align-items: center; justify-content: center; color: var(--line-2); aspect-ratio: 4 / 3; min-height: 0; }
+.gfoto-leeg .gvak .phone-icon { position: static; }
+@media (max-width: 1000px) {
+  .prod-hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kop" "fit" "gal" "koop" "lede"; grid-template-rows: none; gap: 0; }
+  .prod-kop { margin-bottom: 0.75rem; }
+  .galerij { margin-bottom: 1rem; grid-template-areas: "g1 g2" "g1 g3" "g4 g4" "bron bron"; max-width: 40rem; }
+  .prod-lede { margin: 1.25rem 0 0; }
+}
+@media (max-width: 640px) {
+  /* Op het eerste scherm alleen voorkant en close-up; het ander aanzicht en het sfeerbeeld volgen na de prijs. */
+  .prod-hero-grid { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr); grid-template-areas: "kop kop" "fit fit" "g1 g2" "koop koop" "lede lede" "g3 g4" "bron bron"; column-gap: 0.6rem; }
+  .prod-hero-grid.gal-n1, .prod-hero-grid.gal-n0 { grid-template-areas: "kop kop" "fit fit" "g1 g1" "koop koop" "lede lede" "bron bron"; }
+  .prod-hero-grid.gal-n3 { grid-template-areas: "kop kop" "fit fit" "g1 g2" "koop koop" "lede lede" "g3 g3" "bron bron"; }
+  .galerij { display: contents; }
+  .gi-1, .gi-2 { margin-bottom: 0.9rem; }
+  .gi-3, .gi-4 { margin-top: 1.25rem; }
+  .gi-1 .gvak { min-height: 0; }
+  .gfoto-leeg .gvak { aspect-ratio: 16 / 7; }
+  .gfoto-leeg .phone-icon { width: 64px; height: 64px; }
+  .gi-1 img { padding: 0.6rem 0.4rem; }
+  .gal-bron { margin-top: 0.6rem; }
+  .geschikt { margin-bottom: 0.75rem; gap: 0.4rem; }
+  .gs { padding: 0.5rem 0.7rem 0.55rem 0.55rem; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 0 0.5rem; line-height: 1.42; }
+  .prod-kop { margin-bottom: 0.5rem; }
+  .gi-1, .gi-2 { margin-bottom: 0.75rem; }
+  .prod-koop { padding-top: 0.8rem; }
+  .gs-ico { width: 1.6rem; height: 1.6rem; }
+  .gi-3 .gvak, .gi-4 .gvak { aspect-ratio: 1; }
+  .prod-hero-grid.gal-n3 .gi-3 .gvak { aspect-ratio: 16 / 10; }
+}
+
+.alleen-smal { display: none; }
+@media (max-width: 640px) {
+  .alleen-breed { display: none !important; }
+  .alleen-smal { display: block; }
+  .buy-more.alleen-smal { margin: 0.6rem 0 0; font-size: 1.125rem; line-height: 1.5; }
+  .buy-more.alleen-smal a { font-weight: 700; }
+}
 /* Subnavigatie blijft op één regel, ook met het reservelettertype: anders springt de pagina 52 px bij het laden. */
 .subnav-inner { min-height: 3.25rem; }
 .subnav ul { flex-wrap: nowrap; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
@@ -857,3 +926,7 @@ h1, h2, h3 { overflow-wrap: anywhere; }
 
 /* Reservelettertype voor koppen met dezelfde breedte als Source Serif 4 Bold (maten uit @capsizecss/metrics: 0,494 em tegen 0,519 em voor Georgia Bold), zodat koppen niet verspringen als het lettertype binnenkomt. */
 @font-face { font-family: "Source Serif Fallback"; font-weight: 700; src: local("Georgia Bold"), local("Georgia-Bold"), local("Georgia"); size-adjust: 95.3%; ascent-override: 108.7%; descent-override: 35.2%; line-gap-override: 0%; }
+/* Reservelettertype voor lopende tekst: Arial (of het maatgelijke Nimbus/Liberation Sans) is 99,6% zo breed als Atkinson Hyperlegible Next (gemeten in Chromium).
+   Zonder deze regel valt de tekst tijdens het laden terug op system-ui (DejaVu, 14% breder) en breken regels anders af, waardoor de pagina verspringt. */
+@font-face { font-family: "Atkinson Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"), local("Nimbus Sans"), local("NimbusSans-Regular"), local("Liberation Sans"); size-adjust: 99.6%; }
+@font-face { font-family: "Atkinson Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Nimbus Sans Bold"), local("NimbusSans-Bold"), local("Liberation Sans Bold"); size-adjust: 99.3%; }

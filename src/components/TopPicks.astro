@@ -20,7 +20,7 @@ const { picks, titel = 'Onze keuze per situatie', ankers = [] } = Astro.props;
             <h3 class="pick-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
             <p class="pick-reden">{pk.reden}</p>
             <Checks product={p} />
-            {ankers.includes(p.id) && <p class="pick-anker"><a href={`#p-${p.id}`}>Lees ons oordeel over de {p.naam} <span aria-hidden="true">↓</span></a></p>}
+            {ankers.includes(p.id) && <p class="pick-anker"><a href={`#p-${p.id}`}>Lees ons oordeel<span class="pa-lang"> over de {p.naam}</span> <span aria-hidden="true">↓</span></a></p>}
           </div>
           <div class="pick-aside">
             <p class="pick-price"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>

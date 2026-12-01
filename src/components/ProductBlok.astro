@@ -39,8 +39,9 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
     )}
     <dl class="pblok-specs">{specs.map(([k, v]) => <div><dt>{k}</dt><dd class={cls(v)}>{v}</dd></div>)}</dl>
     <div class="pblok-foot">
-      <BuyButtons product={hoofd} max={3} prijs={true} />
+      <BuyButtons product={hoofd} max={3} prijs={true} mobielMax={1} />
       <p class="pblok-meer"><a href={`/producten/${hoofd.id}/`}>Alle kenmerken van de {hoofd.naam}</a></p>
+      {situatie && <p class="pblok-terug"><a href="#picks-title"><span aria-hidden="true">↑</span> Terug naar alle keuzes</a></p>}
     </div>
     {rest.length > 0 && (
       <div class="pblok-serie">

@@ -57,7 +57,7 @@ export const beeld = (soort: BeeldSoort, id: string) => {
 /* ---------- Hubs (categorieën) ---------- */
 import hubsData from './data/hubs.json';
 import beeldenData from './data/beelden.json';
-export type Hub = { key: string; label: string; titel: string; pillar: string | null; intro: string; beeld: string; menu?: { label: string; href: string }[] };
+export type Hub = { key: string; label: string; nav?: string; titel: string; pillar: string | null; intro: string; beeld: string; menu?: { label: string; href: string }[] };
 export const hubs = hubsData as Hub[];
 const onbekendeHub = (key: string): Hub => ({ key, label: key.charAt(0).toUpperCase() + key.slice(1), titel: key.charAt(0).toUpperCase() + key.slice(1), pillar: null, intro: '', beeld: '' });
 export const hubVan = (key?: string): Hub => hubs.find((h) => h.key === (key ?? 'telefoons')) ?? onbekendeHub(key ?? 'telefoons');
@@ -106,3 +106,69 @@ export const iso = (d: Date) => d.toISOString().slice(0, 10);
 const KORT: Record<string, string> = { seniorensmartphone: 'Seniorensmartphone', smartphone: 'Smartphone', klaptelefoon: 'Klaptelefoon', toetsentelefoon: 'Toetsentelefoon', huistelefoon: 'Huistelefoon' };
 /** Korte soortnaam voor kaarten. */
 export const kortType = (p: any) => KORT[p?.type] ?? p?.type_label ?? p?.type ?? '';
+
+/* ---------- Aanzichten per toestel (scripts/aanzichten.py) ---------- */
+export type Aanzicht = { soort: string; src: string; srcset: string; width: number; height: number; label: string; bijschrift: string; alt: string; vorm: 'vrij' | 'scherm' | 'achter' | 'sfeer' };
+const LABEL: Record<string, string> = { scherm: 'Scherm van dichtbij', achter: 'Ander aanzicht' };
+/** Beelden voor de galerij op de productpagina: fabrieksfoto strak om het toestel, close-up, tweede aanzicht, sfeerbeeld. Ontbreekt iets, dan slaat hij het over. */
+export function aanzichten(p: any): Aanzicht[] {
+  const id = p.id;
+  const naam = p.naam ?? id;
+  const uit: Aanzicht[] = [];
+  const vrij = (beeldenData as any).vrij?.[id];
+  if (vrij && fs.existsSync(`public${vrij.srcset[0].split(' ')[0]}`)) {
+    uit.push({ soort: 'vrij', vorm: 'vrij', src: vrij.srcset[vrij.srcset.length - 1].split(' ')[0], srcset: vrij.srcset.join(', '), width: vrij.w, height: vrij.h, label: 'Fabrieksfoto', bijschrift: 'Fabrieksfoto.', alt: `${naam}, fabrieksfoto van de voorkant` });
+  } else if (heeftBeeld('studio', id)) {
+    const b = beeld('studio', id);
+    uit.push({ soort: 'studio', vorm: 'vrij', ...b, label: 'Fabrieksfoto', bijschrift: 'Fabrieksfoto.', alt: `${naam}, fabrieksfoto van de voorkant` });
+  }
+  for (const a of ((beeldenData as any).aanzichten?.[id] ?? []) as any[]) {
+    const eerste = a.srcset[0].split(' ')[0];
+    if (!fs.existsSync(`public${eerste}`)) continue;
+    const toetsen = /^Toetsen/.test(a.bijschrift);
+    const label = a.soort === 'scherm' ? (toetsen ? 'Toetsen van dichtbij' : LABEL.scherm) : (a.label ?? (/^Achter/.test(a.bijschrift) ? 'Achterkant' : LABEL.achter));
+    uit.push({ soort: a.soort, vorm: a.soort === 'scherm' ? 'scherm' : 'achter', src: a.srcset[a.srcset.length - 1].split(' ')[0], srcset: a.srcset.join(', '), width: a.w, height: a.h, label, bijschrift: a.bijschrift, alt: `${naam}, ${label.toLowerCase()} (${a.bijschrift.replace(/\.$/, '').toLowerCase()})` });
+  }
+  if (heeftBeeld('sfeer', id)) {
+    const b = beeld('sfeer', id);
+    uit.push({ soort: 'sfeer', vorm: 'sfeer', ...b, label: 'Sfeerbeeld', bijschrift: 'Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.', alt: `${naam}, sfeerbeeld (met AI gemaakt)` });
+  }
+  return uit.slice(0, 4);
+}
+
+/* ---------- Leesbare bronnamen ---------- */
+// Bronlabels in products.json bevatten veldnamen ("bol.com (prijzen_gezien, verkrijgbaar_bij)"). Op de site staan gewone woorden.
+const VELD: Record<string, string> = {
+  prijzen_gezien: 'winkelprijzen', laagste_prijs: 'laagste prijs', adviesprijs_eur: 'adviesprijs', verkrijgbaar_bij: 'verkrijgbaarheid',
+  schermgrootte: 'schermgrootte', os: 'besturingssysteem', sos_knop: 'SOS-knop', sos_detail: 'werking van de SOS-knop', hac: 'geschikt voor hoortoestel',
+  max_volume_db: 'volume', beheer_op_afstand: 'hulp op afstand', valdetectie: 'valdetectie', oplaadschaal: 'oplaadschaal',
+  bijzonderheden: 'overige kenmerken', garantie: 'garantie', whatsapp: 'WhatsApp', netwerk: 'netwerk', camera: 'camera',
+  batterij_mah: 'accu', onzeker: 'wat we niet konden controleren', scherm_inch: 'schermgrootte',
+};
+const BRON: Record<string, string> = {
+  'bol.com': 'bol', 'mediamarkt.nl': 'MediaMarkt', 'coolblue.nl': 'Coolblue', 'belsimpel.nl': 'Belsimpel',
+  'doro.com': 'Doro', 'emporia.eu': 'Emporia', 'emporiamobile.com': 'Emporia', 'reseller.emporia.at': 'Emporia', 'apple.com': 'Apple',
+  'support.apple.com': 'Apple Support', 'samsung.com': 'Samsung', 'senifone.nl': 'Senifone', 'manual.senifone.com': 'Handleiding Senifone',
+  'hmd.com': 'HMD', 'nl.shop.hmd.com': 'HMD-winkel', 'gigaset.com': 'Gigaset', 'alectohome.nl': 'Alecto', 'fysic.nl': 'Fysic', 'faq.whatsapp.com': 'WhatsApp, veelgestelde vragen',
+};
+const WINKEL = new Set(['bol.com', 'mediamarkt.nl', 'coolblue.nl', 'belsimpel.nl']);
+const opsom = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} en ${xs[xs.length - 1]}`);
+export function bronLabel(label: string): string {
+  const m = label.match(/^([a-z0-9.-]+\.(?:com|nl|eu|at))(.*)$/i);
+  const vervang = (s: string) => s.replace(/\b[a-z]+(?:_[a-z]+)+\b|\b(?:os|hac|onzeker|garantie|bijzonderheden|whatsapp|oplaadschaal|valdetectie|netwerk|camera|schermgrootte)\b/g, (w) => VELD[w] ?? w.replace(/_/g, ' '));
+  if (!m) return vervang(label);
+  const [, dom, rest] = m;
+  const naam = BRON[dom.toLowerCase()] ?? dom;
+  const haakjes = rest.match(/^\s*\(([^()]*)\)\s*$/);
+  if (haakjes) {
+    const velden = [...new Set(haakjes[1].split(',').map((x) => x.trim()).map((x) => VELD[x] ?? vervang(x)))];
+    if (WINKEL.has(dom.toLowerCase())) {
+      const prijs = velden.filter((v) => /prijs/.test(v));
+      const overig = velden.filter((v) => !/prijs/.test(v));
+      if (!prijs.length) { const t = opsom(overig); return `${t.charAt(0).toUpperCase()}${t.slice(1)} bij ${naam}`; }
+      return `Winkelprijs bij ${naam}${overig.length ? `, met ${opsom(overig)}` : ''}`;
+    }
+    return `${naam}: ${opsom(velden)}`;
+  }
+  return naam + vervang(rest);
+}

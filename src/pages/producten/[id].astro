@@ -7,7 +7,8 @@ import BuyButtons from '../../components/BuyButtons.astro';
 import Checks from '../../components/Checks.astro';
 import ArticleCards from '../../components/ArticleCards.astro';
 import StickyBuy from '../../components/StickyBuy.astro';
-import { heeftBeeld, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs } from '../../lib';
+import PhoneIcon from '../../components/PhoneIcon.astro';
+import { heeftBeeld, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs, aanzichten, bronLabel } from '../../lib';
 import { getCollection } from 'astro:content';
 import site from '../../data/site.json';
 export function getStaticPaths() {
@@ -45,33 +46,47 @@ const sfeer = heeftBeeld('sfeer', p.id);
 const winkels = koopLinksOpPrijs(p);
 const laagste = p.prijs?.laagste ?? p.prijs?.advies;
 const GEKOZEN_ZICHTBAAR = 4;
+// Galerij: fabrieksfoto strak om het toestel, close-up, ander aanzicht, sfeerbeeld (wat er is).
+const fotos = aanzichten(p);
+// Geschiktheid direct onder de naam: het begin van de zin wordt het vette label.
+const zin = (t: string | undefined, re: RegExp, label: string) => {
+  if (!t) return null;
+  const m = t.match(re);
+  return m ? { label, tekst: t.slice(m[0].length) } : { label: null, tekst: t };
+};
+const pastBij = zin(p.voor_wie, /^Voor\s+(?=wie\b)/i, 'Past bij');
+const nietVoor = zin(p.niet_voor, /^Minder geschikt als\s+/i, 'Minder geschikt als');
 const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${site.url}/producten/${p.id}/`, inLanguage: 'nl-NL', primaryImageOfPage: new URL(beeld('studio', p.id).src.replace('-400', '-800'), site.url).href }] : [];
 ---
 <Base title={title} description={description} jsonld={jsonld} hub="telefoons">
   <section class="prod-hero">
     <div class="wrap">
       <Breadcrumbs items={[{ label: hub.titel, href: hubUrl(hub) }, { label: 'Alle toestellen', href: '/producten/' }, { label: p.naam }]} />
-      <div class="prod-hero-grid">
+      <div class:list={['prod-hero-grid', `gal-n${fotos.length}`]}>
         <div class="prod-kop">
           <p class="kicker">{p.merk} · {p.type_label ?? p.type}</p>
           <h1>{p.naam}</h1>
-          {p.kort && <p class="lede">{p.kort}</p>}
         </div>
-        {(studio || sfeer) && (
-          <div class="galerij" data-galerij>
-            <div class="gal-main">
-              {studio && <div class="gal-panel gal-studio" id="gal-studio"><ProductImg id={p.id} eager sizes="(max-width: 700px) 80vw, 560px" /></div>}
-              {sfeer && <div class="gal-panel gal-sfeer" id="gal-sfeer" hidden={studio}><ProductImg id={p.id} soort="sfeer" eager={!studio} sizes="(max-width: 700px) 100vw, 560px" /></div>}
-            </div>
-            {studio && sfeer && (
-              <ul class="gal-thumbs" aria-label="Foto's">
-                <li><button type="button" class="gal-thumb" aria-pressed="true" aria-controls="gal-studio" data-cap="Fabrieksfoto."><ProductImg id={p.id} sizes="96px" alt="" /><span class="sr-only">Toon de fabrieksfoto</span></button></li>
-                <li><button type="button" class="gal-thumb" aria-pressed="false" aria-controls="gal-sfeer" data-cap="Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto."><ProductImg id={p.id} soort="sfeer" sizes="96px" alt="" /><span class="sr-only">Toon het sfeerbeeld</span></button></li>
-              </ul>
-            )}
-            <p class="gal-cap" aria-live="polite">{studio ? 'Fabrieksfoto.' : 'Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.'}{studio && sfeer && <span class="gal-cap-n"> 1 van 2</span>}</p>
-          </div>
+        {p.kort && <p class="lede prod-lede">{p.kort}</p>}
+        {(pastBij || nietVoor) && (
+          <section class="geschikt" aria-labelledby="fit-title">
+            <h2 id="fit-title" class="sr-only">Voor wie past de {p.naam}?</h2>
+            {pastBij && <p class="gs gs-ja"><span class="gs-ico" aria-hidden="true">✓</span><span>{pastBij.label ? <><strong>{pastBij.label}</strong> {pastBij.tekst}</> : pastBij.tekst}</span></p>}
+            {nietVoor && <p class="gs gs-nee"><span class="gs-ico" aria-hidden="true">✗</span><span>{nietVoor.label ? <><strong>{nietVoor.label}</strong> {nietVoor.tekst}</> : nietVoor.tekst}</span></p>}
+          </section>
         )}
+        <div class:list={['galerij', `gal-n${fotos.length}`]} aria-label={`Foto's van de ${p.naam}`} role="group">
+          {fotos.length === 0 && (
+            <figure class="gfoto gi-1 gfoto-leeg"><div class="gvak" aria-hidden="true"><PhoneIcon type={p.type} size={96} /></div><figcaption>Nog geen foto van dit toestel.</figcaption></figure>
+          )}
+          {fotos.map((f, i) => (
+            <figure class:list={['gfoto', `gi-${i + 1}`, `gv-${f.vorm}`]}>
+              <div class="gvak"><img src={f.src} srcset={f.srcset} sizes={i === 0 ? '(max-width: 700px) 45vw, 260px' : '(max-width: 700px) 55vw, 320px'} width={f.width} height={f.height} alt={f.alt} loading={i < 2 ? 'eager' : 'lazy'} decoding={i < 2 ? undefined : 'async'} fetchpriority={i === 0 ? 'high' : undefined} /></div>
+              <figcaption><span class="g-label">{f.label}</span>{f.vorm === 'sfeer' && <span class="g-bron">, met AI gemaakt op basis van de fabrieksfoto.</span>}</figcaption>
+            </figure>
+          ))}
+          {fotos.some((f) => f.vorm !== 'sfeer') && <p class="gal-bron">Foto's van de fabrikant{fotos.some((f) => f.vorm === 'scherm') && <span>; de close-up is een uitsnede uit de fabrieksfoto</span>}.</p>}
+        </div>
         <div class="prod-koopkol">
           <Checks product={p} />
           <div class="prod-koop" id="prijzen">
@@ -86,15 +101,6 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
   </section>
   <div class="wrap prod-body">
     <div class="prod-main">
-      {(p.voor_wie || p.niet_voor) && (
-        <section aria-labelledby="fit-title" class="prod-fit">
-          <h2 id="fit-title">Voor wie past de {p.naam}?</h2>
-          <div class="fit">
-            {p.voor_wie && <div class="fit-yes"><h3 class="sub">Past bij</h3><p>{p.voor_wie}</p></div>}
-            {p.niet_voor && <div class="fit-no"><h3 class="sub">Minder geschikt als</h3><p>{p.niet_voor}</p></div>}
-          </div>
-        </section>
-      )}
       {(p.sterk?.length || p.zwak?.length) && (
         <section aria-labelledby="pc-title">
           <h2 id="pc-title">Plus- en minpunten</h2>
@@ -122,7 +128,7 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
           )}
         </section>
       )}
-      <Sources items={(p.bronnen ?? []).map((b: any) => ({ label: b.label, url: b.url }))} />
+      <Sources items={(p.bronnen ?? []).map((b: any) => ({ label: bronLabel(b.label), url: b.url }))} />
     </div>
     <aside class="prod-side" aria-label={`Prijs van de ${p.naam}`}>
       <div class="side-pick">
@@ -157,25 +163,4 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
     </section>
   )}
   <StickyBuy product={p} />
-  <script>
-    // Fotogalerij: miniaturen wisselen de hoofdfoto.
-    document.querySelectorAll<HTMLElement>('[data-galerij]').forEach((g) => {
-      const knoppen = [...g.querySelectorAll<HTMLButtonElement>('.gal-thumb')];
-      const cap = g.querySelector<HTMLElement>('.gal-cap');
-      knoppen.forEach((k, i) => k.addEventListener('click', () => {
-        knoppen.forEach((b) => {
-          const aan = b === k;
-          b.setAttribute('aria-pressed', String(aan));
-          const paneel = document.getElementById(b.getAttribute('aria-controls')!);
-          if (paneel) paneel.hidden = !aan;
-        });
-        if (cap) {
-          const n = document.createElement('span');
-          n.className = 'gal-cap-n';
-          n.textContent = ` ${i + 1} van ${knoppen.length}`;
-          cap.replaceChildren(k.dataset.cap ?? '', n);
-        }
-      }));
-    });
-  </script>
 </Base>
