@@ -67,6 +67,14 @@
         "/img/vrij/seniorentab-s616-531.webp 531w"
       ]
     },
+    "ttfone-tt970": {
+      "w": 311,
+      "h": 1028,
+      "srcset": [
+        "/img/vrij/ttfone-tt970-157.webp 157w",
+        "/img/vrij/ttfone-tt970-311.webp 311w"
+      ]
+    },
     "apple-iphone-17e": {
       "w": 536,
       "h": 1039,
@@ -310,6 +318,18 @@
         "bronbreedte": 536,
         "srcset": [
           "/img/aanzicht/seniorentab-s616-scherm-400.webp 400w"
+        ],
+        "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
+      }
+    ],
+    "ttfone-tt970": [
+      {
+        "soort": "scherm",
+        "w": 210,
+        "h": 264,
+        "bronbreedte": 210,
+        "srcset": [
+          "/img/aanzicht/ttfone-tt970-scherm-210.webp 210w"
         ],
         "bijschrift": "Scherm van dichtbij. Uitsnede uit de fabrieksfoto."
       }

@@ -7,11 +7,13 @@ const alle = opPrijs ? koopLinksOpPrijs(product) : koopLinks(product);
 const links = max ? alle.slice(0, max) : alle;
 const overig = max ? alle.slice(max) : [];
 const mobielOverig = mobielMax != null && links.length > mobielMax ? links.slice(mobielMax) : [];
+// Winkels met dezelfde prijs als de eerste krijgen dezelfde knop: de volgorde is dan geen voorkeur.
+const gelijk = (l: any) => l.prijs != null && links[0]?.prijs != null && l.prijs === links[0].prijs;
 ---
 {alle.length > 0 && (
   <div class:list={['buy', { compact }]}>
     {links.map((l, i) => (
-      <a class:list={['btn-buy', { 'btn-buy-2': i > 0, 'alleen-breed': mobielMax != null && i >= mobielMax }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
+      <a class:list={['btn-buy', { 'btn-buy-2': i > 0 && !(gelijk(l)), 'alleen-breed': mobielMax != null && i >= mobielMax }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
         <span class="buy-l">Bekijk bij {l.label}</span>{prijs && l.prijs != null && <span class="buy-p">{euro(l.prijs)}</span>}<span class="sr-only"> (opent een andere website)</span><span class="buy-arrow" aria-hidden="true">→</span>
       </a>
     ))}

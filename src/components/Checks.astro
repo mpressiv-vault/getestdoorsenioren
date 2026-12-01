@@ -5,5 +5,10 @@ const items: [string, any][] = [['WhatsApp', p.whatsapp], ['SOS-knop', p.sos_kno
 const label = (v: any) => (v === true || (typeof v === 'string' && /^(ja|m\d|t\d)/i.test(v)) ? 'ja' : v === false || v === 'nee' ? 'nee' : null);
 ---
 <ul class="checks">
-  {items.map(([k, v]) => { const l = label(v); return l ? <li class={l}>{l === 'ja' ? k : `Geen ${k === "Oplaadschaal" || k === "Hoortoestel" ? k.toLowerCase() : k}`}</li> : null; })}
+  {items.map(([k, v]) => {
+    const l = label(v);
+    // Een oplaadschaal die los te koop is, is geen "ja": zeg wat het is.
+    if (k === 'Oplaadschaal' && l === 'ja' && /los te koop/i.test(String(p.oplaadschaal_detail ?? ''))) return <li class="deels">Oplaadschaal los te koop</li>;
+    return l ? <li class={l}>{l === 'ja' ? k : `Geen ${k === "Oplaadschaal" || k === "Hoortoestel" ? k.toLowerCase() : k}`}</li> : null;
+  })}
 </ul>

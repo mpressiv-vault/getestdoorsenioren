@@ -930,3 +930,7 @@ h1, h2, h3 { overflow-wrap: anywhere; }
    Zonder deze regel valt de tekst tijdens het laden terug op system-ui (DejaVu, 14% breder) en breken regels anders af, waardoor de pagina verspringt. */
 @font-face { font-family: "Atkinson Fallback"; font-weight: 400; src: local("Arial"), local("ArialMT"), local("Nimbus Sans"), local("NimbusSans-Regular"), local("Liberation Sans"); size-adjust: 99.6%; }
 @font-face { font-family: "Atkinson Fallback"; font-weight: 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Nimbus Sans Bold"), local("NimbusSans-Bold"), local("Liberation Sans Bold"); size-adjust: 99.3%; }
+.checks .deels::before { content: "○ "; color: var(--ink-soft); font-weight: 700; }
+/* Tikdoelen minstens 48 px hoog. */
+.pick-anker a { min-height: 48px; display: inline-flex; align-items: center; }
+.cel-link { min-height: 44px; display: flex; align-items: center; }
