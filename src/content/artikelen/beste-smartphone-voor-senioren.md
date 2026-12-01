@@ -1,7 +1,7 @@
 ---
 title: "Beste smartphone voor senioren 2026: welke past bij uw vader of moeder?"
 seo_title: "Beste smartphone voor senioren (2026): 9 vergeleken"
-description: "Smartphone voor senioren kiezen? Wij vergelijken 9 toestellen op bediening, SOS-knop, hoortoestel en hulp op afstand, met een keuze per situatie."
+description: "Smartphone voor senioren kiezen? 9 toestellen naast elkaar op bediening, SOS-knop, hoortoestel en hulp op afstand, met een keuze per situatie."
 type: vergelijking
 hub: telefoons
 order: 10
@@ -38,7 +38,7 @@ faq:
   - q: "Welke smartphone voor senioren heeft de grootste accu?"
     a: "De Doro Aurora A30, de Senifone S1, de SeniorenTab S616 en de Samsung Galaxy A18 hebben een accu van 5000 mAh. De Doro Aurora A10 en A20 hebben 3000 mAh. Bij de Emporia SMART.8 en SMART.7lite kunt u de accu zelf vervangen."
   - q: "Kan een smartphone voor senioren tegen een spatje water?"
-    a: "De Doro Aurora's, de Emporia's en de SeniorenTab S616 hebben IP54: bestand tegen stof en spatwater. De iPhone 17e heeft IP68 en kan tegen onderdompelen. Voor de Senifone S1 en de Samsung Galaxy A18 vonden wij geen opgave."
+    a: "De Doro Aurora's, de Emporia's en de SeniorenTab S616 hebben IP54: bestand tegen stof en spatwater. De iPhone 17e heeft IP68 en kan tegen onderdompelen. Senifone en Samsung geven voor de S1 en de Galaxy A18 geen opgave."
 sources:
   - label: "Senifone S1, productpagina Senifone"
     url: "https://senifone.nl/products/senioren-smartphone"
@@ -86,11 +86,11 @@ changelog:
 
 De beste smartphone voor senioren is er een met een rustig startscherm en hulp als het even niet lukt. Voor de meeste mensen is dat een seniorensmartphone met een SOS-knop. Wie al wat gewend is, redt zich ook met een gewone smartphone in eenvoudige stand.
 
-De keuzes hierboven zijn per situatie, geen ranglijst. Welk toestel past, hangt af van wat uw vader of moeder nodig heeft. Op de zes punten van onze methode scoort de Doro Aurora A30 op papier het breedst, daarom staat hij vooraan.
+De keuzes hierboven zijn per situatie, geen ranglijst. Welk toestel past, hangt af van wat uw vader of moeder nodig heeft. Op de zes punten hieronder scoort de Doro Aurora A30 het breedst, daarom staat hij vooraan.
 
 ## Wat maakt een smartphone geschikt voor ouderen?
 
-Wij vergelijken op dezelfde zes punten als op onze pagina [zo vergelijken wij](/zo-vergelijken-wij/). Voor smartphones betekent dat:
+Bij een smartphone tellen zes punten:
 
 1. **Makkelijk te bedienen.** Een eenvoudig startscherm met grote knoppen, grote letters en liefst foto's van contacten. Zo belt u met één tik.
 2. **Goed te horen.** Kijk naar de HAC-klasse, het getal dat aangeeft hoe goed een telefoon samenwerkt met een hoortoestel. M4/T4 is de hoogste klasse.

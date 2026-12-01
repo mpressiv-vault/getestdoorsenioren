@@ -76,7 +76,7 @@ informatiewinst:
     soort: situatie-oordeel
     sectie: "Wat weet 112 van uw adres?"
     bron: "https://www.acm.nl/nl/publicaties/acm-alarmnummer-112-nu-bij-alle-telecomaanbieders-bereikbaar-wifi-bellen-en-4g"
-  - wat: "Uit products.json: geen enkel tafeltoestel met simkaart; de drie huistelefoons werken niet met een simkaart; bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos, bij 5 is dat onbekend; controleer welke set de winkel levert. Voor de drie gekozen toestellen nagekeken op de Doro-site en in de handleiding van de huidige SMART.7lite. Met een oordeel welke daarvan als vast toestel thuis werkt."
+  - wat: "Uit products.json: geen enkel tafeltoestel met simkaart; de drie huistelefoons werken niet met een simkaart; bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos, bij 5 is dat onbekend; controleer welke set de winkel levert. Voor de drie gekozen toestellen staat de schaal op de Doro-site en in de handleiding van de huidige SMART.7lite. Met een oordeel welke daarvan als vast toestel thuis werkt."
     soort: vergelijkingsdata
     sectie: "Welke toestellen uit ons overzicht komen in de buurt?"
     bron: "products.json"
@@ -95,7 +95,7 @@ Een huistelefoon met simkaart ziet eruit als een gewone tafeltelefoon, met een h
 Er zijn drie manieren om zonder vaste lijn thuis op een vaste plek te bellen:
 
 - **Een tafeltoestel met simkaart.** De simkaart gaat in het toestel zelf. Een voorbeeld uit de handleidingen van Doro is de Doro 4100H.
-- **Een kastje voor de huidige huistelefoon.** Een koopgids van MyBestSim beschrijft een kastje met een simkaart, waarop u een bestaande huistelefoon aansluit. Zo'n kastje staat niet in ons overzicht. We vonden ook geen Nederlandse provider die het op de eigen site uitlegt.
+- **Een kastje voor de huidige huistelefoon.** Een koopgids van MyBestSim beschrijft een kastje met een simkaart, waarop u een bestaande huistelefoon aansluit. Zo'n kastje staat niet in ons overzicht.
 - **Een mobiele telefoon in een oplaadschaal.** De schaal staat op een vaste plek, en de telefoon kan ook mee naar buiten. Daarvan staan er drie hieronder.
 
 ## Voor wie is een huistelefoon met simkaart handig?
@@ -111,13 +111,13 @@ Hij past minder als uw vader of moeder ook buitenshuis bereikbaar moet zijn. Een
 
 ## Kan een gewone huistelefoon een simkaart krijgen?
 
-Nee. De drie huistelefoons in ons overzicht, de Gigaset E720, de Alecto CW30 en de Fysic FX-9000, hebben geen plek voor een simkaart. Ze werken op een telefoonaansluiting of op het modem. Of ze op zo'n kastje met simkaart werken, konden we niet nagaan. Hoe die drie werken en wat ze doen bij stroomuitval, staat op onze pagina over de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
+Nee. De drie huistelefoons in ons overzicht, de Gigaset E720, de Alecto CW30 en de Fysic FX-9000, hebben geen plek voor een simkaart. Ze werken op een telefoonaansluiting of op het modem. Hoe die drie werken en wat ze doen bij stroomuitval, staat op onze pagina over de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
 
 ## Welke simkaart moet erin?
 
 Neem een simkaart waarmee u kunt bellen: een bundel met belminuten of prepaid met beltegoed. Wat KPN daarvoor aanbiedt, leest u bij [seniorentelefoon met abonnement](/seniorentelefoon-met-abonnement/). Let daarna op twee dingen.
 
-**Het formaat.** Kijk eerst in de handleiding welk formaat het toestel neemt, en druk pas dan een kaart uit. Bij een tafeltoestel gaat het hier snel mis. De Doro 4100H neemt volgens de snelstartgids alleen een mini-simkaart, het oudere formaat dat groter is dan een nano-simkaart. Doro waarschuwt dat een kaart die niet past, de kaart of het toestel kan beschadigen. De mobiele toestellen in ons overzicht waarvan we het nakeken, van Doro, Emporia, HMD, Senifone en Apple, nemen juist een nano-simkaart. Odido levert een 3-in-1-kaart, waaruit u zelf het formaat drukt dat past.
+**Het formaat.** Kijk eerst in de handleiding welk formaat het toestel neemt, en druk pas dan een kaart uit. Bij een tafeltoestel gaat het hier snel mis. De Doro 4100H neemt volgens de snelstartgids alleen een mini-simkaart, het oudere formaat dat groter is dan een nano-simkaart. Doro waarschuwt dat een kaart die niet past, de kaart of het toestel kan beschadigen. Bij de mobiele toestellen van Doro, Emporia, HMD, Senifone en Apple in ons overzicht waarvan de fabrikant het formaat noemt, is dat juist een nano-simkaart. Odido levert een 3-in-1-kaart, waaruit u zelf het formaat drukt dat past.
 
 **Bellen via 4G.** [KPN stopt op 1 december 2027 met 2G](/2g-netwerk-stopt/), en een toestel dat niet via 4G belt, komt dan niet meer op het KPN-netwerk. De snelstartgids van de 4100H noemt 4G, 3G en 2G, maar zegt niets over bellen via 4G. Vraag dat na bij de verkoper of de provider voor u koopt. Zit uw vader of moeder bij KPN, dan kan hij of zij met het toestel gratis 1204 bellen; KPN controleert dan live of het blijft werken.
 
@@ -146,7 +146,7 @@ Een tafeltoestel met simkaart is voor de meldkamer een mobiele telefoon. Het adr
 
 ## Welke toestellen uit ons overzicht komen in de buurt?
 
-Een echt tafeltoestel met simkaart staat niet in ons overzicht. Wat er wel in staat: mobiele telefoons met een oplaadschaal. Bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos. Bij 5 is dat onbekend. Controleer welke set de winkel levert. Voor de drie toestellen hieronder hebben we het nagekeken bij de fabrikant.
+Een echt tafeltoestel met simkaart staat niet in ons overzicht. Wat er wel in staat: mobiele telefoons met een oplaadschaal. Bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos. Bij 5 is dat onbekend. Controleer welke set de winkel levert. Voor de drie toestellen hieronder noemt de fabrikant de schaal bij de inhoud van de doos.
 
 Zet u de schaal op een vaste plek, dan staat de telefoon daar als een huistelefoon. Het verschil: hij kan ook mee, en hij heeft geen hoorn aan een snoer. Een stekker voor in het stopcontact zit er bij de E10 en E30 niet bij, schrijft Doro; die heeft u apart nodig.
 
@@ -174,16 +174,9 @@ De E10 kan geen WhatsApp en heeft geen internet nodig om te bellen. Voor wie de 
 
 <div data-product="emporia-smart-7lite"></div>
 
-Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan is de SMART.7lite een van de twee smartphones in ons overzicht waarbij we een oplaadstation in de doos vonden. De andere is de [TTfone TT970](/producten/ttfone-tt970/), een klapmodel met een klein scherm; meer op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). De handleiding van de SMART.7lite met Android 16 noemt het oplaadstation bij de inhoud van de doos. Bij de iPhone 17e en de Samsungs weten we het niet; de andere seniorensmartphones hebben geen schaal in de doos. Op de productpagina staat ook bellen via 4G en via wifi.
+Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan is de SMART.7lite een van de twee smartphones in ons overzicht waarvan bekend is dat er een oplaadstation in de doos zit. De andere is de [TTfone TT970](/producten/ttfone-tt970/), een klapmodel met een klein scherm; meer op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). De handleiding van de SMART.7lite met Android 16 noemt het oplaadstation bij de inhoud van de doos. Bij de iPhone 17e en de Samsungs is dat onbekend; de andere seniorensmartphones hebben geen schaal in de doos. Op de productpagina staat ook bellen via 4G en via wifi.
 
 **Voor wie wel:** wie vaste plek en appen wil combineren. **Voor wie niet:** wie een toestel zoekt dat net zo simpel is als een huistelefoon.
-
-## Wat konden we niet vinden?
-
-- **Een tafeltoestel met simkaart in ons overzicht.** De Doro 4100H staat er nog niet in. We noemen hem alleen om de simkaart en de stappen.
-- **Een kastje voor een bestaande huistelefoon bij een Nederlandse provider.** Alleen een koopgids beschrijft het.
-- **Of de Doro 4100H via 4G belt.** De snelstartgids noemt het niet.
-- **Hoe lang de accu van de 4100H meegaat** als de stroom uitvalt.
 
 ## Kies zo
 
@@ -193,4 +186,4 @@ Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan 
 - Ook appen aan tafel? Kies de **Emporia SMART.7lite**.
 - Is er wel een vaste aansluiting of modem? Dan is een gewone huistelefoon eenvoudiger.
 
-Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/). Mobiele en vaste toestellen met grote toetsen staan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Toestellen om alleen mee te bellen staan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/). Mobiele en vaste toestellen met grote toetsen staan bij [telefoon met grote toetsen](/telefoon-met-grote-toetsen/). Toestellen om alleen mee te bellen staan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/).

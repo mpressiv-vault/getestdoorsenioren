@@ -130,7 +130,7 @@ Zet drie tot zes mensen op een plek waar uw vader of moeder ze snel bereikt. Lie
 - **Senifone S1:** de contactfoto's staan op het startscherm. Familie kan ze ook regelen vanuit de Companion App.
 - **Samsung in de Eenvoudige modus:** veeg over het startscherm naar de pagina met contacten. Met het plusteken zet u er iemand op.
 - **iPhone met Hulpbedieningstoegang:** maak de belangrijkste mensen favoriet in de app Oproepen. Ze staan dan op het eerste scherm. Uw ouder tikt op de persoon en daarna op Bel.
-- **Andere Android-telefoons:** dit verschilt per merk. Een uitleg die voor alle merken geldt, vonden wij niet.
+- **Andere Android-telefoons:** dit verschilt per merk.
 
 Wilt u ook WhatsApp makkelijker maken? Kijk dan bij [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). De stappen in WhatsApp zelf staan bij [WhatsApp voor senioren](/whatsapp-voor-senioren/).
 
@@ -170,7 +170,7 @@ Belt de telefoon per ongeluk 112? Blijf aan de lijn en zeg dat u geen hulp nodig
 
 Weeg het af. Vanzelf opnemen helpt wie de groene knop niet vindt. Maar ook een onbekende beller of een verkoper komt dan meteen door.
 
-**Op Android** vonden wij geen uitleg van Google voor vanzelf opnemen. Kijk in de Telefoon-app bij Instellingen; de naam en plek verschillen per merk.
+**Op Android** verschillen de naam en plek per merk. Kijk in de Telefoon-app bij Instellingen.
 
 **Op een Doro Aurora A30** kan de telefoon voorlezen wie er belt. Zet in de app Telefoon (Doro) bij Instellingen en Toegankelijkheidsopties de optie Nummerweergave voorlezen aan.
 
@@ -184,7 +184,6 @@ Regel dit nu, terwijl u nog naast elkaar zit. Later moet uw vader of moeder er z
 | Senifone S1 | Locatie, meldingen, instellingen op afstand, onbekende nummers blokkeren via de Companion App. | Handleiding |
 | Emporia SMART.8 | Niets genoemd in de handleiding. | Handleiding |
 | iPhone | Scherm delen in FaceTime en dingen aanwijzen. Overnemen is volgens Apple niet beschikbaar in de EU. | Apple |
-| Samsung Galaxy A17 en A18 | Niet gevonden in onze bronnen. | |
 
 **Bij Doro** opent uw vader of moeder QuickSupport via Instellingen, Hulpmiddelen. Daarna deelt hij of zij een ID, alleen met u of de afgesproken helper. U heeft zelf TeamViewer nodig. Uw ouder staat de sessie daarna op het eigen scherm toe.
 
@@ -216,4 +215,4 @@ Moet het instellen vooral op afstand kunnen, dan helpen deze drie het meest, vol
 - **[Senifone S1](/senifone-s1/).** De Companion App regelt contacten, volume en meldingen.
 - **[Apple iPhone 17e](/producten/apple-iphone-17e/).** Hulpbedieningstoegang maakt het scherm rustig, maar u helpt in de EU alleen door mee te kijken.
 
-Twijfelt u tussen Doro en Senifone? Lees dan [Senifone of Doro](/senifone-vs-doro/). Hoe wij toestellen vergelijken, staat op [zo vergelijken wij](/zo-vergelijken-wij/).
+Twijfelt u tussen Doro en Senifone? Lees dan [Senifone of Doro](/senifone-vs-doro/).

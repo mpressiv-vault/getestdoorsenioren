@@ -19,7 +19,7 @@ faq:
   - q: "Kan ik onbekende bellers tegenhouden op de iPhone van mijn moeder?"
     a: "In de eenvoudige stand wel. Bij de app Oproepen kiest u van wie ze gebeld mag worden: iedereen, alle contacten of alleen favorieten. Kiest u favorieten, dan komen andere bellers er in die stand niet door."
   - q: "Welke iPhone is het beste voor ouderen?"
-    a: "In ons overzicht staat alleen de iPhone 17e, met een scherm van 6,1 inch. Oudere modellen vergelijken we niet. Apple beschrijft Hulpbedieningstoegang voor iOS 17, 18 en 26."
+    a: "In ons overzicht staat alleen de iPhone 17e, met een scherm van 6,1 inch. Apple beschrijft Hulpbedieningstoegang voor iOS 17, 18 en 26."
 sources:
   - label: "Apple: over Hulpbedieningstoegang op de iPhone"
     url: "https://support.apple.com/nl-nl/guide/assistive-access-iphone/iphb86e84e2baa/26/ios/26"
@@ -169,4 +169,4 @@ Liever Android maar geen seniorentoestel? Dan heeft een Samsung ook een eenvoudi
 - Wonen de kinderen ver weg en wilt u op afstand meehelpen? Kies de **Senifone S1**.
 - Speelt een hoortoestel een rol? Kies een toestel met klasse M4/T4, zoals de **Emporia SMART.8**.
 
-Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/). Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
+Alle soorten telefoons naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).

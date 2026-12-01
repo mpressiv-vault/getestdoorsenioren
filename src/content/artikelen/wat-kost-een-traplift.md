@@ -14,9 +14,9 @@ faq:
   - q: "Wat is de eigen bijdrage voor een traplift via de Wmo?"
     a: "Volgens de Rijksoverheid betaalt u in 2026 voor de meeste Wmo-hulp hooguit € 21,80 per maand, en in 2027 € 22,40. De eigen bijdrage voor de traplift mag in totaal niet hoger zijn dan de kostprijs. Uw gemeente bepaalt hoe zij die prijs berekent. Wageningen noemt deze grens ook in zijn regels voor 2026."
   - q: "Is een traplift huren goedkoper dan kopen?"
-    a: "Dat hangt af van hoe lang u hem nodig heeft. Huurprijzen vonden wij alleen bij offertesites, niet bij een onafhankelijke bron. Voor een korte periode, zoals na een operatie, is huren of lenen vaak logischer. Vraag bij huur altijd wat de eenmalige kosten voor de rail zijn."
+    a: "Dat hangt af van hoe lang u hem nodig heeft. Voor een korte periode, zoals na een operatie, is huren of lenen vaak logischer. Vraag bij huur altijd wat de eenmalige kosten voor de rail zijn."
   - q: "Hoe lang gaat een traplift mee?"
-    a: "Onafhankelijk onderzoek naar de levensduur vonden wij niet. De gemeente Capelle aan den IJssel gaat in haar regels voor 2026 uit van een gebruiksduur van tien jaar voor een traplift die met een pgb wordt gekocht."
+    a: "De gemeente Capelle aan den IJssel gaat in haar regels voor 2026 uit van een gebruiksduur van tien jaar voor een traplift die met een pgb wordt gekocht."
   - q: "Wordt een traplift bij een huurwoning door de verhuurder betaald?"
     a: "U vraagt de traplift ook als huurder aan bij de gemeente. In Zeist zorgt bij een huurwoning de eigenaar voor de aanpassing, en kan de gemeente de kosten direct aan de eigenaar betalen. Andere gemeenten kunnen het anders regelen. Vraag het bij het Wmo-loket voordat u iets bestelt."
 sources:
@@ -77,7 +77,7 @@ informatiewinst:
     soort: rekenhulp
     sectie: "Wat betaalt u als de gemeente de traplift regelt?"
     bron: "https://zoek.officielebekendmakingen.nl/gmb-2026-157326.pdf"
-  - wat: "Wat we niet vonden: prijzen van de Consumentenbond, Vereniging Eigen Huis of Milieu Centraal (zoektocht op 30 november 2026). De bedragen van de offertesite staan apart, met de datum waarop de pagina is bijgewerkt en zonder herkomst."
+  - wat: "De bedragen van de offertesite staan apart, met de datum waarop de pagina is bijgewerkt en de vermelding dat de site geen herkomst noemt."
     soort: onbekend-benoemd
     sectie: "Wat zeggen offertesites?"
     bron: "https://slimster.nl/traplift/traplift-kosten/"
@@ -91,7 +91,7 @@ Een rechte traplift kost volgens offertesite Slimster € 1.690 tot € 5.500, i
 
 Een officieel vergelijkingspunt noemt de gemeente Sittard-Geleen in het Gemeenteblad. Haar pgb-tarief is € 1.995,50 voor een rechte trap en € 4.331,86 met één bocht, inclusief btw (prijspeil 1 januari 2026). Dat is wat deze gemeente vergoedt als u de traplift zelf regelt. Het is geen prijs voor wie zelf koopt.
 
-Heeft u de traplift nodig om thuis te blijven wonen, vraag dan eerst de gemeente. Via de Wmo betaalt u volgens de Rijksoverheid in 2026 hooguit € 21,80 per maand eigen bijdrage. Wij raden geen leveranciers of merken aan: daar hebben wij geen gegevens over.
+Heeft u de traplift nodig om thuis te blijven wonen, vraag dan eerst de gemeente. Via de Wmo betaalt u volgens de Rijksoverheid in 2026 hooguit € 21,80 per maand eigen bijdrage.
 
 ## Wat bepaalt de prijs van een traplift?
 
@@ -102,7 +102,7 @@ Vier dingen bepalen het meest wat u betaalt.
 - **Nieuw, gebruikt of gehuurd.** Gemeenten zetten trapliften vaak opnieuw in. Stede Broec geeft een traplift in bruikleen als hergebruik mogelijk is.
 - **Wat er na de plaatsing komt.** Onderhoud, storingen en een nieuwe accu kunnen geld kosten. Hoe vaak dat nodig is, verschilt.
 
-Opties als een automatische voetenplank of een extra laadpunt tellen ook mee. Een spiltrap of een traplift buiten is volgens offertesites duurder. Een officiële bron met bedragen daarvoor vonden we niet.
+Opties als een automatische voetenplank of een extra laadpunt tellen ook mee. Een spiltrap of een traplift buiten is volgens offertesites duurder.
 
 ## Welke bedragen noemen officiële bronnen?
 
@@ -149,8 +149,6 @@ Huurt u uw woning? Ook dan vraagt u het aan bij de gemeente. In Zeist zorgt de e
 
 ## Wat zeggen offertesites?
 
-Onafhankelijke prijzen vonden we niet. Bij de Consumentenbond, Vereniging Eigen Huis en Milieu Centraal vonden we op 30 november 2026 geen bedragen voor trapliften. Dat is wat onze zoektocht opleverde, geen bewijs dat zulke cijfers nergens bestaan.
-
 Wat er online staat, komt vooral van offertesites. Slimster noemt deze bedragen, inclusief montage:
 
 - **Rechte traplift:** € 1.690 tot € 5.500 (bron: Slimster, bijgewerkt 4 juni 2026).
@@ -185,4 +183,4 @@ Vraag ten minste twee offertes. Laat ze dan naast elkaar leggen door iemand die 
 - Alleen voor korte tijd nodig, bijvoorbeeld na een operatie? Vraag naar **huur** of bruikleen, en naar de eenmalige kosten voor de installatie.
 - Koopt u zelf, zonder gemeente? Gebruik de **offertevragen** hierboven, en reken het onderhoud mee.
 
-Hoe wij werken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/). Meer gidsen vindt u op de [voorpagina](/).
+Meer gidsen vindt u op de [voorpagina](/).

@@ -29,7 +29,7 @@ faq:
   - q: "Wat is de beste simpele smartphone?"
     a: "Een smartphone is nooit zo simpel als de toestellen hier, want er komen meldingen en updates binnen. Wie alleen een beetje wil appen, kan een smartphone in klapvorm nemen, zoals de Doro Aurora A20. Die voelt het meest als een gewone simpele telefoon."
   - q: "Heeft een simpele telefoon internet nodig?"
-    a: "Om te bellen niet. Wel gaan software-updates via mobiele data, volgens de handleidingen van de Doro Leva E10, L10 en X10 en de Emporia SIMPLICITY-LTE. Bij de L10, X10 en L30 gebruikt ook de plek in de noodsms data. Van de andere toestellen op deze pagina lazen we dit niet in een handleiding."
+    a: "Om te bellen niet. Wel gaan software-updates via mobiele data, volgens de handleidingen van de Doro Leva E10, L10 en X10 en de Emporia SIMPLICITY-LTE. Bij de L10, X10 en L30 gebruikt ook de plek in de noodsms data."
   - q: "Werkt een oude Nokia of Doro nog?"
     a: "Dat hangt af van het toestel. 3G is bij KPN en VodafoneZiggo al uit, schrijft de ACM. Odido zette 2G in juni 2023 uit, KPN stopt er op 1 december 2027 mee. Een toestel zonder 4G kan daarna niet meer op het netwerk van KPN. Of 112 dan nog lukt, hangt af van een ander netwerk in de buurt dat het toestel nog ondersteunt. Alle toestellen op deze pagina werken op 4G."
 sources:
@@ -96,7 +96,7 @@ informatiewinst:
     bron: "https://www.kpn.com/2g"
   - wat: "Wat elkaar tegenspreekt of ontbreekt: Doro noemt voor de Leva E10 en L10 op de productpagina M4/T4, in de handleiding M3/T3. HMD noemt voor de 3210 geen noodknop en geen hoortoestelklasse."
     soort: onbekend-benoemd
-    sectie: "Wat konden we niet vinden?"
+    sectie: "Doro Leva E10: voor wie alleen wil bellen, met een recht toestel"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v30_r23786_ua.pdf"
   - wat: "Beslisboom voor alleen bellen: recht of klap, zien, op pad, geen seniorenlook."
     soort: beslisboom
@@ -110,7 +110,7 @@ Moet er WhatsApp op, dan is geen van deze toestellen geschikt. Kijk dan op [seni
 
 ## Waar let u op bij een simpele telefoon?
 
-Voor wie alleen belt, beslissen vier vragen. De andere punten waarop we vergelijken, staan op [zo vergelijken wij](/zo-vergelijken-wij/).
+Voor wie alleen belt, beslissen vier vragen.
 
 - **Zijn de toetsen te zien en te voelen?** Verlicht, verhoogd, ver uit elkaar.
 - **Wat doet de noodknop?** Belt hij een rijtje mensen, stuurt hij de plek mee, en wat gebeurt er als niemand opneemt?
@@ -121,9 +121,9 @@ Voor wie alleen belt, beslissen vier vragen. De andere punten waarop we vergelij
 
 In de handleidingen van de Doro Leva E10, L10 en X10 en de Emporia SIMPLICITY-LTE staat geen browser. Toch zijn deze toestellen niet altijd helemaal offline. Volgens dezelfde handleidingen gaan software-updates via mobiele data. De Doro's gebruiken ook data voor mms, berichten met een foto.
 
-De noodknop van de Doro Leva L10, X10 en L30 kan helpers bellen. Wilt u ook de plek meesturen, zet dan Positie SMS en mobiele data aan. Lukt het bepalen van de plek niet, dan kan de sms de laatst bekende plek bevatten. Emporia zet op de voorkant van de handleiding van de SIMPLICITY-LTE: "Mobiel abonnement met datagebruik nodig." Van de HMD 3210 vonden we alleen de handleiding van de voorganger.
+De noodknop van de Doro Leva L10, X10 en L30 kan helpers bellen. Wilt u ook de plek meesturen, zet dan Positie SMS en mobiele data aan. Lukt het bepalen van de plek niet, dan kan de sms de laatst bekende plek bevatten. Emporia zet op de voorkant van de handleiding van de SIMPLICITY-LTE: "Mobiel abonnement met datagebruik nodig."
 
-Data uitzetten kan in het menu. Bij Doro staat in de handleiding dat dit datakosten voorkomt. Maar dan komt de plek niet meer mee in de noodsms. Twijfelt u, vraag dan bij de provider wat een klein databundeltje kost.
+Data uitzetten kan in het menu. Bij Doro staat in de handleiding dat dit datakosten voorkomt. Maar dan komt de plek niet meer mee in de noodsms. Twijfelt u, vraag dan bij de provider wat een klein databundeltje kost. Of bellen via 4G blijft werken als u mobiele data uitzet, zeggen de handleidingen niet. Vraag het bij uw provider voordat u data uitzet.
 
 ## Werkt de oude telefoon van uw vader of moeder nog?
 
@@ -139,6 +139,8 @@ Gaat de telefoon mee in de jaszak en ligt hij 's avonds op het kastje? Dan is ee
 
 De noodknop belt een rijtje vaste mensen. Neemt de voicemail van een van hen op, dan ziet de E10 dat als beantwoord en belt hij niemand meer. Zet dus eerst de mensen in de lijst die echt opnemen. De L10 is hetzelfde toestel met een locatie-sms erbij. Belsimpel verkoopt hem niet meer.
 
+Voor de E10 en L10 noemt de productpagina M4/T4, de handleiding M3/T3. Draagt uw vader of moeder een hoortoestel, kies dan de Emporia SIMPLICITY-LTE: daar zegt de handleiding M4/T4.
+
 **Voor wie wel:** wie het simpelste rechte toestel wil met een vangnet. **Voor wie niet:** wie de hoogste hoortoestelklasse zeker wil weten; Doro noemt twee verschillende klassen.
 
 ## Emporia SIMPLICITY-LTE: voor wie de toetsen goed moet kunnen zien
@@ -149,7 +151,7 @@ Verlichte, verhoogde toetsen geven bij slechte ogen meer houvast dan een groter 
 
 De noodknop werkt anders dan bij Doro. Hij belt vijf nummers en stuurt een sms. De helper moet ophangen en terugbellen; dan neemt de telefoon vanzelf op. Staan er geen nummers in, of is er geen beltegoed, dan belt de knop 112.
 
-**Voor wie wel:** wie slecht ziet en alleen wil bellen. **Voor wie niet:** wie in een gewone winkel wil kopen; op 4 november 2026 zagen we hem alleen bij Emporia zelf.
+**Voor wie wel:** wie slecht ziet en alleen wil bellen. **Voor wie niet:** wie in een gewone winkel wil kopen; op 4 november 2026 was hij alleen bij Emporia zelf te koop.
 
 ## Doro Leva X10: voor wie zelfs een cijfertoets te veel is
 
@@ -193,17 +195,11 @@ Wat ontbreekt, is wat de andere toestellen hier juist hebben. HMD noemt geen noo
 
 - **Doro Leva E22:** het eenvoudigste Doro-klapmodel met schaal, maar zonder buitenscherm en zonder plek in de noodsms. Wie dat niet mist, is er goed mee.
 - **Emporia JOY-LTE:** de JOY-LTE heeft klasse M4/T4, een buitenscherm en een tafellader in de doos. Wilt u opnemen door de telefoon open te klappen, zet dan onder Menu > Instellingen de optie 'Openklappen om oproep aan te nemen' aan. Toch niet onze keuze: wie een Emporia met klep zoekt, heeft aan de SIMPLICITYglam.4G verlichte, verhoogde toetsen. Bij de JOY-LTE zet u bovendien de noodknop zelf aan, nadat de nummers erin staan.
-- **HMD 2660 Flip 4G:** een klapmodel zonder seniorenlook, wel met noodtoets. De laadschaal koopt u los, HMD noemt geen hoortoestelklasse, en een garantietermijn vonden we niet. Voor wie goed hoort en geen seniorentoestel wil.
+- **HMD 2660 Flip 4G:** een klapmodel zonder seniorenlook, wel met noodtoets. De laadschaal koopt u los, en HMD noemt geen hoortoestelklasse en geen garantietermijn. Voor wie goed hoort en geen seniorentoestel wil.
 
 ## Wat raden we niet aan?
 
 - **Een oud toestel dat alleen 2G of 3G kan.** Het werkt nu misschien nog, maar op het netwerk van KPN uiterlijk tot 1 december 2027. Daarna kunt u met dit toestel niet meer via KPN bellen. Voor 112 kan het nog een ander bereikbaar netwerk gebruiken dat het toestel ondersteunt.
-
-## Wat konden we niet vinden?
-
-- **De juiste hoortoestelklasse van de Doro Leva E10 en L10.** De productpagina noemt M4/T4, de handleiding M3/T3. In onze gegevens volgen we de handleiding. Draagt uw vader of moeder een hoortoestel, kies dan de Emporia SIMPLICITY-LTE: daar zegt de handleiding M4/T4.
-- **Een aparte handleiding van de HMD 3210 4G.** We lazen die van de Nokia 3210, de voorganger.
-- **Of bellen via 4G blijft werken als u mobiele data uitzet.** De handleidingen zeggen het niet. Vraag het bij uw provider voordat u data uitzet.
 
 ## Kies zo
 

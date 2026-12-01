@@ -1,7 +1,7 @@
 ---
 title: "Telefoon voor slechtzienden: welke leest voor, vergroot of licht op?"
 seo_title: "Telefoon voor slechtzienden (2026): voorlezen en vergroten"
-description: "Telefoon voor slechtzienden kiezen: welke toestellen lezen voor, vergroten het scherm of hebben verlichte toetsen? Uitgezocht in de handleidingen."
+description: "Telefoon voor slechtzienden kiezen: welke toestellen lezen voor, vergroten het scherm of hebben verlichte toetsen? Volgens de handleidingen."
 type: vergelijking
 hub: telefoons
 order: 26
@@ -31,7 +31,7 @@ faq:
   - q: "Wat is een sprekende telefoon?"
     a: "Een telefoon die hardop zegt wat u doet. Dat bestaat in drie soorten. Zeven Doro Leva-modellen en de Gigaset E720 spreken de cijfers uit bij het kiezen. Beller voorlezen noemt wie er belt, zoals bij de Gigaset E720 en de Doro Aurora. Op de iPhone doet VoiceOver dat ook. Een schermlezer als TalkBack of VoiceOver leest alles op het scherm voor."
   - q: "Kan een gewone smartphone geschikt worden voor iemand die slecht ziet?"
-    a: "Vaak wel. Google en Apple bouwen vergroten, grotere letters en voorlezen in Android en de iPhone in, u hoeft er geen app voor te kopen. In de handleidingen vonden we ze bij de Samsung Galaxy A17, A17 5G en A18, de Emporia SMART.8 en SMART.7lite en de iPhone 17e. Bij een telefoon met een eigen startscherm staat niet altijd of de schermlezer daarmee samengaat. Op Android heten ze Vergroting en TalkBack, op de iPhone Zoomen en VoiceOver. Stel het samen in, want met een schermlezer aan werkt het scherm anders."
+    a: "Vaak wel. Google en Apple bouwen vergroten, grotere letters en voorlezen in Android en de iPhone in, u hoeft er geen app voor te kopen. Ze staan in de handleidingen van de Samsung Galaxy A17, A17 5G en A18, de Emporia SMART.8 en SMART.7lite en de iPhone 17e. Bij een telefoon met een eigen startscherm staat niet altijd of de schermlezer daarmee samengaat. Op Android heten ze Vergroting en TalkBack, op de iPhone Zoomen en VoiceOver. Stel het samen in, want met een schermlezer aan werkt het scherm anders."
   - q: "Is een groot scherm genoeg bij slecht zien?"
     a: "Niet altijd. Een groot scherm helpt alleen als de letters meegroeien. Bij de Senifone S1 kiest u Extra groot of een eigen maat, bij de Doro Leva alleen Normaal of Groot. Lukt lezen helemaal niet meer, dan helpt een groter scherm niet en heeft u een telefoon nodig die voorleest."
 sources:
@@ -108,7 +108,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Korte FAQ: Odido verkoopt geen telefoons voor slechtzienden en verwijst naar twee webwinkels. Geen toestellen, geen functies."
 informatiewinst:
-  - wat: "Telling uit de handleidingen van 21 van de 28 toestellen: 8 die elk ingetoetst cijfer uitspreken (7 Doro Leva's en de Gigaset E720), 5 die zeggen wie er belt (Gigaset E720, Doro Aurora A10, A20, A30 en de iPhone 17e met VoiceOver), 6 met een schermlezer in de handleiding of op de fabriekspagina (Samsung A17, A17 5G en A18, Emporia SMART.8 en SMART.7lite, iPhone 17e). Wij laten per toestel zien welke voorleesfunctie we in de handleiding of op de hulppagina van de fabrikant vonden."
+  - wat: "Telling uit de handleidingen van 21 van de 28 toestellen: 8 die elk ingetoetst cijfer uitspreken (7 Doro Leva's en de Gigaset E720), 5 die zeggen wie er belt (Gigaset E720, Doro Aurora A10, A20, A30 en de iPhone 17e met VoiceOver), 6 met een schermlezer in de handleiding of op de fabriekspagina (Samsung A17, A17 5G en A18, Emporia SMART.8 en SMART.7lite, iPhone 17e). Per toestel welke voorleesfunctie de handleiding of de hulppagina van de fabrikant noemt."
     soort: vergelijkingsdata
     sectie: "Welke telefoon leest voor, vergroot of licht op?"
     bron: "products.json"
@@ -120,7 +120,7 @@ informatiewinst:
     soort: handleiding
     sectie: "Doro Leva L10: voor wie een simpele mobiel wil die cijfers hardop zegt"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v40_r23786_ua.pdf"
-  - wat: "Wat we niet vonden: de handleidingen van de Senifone S1 en de Doro Aurora's noemen geen schermlezer; bij de Emporia SMART.8 en SMART.7lite geldt de lettergrootte uit de installatie niet voor de emporia-app."
+  - wat: "Wat de fabrikanten niet noemen: de handleidingen van de Senifone S1 en de Doro Aurora's noemen geen schermlezer; bij de Emporia SMART.8 en SMART.7lite geldt de lettergrootte uit de installatie niet voor de emporia-app."
     soort: onbekend-benoemd
     sectie: "Ook goed, maar niet onze keuze"
     bron: "https://www.emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
@@ -134,11 +134,9 @@ Ziet uw vader of moeder slecht, dan telt meer dan een groot scherm. Grote letter
 
 Het korte antwoord: voor een smartphone kiest u de Samsung Galaxy A17. Die heeft een groot scherm en een volledig menu om te vergroten en voor te laten lezen. Voor thuis is de Gigaset E720 de huistelefoon die zegt wie er belt. Wie alleen wil bellen, heeft het meest aan een Doro Leva met pratende toetsen.
 
-Wij zetten de toestellen op papier naast elkaar, met de handleidingen en de hulppagina's van Google en Apple. Ons testpanel is in opbouw.
-
 ## Waar let u op bij slecht zien?
 
-Op [zo vergelijken wij](/zo-vergelijken-wij/) staan al onze punten. Bij slecht zien wegen er vier het zwaarst:
+Bij slecht zien wegen vier punten het zwaarst:
 
 - **Kan de telefoon voorlezen?** Een schermlezer zegt hardop wat er op het scherm staat. Op Android heet die TalkBack, op de iPhone VoiceOver.
 - **Zegt hij wie er belt?** Dan hoeft uw vader of moeder het scherm niet te lezen om te weten of het familie is.
@@ -147,7 +145,7 @@ Op [zo vergelijken wij](/zo-vergelijken-wij/) staan al onze punten. Bij slecht z
 
 ## Welke telefoon leest voor, vergroot of licht op?
 
-Van 21 van de 28 toestellen in ons overzicht lazen we de handleiding of de hulppagina van de fabrikant. Daarin zochten we naar functies voor slecht zien. De telling gaat over deze 21 toestellen. De andere zeven zijn niet meegeteld. Dit kwam eruit:
+De telling hieronder gaat over 21 van de 28 toestellen in ons overzicht, volgens de handleiding of de hulppagina van de fabrikant:
 
 - **Cijfers hardop bij het intoetsen: 8 toestellen met echte toetsen.** Alle Doro Leva-toestellen behalve de X10 (de instelling Pratende toetsen), en de Gigaset E720 (Gesproken toets). Op een smartphone doet de schermlezer dit.
 - **Zeggen wie er belt: 5 toestellen.** De Gigaset E720 en de Doro Aurora A10, A20 en A30 hebben er een aparte instelling voor. Bij de E720 werkt het alleen als het nummer van de beller wordt meegestuurd. Bij de iPhone 17e zegt VoiceOver wie er belt.
@@ -165,12 +163,12 @@ Van 21 van de 28 toestellen in ons overzicht lazen we de handleiding of de hulpp
 | Doro Aurora A10 en A20 | 4,5 inch | nummer van de beller | vergrootglas | A20: verlichte klaptoetsen. |
 | Doro Leva L10 en E10 | 2,4 inch | pratende toetsen | letters Normaal of Groot | ver uit elkaar, hoog contrast. |
 | Doro Leva L20, L30, E20, E22, E30 | 2,8 inch | pratende toetsen | letters Normaal of Groot | klaptoetsen. |
-| Emporia SIMPLICITY LTE | 2,0 inch | niet genoemd | lettergrootte instelbaar | groot, verhoogd, verlicht. |
+| Emporia SIMPLICITY LTE | 2,0 inch | onbekend | lettergrootte instelbaar | groot, verhoogd, verlicht. |
 | Gigaset E720 (thuis) | 2,2 inch | beller, cijfers, contacten | grote letters in lijsten, telefoonboek en bij het kiezen | groot, verlicht. |
 
 ## Hoe zet u voorlezen en vergroten aan op Android en iPhone?
 
-Google en Apple beschrijven deze functies voor Android en de iPhone. In de handleidingen vonden we ze terug bij de Samsung Galaxy A17, A17 5G en A18, de Emporia SMART.8 en SMART.7lite en de iPhone 17e. Bij een telefoon met een eigen startscherm, zoals de Senifone S1 of de Doro Aurora, staat niet of ze daar net zo werken. De namen en menu's kunnen per merk iets verschillen. Dit schrijven Google en Apple zelf:
+Google en Apple beschrijven deze functies voor Android en de iPhone. Ze staan in de handleidingen van de Samsung Galaxy A17, A17 5G en A18, de Emporia SMART.8 en SMART.7lite en de iPhone 17e. Bij een telefoon met een eigen startscherm, zoals de Senifone S1 of de Doro Aurora, staat niet of ze daar net zo werken. De namen en menu's kunnen per merk iets verschillen. Dit schrijven Google en Apple zelf:
 
 **TalkBack (Android).** Ga naar Instellingen, Toegankelijkheid, TalkBack. Bij het instellen van een nieuwe telefoon kan het sneller: houd beide volumeknoppen een paar seconden ingedrukt. Daarna werkt het scherm anders. Eén keer tikken zegt wat er staat, twee keer tikken opent het. Scrollen gaat met twee vingers.
 
@@ -220,7 +218,7 @@ Gaat de telefoon terwijl de bril in de keuken ligt, dan weet hij of zij toch wie
 
 De L10 is een recht toestel met losse toetsen die ver uit elkaar staan, in hoog contrast. In de handleiding staat een instelling die u snel mist. Kies bij Toetstoon de stand Pratende toetsen, dan spreekt de telefoon elk cijfer uit. Uw vader of moeder hoort zo of het nummer klopt, zonder op het scherm te kijken. De letters zet u bij Display op Groot.
 
-Wilt u dat de L10 bij nood een hulpbericht stuurt? Zet dan onder Assistance bij Assistentie-sms de optie SMS verzenden aan. De plek gaat alleen mee als u bij Assistance de instelling Positie SMS aanzet. Kan de telefoon de plek niet bepalen, dan stuurt hij de laatst bekende plek. De E10 is hetzelfde rechte model. In de handleiding van de E10 vonden we de instelling Positie SMS niet. Dezelfde pratende toetsen zitten op de klapmodellen L20, L30, E20, E22 en E30.
+Wilt u dat de L10 bij nood een hulpbericht stuurt? Zet dan onder Assistance bij Assistentie-sms de optie SMS verzenden aan. De plek gaat alleen mee als u bij Assistance de instelling Positie SMS aanzet. Kan de telefoon de plek niet bepalen, dan stuurt hij de laatst bekende plek. De E10 is hetzelfde rechte model. De handleiding van de E10 noemt de instelling Positie SMS niet. Dezelfde pratende toetsen zitten op de klapmodellen L20, L30, E20, E22 en E30.
 
 **Voor wie wel:** wie alleen wil bellen en nummers nog zelf intoetst. **Voor wie niet:** wie wil horen wie er belt; dat noemt de handleiding van de Leva niet.
 
@@ -230,7 +228,7 @@ Wilt u dat de L10 bij nood een hulpbericht stuurt? Zet dan onder Assistance bij 
 
 Bij de SIMPLICITY LTE zijn de toetsen groot, verhoogd en verlicht. Zit uw vader of moeder 's avonds met alleen een leeslamp aan, dan blijven de cijfers zichtbaar. De lettergrootte is in te stellen. Met 2,0 inch is het scherm wel het kleinste van alle mobieltjes in ons overzicht. Lezen op dit scherm blijft dus lastig; deze telefoon is er om te bellen, met drie snelkeuzetoetsen.
 
-Wilt u dezelfde soort toetsen in een klapmodel, kijk dan naar de SIMPLICITYglam.4G. In de handleiding van de glam vonden we geen voorleesfunctie. Van de SIMPLICITY LTE lazen we geen handleiding.
+Wilt u dezelfde soort toetsen in een klapmodel, kijk dan naar de SIMPLICITYglam.4G. De handleiding van de glam noemt geen voorleesfunctie.
 
 **Voor wie wel:** wie nog redelijk ziet, maar moeite heeft met kleine toetsen. **Voor wie niet:** wie op het gehoor wil kiezen; neem dan een Doro Leva.
 

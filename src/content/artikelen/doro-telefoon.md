@@ -109,9 +109,9 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Wij volgen elf mobiele telefoons van Doro die nu te koop zijn, verdeeld over vier reeksen. Het korte antwoord: wil uw vader of moeder WhatsApp, dan wordt het een Aurora, en de A30 heeft daarvan het grootste scherm. Wil uw ouder alleen bellen en gaat hij of zij vaak alleen de deur uit, kies dan de Leva L30. Zet de familie daarop Positie SMS aan, dan gaat er bij nood een sms met de plek mee. Lukt het niet om de plek te bepalen, dan staat de laatst bekende plek erin.
+Op deze pagina staan elf mobiele telefoons van Doro die nu te koop zijn, verdeeld over vier reeksen. Het korte antwoord: wil uw vader of moeder WhatsApp, dan wordt het een Aurora, en de A30 heeft daarvan het grootste scherm. Wil uw ouder alleen bellen en gaat hij of zij vaak alleen de deur uit, kies dan de Leva L30. Zet de familie daarop Positie SMS aan, dan gaat er bij nood een sms met de plek mee. Lukt het niet om de plek te bepalen, dan staat de laatst bekende plek erin.
 
-Speelt er geheugenverlies, kijk dan eerst naar de Leva X10. Wij vergelijken op papier, met de gegevens en handleidingen van Doro.
+Speelt er geheugenverlies, kijk dan eerst naar de Leva X10.
 
 ## Wat is het verschil tussen Aurora, Leva E, Leva L en Leva X?
 
@@ -154,7 +154,7 @@ Wat betekent dit voor de keuze? Heeft niemand in de familie een smartphone, of w
 
 Doro geeft voor elk toestel een HAC-klasse op: hoe goed hij samenwerkt met een hoortoestel. De M slaat op de gewone stand, de T op de ringleidingstand. Een 4 is de hoogste klasse. Uitleg over beide standen staat op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
-Wij legden op 30 november 2026 de handleiding naast de productpagina. Bij vier Leva's zegt de handleiding iets anders:
+Op 30 november 2026 zei de handleiding bij vier Leva's iets anders dan de productpagina:
 
 - **Aurora A30:** handleiding T4/M4, site T4/M4.
 - **Leva E20, E22 en E30:** handleiding M4/T4, site M4/T4.
@@ -163,11 +163,11 @@ Wij legden op 30 november 2026 de handleiding naast de productpagina. Bij vier L
 - **Leva E10 en L10:** handleiding M3/T3, site M4/T4.
 - **Leva X10:** handleiding T3/M3, site T3/M3.
 
-Welke bron klopt, weten wij niet. Wie zeker wil zijn van de hoogste klasse, kiest een toestel waar beide bronnen 4 en 4 zeggen: de Aurora A30, of de Leva E20, E22 of E30. Gebruikt uw ouder alleen de ringleidingstand, dan noemen beide bronnen ook bij de L20 en L30 een T4. Bij de L10 niet: daar zegt de handleiding T3.
+Wie zeker wil zijn van de hoogste klasse, kiest een toestel waar beide bronnen 4 en 4 zeggen: de Aurora A30, of de Leva E20, E22 of E30. Gebruikt uw ouder alleen de ringleidingstand, dan noemen beide bronnen ook bij de L20 en L30 een T4. Bij de L10 niet: daar zegt de handleiding T3.
 
 ## Waar let u op bij een Doro?
 
-Op [zo vergelijken wij](/zo-vergelijken-wij/) staan onze zes punten. Binnen één merk tellen er vier:
+Binnen één merk tellen vier punten:
 
 - **Doet hij wat uw ouder nodig heeft?** Appen vraagt een Aurora. Voor bellen en sms'en is een Leva eenvoudiger.
 - **Wie vangt de noodknop op?** Een Aurora heeft helpers met een smartphone en de app nodig. Een Leva niet.

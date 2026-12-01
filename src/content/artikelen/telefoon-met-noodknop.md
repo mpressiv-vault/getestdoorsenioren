@@ -31,7 +31,7 @@ faq:
   - q: "Wat is het verschil tussen een noodknop en personenalarmering?"
     a: "Een noodknop op een telefoon waarschuwt de mensen die u zelf instelt, en bij sommige merken in bepaalde gevallen 112. Neemt niemand op, dan stopt de Doro Leva E- en L-serie na 4 rondes. De Gigaset E720 probeert het volgende ingestelde nummer als niemand met toets 5 bevestigt. Volgens Gigaset herhaalt hij de procedure maximaal vijf keer. Bij personenalarmering kunt u volgens de Rijksoverheid ook een meldkamer laten waarschuwen. Die schakelt familie of een hulpverlener in. Daarvoor betaalt u een abonnement."
   - q: "Werkt de noodknop zonder beltegoed?"
-    a: "Bij Doro en Senifone vonden wij daar niets over in de handleiding. Bij Emporia wel. Bij de SIMPLICITY-LTE, glam en JOY-LTE kiest de ingeschakelde noodknop 112 als het beltegoed op is, geen noodcontact is ingesteld of het toestel geen ontvangst heeft. Op de SMART.8 en SMART.7lite geldt dit in de eenvoudige emporia-stand met de knop op Noodoproep. In de Android-stand start die knop de noodfunctie van Google. Een simkaart die leeg raakt, haalt dus de familie uit de keten. Een abonnement of automatisch opwaarderen voorkomt dat."
+    a: "De handleidingen van Doro en Senifone zeggen daar niets over. Bij Emporia wel. Bij de SIMPLICITY-LTE, glam en JOY-LTE kiest de ingeschakelde noodknop 112 als het beltegoed op is, geen noodcontact is ingesteld of het toestel geen ontvangst heeft. Op de SMART.8 en SMART.7lite geldt dit in de eenvoudige emporia-stand met de knop op Noodoproep. In de Android-stand start die knop de noodfunctie van Google. Een simkaart die leeg raakt, haalt dus de familie uit de keten. Een abonnement of automatisch opwaarderen voorkomt dat."
   - q: "Hoe test u of de noodknop werkt?"
     a: "Sla bij Emporia eerst de noodcontacten op en zet daarna de noodfunctie aan. Bij de Gigaset E720 gaat SOS al aan zodra u het eerste SOS-nummer opslaat. Waarschuw de helpers vooraf. De Doro Aurora en de Gigaset E720 beschrijven zelf een proef. Test de knop van een Emporia niet door erop te drukken. Controleer in het noodmenu welke helpers zijn ingesteld en bel hen vooraf met een gewone oproep. Kijk op de SMART.8 en SMART.7lite ook welke stand actief is. In de Android-stand start de knop bij de instelling Noodoproep de noodfunctie van Google. Controleer bij de Senifone in SOS-instellingen of Automatisch bellen uit staat en welke helpers een groen telefoonpictogram hebben. Gebruik vijf keer drukken op de aan/uit-knop niet als proef."
   - q: "Werkt de SOS-toets van een huistelefoon bij een stroomstoring?"
@@ -112,7 +112,7 @@ informatiewinst:
     soort: situatie-oordeel
     sectie: "Is een noodknop op de telefoon genoeg?"
     bron: "https://www.rijksoverheid.nl/onderwerpen/zorg-en-ondersteuning-thuis/vraag-en-antwoord/wanneer-krijg-ik-personenalarmering-voor-thuis-vergoed"
-  - wat: "Onbekend blijft hoe de noodtoets van de HMD 2660 Flip werkt. Bij Senifone vonden we de belvolgorde niet en ook niet wat er gebeurt als niemand opneemt."
+  - wat: "De handleiding van de HMD 2660 Flip legt niet uit wat de noodtoets doet. De Senifone-handleiding noemt de belvolgorde niet en ook niet wat er gebeurt als niemand opneemt."
     soort: onbekend-benoemd
     sectie: "Ook goed, maar niet onze keuze"
     bron: "https://manual.senifone.com/nl/docs/sos/"
@@ -137,7 +137,7 @@ Woont uw vader of moeder alleen en wonen de kinderen ver weg? Dan is een telefoo
 
 ## Welke telefoons in ons overzicht hebben een noodknop?
 
-Wij zetten 25 mobiele telefoons en 3 huistelefoons naast elkaar. Een aparte noodknop is iets anders dan een noodfunctie onder de gewone knoppen. Zo ziet het eruit:
+In ons overzicht staan 25 mobiele telefoons en 3 huistelefoons. Een aparte noodknop is iets anders dan een noodfunctie onder de gewone knoppen. Zo ziet het eruit:
 
 - **Aparte noodknop op de behuizing: 18 van de 25 mobiele telefoons.** Alle Doro Leva's, alle Emporia's, de drie Doro Aurora's, de HMD 2660 Flip en de TTfone TT970.
 - **Geen aparte knop, wel een noodfunctie: 5.** Bij de Senifone S1 gebruikt u het scherm of de aan/uit-knop. Bij de iPhone 17e gebruikt u de gewone knoppen. Bij de Galaxy A17, A17 5G en A18 kan de zijknop het ingestelde noodnummer bellen. Kijk in de instellingen welk nummer daar staat.
@@ -146,7 +146,7 @@ Wij zetten 25 mobiele telefoons en 3 huistelefoons naast elkaar. Een aparte nood
 
 Wie er gewaarschuwd wordt, verschilt ook. De Doro Leva's, de Gigaset E720 en de eenvoudige Emporia-telefoons bellen de ingestelde nummers. Op de SMART.8 en SMART.7lite werkt dat in de eenvoudige emporia-stand als de knop op Noodoproep staat. De Aurora's sturen een melding naar een app. Na het noodgesprek stuurt de iPhone een bericht naar uw ingestelde noodcontacten, tenzij u dat annuleert. Uw locatie gaat mee als die beschikbaar is. Bij de Senifone hangt het af van de instellingen.
 
-Bij 8 van de 18 toestellen met een aparte knop vonden wij bevestigd dat de plek mee kan gaan. Bij de vier Leva's (L10, L20, L30 en X10) kan de plek mee als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken. De drie Aurora's sturen de plek via de app. De TT970 kan de plek in een tweede sms sturen. De simkaart moet bij mobiel bereik kunnen sms'en. Voor de plek is ook wifi of mobiele data nodig. Ook de Senifone en de iPhone kunnen de plek sturen.
+Bij 8 van de 18 toestellen met een aparte knop bevestigt de fabrikant dat de plek mee kan gaan. Bij de vier Leva's (L10, L20, L30 en X10) kan de plek mee als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken. De drie Aurora's sturen de plek via de app. De TT970 kan de plek in een tweede sms sturen. De simkaart moet bij mobiel bereik kunnen sms'en. Voor de plek is ook wifi of mobiele data nodig. Ook de Senifone en de iPhone kunnen de plek sturen.
 
 ## Wat gebeurt er als uw vader of moeder op de knop drukt?
 
@@ -182,7 +182,7 @@ De merken pakken dit verschillend aan.
 - **Senifone** heeft bij de SOS-instellingen de keuze Automatisch bellen. Staat die aan, dan belt de telefoon hulpdiensten.
 - **Doro** zegt: bel een beveiligingsbedrijf eerst, voordat u hun nummer in de lijst zet. Over 112 zegt de handleiding niets.
 
-Ons advies volgt uit de werking. Zet mensen in de lijst die kunnen komen, en die zelf 112 bellen als het nodig is. Zet 112 niet zelf als contact in de lijst. Wilt u dat de Emporia uw helpers belt, controleer dan de noodcontacten, de noodfunctie, het beltegoed en het bereik. Zet op de SMART.8 en SMART.7lite ook de eenvoudige emporia-stand aan en kies Noodoproep als knopfunctie.
+Zet mensen in de lijst die kunnen komen, en die zelf 112 bellen als het nodig is. Zet 112 niet zelf als contact in de lijst. Wilt u dat de Emporia uw helpers belt, controleer dan de noodcontacten, de noodfunctie, het beltegoed en het bereik. Zet op de SMART.8 en SMART.7lite ook de eenvoudige emporia-stand aan en kies Noodoproep als knopfunctie.
 
 ## Hoe test u de noodknop zonder dat 112 wordt gebeld?
 
@@ -196,7 +196,7 @@ Een proefalarm is verstandig, maar niet bij elk toestel op dezelfde manier. Waar
 
 ## Waar let u op bij een telefoon met noodknop?
 
-Op [zo vergelijken wij](/zo-vergelijken-wij/) staan alle punten. Voor een noodknop tellen deze vier het meest:
+Voor een noodknop tellen deze vier punten het meest:
 
 - **Wat moet de helper doen?** Opnemen, op 5 drukken, terugbellen of een app openen. Kies het toestel dat bij uw helpers past.
 - **Gaat de plek mee?** Belangrijk voor wie alleen buiten loopt. Thuis weet de familie meestal waar ze moeten zijn.

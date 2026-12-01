@@ -21,7 +21,7 @@ picks:
     reden: "Een groot scherm met grote knoppen en contactfoto's. Familie kan via de Companion App op afstand helpen."
 faq:
   - q: "Welke dumbphone heeft WhatsApp?"
-    a: "Geen van de dertien gewone klap- en toetsentelefoons in ons overzicht. Twee klapmodellen met toetsen uit onze vergelijking die in Nederland te koop zijn, kunnen het wel: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep. Ook de Emporia TOUCHsmart.3 kan WhatsApp volgens zijn handleiding. We vonden hem niet nieuw bij de Nederlandse winkels die we konden controleren."
+    a: "Geen van de dertien gewone klap- en toetsentelefoons in ons overzicht. Twee klapmodellen met toetsen uit onze vergelijking die in Nederland te koop zijn, kunnen het wel: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep. Ook de Emporia TOUCHsmart.3 kan WhatsApp volgens zijn handleiding. Op 1 december 2026 stond hij niet meer in de Nederlandse webshop van Emporia, en Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar."
   - q: "Kan WhatsApp op een klaptelefoon zonder Google?"
     a: "Ja. Op de TTfone TT970 staat WhatsApp er volgens TTfone al op, zonder Play Store en zonder Google-account. Bijwerken gaat via een eigen appwinkel in het menu. Of u daar een back-up van de chats kunt maken, zegt TTfone niet. Naar Google Drive gaat het zonder Google-account waarschijnlijk niet. Op de Doro Aurora A20 installeert u WhatsApp meestal via de Play Store, en dan hebt u wel een Google-account nodig."
   - q: "Hoe lang blijft WhatsApp werken op de TTfone TT970?"
@@ -29,7 +29,7 @@ faq:
   - q: "Werkt WhatsApp nog op een Nokia-klaptelefoon?"
     a: "Op de nieuwe klapmodellen van HMD niet. HMD schrijft bij de 2660 Flip dat er geen apps voor social media op staan. Oudere Nokia's met KaiOS konden WhatsApp vroeger wel. Volgens WhatsApp is de app op KaiOS niet meer beschikbaar."
   - q: "Kan WhatsApp via een gekoppeld apparaat op een toetsentelefoon?"
-    a: "Dat vonden wij niet. WhatsApp kan onder meer gekoppeld worden aan een tablet, een computer, een webbrowser, een horloge met WearOS en een tweede telefoon. Op dat apparaat gebruikt u WhatsApp in de app of in de browser. Een manier om dat op een van de dertien toetsentelefoons in ons overzicht te doen, vonden wij niet."
+    a: "WhatsApp noemt dat niet. WhatsApp kan onder meer gekoppeld worden aan een tablet, een computer, een webbrowser, een horloge met WearOS en een tweede telefoon. Op dat apparaat gebruikt u WhatsApp in de app of in de browser."
   - q: "Heeft mijn vader of moeder een simkaart nodig voor WhatsApp?"
     a: "Ja. Bij het instellen stuurt WhatsApp een code per sms of belt het. Volgens WhatsApp kunt u geen nieuw account aanmaken op een apparaat dat alleen wifi heeft. Een prepaid simkaart kan ook, als het nummer sms of oproepen ontvangt."
   - q: "Kan iemand op de Doro Aurora A20 een bericht inspreken?"
@@ -88,7 +88,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Forumvraag uit 2019 naar een toetsentelefoon met WhatsApp. Antwoord: WhatsApp moet uit een appwinkel komen, dus kies een simpele smartphone. Geen modellen, verouderd."
 informatiewinst:
-  - wat: "De twee in Nederland verkrijgbare klapmodellen met toetsen en WhatsApp uit onze vergelijking naast elkaar, uit de bronnen van de fabrikant: hoe u letters typt (A20 op het scherm of met spraak, TT970 met de cijfertoetsen en woordvoorspelling), hoe WhatsApp erop komt (Play Store of vooraf geïnstalleerd), Google of niet, en dat openklappen bij de TT970 geen WhatsApp-gesprek aanneemt. Bij Emporia Nederland, Belsimpel en NieuweMobiel.nl vonden we geen nieuw exemplaar van de TOUCHsmart.3."
+  - wat: "De twee in Nederland verkrijgbare klapmodellen met toetsen en WhatsApp uit onze vergelijking naast elkaar, uit de bronnen van de fabrikant: hoe u letters typt (A20 op het scherm of met spraak, TT970 met de cijfertoetsen en woordvoorspelling), hoe WhatsApp erop komt (Play Store of vooraf geïnstalleerd), Google of niet, en dat openklappen bij de TT970 geen WhatsApp-gesprek aanneemt. De TOUCHsmart.3 staat niet meer in de webshop van Emporia Nederland; Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar."
     soort: handleiding
     sectie: "Welke klaptelefoons met toetsen kunnen WhatsApp?"
     bron: "https://cdn.shopify.com/s/files/1/0651/2345/1131/files/TT970UM_6L.pdf?v=1724873913"
@@ -129,7 +129,7 @@ Het grootste verschil merkt u pas na de aankoop. De A20 haalt apps uit de Play S
 
 Ook opnemen werkt verschillend. Op allebei kan openklappen een gewoon telefoongesprek aannemen. Bij de A20 zet u dat eerst aan; bij de TT970 staat het volgens de handleiding al aan. Een WhatsApp-gesprek neemt de TT970 volgens TTfone niet aan met de klep, daarvoor tikt u op het scherm. Doro zegt daar niets over.
 
-Een derde toestel kon het ook: de Emporia TOUCHsmart.3, een klaptelefoon met cijfertoetsen en een eigen toets voor WhatsApp. Bij de Nederlandse winkels die we konden controleren, vonden we op 1 december 2026 geen nieuw exemplaar. Op 1 december 2026 stond hij niet meer in de Nederlandse webshop van Emporia, en Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar. Komt u hem tweedehands tegen: volgens Emporia kunt u op dit toestel geen back-up van de berichten maken.
+Een derde toestel kon het ook: de Emporia TOUCHsmart.3, een klaptelefoon met cijfertoetsen en een eigen toets voor WhatsApp. Op 1 december 2026 stond hij niet meer in de Nederlandse webshop van Emporia, en Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar. Komt u hem tweedehands tegen: volgens Emporia kunt u op dit toestel geen back-up van de berichten maken.
 
 ## Waarom werkt WhatsApp niet op de meeste klap- en toetsentelefoons?
 
@@ -142,21 +142,21 @@ Vroeger was er een uitzondering. Sommige Nokia's draaiden op KaiOS, en daar best
 Twee andere wegen helpen ook niet:
 
 - **Alleen wifi.** Een nieuw account aanmaken kan volgens WhatsApp niet op een apparaat dat alleen wifi heeft. Het nummer moet een sms of oproep kunnen ontvangen.
-- **Koppelen aan een andere telefoon.** WhatsApp kan onder meer gekoppeld worden aan een tablet, een computer, een webbrowser, een horloge met WearOS en een tweede telefoon. Op dat apparaat gebruikt u WhatsApp in de app of in de browser. Een manier om dat op een van de dertien toetsentelefoons in ons overzicht te doen, vonden wij niet.
+- **Koppelen aan een andere telefoon.** WhatsApp kan onder meer gekoppeld worden aan een tablet, een computer, een webbrowser, een horloge met WearOS en een tweede telefoon. Op dat apparaat gebruikt u WhatsApp in de app of in de browser. Een toetsentelefoon noemt WhatsApp daarbij niet.
 
 ## Welke telefoons in ons overzicht kunnen WhatsApp?
 
-Wij zetten 25 mobiele telefoons naast elkaar. Zo ziet dat eruit:
+In ons overzicht staan 25 mobiele telefoons:
 
 - **Klap- en toetsentelefoons: 13, waarvan 0 met WhatsApp.** Acht van Doro, drie van Emporia en twee van HMD, elk op een eigen systeem. Geen enkele draait op KaiOS.
 - **Smartphones: 12, allemaal met WhatsApp.** Doro, Emporia, Senifone, SeniorenTab, TTfone, Samsung en Apple.
 - **Met klep en echte toetsen én WhatsApp: 2.** De Doro Aurora A20 en de TTfone TT970.
 
-Reken erop dat u WhatsApp er meestal zelf op zet, via de Play Store of de App Store. Op de TT970 staat het er volgens TTfone al op. Bij het Knox Voordeelpakket van de SeniorenTab staat het volgens MediaMarkt klaar. Bij de andere smartphones vonden wij dat niet.
+Reken erop dat u WhatsApp er meestal zelf op zet, via de Play Store of de App Store. Op de TT970 staat het er volgens TTfone al op. Bij het Knox Voordeelpakket van de SeniorenTab staat het volgens MediaMarkt klaar.
 
 ## Waar let u op bij een telefoon met WhatsApp en weinig gedoe?
 
-Alle punten staan op [zo vergelijken wij](/zo-vergelijken-wij/). Komt uw vader of moeder van een klap- of toetsentelefoon, dan tellen deze vier het meest:
+Komt uw vader of moeder van een klap- of toetsentelefoon, dan tellen deze vier het meest:
 
 - **Hoe typt hij of zij?** Echte toetsen zijn fijn voor bellen. Letters met de cijfertoetsen typen kan volgens TTfone op de TT970, maar niet op de A20. Op de A20 kunt u een bericht wel inspreken.
 - **Kan familie op afstand helpen?** Na de overstap komen er vragen. Bij Doro en Senifone kan een helper meekijken of dingen instellen. Bij de TT970 kan dat volgens TTfone niet.
@@ -190,7 +190,7 @@ De A20 staat bovenaan omdat hij op een gewone, nieuwere Android draait, met de P
 
 Typt uw vader of moeder al jaren sms'jes met de cijfertoetsen? Dan hoeft hij of zij op de TT970 weinig nieuws te leren om te appen. Druk voor een letter zo nodig meermaals op dezelfde toets. Met de #-toets kunt u ook woordvoorspelling kiezen. TTfone bevestigt geen Nederlandse woordvoorspelling of Nederlandse menu's. WhatsApp heeft een eigen sneltoets. Op de klep ziet u de naam van een opgeslagen beller. Hebt u een foto bij dat contact gezet, dan ziet u die ook.
 
-Daar staat een oude basis tegenover. Het toestel draait Android 8.1, zonder Google en zonder Play Store. WhatsApp vraagt nu Android 6.0 of nieuwer, dus het werkt. Maar WhatsApp kijkt elk jaar welke versies het nog ondersteunt, en oude versies met weinig gebruikers kunnen afvallen. Hoe lang dat voor deze versie goed gaat, weet niemand nu. Hoe lang TTfone nog updates stuurt, zegt TTfone ook niet. Kopers op Amazon.nl melden dat het bijwerken van WhatsApp soms niet lukte; dat hebben wij niet zelf vastgesteld.
+Daar staat een oude basis tegenover. Het toestel draait Android 8.1, zonder Google en zonder Play Store. WhatsApp vraagt nu Android 6.0 of nieuwer, dus het werkt. Maar WhatsApp kijkt elk jaar welke versies het nog ondersteunt, en oude versies met weinig gebruikers kunnen afvallen. Hoe lang dat voor deze versie goed gaat, weet niemand nu. Hoe lang TTfone nog updates stuurt, zegt TTfone ook niet. Kopers op Amazon.nl melden dat het bijwerken van WhatsApp soms niet lukte.
 
 Of u een back-up van de chats kunt maken, zegt TTfone niet. Zonder Google-account gaat een back-up naar Google Drive waarschijnlijk niet. Raakt de telefoon kwijt, dan zijn de oude berichten dus mogelijk weg. Familie kan de telefoon volgens TTfone ook niet op afstand instellen; dat doet u bij uw vader of moeder thuis.
 

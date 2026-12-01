@@ -4,7 +4,6 @@ import Base from './Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import Img from '../components/Img.astro';
-import Werkwijze from '../components/Werkwijze.astro';
 import site from '../data/site.json';
 import { getCollection } from 'astro:content';
 import { beeldVoor, artikelBeeld, typeLabel, iso, hubUrl, datum, datumKort, type Hub } from '../lib';
@@ -41,5 +40,4 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
       </section>
     ))}
   </div>
-  <Werkwijze />
 </Base>

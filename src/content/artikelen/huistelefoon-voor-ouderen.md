@@ -22,9 +22,9 @@ faq:
   - q: "Heeft een vaste telefoon nog zin?"
     a: "Voor wie veel thuis zit wel: het toestel staat altijd op dezelfde plek en de toetsen zijn groot. Weet wel dat vast bellen bijna overal via het modem loopt. Valt de stroom uit, dan valt de telefoon meestal ook uit, schrijft de RDI. Een opgeladen mobiele telefoon kan dan werken, maar alleen zolang het mobiele netwerk in de buurt nog werkt. Volgens de RDI hangt dat af van hoe groot en hoe lang de storing is."
   - q: "Wat zijn de top 10 beste huistelefoons?"
-    a: "Een top 10 maken we niet, want van de meeste huistelefoons konden we de gegevens niet bij de fabrikant controleren. Voor ouderen vergelijken we er drie: de Gigaset E720, de Alecto CW30 en de Fysic FX-9000. Welke past, hangt vooral af van snoer of draadloos en of u bij nood meer dan één nummer wilt laten bellen."
+    a: "Op deze pagina staan drie toestellen voor ouderen: de Gigaset E720, de Alecto CW30 en de Fysic FX-9000. Welke past, hangt vooral af van snoer of draadloos en of u bij nood meer dan één nummer wilt laten bellen."
   - q: "Welke telefoons heeft KPN voor ouderen?"
-    a: "Wat KPN in de webshop heeft, wisselt en hebben we niet nagekeken. U hoeft de telefoon niet bij KPN te kopen. KPN schrijft dat u na de overstap naar glasvezel de telefoon aansluit op het modem. Alle drie de toestellen op deze pagina zijn gemaakt voor een gewone analoge telefoonaansluiting."
+    a: "Wat KPN in de webshop heeft, wisselt. U hoeft de telefoon niet bij KPN te kopen. KPN schrijft dat u na de overstap naar glasvezel de telefoon aansluit op het modem. Alle drie de toestellen op deze pagina zijn gemaakt voor een gewone analoge telefoonaansluiting."
   - q: "Wat is een makkelijke telefoon voor ouderen?"
     a: "Voor thuis is dat een toestel met grote toetsen en een paar vaste knoppen voor de mensen die het vaakst bellen. De Alecto CW30 doet dat met foto's, de Gigaset E720 en de Fysic FX-9000 met snelkiestoetsen. Gaat uw vader of moeder ook de deur uit, dan is een eenvoudige mobiel ernaast handig."
 sources:
@@ -73,9 +73,13 @@ informatiewinst:
     soort: vergelijkingsdata
     sectie: "Werkt de huistelefoon als de stroom uitvalt?"
     bron: "https://www.rdi.nl/documenten/2017/augustus/1/bellen-tijdens-een-stroomstoring"
-  - wat: "Wat we niet konden vinden of wat elkaar tegenspreekt: Alecto zegt in de tabel 'geen extra luid gespreksvolume' terwijl de tekst +24 dB noemt, en van geen van de drie een M- of T-klasse."
+  - wat: "Wat elkaar tegenspreekt: Alecto zegt in de tabel 'geen extra luid gespreksvolume' terwijl de tekst +24 dB noemt."
     soort: onbekend-benoemd
-    sectie: "Wat konden we niet vinden?"
+    sectie: "Alecto CW30: voor wie op een vaste plek belt en veel versterking wil"
+    bron: "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
+  - wat: "Geen van de drie toestellen geeft een M- of T-klasse, al noemen ze zich alle drie geschikt voor een hoortoestel."
+    soort: onbekend-benoemd
+    sectie: "Waar let u op bij een huistelefoon voor ouderen?"
     bron: "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
   - wat: "Beslisboom: snoer of draadloos, SOS, één nummer, stroomuitval."
     soort: beslisboom
@@ -89,10 +93,10 @@ Eén ding zeggen de winkels er zelden bij. Loopt de vaste lijn via het modem, da
 
 ## Waar let u op bij een huistelefoon voor ouderen?
 
-Vier dingen maken bij een vast toestel het verschil. De volledige lijst staat op [zo vergelijken wij](/zo-vergelijken-wij/).
+Vier dingen maken bij een vast toestel het verschil.
 
 - **Snoer of draadloos.** Een snoertelefoon staat altijd op dezelfde plek. Een draadloze handset neemt u mee, maar moet terug in de schaal.
-- **Hoe luid het gesprek is.** Niet de beltoon, maar het geluid in de hoorn. Draagt uw vader of moeder een hoortoestel, lees dan ook [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+- **Hoe luid het gesprek is.** Niet de beltoon, maar het geluid in de hoorn. Draagt uw vader of moeder een hoortoestel, lees dan ook [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/). Alle drie de toestellen hieronder noemen zich geschikt voor een hoortoestel, maar geen van drie geeft een M- of T-klasse.
 - **Wat de SOS-toets doet.** Hieronder staat per toestel wat de fabrikant zegt.
 - **Wat er gebeurt zonder stroom.** Dat verschilt per toestel en per aansluiting.
 
@@ -132,7 +136,7 @@ De Boost-toets zet het geluid tijdens een gesprek op het hoogst, alleen voor dat
 
 <div data-product="alecto-cw30"></div>
 
-Zit de telefoon al jaren op het dressoir in de gang, en moet dat zo blijven? Dan past een snoertoestel. Alecto noemt +24 dB versterking, al zegt de tabel op dezelfde pagina "extra luid gespreksvolume: nee" (zie hieronder). Er is geen accu die leeg raakt en geen handset die zoekraakt.
+Zit de telefoon al jaren op het dressoir in de gang, en moet dat zo blijven? Dan past een snoertoestel. Alecto noemt +24 dB versterking, al zegt de tabel op dezelfde pagina "extra luid gespreksvolume: nee". Er is geen accu die leeg raakt en geen handset die zoekraakt.
 
 Achter zes toetsen schuift u een pasfoto. Een nummer eronder zet u er één keer in, daarna drukt uw vader of moeder op een gezicht. Wie belt, ziet u niet, want er is geen scherm en geen nummerweergave.
 
@@ -147,11 +151,6 @@ De Fysic is een gewone draadloze telefoon met grote verlichte toetsen en vier sn
 Daarnaast is er kamerbewaking: de handset belt een ander toestel of een nummer zodra hij geluid hoort. De gespreksversterking is +8 dB volgens Fysic, minder dan de +24 dB die Alecto noemt. Van de Gigaset geeft Gigaset geen getal.
 
 **Voor wie wel:** wie op één vaste persoon terugvalt, of een tweede handset naast het bed wil. **Voor wie niet:** wie slecht hoort, of wil dat bij nood meerdere mensen na elkaar gebeld worden.
-
-## Wat konden we niet vinden?
-
-- **Een M- of T-klasse.** Alle drie noemen zich geschikt voor een hoortoestel, geen van drie geeft een cijfer.
-- **Het luide gesprek van de Alecto.** De tekst noemt versterking, maar de tabel op dezelfde pagina zegt "extra luid gespreksvolume: nee".
 
 ## Kies zo
 

@@ -174,10 +174,9 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 
 /* ---------- Home ---------- */
 .home-intro { background: var(--paper); border-bottom: 1px solid var(--line); }
-.home-intro-inner { padding-top: 1.75rem; padding-bottom: 1.75rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-areas: "tekst ow" "trust ow"; align-items: start; gap: 1.25rem 4rem; }
+.home-intro-inner { padding-top: 1.75rem; padding-bottom: 1.75rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-areas: "tekst ow"; align-items: start; gap: 1.25rem 4rem; }
 .hi-tekst { grid-area: tekst; }
 .hi-onderwerpen { grid-area: ow; }
-.home-intro .home-trust { grid-area: trust; align-self: end; }
 .hi-h { font-family: var(--font-body); font-size: var(--fs-s); font-weight: 700; color: var(--ink-soft); letter-spacing: 0.01em; margin: 0 0 0.6rem; }
 .otegels { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
 .otegels li { margin: 0; display: flex; }
@@ -244,21 +243,7 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .home-more { padding-top: 4rem; }
 
 /* Werkwijze-strook */
-.werkwijze { background: var(--navy); color: #fff; padding: 4rem 0; margin-top: 4rem; }
-.ww-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 3.5rem; align-items: center; }
-.ww-img .kimg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
-.ww-img figcaption { color: var(--navy-ink); }
-.werkwijze h2 { color: #fff; margin-bottom: 1.25rem; }
 .kicker-inv { color: var(--cta); }
-.ww-steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 1.25rem; display: grid; gap: 1rem; }
-.ww-steps li { counter-increment: s; position: relative; padding-left: 3.25rem; margin: 0; color: var(--navy-ink); }
-.ww-steps li strong { color: #fff; }
-.ww-steps li::before { content: counter(s); position: absolute; left: 0; top: 0.05rem; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--cta); color: var(--cta-ink); font-weight: 700; display: grid; place-items: center; font-size: 1.125rem; }
-.ww-more { margin: 0; font-weight: 700; }
-.ww-more a { gap: 0.4rem; }
-.werkwijze a, .werkwijze a:visited { color: #fff; }
-.werkwijze a:hover { color: var(--cta); }
-.werkwijze :focus-visible { outline-color: #fff; box-shadow: none; }
 
 /* ---------- Artikelkaarten ---------- */
 .acards { list-style: none; padding: 0; margin: 0; display: grid; gap: 2rem 1.75rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -318,8 +303,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .nowrap { white-space: nowrap; }
 .art-fig-m { display: none; }
 .byline li:not(:last-child)::after { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: var(--muted); margin: 0 0.7rem; vertical-align: middle; }
-.papier { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0 0; font-size: 1.125rem; color: var(--ink); line-height: 1.45; }
-.papier-ico { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 2px solid var(--navy); color: var(--navy); font-weight: 700; font-family: var(--font-head); display: grid; place-items: center; font-size: 1.0625rem; line-height: 1; margin-top: 0.1rem; }
 .art-hero-img .kimg { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
 .art-hero-img .kimg-studio { object-fit: contain; padding: 1.5rem; }
 /* Vs-kop */
@@ -491,12 +474,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .faq summary::after { content: "+"; position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); width: 2rem; height: 2rem; border-radius: 50%; background: var(--paper); display: grid; place-items: center; font-size: 1.4rem; line-height: 1; color: var(--navy); }
 .faq details[open] summary::after { content: "−"; background: var(--cta); color: var(--ink); }
 .faq details p { padding: 0 1.25rem 1.1rem; margin: 0; max-width: var(--measure); }
-.over-art { margin-top: 3rem; background: var(--paper); border-radius: var(--radius); padding: 1.25rem 1.5rem; font-size: 1.125rem; }
-.over-h { font-family: var(--font-body); font-size: 1.1875rem; margin-bottom: 0.4rem; }
-.over-art p { margin: 0 0 0.5rem; }
-.changelog { margin: 0.5rem 0 0; }
-.changelog summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; font-weight: 700; color: var(--link); }
-.changelog ul { padding-left: 1.25rem; margin: 0; font-size: var(--fs-s); }
 .sources { margin-top: 2rem; font-size: var(--fs-s); }
 .sources h2 { font-family: var(--font-body); font-size: 1.25rem; margin-bottom: 0.5rem; }
 .sources ul { padding-left: 1.2rem; columns: 2; column-gap: 2rem; }
@@ -509,7 +486,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .prod-kop h1 { margin-bottom: 0.6rem; }
 .prod-koopkol { display: flex; flex-direction: column; }
 .prod-koopkol .checks { order: 2; margin: 0.9rem 0 0; font-size: 1.125rem; }
-.prod-koopkol .papier { order: 3; }
 .prod-koop { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.25rem; border: 1px solid var(--line); }
 .prod-prijs { font-size: 2rem; font-weight: 700; margin: 0; font-variant-numeric: tabular-nums; line-height: 1.2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; }
 .pk-label { font-size: var(--fs-s); color: var(--muted); font-weight: 400; }
@@ -558,7 +534,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 
 /* ---------- Voettekst ---------- */
 .site-footer { background: var(--navy-deep); color: var(--navy-ink); margin-top: 4rem; padding: 3.5rem 0 1.5rem; font-size: 1.125rem; }
-.werkwijze + .site-footer, main:has(> .werkwijze:last-child) + .site-footer { margin-top: 0; }
 .site-footer a, .site-footer a:visited { color: #fff; text-decoration-color: rgba(255,255,255,0.4); }
 .site-footer a:hover { color: var(--cta); }
 .footer-grid { display: grid; gap: 2rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); }
@@ -603,7 +578,7 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   html { scroll-padding-top: 5rem; }
   .prose h2 { scroll-margin-top: 5rem; }
   .home-top { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
-  .art-hero-grid, .ww-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .art-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .prod-body { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .prod-side { display: none; }
   .acards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -653,7 +628,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .hubtile-title { font-size: 1.75rem; }
   .hubtile-main .linklist { columns: 1; }
   .hubtiles { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-  .werkwijze { padding: 2.5rem 0; }
   .art-hero, .prod-hero { padding: 0.5rem 0 1.75rem; }
   .crumbs ol { margin-bottom: 0.5rem; }
   .art-hero h1 { margin-bottom: 0.6rem; }
@@ -691,7 +665,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .pblok-foot { grid-template-columns: minmax(0, 1fr); }
   .sources ul { columns: 1; }
   .faq summary { padding-left: 1rem; }
-  .over-art { padding: 1rem 1.1rem; }
   .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .site-footer { padding-top: 2.5rem; }
   .search-row { flex-direction: column; }
@@ -749,17 +722,14 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .table-wrap, .btn-buy, .stickybuy, .otegel, .snm-d { position: relative; }
 .stickybuy { position: fixed; }
 /* Losse links: tikdoel minimaal 44-48px */
-.pick-naam a, .ccard h3 a, .footer-h a, .sources li a, .side-pick-prod, .ww-more a, .footer-about a, .hubtile-title a { display: inline-flex; align-items: center; min-height: 44px; }
+.pick-naam a, .ccard h3 a, .footer-h a, .sources li a, .side-pick-prod, .footer-about a, .hubtile-title a { display: inline-flex; align-items: center; min-height: 44px; }
 .toc-d a { min-height: 44px; display: flex; align-items: center; }
 .sources li { margin-bottom: 0.1rem; }
 .pickcard-naam a, .prodcard-naam a, .acard-title a, .lead-title a { padding-block: 0.1rem; }
 
 .home-intro h1 { margin-bottom: 0.35rem; }
-.home-trust { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, auto); gap: 0.35rem 2rem; font-weight: 700; font-size: var(--fs-s); color: var(--ink); }
-.home-trust li { margin: 0; display: flex; align-items: center; gap: 0.5rem; }
-.home-trust li::before { content: ""; flex: 0 0 auto; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--cta) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%2314202E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/80% no-repeat; }
 @media (max-width: 1000px) {
-  .home-intro-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tekst" "ow" "trust"; gap: 1.25rem; }
+  .home-intro-inner { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tekst" "ow"; gap: 1.25rem; }
   .home-zoek { display: flex; margin-top: 1rem; background: #fff; border: 2px solid var(--line-2); border-radius: 999px; padding: 0.2rem; }
   .home-zoek:focus-within { border-color: var(--navy); }
   .home-zoek input { flex: 1 1 auto; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 1.0625rem; color: var(--ink); padding: 0 0.6rem 0 0.9rem; min-height: 52px; }
@@ -768,7 +738,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .home-zoek button { flex: 0 0 auto; border: 0; border-radius: 999px; background: var(--cta); color: var(--cta-ink); font: inherit; font-weight: 700; font-size: 1.0625rem; padding: 0 1rem; min-height: 52px; cursor: pointer; }
 }
 @media (max-width: 640px) {
-  .home-trust { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; }
   .otegels { gap: 0.5rem; }
   .otegel, .otegel:visited { gap: 0.6rem; padding: 0.7rem 0.75rem; min-height: 4.5rem; }
   .ot-ico { width: 2.5rem; height: 2.5rem; }
@@ -804,8 +773,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .art-fig-m { display: block; margin: 0 0 2rem; }
   .art-fig-m .kimg { aspect-ratio: 16 / 9; box-shadow: none; }
   .art-hero:has(.art-fig-d) { padding-bottom: 1.25rem; }
-  .papier .p-lang { display: none; }
-  .papier { margin-top: 0.6rem; }
   .art-hero-grid { gap: 1rem; }
 }
 @media (max-width: 640px) { .pblok-kop .buy { display: none; } }
@@ -814,7 +781,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
   .prod-kop h1 { margin-bottom: 0.35rem; }
   .prod-koopkol { display: flex; flex-direction: column; }
   .prod-koopkol .checks { order: 2; margin: 0.9rem 0 0; }
-  .prod-koopkol .papier { order: 3; }
   .prod-koop { padding: 1rem; }
   .prod-prijs { font-size: 1.75rem; }
   .prod-main h2 { margin: 2.25rem 0 0.9rem; }

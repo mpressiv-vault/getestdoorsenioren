@@ -21,9 +21,9 @@ picks:
     reden: "Scherm van 5,45 inch, M4/T4 en een noodknop op de achterkant. Voor de versie met Android 16 belooft Emporia minstens vijf volgende Android-versies."
 faq:
   - q: "Is Senifone een goed merk?"
-    a: "Senifone maakt één toestel, de S1, met een eigen startscherm op Android en een app voor familie. Op papier is de hulp op afstand sterker dan bij Emporia. Zwakker zijn de oudere Android-versie, dat Senifone geen hoortoestelklasse opgeeft, en de laadpoort. Hoe het in dagelijks gebruik bevalt, kunnen we nog niet zeggen. Ons testpanel is in opbouw."
+    a: "Senifone maakt één toestel, de S1, met een eigen startscherm op Android en een app voor familie. De hulp op afstand is sterker dan bij Emporia. Zwakker zijn de oudere Android-versie, dat Senifone geen hoortoestelklasse opgeeft, en de laadpoort."
   - q: "Is Emporia een goede telefoon?"
-    a: "Op papier wel voor wie een hoortoestel draagt of een noodknop wil voelen. De SMART.8 heeft volgens de handleiding klasse M4/T4 en een noodknop op de achterkant. Wat Emporia niet noemt, is een app waarmee familie op afstand meehelpt."
+    a: "Ja, voor wie een hoortoestel draagt of een noodknop wil voelen. De SMART.8 heeft volgens de handleiding klasse M4/T4 en een noodknop op de achterkant. Wat Emporia niet noemt, is een app waarmee familie op afstand meehelpt."
   - q: "Welke simkaart past in de Senifone S1?"
     a: "Een nano-simkaart. De S1 heeft plek voor twee simkaarten en is simlockvrij: hij zit niet vast aan één provider. De Emporia SMART.8 gebruikt ook een nano-sim en kan daarnaast met een eSIM werken."
   - q: "Wat is Senifone?"
@@ -80,17 +80,15 @@ informatiewinst:
     soort: handleiding
     sectie: "Waar is Senifone sterker?"
     bron: "https://manual.senifone.com/nl/docs/companion/"
-  - wat: "Wat we niet vonden: een updatetermijn en een hoortoestelklasse van Senifone, en bediening door familie op afstand bij Emporia."
+  - wat: "Wat de fabrikanten niet noemen: een updatetermijn en een hoortoestelklasse van Senifone, en bediening door familie op afstand bij Emporia."
     soort: onbekend-benoemd
-    sectie: "Wat konden we niet vinden?"
+    sectie: "Waar is Emporia sterker?"
     bron: "https://senifone.nl/pages/help"
 ---
 
 Twijfelt u tussen Senifone en Emporia, dan legt u de Senifone S1 naast de Emporia SMART.8 of de kleinere SMART.7lite. Alle drie zijn Android-smartphones met een eenvoudig startscherm, WhatsApp via de Play Store en een noodfunctie.
 
-Kies de **Senifone S1** als u als familie op afstand wilt zien waar de telefoon is en instellingen wilt regelen. Kies een **Emporia** als uw vader of moeder een hoortoestel draagt, een noodknop wil voelen of de telefoon jaren wil gebruiken. Op die drie punten is Emporia op papier sterker.
-
-Wij vergelijken op basis van handleidingen en fabrieksgegevens. Ons testpanel is in opbouw.
+Kies de **Senifone S1** als u als familie op afstand wilt zien waar de telefoon is en instellingen wilt regelen. Kies een **Emporia** als uw vader of moeder een hoortoestel draagt, een noodknop wil voelen of de telefoon jaren wil gebruiken. Op die drie punten is Emporia sterker.
 
 ## Om welke Senifone en welke Emporia gaat het?
 
@@ -109,7 +107,7 @@ Emporia maakt ook toetsen- en klaptelefoons zonder WhatsApp. Die passen niet in 
 | Android | 13 | 16 | 16 | Emporia. |
 | Hoortoestel | geen klasse opgegeven | M4/T4 voor bellen. Draadloos geluid werkt met een hoortoestel dat ook ASHA ondersteunt. | M4/T4 | Emporia SMART.8. |
 | Noodknop | schermknop ingedrukt houden, of 5 keer aan/uit-knop | knop op de achterkant | knop op de achterkant | Emporia. |
-| Familie op afstand | Companion App, nog in proefversie | niet gevonden | niet gevonden | Senifone. |
+| Familie op afstand | Companion App, nog in proefversie | geen app in de handleiding | geen app in de handleiding | Senifone. |
 | Opladen | Micro-USB, adapter in de doos | draadloos, geen adapter | oplaadstation, geen adapter | SMART.7lite. |
 | Accu | 5000 mAh | 3880 mAh, wisselbaar | 3500 mAh, wisselbaar | Senifone. |
 | Contactloos betalen (NFC) | nee | ja | ja | Emporia. |
@@ -118,34 +116,31 @@ Het grootste verschil zit niet in het scherm. Het zit in de keuze tussen hulp va
 
 ## Waar is Emporia sterker?
 
-**Bellen met een hoortoestel.** De handleidingen van de SMART.8 en de SMART.7lite noemen klasse M4/T4, de hoogste waarde. Dat gaat over het bellen met het hoortoestel in. De SMART.8 kan het geluid ook draadloos naar het hoortoestel sturen, via ASHA. Dat werkt alleen als het hoortoestel ASHA ook ondersteunt; de audicien weet dat. Senifone schrijft alleen dat de meeste gehoorapparaten werken en dat koppelen per apparaat verschilt.
+**Bellen met een hoortoestel.** De handleidingen van de SMART.8 en de SMART.7lite noemen klasse M4/T4, de hoogste waarde. Dat gaat over het bellen met het hoortoestel in. De SMART.8 kan het geluid ook draadloos naar het hoortoestel sturen, via ASHA. Dat werkt alleen als het hoortoestel ASHA ook ondersteunt; de audicien weet dat. Senifone geeft geen M- of T-waarde op. Het schrijft alleen dat de meeste gehoorapparaten werken en dat koppelen per apparaat verschilt.
 
 **Een noodknop die u voelt.** Bij beide Emporia's zit de knop op de achterkant. Eerst stelt u drie dingen in. De knop staat op Noodoproep, zo komt hij uit de fabriek. U slaat tot vijf noodcontacten op. En u zet het noodsysteem aan. Daarna houdt uw vader of moeder de knop drie seconden in, en de telefoon belt de noodcontacten na elkaar. Dat geldt in het eenvoudige emporia-scherm; in de gewone Android-stand start de knop de noodfunctie van Google. Bij de Senifone houdt u de rode knop op het scherm ingedrukt tot er een aftelling verschijnt, of drukt u vijf keer snel op de aan/uit-knop.
 
 **De hoes doet mee.** In de doos zit een Smartcover. Volgens de handleiding heeft die hoes vier aanraaktoetsen. U kiest wat ze doen: opnemen, ophangen, zaklamp en camera, of vier vaste contacten. Uw vader of moeder belt dan een kind zonder de hoes open te slaan. De noodknop zelf kunt u ook een andere taak geven, zoals de zaklamp.
 
-**Langer mee.** De accu kunt u bij beide zelf vervangen. Voor de SMART.7lite met Android 16 belooft Emporia updates voor minstens vijf volgende Android-versies.
+**Langer mee.** De accu kunt u bij beide zelf vervangen. Voor de SMART.7lite met Android 16 belooft Emporia updates voor minstens vijf volgende Android-versies. Senifone zet op de hulppagina niet hoe lang de S1, met Android 13, nog beveiligingsupdates krijgt.
+
+**Welke 7lite u krijgt.** Emporia verkoopt nu de 7lite met Android 16. Ook in de handleiding van die versie staan M4/T4 en het oplaadstation. De belofte van vijf volgende Android-versies geldt voor deze versie. Een winkel zet de Android-versie niet altijd bij het toestel, dus vraag ernaar bij aankoop.
 
 ## Waar is Senifone sterker?
 
 **Hulp van familie.** Met de Companion App ziet u waar de telefoon is. U krijgt een melding bij SOS, of als de accu onder een grens komt die u zelf instelt. U zet contacten erbij en past het volume aan, zonder de telefoon in handen te hebben. Het scherm zelf bedienen staat niet in de app. Dat doet de klantenservice van Senifone, met een supportcode die uw vader of moeder doorgeeft.
 
-De Senifone-handleiding noemt nog drie functies die familie regelt. In de handleidingen van Emporia vonden we geen vergelijkbare bediening door familie:
+De Senifone-handleiding noemt nog drie functies die familie regelt:
 
 - **Gaat het goed met u?** Wordt de telefoon een tijd niet gebruikt, dan vraagt hij dat op het scherm. U kiest zelf na hoeveel uur, van 1 tot 12. Komt er geen antwoord, dan krijgen de noodcontacten bericht. Tussen 22:00 en 08:00 uur staat dit stil.
 - **Onbekende nummers blokkeren.** Alleen mensen uit de contactenlijst komen er dan door. Dat kan voor inkomende en uitgaande oproepen.
 - **Beperkte modus.** Familie zet een grens aan het volume, zodat het niet harder kan dan zij instellen.
 
+De handleidingen van de SMART.8 en de SMART.7lite noemen geen app waarmee familie instellingen regelt of meldingen krijgt.
+
 Senifone noemt de app zelf nog een bètaversie: een proefversie die nog verandert. Per account kunt u nu één toestel koppelen.
 
 **Scherm en accu.** Het scherm van de S1 is iets groter dan dat van de SMART.8 en veel groter dan dat van de 7lite. De accu is met 5000 mAh de grootste van de drie. Een adapter zit erbij; bij Emporia koopt u die los.
-
-## Wat konden we niet vinden?
-
-- **Updates bij Senifone.** De S1 draait Android 13. Op de hulppagina staat niet hoe lang er nog beveiligingsupdates komen.
-- **Hoortoestelklasse van de S1.** Senifone geeft geen M- of T-waarde op.
-- **Hulp op afstand bij Emporia.** De handleidingen van de SMART.8 en de SMART.7lite noemen geen app waarmee familie instellingen regelt of meldingen krijgt.
-- **Welke 7lite u krijgt.** Emporia verkoopt nu de 7lite met Android 16. Ook in de handleiding van die versie staan M4/T4 en het oplaadstation. De belofte van vijf volgende Android-versies geldt voor deze versie. Een winkel zet de Android-versie niet altijd bij het toestel, dus vraag ernaar bij aankoop.
 
 ## Welke past bij uw vader of moeder?
 

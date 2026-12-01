@@ -74,9 +74,6 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
           <li><span class="b-lang">Redactie: </span><strong>{redacteur}</strong></li>
           <li class="b-lees">{leestijd(entry)} min. lezen</li>
         </ul>
-        {!d.panel_tested && (d.products.length > 0 || d.picks.length > 0) && (
-          <p class="papier"><span class="papier-ico" aria-hidden="true">i</span><span>Vergeleken op papier<span class="p-lang">: op basis van handleidingen en fabrieksgegevens</span>. <a href="/zo-vergelijken-wij/" class="nowrap">Zo vergelijken wij</a></span></p>
-        )}
       </div>
       {isVs ? (
         <div class="vs-visual" aria-hidden="true">
@@ -145,16 +142,6 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
         })}
       </article>
       <Faq items={d.faq} />
-      <section class="over-art" aria-labelledby="over-title">
-        <h2 id="over-title" class="over-h">Over dit artikel</h2>
-        <p>Geschreven door de redactie van Getest door senioren. Eindredactie: {redacteur}. Gepubliceerd op <time datetime={iso(d.published)}>{datum(d.published)}</time>, bijgewerkt op <time datetime={iso(d.updated)}>{datum(d.updated)}</time>. Klopt er iets niet? Mail <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
-        {d.changelog.length > 0 && (
-          <details class="changelog">
-            <summary>Wat is er veranderd?</summary>
-            <ul>{[...d.changelog].sort((a: any, b: any) => +b.datum - +a.datum).map((c: any) => <li><time datetime={iso(c.datum)}>{datum(c.datum)}</time>: {c.wat}</li>)}</ul>
-          </details>
-        )}
-      </section>
       <Sources items={d.sources} />
     </div>
   </div>

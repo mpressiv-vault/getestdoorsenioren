@@ -27,7 +27,7 @@ picks:
     reden: "M4/T4 in de handleiding. Bij de rechte Leva E10 en L10 noemt de handleiding M3/T3."
 faq:
   - q: "Is Doro of Emporia beter met een hoortoestel?"
-    a: "Op papier Emporia. Alle vijf Emporia-handleidingen noemen M4/T4, en de SMART.8 stuurt geluid via ASHA naar het hoortoestel. Bij Doro halen de Aurora A30 en de Leva E20, E22 en E30 ook M4/T4. Bij andere Doro's noemt de handleiding een lagere klasse dan de site."
+    a: "Emporia. Alle vijf Emporia-handleidingen noemen M4/T4, en de SMART.8 stuurt geluid via ASHA naar het hoortoestel. Bij Doro halen de Aurora A30 en de Leva E20, E22 en E30 ook M4/T4. Bij andere Doro's noemt de handleiding een lagere klasse dan de site."
   - q: "Welk merk geeft bij nood de locatie door?"
     a: "Bij Doro staat het in de handleiding, maar niet bij elk model en niet vanzelf. De Leva L10, L20, L30 en X10 sturen een sms met de plek als Positie SMS aan staat. Die gebruikt mobiele data, en lukt het bepalen niet, dan staat de laatst bekende plek erin. De Aurora's tonen de laatst bekende plek in de app van de helpers. In de handleidingen van de vijf Emporia's staat geen locatie bij de noodoproep. Emporia schrijft op zijn site dat coördinaten meegaan als het toestel dat technisch kan, zonder modellen te noemen."
   - q: "Welk merk is makkelijker in te stellen voor de familie?"
@@ -80,7 +80,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Merkpagina Emporia met prijzen en algemene keuzehulp (toetsen, klap, smartphone, ASHA). Vergelijkt niet met Doro."
 informatiewinst:
-  - wat: "Smartphones: Aurora A30 en A20 naast SMART.8 en SMART.7lite op vijf criteria van de methode, met een winnaar per criterium. Geen van de drie vergelijkt de merken per soort."
+  - wat: "Smartphones: Aurora A30 en A20 naast SMART.8 en SMART.7lite op vijf criteria, met een winnaar per criterium. Geen van de drie vergelijkt de merken per soort."
     soort: vergelijkingsdata
     sectie: "Smartphone: Doro Aurora of Emporia SMART?"
     bron: "products.json"
@@ -104,7 +104,7 @@ informatiewinst:
 
 Doro en Emporia maken allebei smartphones, klaptelefoons en rechte toestellen met toetsen. Kort gezegd: kies **Doro** als de familie bij nood een sms met de plek wil krijgen, of nu al op afstand wil helpen. Alleen de Doro-handleidingen beschrijven die twee. Kies **Emporia** als uw ouder met een hoortoestel belt of de toetsen extra goed moet zien.
 
-Er is dus geen beste merk. Het hangt af van de soort telefoon en van wie er helpt. Wij vergelijken op papier: met de gegevens en handleidingen van beide merken.
+Er is dus geen beste merk. Het hangt af van de soort telefoon en van wie er helpt.
 
 ## Welke toestellen staan tegenover elkaar?
 
@@ -128,7 +128,7 @@ Wat betekent dat? Een Emporia vraagt van de helpers een afspraak die ze moeten o
 
 ## Smartphone: Doro Aurora of Emporia SMART?
 
-Wij zetten de Aurora A30 en A20 naast de SMART.8 en SMART.7lite, op de punten van [zo vergelijken wij](/zo-vergelijken-wij/):
+Hier staan de Aurora A30 en A20 tegenover de SMART.8 en SMART.7lite:
 
 - **Makkelijk te bedienen: gelijk, met één uitzondering.** Beide hebben een eigen, eenvoudig startscherm. Alleen Doro heeft een smartphone met een uitklapbaar cijfertoetsenbord: de Aurora A20 klapt open als een gewone klaptelefoon.
 - **Goed te horen: Emporia.** De A30 en de SMART.8 noemen allebei M4/T4. De M gaat over de gewone stand van het hoortoestel, via de microfoon. De T gaat over de ringleidingstand. De SMART.8 kan daarnaast via ASHA het gesprek rechtstreeks naar een geschikt hoortoestel sturen, via Bluetooth.
@@ -158,7 +158,7 @@ Bij de rechte toestellen staan drie Leva's tegenover één Emporia:
 - **Goed te horen: Emporia.** De SIMPLICITY LTE heeft M4/T4. De handleidingen van de E10 en L10 zeggen M3/T3, die van de X10 T3/M3.
 - **Veilig: Doro.** De L10 en X10 kunnen bij nood een sms met de plek sturen, als Positie SMS aan staat. Bij de X10 kan een helper de plek ook zelf opvragen met een sms. Dat werkt alleen voor helpers in de lijst, en als de familie Positie opvragen heeft aangezet. Beide functies gebruiken mobiele data.
 - **Bij geheugenproblemen: Doro.** De X10 heeft een menu Beheer, waarin familie functies aan- en uitzet. Emporia heeft geen toestel met zo'n menu in ons overzicht.
-- **Te koop: Doro.** De SIMPLICITY LTE zagen wij op 4 november 2026 alleen bij Emporia zelf.
+- **Te koop: Doro.** De SIMPLICITY LTE was op 4 november 2026 bij Emporia zelf te koop; bol meldde hem als niet leverbaar.
 
 Uitkomst: draagt uw ouder een hoortoestel en hoeft de plek niet mee, kies de [Emporia SIMPLICITY LTE](/producten/emporia-simplicity-lte/). Moet de plek wel mee, kies de Leva L10. Bij vergeetachtigheid is de [Doro Leva X10](/producten/doro-leva-x10/) de enige van de twee merken die daarvoor is gemaakt.
 
@@ -168,7 +168,7 @@ Een paar punten verschillen niet per toestel, maar per merk:
 
 - **Garantie.** Doro noemt 24 maanden fabrieksgarantie. Emporia noemt twee jaar op het toestel en zes maanden op de accu.
 - **Stekker.** Bij de Emporia's zit geen netadapter in de doos. Bij de Doro Aurora's ook niet.
-- **Opgave voor hoortoestellen.** De Emporia-handleidingen die wij lazen, noemen overal M4/T4. Bij Doro wijkt de handleiding soms af van de site. Kijk dus per toestel.
+- **Opgave voor hoortoestellen.** De vijf Emporia-handleidingen noemen overal M4/T4. Bij Doro wijkt de handleiding soms af van de site. Kijk dus per toestel.
 
 ## Welk merk past bij uw vader of moeder?
 

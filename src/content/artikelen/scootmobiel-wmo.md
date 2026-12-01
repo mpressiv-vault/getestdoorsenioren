@@ -12,7 +12,7 @@ faq:
   - q: "Betaalt u extra als u al huishoudelijke hulp via de Wmo krijgt?"
     a: "Meestal niet. Betaalt u voor die hulp al het volle abonnementstarief, in 2026 volgens het CAK € 21,80 per maand, dan komt er voor de scootmobiel geen tweede tarief bij. Betaalt u nog geen volle bijdrage, of krijgt u hulp die buiten het abonnementstarief valt, vraag het dan uw gemeente."
   - q: "Vergoedt de zorgverzekeraar een scootmobiel?"
-    a: "Volgens Regelhulp loopt een scootmobiel via de Wmo van de gemeente. De zorgverzekeraar vergoedt hulpmiddelen die bij medische zorg thuis horen. Of een aanvullende verzekering iets bijdraagt, staat in de polis; dat hebben wij niet per verzekeraar nagekeken."
+    a: "Volgens Regelhulp loopt een scootmobiel via de Wmo van de gemeente. De zorgverzekeraar vergoedt hulpmiddelen die bij medische zorg thuis horen. Of een aanvullende verzekering iets bijdraagt, staat in de polis."
   - q: "Hoe hard mag een scootmobiel rijden?"
     a: "Volgens de Rijksoverheid op de stoep maximaal 6 kilometer per uur. Op het fietspad binnen de bebouwde kom 30, erbuiten 40, en op de rijbaan 45 kilometer per uur. Op autowegen en autosnelwegen mag u niet rijden."
   - q: "Mag u een scootmobiel tweedehands kopen?"
@@ -170,7 +170,7 @@ Krijgt u een scootmobiel via de Wmo, dan zijn er twee vormen. Daarnaast kunt u e
 - **Zelf verzekeren.** Een scootmobiel moet volgens de Rijksoverheid verzekerd zijn voor wettelijke aansprakelijkheid (WA).
 - **Eerst aanvragen, dan kopen.** Koopt u voordat de gemeente beslist, dan krijgt u volgens Regelhulp geen vergoeding meer.
 
-Koopt u tweedehands, vraag dan hoe de scootmobiel is onderhouden. Regelhulp raadt ook aan te letten op garantie van het bedrijf. Wij raden geen merken of modellen aan: daar hebben wij nog geen gegevens over.
+Koopt u tweedehands, vraag dan hoe de scootmobiel is onderhouden. Regelhulp raadt ook aan te letten op garantie van het bedrijf.
 
 ## Wat moet u weten over rijden en verzekeren?
 
@@ -206,4 +206,4 @@ Koop in de tussentijd liever geen scootmobiel. Wordt het bezwaar toegekend, dan 
 - Langer nodig en u wilt zelf het model kiezen? Vraag een **pgb** aan.
 - Betaalt u al het volle abonnementstarief voor andere Wmo-hulp? Dan komt er voor de scootmobiel geen tweede tarief bij.
 
-Wij vergelijken op deze site nog geen scootmobielen. Hoe wij werken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/). Meer gidsen vindt u op de [voorpagina](/).
+Meer gidsen vindt u op de [voorpagina](/).

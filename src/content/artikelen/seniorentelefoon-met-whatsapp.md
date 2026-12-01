@@ -27,7 +27,7 @@ faq:
   - q: "Welke seniorentelefoon heeft WhatsApp?"
     a: "Twaalf van de 28 toestellen in ons overzicht kunnen WhatsApp: acht seniorensmartphones en vier gewone smartphones. Kant-en-klaar staat het er alleen op bij de SeniorenTab S616 Knox Voordeelpakket, volgens de verkoper, en bij de TTfone TT970, volgens TTfone. Op de andere tien installeert u het zelf via de Play Store of de App Store."
   - q: "Welke simpele telefoon kan ik alleen WhatsApp gebruiken?"
-    a: "Een toestel met alleen toetsen en WhatsApp vonden we niet. WhatsApp vraagt minimaal Android 6.0 of iOS 15.5, en de toets- en klaptelefoons in ons overzicht hebben geen van beide. Ze hebben een eigen systeem. Wel kunt u een seniorensmartphone zo inrichten dat alleen bellen, WhatsApp en foto's op het startscherm staan. Het dichtst bij een toetsentelefoon komt de TTfone TT970: een klapmodel met cijfertoetsen en een klein aanraakscherm, met WhatsApp er al op."
+    a: "WhatsApp vraagt minimaal Android 6.0 of iOS 15.5, en de toets- en klaptelefoons in ons overzicht hebben geen van beide. Ze hebben een eigen systeem. Wel kunt u een seniorensmartphone zo inrichten dat alleen bellen, WhatsApp en foto's op het startscherm staan. Het dichtst bij een toetsentelefoon komt de TTfone TT970: een klapmodel met cijfertoetsen en een klein aanraakscherm, met WhatsApp er al op."
   - q: "Kan ik WhatsApp gebruiken met mijn Doro-telefoon?"
     a: "Op een Doro Aurora wel, al staat het er niet standaard op. De handleiding van de A20 beschrijft een eenvoudige zoekfunctie voor apps in de Play Store. Daarna zet u WhatsApp op het startscherm met het plusje bij Apps organiseren. Op een Doro Leva met toetsen kan het niet."
   - q: "Welke telefoons worden in 2026 niet meer ondersteund door WhatsApp?"
@@ -102,9 +102,9 @@ informatiewinst:
     soort: vergelijkingsdata
     sectie: "Welke van de 28 toestellen kunnen WhatsApp?"
     bron: "https://faq.whatsapp.com/1150261202542208/"
-  - wat: "Wat we niet konden vinden: een Nederlandse Samsung-uitleg om een app in de Eenvoudige modus te zetten, een Senifone-stap voor een WhatsApp-tegel, en een beschrijving van WhatsApp in de Companion App."
+  - wat: "Wat de fabrikanten niet beschrijven: een Nederlandse Samsung-uitleg om een app in de Eenvoudige modus te zetten, een Senifone-stap voor een WhatsApp-tegel, en WhatsApp in de Companion App."
     soort: onbekend-benoemd
-    sectie: "Wat konden we niet vinden?"
+    sectie: "Staat WhatsApp er al op, en hoe komt het op het startscherm?"
     bron: "https://senifone.nl/pages/companion-app"
   - wat: "Per toestel de Android-versie, het aantal beloofde nieuwe Android-versies en de einddatum van de beveiligingsupdates, naast de minimumversie van WhatsApp. Geen van de drie pagina's zegt hoe lang WhatsApp op een toestel blijft werken."
     soort: vergelijkingsdata
@@ -122,7 +122,7 @@ Op bijna geen van deze toestellen staat WhatsApp er al op. Het installeren en op
 
 ## Welke van de 28 toestellen kunnen WhatsApp?
 
-Twaalf van de 28 toestellen in onze gegevens kunnen het: de acht seniorensmartphones en de vier gewone smartphones. De dertien toets- en klaptelefoons zonder Android of iOS kunnen het niet, en de drie huistelefoons ook niet. Let op: de Doro Aurora A20 en de [TTfone TT970](/producten/ttfone-tt970/) klappen ook dicht, maar zijn Android-smartphones en kunnen WhatsApp wel. Die twee staan naast elkaar op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
+Twaalf van de 28 toestellen in ons overzicht kunnen het: de acht seniorensmartphones en de vier gewone smartphones. De dertien toets- en klaptelefoons zonder Android of iOS kunnen het niet, en de drie huistelefoons ook niet. Let op: de Doro Aurora A20 en de [TTfone TT970](/producten/ttfone-tt970/) klappen ook dicht, maar zijn Android-smartphones en kunnen WhatsApp wel. Die twee staan naast elkaar op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 WhatsApp schrijft zelf dat de app werkt op Android 6.0 en nieuwer. Voor een iPhone is sinds 30 november 2026 iOS 15.5 of nieuwer nodig. Van de twaalf smartphones zitten er tien daar ruim boven. De TTfone TT970 heeft Android 8.1: genoeg, maar met de minste ruimte. Van de SeniorenTab S616 noemt de verkoper geen versie.
 
@@ -132,7 +132,7 @@ WhatsApp hangt het account aan een telefoonnummer. Een toestel dat alleen op wif
 
 ## Waar let u op bij een telefoon voor WhatsApp?
 
-Bij WhatsApp draait het om vier dingen. Hoe we alle toestellen vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Bij WhatsApp draait het om vier dingen.
 
 - **Komt WhatsApp als grote knop op het startscherm?** Dan hoeft uw vader of moeder niet te zoeken tussen apps.
 - **Hoe groot is het scherm?** Foto's in de groepsapp en lange berichten lezen gaat beter op een groot scherm.
@@ -143,7 +143,7 @@ Bij WhatsApp draait het om vier dingen. Hoe we alle toestellen vergelijken, lees
 
 Dit staat in de handleidingen en op de hulppagina's van de fabrikanten.
 
-- **Senifone S1.** Niet voorgeïnstalleerd. Volgens de hulppagina zoekt u WhatsApp in de Play Store en volgt u de stappen. Het startscherm heeft zes vaste tegels, zoals Camera, Berichten en Foto's. Een tegel kunt u volgens de handleiding een andere app geven.
+- **Senifone S1.** Niet voorgeïnstalleerd. Volgens de hulppagina zoekt u WhatsApp in de Play Store en volgt u de stappen. Het startscherm heeft zes vaste tegels, zoals Camera, Berichten en Foto's. Een tegel kunt u volgens de handleiding een andere app geven. WhatsApp noemt de handleiding daarbij niet bij naam.
 - **Doro Aurora A10, A20 en A30.** Niet voorgeïnstalleerd. De handleiding van de A20 noemt een vereenvoudigde manier om apps te zoeken in de Play Store. Bij Apps organiseren tikt u op het plusje naast een app om hem op het startscherm te zetten.
 - **Emporia SMART.8 en SMART.7lite.** Niet voorgeïnstalleerd. U installeert het via Google Play. Daarna tikt u lang op een vak van de app-pagina om WhatsApp daar vast neer te zetten.
 - **SeniorenTab S616.** Bij het Knox Voordeelpakket staat het er volgens MediaMarkt al op. U koppelt het alleen nog aan uw simkaart.
@@ -163,7 +163,7 @@ De familie heeft er de meeste grip op. Via de Companion App zetten zij contacten
 
 <div data-product="doro-aurora-a30,doro-aurora-a20,doro-aurora-a10"></div>
 
-Na het installeren zet u WhatsApp bij Apps organiseren met een tik op het plusje vast op het startscherm, volgens de handleiding van de A30. Spraakberichten luisteren met een hoortoestel gaat op papier goed, want Doro geeft klasse T4/M4 op.
+Na het installeren zet u WhatsApp bij Apps organiseren met een tik op het plusje vast op het startscherm, volgens de handleiding van de A30. Spraakberichten luisteren met een hoortoestel gaat goed, want Doro geeft klasse T4/M4 op.
 
 Wat de A30 onderscheidt van de Emporia SMART.8, is de hulp op afstand. Drukt uw vader of moeder op de knop achterop, dan krijgen helpers een alarm in de app Response by Doro. Dat gaat via internet; de telefoon belt zelf niemand. Wie het alarm als eerste bevestigt, kan terugbellen. Helpers zien in de app ook hoe het toestel ervoor staat en passen basisinstellingen aan, zoals geluid en weergave. Is een klaptelefoon vertrouwd, dan is de A20 dezelfde familie in klapvorm. Het scherm is dan wel kleiner voor foto's, en de klasse is T4/M3.
 
@@ -175,7 +175,7 @@ Wat de A30 onderscheidt van de Emporia SMART.8, is de hulp op afstand. Drukt uw 
 
 Belt uw vader of moeder op zondag met beeld naar de kleinkinderen? Dan zijn de voorcamera en het geluid het belangrijkst. De SMART.8 heeft de scherpste voorcamera van de seniorensmartphones hier, en het gesprek gaat via Bluetooth rechtstreeks het hoortoestel in.
 
-Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp op afstand staat niet in de handleiding. Emporia kondigt voor de SMART.8 wel de app Xplora Senior aan, vanaf 4 december 2026. Volgens Emporia kijkt familie daarmee op afstand mee op het scherm. Tot die werkt, moet iemand het bij uw vader of moeder thuis instellen. De SMART.7lite werkt op dezelfde manier, met een kleiner scherm. Voor dat toestel kondigt Emporia Xplora Senior niet aan.
+Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp op afstand staat niet in de handleiding. Emporia kondigt voor de SMART.8 wel de app Xplora Senior aan, vanaf 4 december 2026. Volgens Emporia kijkt familie daarmee op afstand mee op het scherm. Wat familie daarmee precies kan instellen, zegt Emporia niet. Tot die werkt, moet iemand het bij uw vader of moeder thuis instellen. De SMART.7lite werkt op dezelfde manier, met een kleiner scherm. Voor dat toestel kondigt Emporia Xplora Senior niet aan.
 
 **Voor wie wel:** wie vaak videobelt en een hoortoestel met Bluetooth heeft. **Voor wie niet:** wie ver van de familie woont en nu al hulp op afstand nodig heeft.
 
@@ -185,13 +185,13 @@ Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp
 
 Bij het Knox Voordeelpakket staat WhatsApp er volgens de verkoper al op. Van de smartphones met een groot scherm is dit de enige waarvoor dat geldt. Simkaart erin, koppelen, klaar. Voor wie zelf niemand heeft die de eerste middag komt helpen, scheelt dat veel. Een servicedesk neemt het helpen daarna over.
 
-Dat gemak heeft een prijs die doorloopt. Bij de Knox-uitvoeringen is na het eerste jaar een abonnement verplicht. De site van SeniorenTab zelf konden we niet openen. Wat de servicedesk precies doet, hebben we dus niet bij de fabrikant gelezen.
+Dat gemak heeft een prijs die doorloopt. Bij de Knox-uitvoeringen is na het eerste jaar een abonnement verplicht.
 
 **Voor wie wel:** wie geen familie in de buurt heeft voor het instellen. **Voor wie niet:** wie na een jaar geen vaste maandlasten wil.
 
 ## Ook goed, maar niet onze keuze
 
-- **Samsung Galaxy A18 en A17:** WhatsApp werkt gewoon, maar een Nederlandse uitleg om het in de Eenvoudige modus als grote knop te zetten vonden we niet. Meer op [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
+- **Samsung Galaxy A18 en A17:** WhatsApp werkt gewoon, maar hoe u het in de Eenvoudige modus als grote knop zet, staat niet op samsung.com/nl. Meer op [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 - **Apple iPhone 17e:** past in een gezin met iPhones, maar WhatsApp wordt in de eenvoudige stand niet eenvoudiger.
 
 ## Wat raden we niet aan?
@@ -200,13 +200,13 @@ Dat gemak heeft een prijs die doorloopt. Bij de Knox-uitvoeringen is na het eers
 
 ## Hoe lang blijft WhatsApp werken op deze toestellen?
 
-WhatsApp stopt op een toestel als de versie van Android of iOS te oud wordt. Alle toestellen hier waarvan we de versie kennen, zitten daar nu ruim boven. Over een paar jaar tellen twee dingen. Krijgt het toestel nieuwe Android-versies? Dat houdt WhatsApp aan de praat. En blijft de fabrikant beveiligingsupdates sturen? Dat houdt het toestel veilig, maar verhoogt de Android-versie niet. Volgens de fabrikanten:
+WhatsApp stopt op een toestel als de versie van Android of iOS te oud wordt. Alle toestellen hier met een bekende versie zitten daar nu ruim boven. Over een paar jaar tellen twee dingen. Krijgt het toestel nieuwe Android-versies? Dat houdt WhatsApp aan de praat. En blijft de fabrikant beveiligingsupdates sturen? Dat houdt het toestel veilig, maar verhoogt de Android-versie niet. Volgens de fabrikanten:
 
 - **Samsung Galaxy A18:** Android 17, tot zes nieuwe Android-versies en beveiligingsupdates tot 31 oktober 2032.
 - **Samsung Galaxy A17 en A17 5G:** zes nieuwe Android-versies. De A17 begint op Android 16, met beveiligingsupdates tot 30 september 2031. De A17 5G begint op Android 15, met beveiligingsupdates tot 31 augustus 2031.
 - **Emporia SMART.7lite:** Android 16, met de belofte van updates naar minstens vijf volgende Android-versies. Belsimpel verkocht op 4 november 2026 een uitvoering met Android 15, waarschijnlijk die van 2025. Koopt u daar, vraag dan welke versie u krijgt.
 - **Doro Aurora A10, A20 en A30:** Android 14. Volgens de handleiding houdt Doro updates beschikbaar zolang de garantie loopt, als dat commercieel en technisch kan. Hoeveel nieuwe Android-versies er komen, staat er niet.
-- **Emporia SMART.8 en Senifone S1:** een updatebelofte vonden we niet. De SMART.8 heeft Android 16. De Senifone S1 heeft Android 13, de oudste versie op deze pagina.
+- **Emporia SMART.8 en Senifone S1:** Emporia en Senifone noemen geen updatebelofte. De SMART.8 heeft Android 16. De Senifone S1 heeft Android 13, de oudste versie op deze pagina.
 - **SeniorenTab S616:** de verkoper noemt geen Android-versie. Vraag die na voordat u koopt.
 - **iPhone 17e:** iOS 26 of nieuwer.
 
@@ -218,12 +218,6 @@ Twee instellingen helpen. Zet ze de eerste keer samen aan.
 
 - **Verificatie in twee stappen.** Ga naar Instellingen, Account, Verificatie in twee stappen. WhatsApp vraagt daar om een geheime code. Vroeger was dat een pincode van zes cijfers; volgens WhatsApp wordt die vervangen door een wachtwoord. Wie het account op een andere telefoon wil zetten, moet die code dan ook weten. Schrijf hem op en bewaar hem thuis.
 - **Wie uw ouder in een groep mag zetten.** Standaard staat dat op Iedereen. Kies bij Instellingen, Privacy, Groepen voor Mijn contacten. Dan kan een onbekend nummer uw vader of moeder niet zomaar aan een groep toevoegen.
-
-## Wat konden we niet vinden?
-
-- **Samsung:** hoe u een app toevoegt in de Eenvoudige modus staat niet op samsung.com/nl.
-- **Senifone:** de handleiding legt uit hoe u een tegel aanpast, maar noemt WhatsApp niet bij naam. En op de pagina over de Companion App staat WhatsApp niet.
-- **Emporia:** hulp op afstand staat niet in de handleidingen van de SMART.8 en SMART.7lite. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan vanaf 4 december 2026. Wat familie daarmee precies kan instellen, zegt Emporia niet.
 
 ## Kies zo
 

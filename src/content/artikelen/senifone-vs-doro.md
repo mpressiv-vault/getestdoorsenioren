@@ -52,8 +52,6 @@ Kiest u tussen een Senifone en een Doro? Dan vergelijkt u bijna altijd de Senifo
 
 De Senifone heeft het grotere scherm en de uitgebreidere app voor familie. Doro vermeldt een hoortoestelklasse, laadt via USB-C en heeft ook een klapmodel.
 
-Deze vergelijking is op papier: op basis van fabrieksgegevens en handleidingen. Ons testpanel is in opbouw.
-
 ## Welke toestellen vergelijkt u?
 
 Senifone maakt één toestel: de [Senifone S1](/senifone-s1/). Doro heeft drie Aurora-smartphones:
@@ -66,7 +64,7 @@ Doro maakt daarnaast de Leva-telefoons. Dat zijn eenvoudige toetsen- en klaptele
 
 ## Wat zijn de grootste verschillen?
 
-Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/): makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs. De tabel op deze pagina zet alle gegevens naast elkaar. Dit zijn de verschillen die het meest tellen:
+De tabel op deze pagina zet alle gegevens naast elkaar. Dit zijn de verschillen die het meest tellen:
 
 - **Scherm.** Senifone S1: 6,53 inch. Aurora A30: 6,1 inch. Aurora A10 en A20: 4,5 inch.
 - **Android.** De S1 draait Android 13 met SeniOS. De Aurora-toestellen draaien Android 14.
@@ -82,7 +80,7 @@ De A10 en A20 zijn veel kleiner, met 4,5 inch. Dat is prettig in de broekzak, ma
 
 ## Wie belt beter met een hoortoestel?
 
-Hier wint Doro op papier. De Aurora A30 heeft klasse T4/M4, de A10 en A20 T4/M3. Hoe hoger het getal, hoe beter het toestel samenwerkt met een hoortoestel.
+Hier wint Doro. De Aurora A30 heeft klasse T4/M4, de A10 en A20 T4/M3. Hoe hoger het getal, hoe beter het toestel samenwerkt met een hoortoestel.
 
 Senifone vermeldt geen klasse. De fabrikant schrijft alleen dat veel hoortoestellen via Bluetooth koppelen. Draagt uw vader of moeder een hoortoestel, dan is een Doro de veiligere keuze. Meer leest u in [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 

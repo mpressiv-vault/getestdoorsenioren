@@ -26,13 +26,13 @@ faq:
   - q: "Is een telefoon een goed cadeau voor oma van 80 jaar?"
     a: "Dat hangt af van haar oude telefoon. Gebruikt ze die elke dag en kan ze ermee overweg, dan is een nieuwe vooral iets om opnieuw te leren. Mist ze iets wat ze echt wil, zoals de kleinkinderen zien of beter horen, dan kan een nieuwe telefoon een cadeau zijn dat ze elke dag pakt. Vraag het haar liever eerst dan dat u haar verrast."
   - q: "Wat is een goed kerstcadeau voor opa en oma die alles al hebben?"
-    a: "Aandacht en tijd. Het Nationaal Ouderenfonds vroeg 55-plussers wat altijd gewaardeerd wordt. Zij noemen een kaartje, af en toe bellen, een appje met een foto en samen koffie drinken. U kunt ook hun eigen telefoon samen beter instellen: grotere letters en de vaste contacten bovenaan. Merken of winkels voor andere cadeaus noemen wij niet."
+    a: "Aandacht en tijd. Het Nationaal Ouderenfonds vroeg 55-plussers wat altijd gewaardeerd wordt. Zij noemen een kaartje, af en toe bellen, een appje met een foto en samen koffie drinken. U kunt ook hun eigen telefoon samen beter instellen: grotere letters en de vaste contacten bovenaan."
   - q: "Kan ik een telefoon als sinterklaascadeau geven en later nog ruilen?"
     a: "Online gekocht kunt u volgens ACM ConsuWijzer al vanaf de bestelling afzien van de koop, tot en met de veertiende dag ná ontvangst. De eerste van die veertien dagen is de dag na bezorging, ook als opa of oma het cadeau later uitpakt. In een gewone winkel is ruilen geen recht, maar een gunst van de winkel. Vraag daar naar de regels en bewaar de bon."
   - q: "Moet ik een abonnement of simkaart meegeven?"
-    a: "Bij de Emporia SMART.8 zit volgens de handleiding geen simkaart in de doos. Bij de Doro Leva E22 kan er een bij zitten, afhankelijk van wat er wordt meegeleverd. Andere toestellen hebben we hierop niet nagekeken. Heeft opa of oma al een nummer, dan gaat de oude simkaart over of vraagt u bij de provider een nieuwe aan. Stapt u over naar een andere provider, dan mag een mobiel nummer volgens ACM ConsuWijzer altijd mee, zonder kosten."
+    a: "Bij de Emporia SMART.8 zit volgens de handleiding geen simkaart in de doos. Bij de Doro Leva E22 kan er een bij zitten, afhankelijk van wat er wordt meegeleverd. Heeft opa of oma al een nummer, dan gaat de oude simkaart over of vraagt u bij de provider een nieuwe aan. Stapt u over naar een andere provider, dan mag een mobiel nummer volgens ACM ConsuWijzer altijd mee, zonder kosten."
   - q: "Welke telefoon is het makkelijkst om op afstand mee te helpen?"
-    a: "In ons overzicht noemen Senifone en Doro hulp op afstand voor familie. Bij de Senifone S1 regelt u via de Companion App contacten en instellingen. Bij de Doro Aurora-toestellen gaat dat via de app Response by Doro. Bij de Emporia SMART.8 vonden we niets over beheer op afstand."
+    a: "In ons overzicht noemen Senifone en Doro hulp op afstand voor familie. Bij de Senifone S1 regelt u via de Companion App contacten en instellingen. Bij de Doro Aurora-toestellen gaat dat via de app Response by Doro."
 sources:
   - label: "Nationaal Ouderenfonds: Verbindingsboekje 2024 (Ouderenpanel: iets wat altijd wordt gewaardeerd)"
     url: "https://ouderenfonds.nl/app/uploads/2024/09/Verbindingsboekje-NOF-2024_DEF.pdf"
@@ -44,6 +44,8 @@ sources:
     url: "https://consument.acm.nl/vergelijken-en-overstappen/telecom/telefoonnummer-meenemen"
   - label: "Rijksoverheid: wat zijn mijn rechten bij kopen op afstand?"
     url: "https://www.rijksoverheid.nl/onderwerpen/bescherming-van-consumenten/vraag-en-antwoord/kopen-op-afstand-wat-is-belangrijk-om-te-weten"
+  - label: "Emporia, Xplora Senior voor de SMART.8 (aangekondigd vanaf 4 december 2026)"
+    url: "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
   - label: "Emporia SMART.8, productpagina Emporia"
     url: "https://www.emporia.eu/nl-nl/products/smart-8"
   - label: "Emporia SMART.8, handleiding (inhoud verpakking, eerste ingebruikname, Google-account)"
@@ -116,8 +118,6 @@ Er zijn zes routes. Kies de route die past bij wat opa of oma nu mist.
 - **Helpen met de telefoon die er al is.** Kijk samen of u de letters op de telefoon groter kunt zetten en de vaste contacten makkelijker vindt. Hoe dat gaat, staat op [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/).
 - **Een nieuwe telefoon geven.** Dat loont als de oude telefoon iets niet kan wat opa of oma echt wil. Daarover gaat de rest van deze pagina.
 
-Voor cadeaus buiten telefoons noemen wij geen merken, modellen of winkels. Daar hebben wij geen gegevens over.
-
 ## Is een telefoon een goed cadeau voor opa en oma?
 
 Een telefoon is een goed cadeau als hij iets oplost wat nu niet lukt. Denk aan de kleinkinderen zien terwijl ze ver weg wonen. Of een beller die eindelijk goed te verstaan is.
@@ -126,7 +126,7 @@ Het is geen goed cadeau als de oude telefoon prima werkt en elke dag gebruikt wo
 
 ## Waar let u op bij een telefoon als cadeau?
 
-Alle punten waarop wij vergelijken, staan op [zo vergelijken wij](/zo-vergelijken-wij/). Bij een cadeau tellen er vier het zwaarst:
+Bij een cadeau tellen vier punten het zwaarst:
 
 - **Wat wil opa of oma ermee doen?** Videobellen vraagt een smartphone met een goede camera aan de voorkant. Alleen bellen kan met een klaptelefoon.
 - **Hoort hij of zij goed?** Draagt opa of oma een hoortoestel, kijk dan naar de hoortoestelklasse. Meer daarover op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
@@ -135,11 +135,11 @@ Alle punten waarop wij vergelijken, staan op [zo vergelijken wij](/zo-vergelijke
 
 ## Wat zit er in de doos, en wat niet?
 
-Wij bekeken op papier wat er bij de 25 mobiele telefoons in ons overzicht in de doos zit. Op twee punten verschillen ze sterk.
+Wat er bij de 25 mobiele telefoons in ons overzicht in de doos zit, verschilt op twee punten sterk.
 
 - **Stekker voor het stopcontact: bij 10 van de 25 ontbreekt hij.** Dat zijn de drie Doro Aurora's, de Doro Leva X10, vijf Emporia's en de SeniorenTab S616. Bij de Senifone S1 zit hij erbij. Bij de overige 14 is het onzeker, ook bij de TT970.
 - **Oplaadschaal: bij 12 van de 25 in de doos.** Dat zijn vooral de klaptelefoons en toetsentelefoons van Doro en Emporia. Van de smartphones zijn het de Emporia SMART.7lite, volgens de handleiding van de huidige versie, en het klapmodel [TTfone TT970](/producten/ttfone-tt970/).
-- **Simkaart: bij de SMART.8 niet.** De handleiding zegt het letterlijk. Bij de Leva E22 kan er volgens Doro een simkaart bij zitten, afhankelijk van wat er wordt meegeleverd. De andere toestellen hebben we hierop niet nagekeken.
+- **Simkaart: bij de SMART.8 niet.** De handleiding zegt het letterlijk. Bij de Leva E22 kan er volgens Doro een simkaart bij zitten, afhankelijk van wat er wordt meegeleverd.
 
 Ontbreekt de stekker, kijk dan eerst of een lader die al in huis is past. Past die niet, koop dan een losse. De SMART.8 vraagt volgens de handleiding een USB-C-stekker van minimaal 15 watt.
 
@@ -151,7 +151,7 @@ Wonen de kleinkinderen ver weg, dan telt de camera aan de voorkant. Daarmee ziet
 
 Draagt opa een hoortoestel, dan helpt de klasse M4/T4. Dat is de hoogste klasse voor gebruik met een hoortoestel. Ondersteunt het hoortoestel ASHA, een techniek van Android, dan gaat het geluid er ook rechtstreeks naartoe. Vraag de audicien of dat zo is. Let op bij het geven: de stekker zit niet in de doos, en draadloos opladen werkt alleen met een los laadstation.
 
-**Voor wie wel:** wie de familie wil zien en een hoortoestel draagt. **Voor wie niet:** wie wil dat familie op afstand meekijkt; daar zegt Emporia niets over.
+**Voor wie wel:** wie de familie wil zien en een hoortoestel draagt. **Voor wie niet:** wie wil dat familie nu al op afstand meekijkt. Emporia kondigt daarvoor de app Xplora Senior aan, vanaf 4 december 2026.
 
 ## Senifone S1: voor wie al een smartphone heeft, maar die te ingewikkeld vindt
 

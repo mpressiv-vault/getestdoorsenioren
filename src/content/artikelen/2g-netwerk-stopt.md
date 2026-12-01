@@ -153,12 +153,12 @@ Laat het netwerktype nooit op "Alleen 2G" of "3G/2G (Auto)" staan. Doro waarschu
 
 ## Welke seniorentelefoons noemen 4G-bellen?
 
-Alle 25 mobiele toestellen in ons overzicht werken op 4G of 5G. Maar of de fabrikant ook 4G-bellen noemt, verschilt. Dit vonden we in de handleidingen en op de productpagina's:
+Alle 25 mobiele toestellen in ons overzicht werken op 4G of 5G. Maar of de fabrikant ook 4G-bellen noemt, verschilt. Dit staat in de handleidingen en op de productpagina's:
 
 - **Doro Leva E10, L20 en X10.** De handleiding heeft een menu VoLTE, zoals hierboven beschreven.
 - **Doro Aurora A30.** De handleiding noemt het pictogram VoLTE, "bellen via het 4G-netwerk".
 - **Emporia SIMPLICITYglam.4G en SMART.7lite.** Op de productpagina staat VoLTE aangevinkt. Bij de SMART.7lite ook bellen via wifi.
-- **Niet genoemd:** de HMD 2660 Flip 4G noemt 2G, 3G en 4G, maar geen VoLTE. Ook bij de Emporia JOY-LTE en SMART.8 vonden we het niet op de productpagina. Bij de [TTfone TT970](/producten/ttfone-tt970/) noemt TTfone het niet met zoveel woorden; Amazon.nl noemt KPN, Vodafone en Odido.
+- **Niet genoemd:** de HMD 2660 Flip 4G noemt 2G, 3G en 4G, maar geen VoLTE. Ook de productpagina's van de Emporia JOY-LTE en SMART.8 noemen het niet. Bij de [TTfone TT970](/producten/ttfone-tt970/) noemt TTfone het niet met zoveel woorden; Amazon.nl noemt KPN, Vodafone en Odido.
 
 Niet genoemd betekent niet dat het niet kan. Het betekent dat u het controleert voor u het toestel geeft. Bij KPN gaat dat met 1204. Bij een andere provider kijkt u tijdens een gesprek of 4G of LTE blijft staan. Of u vraagt het de provider, met het precieze model erbij.
 
@@ -170,7 +170,7 @@ Gewoon bellen en 112 werken hier anders.
 - **Bij 112 kiest de telefoon het netwerk met de beste dekking op die plek.** Dat hoeft niet de eigen provider te zijn. Voor 112 telt de dekking van KPN, Odido en VodafoneZiggo samen, schreef de minister in oktober 2025.
 - **Op 1 december 2027 stopt bellen via het 2G-netwerk van KPN.** Een toestel dat niet via 4G belt, kan dan bij KPN niet meer bellen, sms'en of internetten.
 
-Wat betekent dat voor een toestel dat alleen 2G kan? Voor 112 kan het dan alleen nog op het 2G-netwerk van VodafoneZiggo. Dat is na december 2027 het enige 2G-netwerk dat over is, blijkt uit een stuk van het ministerie van maart 2026. Of er op de plek van uw vader of moeder 2G-dekking van Vodafone is, verschilt per plek. Geen bron die we lazen belooft dat een 112-oproep dan lukt. Netwerken moeten 112 doorgeven, maar hoeven geen 2G in de lucht te houden, staat in hetzelfde stuk.
+Wat betekent dat voor een toestel dat alleen 2G kan? Voor 112 kan het dan alleen nog op het 2G-netwerk van VodafoneZiggo. Dat is na december 2027 het enige 2G-netwerk dat over is, blijkt uit een stuk van het ministerie van maart 2026. Of er op de plek van uw vader of moeder 2G-dekking van Vodafone is, verschilt per plek. Geen bron belooft dat een 112-oproep dan lukt. Netwerken moeten 112 doorgeven, maar hoeven geen 2G in de lucht te houden, staat in hetzelfde stuk.
 
 Kiest u een nieuw toestel? Vraag de provider of dit model via 4G naar 112 kan bellen.
 
@@ -192,13 +192,6 @@ Wie jaren met een eenvoudig 2G-toestel belde, wil meestal niets anders dan belle
 
 Wil uw vader of moeder later ook appen, kijk dan niet naar deze drie; geen van drieën kan WhatsApp. Wil het een klapmodel met WhatsApp worden, lees dan [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). Meer keus voor alleen bellen staat bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) en bij de [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/). Alle soorten naast elkaar staan op [seniorentelefoons](/seniorentelefoons/).
 
-## Wat konden we niet vinden?
-
-- **Een openbare datum van VodafoneZiggo.** Alleen de verwachting die het bedrijf aan het ministerie gaf.
-- **Of een toestel dat alleen 2G kan na december 2027 nog 112 bereikt.** Dat hangt af van de 2G-dekking van Vodafone op die plek; niemand belooft het.
-- **4G-bellen bij de HMD 2660 Flip, Emporia JOY-LTE en SMART.8.** De fabrikant noemt het niet; dat zegt niet dat het niet werkt.
-- **De precieze stopdatum van 3G bij Odido.** Odido belooft die minstens zes maanden vooraf te melden.
-
 ## Kies zo
 
 - Blijft tijdens een gesprek 4G of LTE in beeld, met wifi uit? Dan hoeft u niets te doen.
@@ -207,4 +200,4 @@ Wil uw vader of moeder later ook appen, kijk dan niet naar deze drie; geen van d
 - Zit uw vader of moeder bij VodafoneZiggo? Een 2G-toestel werkt daar nog, zonder bekende einddatum. Alle Nederlandse aanbieders ondersteunen 112 via 4G. Uw toestel moet daarvoor geschikt zijn en ter plaatse een geschikt netwerk kunnen bereiken.
 - Kies een nieuw toestel waarvan de fabrikant 4G-bellen noemt, of controleer het voordat u het geeft.
 
-Hoe wij toestellen vergelijken, staat op [zo vergelijken wij](/zo-vergelijken-wij/). Thuis een vast toestel erbij? Kijk bij de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/). Is er geen vaste lijn meer, zie dan [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Bestelt u een nieuw toestel bij KPN, lees dan eerst [seniorentelefoon bij KPN](/seniorentelefoon-met-abonnement/).
+Thuis een vast toestel erbij? Kijk bij de [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/). Is er geen vaste lijn meer, zie dan [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Bestelt u een nieuw toestel bij KPN, lees dan eerst [seniorentelefoon bij KPN](/seniorentelefoon-met-abonnement/).

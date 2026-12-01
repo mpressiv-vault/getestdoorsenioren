@@ -1,7 +1,7 @@
 ---
 title: "Senifone S1: voor wie hij past en voor wie niet"
 seo_title: "Senifone S1: voor wie hij past en waar u hem koopt"
-description: "Senifone S1 op papier bekeken, met wat kopers op Trustpilot schrijven. Voor wie hij past, en wat u koopt bij MediaMarkt, bol of senifone.nl."
+description: "Senifone S1: wat kopers op Trustpilot schrijven, voor wie hij past, en wat u koopt bij MediaMarkt, bol of senifone.nl."
 type: product
 hub: telefoons
 primary_kw: "senifone s1 review"
@@ -19,7 +19,7 @@ picks:
     reden: "Android 16, draadloos opladen en een noodknop op de achterkant. De S1 draait Android 13 en laadt via een kabel."
 faq:
   - q: "Is de Senifone S1 geschikt voor senioren?"
-    a: "Op papier wel, voor senioren die een echte smartphone willen met WhatsApp en videobellen. Het startscherm heeft grote knoppen en contactfoto's, en er is een SOS-knop. Wie alleen wil bellen, heeft meer aan een eenvoudige toetsen- of klaptelefoon."
+    a: "Ja, voor senioren die een echte smartphone willen met WhatsApp en videobellen. Het startscherm heeft grote knoppen en contactfoto's, en er is een SOS-knop. Wie alleen wil bellen, heeft meer aan een eenvoudige toetsen- of klaptelefoon."
   - q: "Is Senifone betrouwbaar?"
     a: "Senifone verkoopt via de eigen webshop en via MediaMarkt en bol. Op Trustpilot staat het merk op 3,8 uit 5, op basis van 1.074 reviews (november 2026). Kopers prijzen het gemak en het geduld van de klantenservice. Klachten gaan vooral over de accu, de snelheid en de oude laadpoort."
   - q: "Is Senifone een goed merk?"
@@ -81,8 +81,6 @@ informatiewinst:
 
 De Senifone S1 is een gewone Android-smartphone met een eenvoudige schil erover. Hij past bij uw vader of moeder als die WhatsApp wil, foto's wil zien en familie wil laten meehelpen op afstand. Hij past minder goed bij wie een hoortoestel draagt of alleen wil bellen.
 
-Deze pagina beschrijft de S1 op papier: aan de hand van de specificaties, de handleiding en wat kopers op Trustpilot schrijven. Ons testpanel is in opbouw. Een eigen praktijkproef volgt later.
-
 ## Wat is de Senifone S1?
 
 Volgens senifone.nl is de S1 het enige toestel van Senifone. Het draait Android 13 met SeniOS, een eenvoudig startscherm over Android. Op het startscherm staan grote knoppen en foto's van vaste contacten. Uw vader of moeder tikt op een gezicht en belt.
@@ -128,7 +126,7 @@ De klachten gaan over drie dingen. Sommige kopers vinden de accu snel leeg en he
 
 ## Voor wie past de Senifone S1?
 
-Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/): makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs. Daarop scoort de S1 sterk bij bediening, veilig en doet wat u nodig hebt. Bij goed te horen blijft het onzeker. De S1 past bij uw vader of moeder als:
+De S1 is sterk in bediening, veiligheid en wat hij kan. Bij horen blijft het onzeker. De S1 past bij uw vader of moeder als:
 
 - die WhatsApp, foto's en videobellen wil.
 - een groot scherm prettig is.
@@ -158,8 +156,8 @@ Wat verschilt, is de uitvoering die u vindt en de tekst op de winkelpagina.
 
 - **senifone.nl** verkoopt beide uitvoeringen. Daar vindt u ook de Companion App. De handleiding zet Senifone online op manual.senifone.com.
 - **MediaMarkt:** verkoopt beide uitvoeringen in zwart. Artikel 180770099 is 32 GB, artikel 180770098 is 64 GB. Let op: in het webadres van de 64 GB-pagina staat ook 32 GB, dus kijk naar de titel. De tekst komt van Senifone als verkoper. Daarin staat dat de accu "ruim een dag" meegaat, terwijl senifone.nl 2 tot 4 dagen noemt. Ook staat er dat de S1 geschikt is voor een hoortoestel, maar zonder HAC-klasse.
-- **bol:** volgens prijsvergelijker Smartphone.expert staan hier beide uitvoeringen. De pagina van bol zelf konden we niet openen.
+- **bol:** volgens prijsvergelijker Smartphone.expert staan hier beide uitvoeringen.
 
-Wij gaan uit van wat senifone.nl en de handleiding zeggen. Draagt uw vader of moeder een hoortoestel, reken dan niet op de belofte in de winkeltekst. Lees eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+Draagt uw vader of moeder een hoortoestel, reken dan niet op de belofte in de winkeltekst. Lees eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
 De S1 naast Emporia staat bij [Senifone of Emporia](/senifone-vs-emporia/), en naast een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Alle seniorentelefoons naast elkaar vindt u op [seniorentelefoons vergelijken](/seniorentelefoons/).

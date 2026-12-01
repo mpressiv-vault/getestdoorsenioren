@@ -26,11 +26,11 @@ faq:
   - q: "Welke mobiele telefoon heeft de grootste toetsen?"
     a: "Dat valt niet te meten met wat de fabrikanten opgeven: geen van hen noemt de maat van een toets. Emporia beschrijft de toetsen van de SIMPLICITY-LTE en de glam als extra groot, verhoogd en verlicht. Doro zet de toetsen van de Leva-lijn ver uit elkaar, met veel contrast. Ga bij twijfel naar een winkel en laat uw vader of moeder zelf drukken."
   - q: "Kan een telefoon de cijfers hardop zeggen?"
-    a: "Ja. Bij de Doro Leva E10, L10, E22 en L30 heet die stand in de handleiding Pratende toetsen. Bij de Gigaset E720 heet hij \"Gesproken toets.\" Zet Beller voorlezen aan. Als het nummer van de beller wordt meegestuurd, hoort u de naam die u voor die persoon hebt ingesproken. Zonder opname hoort u het nummer. Bij de Emporia's vonden wij zo'n stand niet in de handleiding."
+    a: "Ja. Bij de Doro Leva E10, L10, E22 en L30 heet die stand in de handleiding Pratende toetsen. Bij de Gigaset E720 heet hij \"Gesproken toets.\" Zet Beller voorlezen aan. Als het nummer van de beller wordt meegestuurd, hoort u de naam die u voor die persoon hebt ingesproken. Zonder opname hoort u het nummer. De handleidingen van de Emporia's noemen alleen gewone toetstonen."
   - q: "Is er een huistelefoon met grote toetsen en foto's?"
     a: "Ja, de Alecto CW30. Die heeft zes toetsen waar u een foto achter zet. Het is een telefoon met snoer, dus u loopt er niet mee door het huis."
   - q: "Zijn grote toetsen ook verlicht?"
-    a: "Niet altijd. Emporia, Gigaset, Fysic en TTfone noemen verlichte toetsen. Doro noemt bij de Leva-toestellen veel contrast, maar in de handleiding vonden wij alleen verlichting van het scherm. Een koper die de FX-9000 Duo en een extra handset gebruikt, vindt de toetsverlichting door de witte kleur iets onduidelijk."
+    a: "Niet altijd. Emporia, Gigaset, Fysic en TTfone noemen verlichte toetsen. Doro noemt bij de Leva-toestellen veel contrast, maar de handleiding noemt alleen verlichting van het scherm. Een koper die de FX-9000 Duo en een extra handset gebruikt, vindt de toetsverlichting door de witte kleur iets onduidelijk."
   - q: "Heeft een smartphone ook grote toetsen?"
     a: "Twee smartphones in ons overzicht hebben een cijferblok met echte toetsen, allebei klapmodellen: de Doro Aurora A20 en de TTfone TT970, allebei met verlichte toetsen. De Emporia SMART.8 komt met een hoes met vier functietoetsen, bijvoorbeeld om op te nemen of om vier favorieten te bellen. Een cijferblok is dat niet, en volgens de handleiding reageren die toetsen op de huid. Ook de SMART.7lite heeft vier functietoetsen op de hoes. Daarmee kunt u geen telefoonnummer intoetsen."
 sources:
@@ -81,11 +81,11 @@ informatiewinst:
     soort: vergelijkingsdata
     sectie: "Wat zeggen de fabrikanten over hun toetsen?"
     bron: "products.json"
-  - wat: "Sprekende toetsen uit de handleidingen: Pratende toetsen bij Doro Leva E10, L10, E22 en L30 (niet bij de X10); \"Gesproken toets.\", Beller voorlezen en Contacten oplezen bij de Gigaset E720, waarbij familie de naam per contact eerst inspreekt (Opties, Frase); niet gevonden bij Emporia."
+  - wat: "Sprekende toetsen uit de handleidingen: Pratende toetsen bij Doro Leva E10, L10, E22 en L30 (niet bij de X10); \"Gesproken toets.\", Beller voorlezen en Contacten oplezen bij de Gigaset E720, waarbij familie de naam per contact eerst inspreekt (Opties, Frase); niet genoemd in de Emporia-handleidingen."
     soort: handleiding
     sectie: "Welke telefoon zegt het cijfer hardop?"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v30_r23786_ua.pdf"
-  - wat: "Wat we niet konden vinden: de maat van de toetsen bij alle fabrikanten, en verlichte toetsen in de Doro Leva-handleidingen (MediaMarkt noemt ze bij de L10 wel verlicht)."
+  - wat: "Wat de fabrikanten niet noemen: de maat van de toetsen, en verlichte toetsen in de Doro Leva-handleidingen (MediaMarkt noemt ze bij de L10 wel verlicht)."
     soort: onbekend-benoemd
     sectie: "Wat zeggen de fabrikanten over hun toetsen?"
     bron: "https://www.mediamarkt.nl/nl/content/telefonie-wearables/smartphones/beste-seniorensmartphone-gsm"
@@ -99,7 +99,7 @@ Een telefoon met grote toetsen is er mobiel en vast. Mobiel kiest u voor wie ook
 
 ## Wat zeggen de fabrikanten over hun toetsen?
 
-Een maat in millimeters geeft geen enkele fabrikant op. Wat ze wel noemen, verschilt. Wij zetten het naast elkaar:
+Een maat in millimeters geeft geen enkele fabrikant op. Wat ze wel noemen, verschilt:
 
 - **Verlicht: 6 toestellen.** Naast de twee Emporia's, de Gigaset E720, de Fysic FX-9000 en de Doro Aurora A20 heeft ook de TTfone TT970 verlichte toetsen.
 - **Verhoogd: 2.** Alleen de twee Emporia's. Een verhoogde toets voelt u zonder te kijken.
@@ -117,7 +117,7 @@ Gebeurt het bellen bijna alleen thuis, dan wint een huistelefoon. Gaat hij of zi
 
 ## Waar let u op bij grote toetsen?
 
-Alle punten staan op [zo vergelijken wij](/zo-vergelijken-wij/). Bij grote toetsen tellen deze vier het meest:
+Bij grote toetsen tellen deze vier het meest:
 
 - **Ziet u de toets in het donker?** Verlichting helpt 's avonds en bij weinig licht in huis.
 - **Voelt u de toets?** Verhoogde toetsen met ruimte ertussen kunnen helpen om met stramme vingers één toets tegelijk te raken.
@@ -126,11 +126,11 @@ Alle punten staan op [zo vergelijken wij](/zo-vergelijken-wij/). Bij grote toets
 
 ## Welke telefoon zegt het cijfer hardop?
 
-Dit staat in de handleidingen, en geen van de drie sites die wij vergeleken noemt toestellen bij deze functie.
+Dit staat in de handleidingen.
 
 - **Doro Leva E10, L10, E22 en L30.** Kies bij de toetstoon voor Pratende toetsen. De telefoon bevestigt dan elke toets met een stem. De Leva X10 heeft die stand volgens zijn handleiding niet.
 - **Gigaset E720.** Onder Toegankelijkheid zet u "Gesproken toets." aan; dan leest hij de cijfers voor bij het intoetsen. Voor namen moet familie eerst werk doen: bij elk contact spreekt u via Opties, Frase de naam in. Met nummerweergave en Beller voorlezen hoort u de naam die u voor die beller hebt ingesproken. Zonder opname hoort u het meegestuurde nummer. Met Contacten oplezen hoort hij de ingesproken namen bij het bladeren door het telefoonboek.
-- **Emporia.** In de handleidingen van de SIMPLICITY-LTE en de glam vonden wij alleen gewone toetstonen.
+- **Emporia.** De handleidingen van de SIMPLICITY-LTE en de glam noemen alleen gewone toetstonen.
 
 ## Emporia SIMPLICITY-LTE: mobiel, voor wie de toetsen wil zien en voelen
 

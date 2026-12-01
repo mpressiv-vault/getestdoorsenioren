@@ -101,7 +101,7 @@ informatiewinst:
     soort: handleiding
     sectie: "Hoe werkt de noodknop op een klaptelefoon?"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v40_r23786_ua.pdf"
-  - wat: "Wat we niet konden vinden: HAC-klasse van de HMD 2660 Flip en uitleg van de HMD-noodtoets in de handleiding."
+  - wat: "HMD geeft voor de 2660 Flip geen HAC-klasse op, en de handleiding legt de noodtoets niet uit."
     soort: onbekend-benoemd
     sectie: "HMD 2660 Flip 4G: voor wie een gewone klaptelefoon zoekt, zonder seniorenlook"
     bron: "https://www.hmd.com/nl_nl/support/api/pdf/hmd-2660-flip-user-guide"
@@ -121,7 +121,7 @@ Geen van deze klaptelefoons kan WhatsApp. Moet dat wel, lees dan het stuk over d
 
 ## Wat hebben de acht klaptelefoons wel en niet?
 
-Wij vergeleken acht klaptelefoons van Doro, Emporia en HMD op papier. Op een paar punten lijken ze sterk op elkaar. Alle acht hebben een binnenscherm van 2,8 inch, een noodknop en 4G. Geen enkele kan WhatsApp. Waarom 4G telt, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/).
+De acht klaptelefoons van Doro, Emporia en HMD lijken op een paar punten sterk op elkaar. Alle acht hebben een binnenscherm van 2,8 inch, een noodknop en 4G. Geen enkele kan WhatsApp. Waarom 4G telt, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/).
 
 De verschillen zitten ergens anders:
 
@@ -135,7 +135,7 @@ Bij de Leva E20 en de HMD 2660 Flip koopt u de oplaadschaal los. Bij de JOY-LTE 
 
 ## Waar let u op bij een klaptelefoon?
 
-Op onze pagina [zo vergelijken wij](/zo-vergelijken-wij/) staan alle punten. Bij een klapmodel tellen er vier het zwaarst:
+Bij een klapmodel tellen vier punten het zwaarst:
 
 - **Ziet u wie er belt?** Met een buitenscherm leest u het nummer of de naam terwijl de telefoon dicht op tafel ligt.
 - **Wat doet de noodknop?** Bij de Doro's, de glam en de JOY-LTE stuurt hij een bericht en belt hij vaste mensen; bij de HMD is dat niet uitgelegd. Alleen bij twee kan de plek mee.
@@ -198,9 +198,9 @@ De E20 is hetzelfde toestel zonder schaal. Kies hem alleen als er al een schaal 
 
 <div data-product="hmd-2660-flip-4g"></div>
 
-Zoekt u een Nokia-klaptelefoon? HMD maakt die nu onder eigen naam. De Nokia 2660 Flip is bij HMD stopgezet, en de HMD 2660 Flip 4G is de opvolger. Hij oogt als een gewone telefoon, niet als een seniorentoestel. Voor wie dat een drempel vindt, kan dat de doorslag geven. Op papier heeft hij de grootste batterij van de acht.
+Zoekt u een Nokia-klaptelefoon? HMD maakt die nu onder eigen naam. De Nokia 2660 Flip is bij HMD stopgezet, en de HMD 2660 Flip 4G is de opvolger. Hij oogt als een gewone telefoon, niet als een seniorentoestel. Voor wie dat een drempel vindt, kan dat de doorslag geven. Hij heeft de grootste batterij van de acht.
 
-Wat we niet konden vinden: HMD geeft voor deze versie geen hoortoestelklasse op. De handleiding legt de noodtoets niet uit. En hoe lang de garantie is, staat niet op hmd.com.
+HMD geeft voor deze versie geen hoortoestelklasse op. De handleiding legt de noodtoets niet uit. En hoe lang de garantie is, staat niet op hmd.com.
 
 **Voor wie wel:** wie vooral belt, goed hoort en geen seniorentelefoon wil. **Voor wie niet:** wie een hoortoestel draagt; dan is een Doro of Emporia met M4/T4 zekerder.
 

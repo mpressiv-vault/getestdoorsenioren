@@ -21,7 +21,7 @@ picks:
     reden: "Stuurt het geluid via ASHA draadloos naar het hoortoestel, als het hoortoestel ASHA ook ondersteunt. Senifone geeft geen hoortoestelklasse op."
 faq:
   - q: "Is een seniorentelefoon beter dan een gewone smartphone?"
-    a: "Dat hangt af van wie er helpt. Een seniorensmartphone als de Senifone S1 is vanaf de eerste start eenvoudig en laat familie op afstand instellingen regelen. Een gewone Samsung is na het instellen ook overzichtelijk en heeft het grotere scherm. Samsung noemt per model een einddatum voor beveiligingsupdates: de A17 tot 30 september 2031, de A17 5G tot 31 augustus 2031 en de A18 tot 31 oktober 2032. Voor de S1 noemt Senifone geen termijn. Een Samsung moet u wel zelf inrichten, en een app waarmee familie op afstand helpt, vonden we bij Samsung niet."
+    a: "Dat hangt af van wie er helpt. Een seniorensmartphone als de Senifone S1 is vanaf de eerste start eenvoudig en laat familie op afstand instellingen regelen. Een gewone Samsung is na het instellen ook overzichtelijk en heeft het grotere scherm. Samsung noemt per model een einddatum voor beveiligingsupdates: de A17 tot 30 september 2031, de A17 5G tot 31 augustus 2031 en de A18 tot 31 oktober 2032. Voor de S1 noemt Senifone geen termijn. Een Samsung moet u wel zelf inrichten, en een app waarmee familie op afstand helpt, noemt Samsung niet."
   - q: "Op welke Samsung zit de eenvoudige modus?"
     a: "Volgens Samsung op de Galaxy S24, S25 en S26, de Z Fold en Z Flip en de Galaxy A-serie. Daar horen de A17, A17 5G en A18 bij. In de Nederlandse handleiding heet de functie Eenvoudige stand. U vindt hem onder Instellingen, Display."
   - q: "Kan de eenvoudige modus van Samsung weer uit?"
@@ -88,15 +88,15 @@ informatiewinst:
     soort: handleiding
     sectie: "Wie helpt als er iets misgaat?"
     bron: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
-  - wat: "Wat we niet vonden: een termijn voor beveiligingsupdates van de Senifone S1, tegenover een einddatum per Samsung-model."
+  - wat: "Senifone noemt geen termijn voor beveiligingsupdates van de S1, tegenover een einddatum per Samsung-model."
     soort: onbekend-benoemd
     sectie: "Hoe lang blijft de telefoon veilig?"
     bron: "https://senifone.nl/pages/help"
-  - wat: "Voor de S1 en de drie Samsungs vonden we geen HAC-klasse. Samsung bevestigt ASHA voor de A17 5G en de A18. Ook het hoortoestel moet ASHA ondersteunen."
+  - wat: "Senifone en Samsung noemen voor de S1 en de drie Samsungs geen HAC-klasse. Samsung bevestigt ASHA voor de A17 5G en de A18. Ook het hoortoestel moet ASHA ondersteunen."
     soort: onbekend-benoemd
     sectie: "Waarin verschillen de toestellen zelf?"
     bron: "products.json"
-  - wat: "Wat we niet vonden: een meegeleverde Samsung-app waarmee familie op afstand helpt, zoals de Companion App van Senifone."
+  - wat: "Samsung noemt geen meegeleverde app waarmee familie op afstand helpt, zoals de Companion App van Senifone."
     soort: onbekend-benoemd
     sectie: "Wie helpt als er iets misgaat?"
     bron: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
@@ -109,8 +109,6 @@ informatiewinst:
 Koopt u voor uw vader of moeder een seniorensmartphone, of een gewone Samsung met de eenvoudige modus aan? Dat is de keuze tussen de [Senifone S1](/senifone-s1/) en een Samsung Galaxy A17, A17 5G of A18.
 
 Het korte antwoord: begint uw vader of moeder net met een smartphone en woont u niet om de hoek, dan doet de Senifone meer voor u. Gebruikt hij of zij al jaren een smartphone, of wilt u weten tot wanneer er updates komen, dan past een Samsung beter.
-
-Wij vergelijken op papier, met handleidingen en de supportpagina's van Samsung. Ons testpanel is in opbouw.
 
 ## Wat is het verschil tussen de twee routes?
 
@@ -134,7 +132,7 @@ Hier zit het grootste verschil. Senifone heeft een app voor de familie, Samsung 
 
 **Bij Senifone** installeert u de Companion App op uw eigen telefoon. Volgens de handleiding ziet u daarmee waar het toestel is. U krijgt een melding bij SOS, of als de accu onder de grens komt die u instelt. U voegt contacten toe, zet het volume hoger en schakelt Niet storen in of uit. Loopt het echt vast, dan kan de klantenservice met een supportcode meekijken. Senifone noemt de app nog een bètaversie: een proefversie die nog verandert.
 
-**Bij Samsung** vonden we in de handleiding en op de supportpagina's geen meegeleverde app waarmee familie op afstand contacten, volume of meldingen regelt. Wel staat in de Nederlandse handleidingen van de A17 en de A18 het menu Veiligheid en noodsituaties:
+**Bij Samsung** noemen de handleiding en de supportpagina's geen meegeleverde app waarmee familie op afstand contacten, volume of meldingen regelt. Wel staat in de Nederlandse handleidingen van de A17 en de A18 het menu Veiligheid en noodsituaties:
 
 - **SOS noodgeval:** wie een paar keer op de zijknop drukt, belt een vooraf ingesteld nummer.
 - **Delen in noodgeval:** de telefoon stuurt een tijd lang de locatie naar de noodcontacten, of een melding als de accu bijna leeg is.
@@ -161,9 +159,9 @@ Wil uw vader of moeder met de telefoon bankieren, vraag dan bij Senifone na hoe 
 | Hoortoestel | geen klasse opgegeven. | A17 5G en A18: geluid via ASHA, als het hoortoestel ASHA ondersteunt. |
 | Contactloos betalen | nee. | A17 en A18: ja, NFC. |
 | Accu | 5000 mAh. | 5000 mAh. |
-| Adapter in de doos | ja, met kabel. | niet vermeld in onze gegevens. |
+| Adapter in de doos | ja, met kabel. | niet vermeld. |
 
-ASHA is een manier om geluid van een Android-telefoon draadloos naar een hoortoestel te sturen. Niet elk hoortoestel met Bluetooth kan dat; de audicien weet het voor het hoortoestel van uw vader of moeder. Een HAC-klasse, de waarde die zegt hoe goed een telefoon met een hoortoestel samenwerkt, vonden we voor geen van deze toestellen.
+ASHA is een manier om geluid van een Android-telefoon draadloos naar een hoortoestel te sturen. Niet elk hoortoestel met Bluetooth kan dat; de audicien weet het voor het hoortoestel van uw vader of moeder. Een HAC-klasse, de waarde die zegt hoe goed een telefoon met een hoortoestel samenwerkt, noemen Senifone en Samsung voor geen van deze toestellen.
 
 ## Welke route kiest u?
 

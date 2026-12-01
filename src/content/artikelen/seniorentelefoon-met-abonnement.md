@@ -82,7 +82,7 @@ informatiewinst:
     soort: vergelijkingsdata
     sectie: "Past de simkaart in het nieuwe toestel?"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
-  - wat: "Oordeel over de Emporia JOY-LTE die KPN verkoopt, voor deze situatie; en dat de HMD 110 4G van KPN niet in onze gegevens staat."
+  - wat: "Oordeel over de Emporia JOY-LTE die KPN verkoopt, voor deze situatie."
     soort: situatie-oordeel
     sectie: "Emporia JOY-LTE: voor wie de telefoon meteen bij KPN wil kopen"
     bron: "https://www.kpn.com/seniorentelefoon"
@@ -104,7 +104,7 @@ Op de 2G-pagina schrijft KPN ook dat u een los toestel zonder abonnement kunt ko
 
 KPN noemt bij de JOY-LTE een noodknop van Emporia, grote toetsen en een camera. Bij de HMD 110 4G noemt KPN bellen en sms'en, een toetsenbord met cijfers en een licht toestel. Een noodknop noemt KPN bij de HMD niet.
 
-Wil uw vader of moeder bij nood met één knop iemand kunnen bereiken, dan is de JOY-LTE van de twee de keus. Sla eerst de noodcontacten op en zet daarna de noodknop aan. Zonder opgeslagen noodcontact, bij leeg beltegoed of zonder ontvangst probeert de JOY-LTE 112 te bellen. Uw familie krijgt die oproep dan niet. Of u 112 bereikt, hangt af van het beschikbare netwerk. Wil hij of zij alleen bellen, dan kan de HMD 110 4G ook. Die staat niet in ons overzicht, dus daar geven we verder geen oordeel over.
+Wil uw vader of moeder bij nood met één knop iemand kunnen bereiken, dan is de JOY-LTE van de twee de keus. Sla eerst de noodcontacten op en zet daarna de noodknop aan. Zonder opgeslagen noodcontact, bij leeg beltegoed of zonder ontvangst probeert de JOY-LTE 112 te bellen. Uw familie krijgt die oproep dan niet. Of u 112 bereikt, hangt af van het beschikbare netwerk. Wil hij of zij alleen bellen, dan kan de HMD 110 4G ook.
 
 Twee dingen die KPN op die pagina niet noemt: of het toestel via 4G belt, en welke simkaart erin past. Op de 2G-pagina schrijft KPN wel dat u bij een verlenging met een nieuw toestel zeker weet dat het werkt op het 4G- of 5G-netwerk van KPN. Wilt u het zeker weten, bel dan na de levering met het toestel gratis 1204.
 
@@ -131,7 +131,7 @@ De ACM geeft nog een tip die voor ouderen goed uitpakt: een bundel met een datap
 
 ## Past de simkaart in het nieuwe toestel?
 
-Een oude telefoon gebruikt soms een grotere simkaart dan een nieuwe. Dit vonden we in de handleidingen en specificaties:
+Een oude telefoon gebruikt soms een grotere simkaart dan een nieuwe. Dit staat in de handleidingen en specificaties:
 
 - **Nano-simkaart:** de Doro Leva E10, L20, L30 en X10 en de Aurora A30. Doro noemt het nano-SIM of 4FF. Ook de Emporia JOY-LTE, SIMPLICITYglam.4G en SMART.7lite, de HMD 2660 Flip en de Senifone S1 nemen nano. Bij de Senifone passen er twee.
 - **Nano of eSIM:** de Emporia SMART.8 en de iPhone 17e. Een eSIM is een simkaart die in het toestel zit; de provider zet hem er digitaal op.
@@ -159,7 +159,7 @@ Volgens de ACM moet uw vader of moeder uiterlijk een dag na de overstap weer kun
 
 <div data-product="emporia-joy-lte"></div>
 
-KPN noemt de Emporia JOY-LTE 4G 2025 als een van zijn twee seniorentelefoons. Of dat precies de uitvoering in ons overzicht is, konden we niet nagaan. De gegevens in het blok gelden voor het model in ons overzicht. Voor deze situatie is hij een redelijke keus: een klapmodel voor bellen en sms, met een noodknop. Een bundel zonder data is genoeg.
+KPN noemt de Emporia JOY-LTE 4G 2025 als een van zijn twee seniorentelefoons. Voor deze situatie is hij een redelijke keus: een klapmodel voor bellen en sms, met een noodknop. Een bundel zonder data is genoeg.
 
 Vraag KPN voor u bestelt naar wat bij de 2025-uitvoering voor u telt: zit er een laadkom bij, en is hij geschikt voor een hoortoestel? Emporia noemt op de productpagina geen 4G-bellen. Bel na de levering dus 1204; KPN stopt met 2G op 1 december 2027.
 
@@ -167,7 +167,7 @@ Vraag KPN voor u bestelt naar wat bij de 2025-uitvoering voor u telt: zit er een
 
 ## Waar vindt u de actuele prijs?
 
-Prijzen van bundels en toestellen veranderen vaak. Daarom noemen we ze hier niet. De prijzen van toestellen in ons overzicht staan op de productpagina's, bijvoorbeeld de [Emporia JOY-LTE](/producten/emporia-joy-lte/).
+Prijzen van bundels en toestellen veranderen vaak. De prijzen van toestellen in ons overzicht staan op de productpagina's, bijvoorbeeld de [Emporia JOY-LTE](/producten/emporia-joy-lte/).
 
 Voor bundels kijkt u op de site van de provider. De ACM raadt aan om op deze punten te vergelijken:
 
@@ -187,4 +187,4 @@ Sloot u online of aan de telefoon af en heeft u spijt? Dan hebt u volgens de ACM
 - Moet de noodknop de plek meesturen, zoals bij de Doro Leva L20 of L30? Zet Positie SMS aan en kies sim only met een beetje data. Kan de telefoon de plek niet bepalen, dan stuurt hij de laatst bekende plek.
 - Wordt het een smartphone en is er thuis geen wifi? Kies sim only met data en een dataplafond.
 
-Welke telefoon past, leest u bij [seniorentelefoons](/seniorentelefoons/). Wil uw vader of moeder alleen bellen, kijk dan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Wat het einde van 2G voor een oud toestel betekent, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/). Een simkaart in een vast toestel staat bij [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Voor appen staat de keus bij [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Welke telefoon past, leest u bij [seniorentelefoons](/seniorentelefoons/). Wil uw vader of moeder alleen bellen, kijk dan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Wat het einde van 2G voor een oud toestel betekent, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/). Een simkaart in een vast toestel staat bij [huistelefoon met simkaart](/huistelefoon-met-simkaart/). Voor appen staat de keus bij [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).

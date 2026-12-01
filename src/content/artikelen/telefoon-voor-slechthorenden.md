@@ -104,19 +104,19 @@ informatiewinst:
     soort: vergelijkingsdata
     sectie: "Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?"
     bron: "products.json"
-  - wat: "Wat we niet konden vinden: zes toestellen noemen geen hoortoestelwaarde (Senifone S1, Samsung Galaxy A17, A17 5G en A18, HMD 2660 Flip 4G en HMD 3210 4G); SeniorenTab S616 en iPhone 17e alleen zonder cijfer."
+  - wat: "Wat de fabrikanten niet opgeven: zes toestellen noemen geen hoortoestelwaarde (Senifone S1, Samsung Galaxy A17, A17 5G en A18, HMD 2660 Flip 4G en HMD 3210 4G); SeniorenTab S616 en iPhone 17e alleen zonder cijfer."
     soort: onbekend-benoemd
     sectie: "Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?"
     bron: "products.json"
 ---
 
-Hoort uw vader of moeder de telefoon slecht? Dan zijn drie dingen belangrijk: hoe hard het gesprek klinkt, of de telefoon samenwerkt met het hoortoestel, en of een oproep ook te zien is. Voor thuis geeft de Alecto CW30 op papier een flinke gespreksversterking. Voor onderweg passen de Doro Leva E22 en de Emporia SMART.8, allebei met hoortoestelwaarde M4/T4, ook volgens de handleiding.
+Hoort uw vader of moeder de telefoon slecht? Dan zijn drie dingen belangrijk: hoe hard het gesprek klinkt, of de telefoon samenwerkt met het hoortoestel, en of een oproep ook te zien is. Voor thuis geeft de Alecto CW30 een flinke gespreksversterking. Voor onderweg passen de Doro Leva E22 en de Emporia SMART.8, allebei met hoortoestelwaarde M4/T4, ook volgens de handleiding.
 
 Hieronder leest u waar u op let en per toestel voor wie het past. Een breder overzicht staat bij [alle seniorentelefoons](/seniorentelefoons/).
 
 ## Waar let u op bij een telefoon voor slechthorenden?
 
-Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/): makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs. Op deze pagina telt goed te horen het zwaarst. Daarbinnen maken vier dingen het verschil:
+Op deze pagina telt goed te horen het zwaarst. Daarbinnen maken vier dingen het verschil:
 
 - **Gespreksversterking.** Hoeveel harder het gesprek klinkt dan normaal. Dit is iets anders dan de beltoon. Veel fabrikanten noemen alleen de beltoon.
 - **Hoortoestelwaarde (M en T).** Hoe goed de telefoon samenwerkt met een hoortoestel. Hieronder leggen we dat uit.
@@ -133,17 +133,17 @@ Niet elke fabrikant noemt deze waarden. Bij de vaste toestellen staat alleen dat
 
 ## Welke mobiele telefoons hebben de hoogste hoortoestelwaarde?
 
-We zochten de waarde op van alle 25 mobiele telefoons in onze vergelijking. Tien hebben de hoogste waarde, M4/T4, zonder dat de bronnen elkaar tegenspreken. De meeste zijn toets- of klaptelefoons:
+Van de 25 mobiele telefoons in ons overzicht hebben er tien de hoogste waarde, M4/T4, zonder dat de bronnen elkaar tegenspreken. De meeste zijn toets- of klaptelefoons:
 
 - Doro Leva E20, E22 en E30.
 - Emporia SIMPLICITY-LTE, SIMPLICITYglam.4G en JOY-LTE.
 - Van de smartphones alleen de [Doro Aurora A30](/producten/doro-aurora-a30/), de [Emporia SMART.7lite](/producten/emporia-smart-7lite/), de [Emporia SMART.8](/producten/emporia-smart-8/) en de [TTfone TT970](/producten/ttfone-tt970/).
 
-Bij de E20, E22 en E30, de SIMPLICITY-LTE, de SMART.7lite, de SMART.8 en de TT970 staat M4/T4 ook in de handleiding. Bij de SMART.7lite zeggen de handleidingen van beide versies dat, met Android 15 en met Android 16. Twee toestellen tellen we niet mee: bij de Doro Leva L20 en L30 noemt de productpagina T4/M4, maar de handleiding M3/T4. Dat is in de gewone stand een stap lager. Wij volgen de handleiding.
+Bij de E20, E22 en E30, de SIMPLICITY-LTE, de SMART.7lite, de SMART.8 en de TT970 staat M4/T4 ook in de handleiding. Bij de SMART.7lite zeggen de handleidingen van beide versies dat, met Android 15 en met Android 16. Bij de Doro Leva L20 en L30 noemt de productpagina T4/M4, maar de handleiding M3/T4. Dat is in de gewone stand een stap lager.
 
 De Doro Aurora A10 en A20 hebben T4/M3. In de T-stand zitten ze dus op het hoogste niveau, in de gewone stand een stap lager. De Doro Leva X10, E10 en L10 hebben M3/T3 volgens de handleiding, en dat geldt nog als geschikt. Bij de E10 en L10 noemt de productpagina M4/T4.
 
-Van zes toestellen vonden we geen waarde. Dat zijn de Senifone S1, de drie Samsungs en de twee HMD-toestellen. Soms is er wel een spoor. Het Amerikaanse model van de Galaxy A17 5G heeft M3/T3, het Europese noemt Samsung niet. Voor de voorganger van de HMD 2660 Flip noemt een winkel M4/T4. Bij de SeniorenTab S616 staat alleen "geschikt voor gehoorapparaat". Apple noemt bij de iPhone 17e de T-stand, maar geen cijfer.
+Bij zes toestellen noemt de fabrikant geen waarde: de Senifone S1, de drie Samsungs en de twee HMD-toestellen. Soms is er wel een spoor. Het Amerikaanse model van de Galaxy A17 5G heeft M3/T3, het Europese noemt Samsung niet. Voor de voorganger van de HMD 2660 Flip noemt een winkel M4/T4. Bij de SeniorenTab S616 staat alleen "geschikt voor gehoorapparaat". Apple noemt bij de iPhone 17e de T-stand, maar geen cijfer.
 
 Draagt uw vader of moeder een hoortoestel en wilt u zekerheid? Kies dan een toestel met M4/T4. Moet WhatsApp erop, dan blijven de Aurora A30, de SMART.7lite, de SMART.8 en de TT970 over. De TT970 is een klapmodel met cijfertoetsen, met volgens TTfone een knop die het gesprek tot 25 dB harder zet. Meer daarover op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
@@ -171,7 +171,7 @@ Hij heeft zes fototoetsen om met één druk te bellen. Alecto noemt hem geschikt
 
 De [Gigaset E720](/producten/gigaset-e720/) is een draadloze huistelefoon. De Boost-toets maakt de luidspreker volgens Gigaset twee keer zo hard. Het volume past zich aan bij lawaai, en er zijn twee geluidsprofielen. Via Bluetooth koppelt hij met hoortoestellen die dat ondersteunen.
 
-Hoeveel decibel versterking hij geeft, noemt Gigaset niet. Een M- of T-waarde vonden we ook niet.
+Hoeveel decibel versterking hij geeft, noemt Gigaset niet, en ook geen M- of T-waarde.
 
 **Past bij:** wie een hoortoestel met Bluetooth heeft en draadloos wil bellen.
 
@@ -213,7 +213,7 @@ De [Doro Aurora A30](/producten/doro-aurora-a30/) is een seniorensmartphone met 
 
 De [Apple iPhone 17e](/producten/apple-iphone-17e/) werkt met Made for iPhone-hoortoestellen. Apple noemt hem geschikt voor de T-stand. Apple geeft een gespreksversterking van 22 dB zonder en 16 dB met hoortoestel, gemeten op een Amerikaans model. Een M- of T-cijfer noemt Apple niet.
 
-De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) ondersteunt ASHA-streaming naar hoortoestellen. Een hoortoestelwaarde voor het Europese model vonden we niet. Hoe u een Samsung eenvoudiger maakt, leest u bij [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/).
+De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) ondersteunt ASHA-streaming naar hoortoestellen. Voor het Europese model noemt Samsung geen hoortoestelwaarde. Hoe u een Samsung eenvoudiger maakt, leest u bij [Samsung voor ouderen](/samsung-telefoon-voor-ouderen/).
 
 **Past bij:** wie al een iPhone of Samsung gewend is en een hoortoestel met Bluetooth heeft.
 
@@ -240,4 +240,4 @@ Met een hoortoestel kan het signaal van een mobiele telefoon storen. Volgens Vil
 
 Dan helpt een luidere telefoon weinig. Berichten en videobellen zijn dan vaak de betere weg. Op een smartphone met WhatsApp kan uw vader of moeder typen, of in gebarentaal videobellen. Kijk daarvoor bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
 
-Gaat ook het zien achteruit, kijk dan bij [telefoon voor slechtzienden](/telefoon-voor-slechtzienden/). Hoe wij toestellen naast elkaar zetten, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Gaat ook het zien achteruit, kijk dan bij [telefoon voor slechtzienden](/telefoon-voor-slechtzienden/).

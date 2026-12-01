@@ -125,13 +125,13 @@ Voor wie al jaren een smartphone gebruikt, is dat geen probleem. Voor wie net be
 
 ## Welke Samsung past het best bij ouderen?
 
-Drie betaalbare Samsungs zetten we op papier naast elkaar. Ze hebben alle drie een scherm van 6,7 inch, de eenvoudige modus en SOS noodgeval via de zijknop.
+Drie betaalbare Samsungs staan hier naast elkaar. Ze hebben alle drie een scherm van 6,7 inch, de eenvoudige modus en SOS noodgeval via de zijknop.
 
 De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) is de nieuwste. Hij krijgt beveiligingsupdates tot eind oktober 2032, het langst van de drie. Hij stuurt geluid naar Bluetooth-hoortoestellen met ASHA, een techniek die het geluid van de telefoon rechtstreeks naar het hoortoestel stuurt. Een geheugenkaart past erin voor veel foto's.
 
 De [Samsung Galaxy A17](/producten/samsung-galaxy-a17/) krijgt updates tot eind september 2031. De [Galaxy A17 5G](/producten/samsung-galaxy-a17-5g/) heeft 5G, het snelste mobiele netwerk, en ook ASHA-streaming. Voor bellen en WhatsApp maakt 5G weinig verschil.
 
-Een HAC-klasse, de M- en T-waarde die aangeeft hoe goed een telefoon samenwerkt met een hoortoestel, vonden we voor geen van de drie Europese modellen. Hoort uw vader of moeder slecht, lees dan eerst onze pagina over een [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+Een HAC-klasse, de M- en T-waarde die aangeeft hoe goed een telefoon samenwerkt met een hoortoestel, is voor geen van de drie Europese modellen bekend. Hoort uw vader of moeder slecht, lees dan eerst onze pagina over een [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
 ## Wanneer is een seniorensmartphone beter?
 
@@ -147,10 +147,10 @@ Wilt u Senifone en Doro naast elkaar zien? Lees dan [Senifone of Doro](/senifone
 
 ## Eigen Samsung of nieuw toestel: hoe kiest u?
 
-Wij vergelijken op de zes punten van [zo vergelijken wij](/zo-vergelijken-wij/): makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs. Een Samsung scoort goed op zorgeloos, door de lange updates. Op makkelijk te bedienen en veilig wint een seniorensmartphone vaak. Stel uzelf daarom drie vragen.
+Een Samsung scoort goed op zorgeloos gebruik, door de lange updates. Op bediening en veiligheid wint een seniorensmartphone vaak. Stel uzelf daarom drie vragen.
 
 - **Gebruikt uw vader of moeder al een smartphone?** Dan is de eigen Samsung met eenvoudige modus vaak genoeg.
 - **Kunt u vaak langskomen om te helpen?** Zo niet, dan is hulp op afstand veel waard. Senifone, Doro en SeniorenTab noemen hulp op afstand; Samsung noemt het niet.
 - **Is een SOS-knop nodig?** Een knop die u voelt, is makkelijker dan een aantal keer snel op de zijknop drukken.
 
-Wil uw vader of moeder vooral WhatsApp en foto's? Kijk dan bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Wat u regelt voordat u de telefoon geeft, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Hoe de Consumentenbond gewone smartphones test, leest u bij [seniorentelefoon en de Consumentenbond](/seniorentelefoon-consumentenbond/). Hoe wij vergelijken, leest u op [zo vergelijken wij](/zo-vergelijken-wij/).
+Wil uw vader of moeder vooral WhatsApp en foto's? Kijk dan bij een [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Wat u regelt voordat u de telefoon geeft, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Hoe de Consumentenbond gewone smartphones test, leest u bij [seniorentelefoon en de Consumentenbond](/seniorentelefoon-consumentenbond/).

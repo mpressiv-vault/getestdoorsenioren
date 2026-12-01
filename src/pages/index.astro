@@ -3,7 +3,6 @@ import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import ProductImg from '../components/ProductImg.astro';
-import Werkwijze from '../components/Werkwijze.astro';
 import { getCollection } from 'astro:content';
 import home from '../data/home.json';
 import { allProducts, byId, datum, euro, iso, artikelBeeld, actieveHubs, hubUrl, hubVan, typeLabel, beeldVoor, kortType } from '../lib';
@@ -73,12 +72,6 @@ hubs.forEach((h) => {
           ))}
         </ul>
       </nav>
-      <ul class="home-trust" aria-label="Zo werken wij">
-        <li>Geen betaalde plekken</li>
-        <li>Bronnen bij elk artikel</li>
-        <li>{allProducts.length} toestellen naast elkaar</li>
-        <li>Prijzen met controledatum</li>
-      </ul>
     </div>
   </section>
 
@@ -161,5 +154,4 @@ hubs.forEach((h) => {
     </div>
   </section>
 
-  <Werkwijze />
 </Base>

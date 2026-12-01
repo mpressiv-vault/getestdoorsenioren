@@ -15,13 +15,13 @@ hero: "samsung-galaxy-a17-5g"
 products: ["samsung-galaxy-a17-5g", "apple-iphone-17e", "doro-leva-l30", "doro-aurora-a30"]
 faq:
   - q: "Heeft de Consumentenbond seniorentelefoons getest?"
-    a: "Een aparte test van seniorentelefoons vonden wij op 30 november 2026 niet. De oude keuzehulp voor senioren stuurt u door naar de algemene smartphonepagina. Daar staan vooral de grote merken. Doro, Emporia en Senifone vonden wij bij onze zoekactie niet in de vergelijker. Of de Consumentenbond ze eerder heeft bekeken, weten wij niet."
+    a: "Niet als aparte groep. De oude keuzehulp voor senioren stuurt u op 30 november 2026 door naar de algemene smartphonepagina. Daar staan vooral de grote merken. Doro, Emporia en Senifone staan op die datum niet in de vergelijker."
   - q: "Welke telefoon voor ouderen raadt de Consumentenbond aan?"
-    a: "Een apart advies voor ouderen vonden wij niet. Leden zien de uitslagen van de algemene smartphonetest, met de labels Beste uit de Test en Beste Koop. Die gelden voor smartphones in het algemeen, niet voor ouderen in het bijzonder."
+    a: "De oude keuzehulp voor senioren stuurt door naar de algemene smartphonetest. Leden zien daar de uitslagen, met de labels Beste uit de Test en Beste Koop. Die gelden voor smartphones in het algemeen, niet voor ouderen in het bijzonder."
   - q: "Is een test van Stiftung Warentest bruikbaar in Nederland?"
-    a: "Voor de werkwijze wel, voor uw keuze nauwelijks. De recentste Duitse test van seniorentoestellen die wij vonden, is uit maart 2021. Geen van de vijftien toestellen uit die test staat in ons overzicht."
+    a: "Voor de werkwijze wel, voor uw keuze nauwelijks. Stiftung Warentest testte seniorentoestellen in 2013, 2017 en maart 2021. Geen van de vijftien toestellen uit de test van 2021 staat in ons overzicht."
   - q: "Waar vind ik een onafhankelijke vergelijking van seniorentelefoons?"
-    a: "Een recente labtest van alleen seniorentoestellen vonden wij niet bij de Consumentenbond, Test-Aankoop, SeniorWeb en Stiftung Warentest. Wij zetten de toestellen daarom zelf naast elkaar op papier, met de handleiding als bron. Hoe dat gaat, staat op onze pagina zo vergelijken wij."
+    a: "De Consumentenbond test seniorentoestellen niet als aparte groep. Test-Aankoop en SeniorWeb geven uitleg bij het kiezen, zonder uitslagen van seniorentoestellen. Stiftung Warentest testte ze apart in 2013, 2017 en 2021."
 sources:
   - label: "Consumentenbond: beste smartphones (doorverwijzing van de keuzehulp voor senioren), gelezen 30-11-2026"
     url: "https://www.consumentenbond.nl/smartphone/beste"
@@ -66,7 +66,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Uitleg uit 2022 over soorten toestellen (gsm of smartphone). Geen toestellen, geen testuitslagen, geen criteria."
 informatiewinst:
-  - wat: "Welke van de 27 toen onderzochte toestellen wij op 30 november 2026 in een openbare onafhankelijke test vonden: twee in de smartphonevergelijker van de Consumentenbond, nul in de seniorentest van Stiftung Warentest uit 2021; geen van de drie concurrenten zegt dit"
+  - wat: "Welke van de 27 toestellen uit ons overzicht van 30 november 2026 in een openbare onafhankelijke test staan: twee in de smartphonevergelijker van de Consumentenbond, nul in de seniorentest van Stiftung Warentest uit 2021; geen van de drie concurrenten zegt dit"
     soort: vergelijkingsdata
     sectie: "Welke toestellen uit ons overzicht staan bij de Consumentenbond?"
     bron: "https://www.consumentenbond.nl/smartphone/producten/samsung/galaxy-a17-5g-black"
@@ -80,17 +80,17 @@ informatiewinst:
     bron: "https://www.consumentenbond.nl/smartphone/hoe-wij-testen"
 ---
 
-Een aparte test van seniorentelefoons vonden wij bij de Consumentenbond op 30 november 2026 niet. De oude keuzehulp voor senioren stuurt u door naar de gewone smartphonetest, en daarin staan vooral grote merken. De recentste aparte test van seniorentoestellen die wij vonden, komt uit Duitsland en is van 2021.
+In de smartphonetest van de Consumentenbond zijn seniorentelefoons geen aparte groep. De oude keuzehulp voor senioren stuurt u op 30 november 2026 door naar de gewone smartphonetest, en daarin staan vooral grote merken. Een aparte test van seniorentoestellen komt uit Duitsland en is van 2021.
 
 Alle toestellen per soort vindt u bij [alle seniorentelefoons](/seniorentelefoons/).
 
 ## Heeft de Consumentenbond seniorentelefoons getest?
 
-Niet als aparte groep, voor zover wij op 30 november 2026 konden zien. Wie het oude adres van de keuzehulp voor senioren opent, komt uit op de pagina met de beste smartphones. Die test is volgens de Consumentenbond voor het laatst bijgewerkt op 26 november 2026.
+Niet als aparte groep. Wie op 30 november 2026 het oude adres van de keuzehulp voor senioren opent, komt uit op de pagina met de beste smartphones. Die test is volgens de Consumentenbond voor het laatst bijgewerkt op 26 november 2026.
 
 De Consumentenbond kiest zelf welke toestellen in de test komen. Volgens de eigen uitleg gaat het vooral om de zeven merken die het meest verkocht worden, plus Fairphone. In 2025 waren dat Samsung, Apple, Google, motorola, Redmi, OPPO en OnePlus.
 
-Doro, Emporia en Senifone vonden wij bij onze zoekactie op 30 november 2026 niet in de vergelijker. Of de Consumentenbond ze ooit eerder heeft bekeken, weten wij niet. Het zegt ook niets over de kwaliteit van die toestellen.
+Doro, Emporia en Senifone staan op 30 november 2026 niet in de vergelijker. Dat zegt niets over de kwaliteit van die toestellen.
 
 ## Wat is openbaar en wat zit achter het lidmaatschap?
 
@@ -98,16 +98,16 @@ Openbaar is hoe de Consumentenbond test. Een smartphone krijgt een cijfer van 1 
 
 Ook openbaar is welke toestellen in de vergelijker staan, met een korte omschrijving. Het cijfer, de plus- en minpunten en de labels Beste uit de Test en Beste Koop ziet u alleen als lid.
 
-Wij hebben geen lidmaatschap gebruikt voor deze pagina. Wij noemen daarom geen uitslag van de Consumentenbond. Ziet u ergens een "beste seniorentelefoon volgens de Consumentenbond", vraag dan waar dat staat.
+Ziet u ergens een "beste seniorentelefoon volgens de Consumentenbond", vraag dan waar dat staat.
 
 ## Welke toestellen uit ons overzicht staan bij de Consumentenbond?
 
-Wij vergelijken 28 toestellen. Bij de Consumentenbond vonden wij op 30 november 2026 een productpagina voor twee daarvan:
+Van de toestellen in ons overzicht heeft de Consumentenbond op 30 november 2026 een productpagina voor twee:
 
 - **[Samsung Galaxy A17 5G](/producten/samsung-galaxy-a17-5g/).** De pagina meldt "professioneel getest". De uitslag is alleen voor leden.
 - **[Apple iPhone 17e](/producten/apple-iphone-17e/).** Ook hier staat "professioneel getest", met de uitslag achter het lidmaatschap.
 
-Voor de gewone Galaxy A17 en de Galaxy A18 vonden wij geen pagina. Voor de 23 seniorentoestellen, klap- en toetsentelefoons en huistelefoons in ons overzicht ook niet. De TTfone TT970 kwam op 1 december 2026 in ons overzicht; die hebben we bij de Consumentenbond niet opgezocht.
+De gewone Galaxy A17 en de Galaxy A18 hebben er op die datum geen pagina. De 23 toestellen van Doro, Emporia, Senifone, SeniorenTab, HMD, Gigaset, Alecto en Fysic in ons overzicht ook niet.
 
 Geeft de Consumentenbond de A17 5G of de iPhone 17e een goed cijfer? Dan weet u dat het toestel als gewone smartphone sterk is. Of uw vader of moeder er goed mee overweg kan, staat er niet in. Hoe u een gewone Samsung eenvoudiger maakt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/). Voor de iPhone staat dat bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
@@ -123,13 +123,13 @@ De test van maart 2021 ging over 15 toestellen, verdeeld in drie soorten:
 
 Volgens de openbare inleiding hielpen maar twee smartphones bij slecht zien, slecht horen en stijve vingers tegelijk. Geen enkel toestel stak eruit. Vier toestellen haalden net het oordeel goed ("gut").
 
-Geen van die 15 toestellen staat in ons overzicht. Een nieuwere Duitse test van seniorentoestellen vonden wij niet. Gebruik die test dus voor de werkwijze, niet voor een modelkeuze.
+Geen van die 15 toestellen staat in ons overzicht. Gebruik die test dus voor de werkwijze, niet voor een modelkeuze.
 
 ## Wat zeggen Test-Aankoop en SeniorWeb?
 
 Test-Aankoop, de Belgische consumentenorganisatie, heeft een uitleg over smartphones voor senioren van augustus 2025. Die noemt Doro en Emporia als merken en somt kenmerken op, zoals een noodknop en een oplaadstation. Uitslagen van seniorentoestellen staan er niet in. Hoe die twee merken van elkaar verschillen, leest u bij [Doro of Emporia](/doro-vs-emporia/).
 
-SeniorWeb helpt senioren met digitale vaardigheden. De aankoophulp voor smartphones legt uit hoe u kiest tussen iPhone en Android, en let op geheugen, camera en formaat. Een test of een lijst met seniorentoestellen vonden wij daar niet.
+SeniorWeb helpt senioren met digitale vaardigheden. De aankoophulp voor smartphones legt uit hoe u kiest tussen iPhone en Android, en let op geheugen, camera en formaat. Een test of een lijst met seniorentoestellen staat er niet in.
 
 ## Wat moet u zelf nagaan bij de noodknop?
 
@@ -154,21 +154,13 @@ Een smartphonetest kijkt naar het toestel voor de gemiddelde gebruiker. Niet elk
 
 **Minder belangrijk:** filmen, selfies en snelheid. Een topcamera helpt niet als uw moeder alleen belt en appt.
 
-**Wat er niet in staat.** De openbare uitleg van de Consumentenbond noemt geen M- en T-klasse. Die klassen zeggen hoe goed een telefoon samengaat met een hoortoestel. Ook een SOS-knop op de achterkant en hulp op afstand door familie staan er niet in. Of leden er meer over zien, konden wij zonder lidmaatschap niet nagaan. Die punten zoekt u dus in de handleiding. Dat doen wij voor u op onze pagina's, zoals bij [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+**Wat er niet in staat.** De openbare uitleg van de Consumentenbond noemt geen M- en T-klasse. Die klassen zeggen hoe goed een telefoon samengaat met een hoortoestel. Ook een SOS-knop op de achterkant en hulp op afstand door familie staan er niet in. Die punten zoekt u dus in de handleiding. De M- en T-klasse per toestel staat bij [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
-Op [zo vergelijken wij](/zo-vergelijken-wij/) staan onze zes punten: makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs.
-
-## Wat doen wij anders dan een testlab?
-
-Wij hebben geen lab. Wij zetten toestellen naast elkaar op papier, met de handleiding, de opgave van de fabrikant en de productpagina's als bron. Wat wij niet konden vinden, noemen we onbekend.
-
-Zelf testen doen wij nog niet. Ons testpanel is in opbouw. Pas na zo'n gebruik thuis staat er op een pagina dat een toestel getest is.
-
-Wat wij wel geven, is een keuze per situatie. Een labcijfer zegt hoe goed een toestel is. Wij zeggen voor wie het past, zoals bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
+Een labcijfer zegt hoe goed een toestel is, niet voor wie het past. Smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
 
 ## Kies zo
 
 - **Wil uw vader of moeder een gewone smartphone en kunt u helpen met instellen?** Kijk dan of het toestel bij de Consumentenbond staat, en lees het cijfer voor bellen, geluid en batterij.
-- **Zoekt u een seniorentoestel met noodknop?** Een recente labtest daarvan vonden wij niet bij de organisaties die wij raadpleegden. Vergelijk dan de handleidingen en oefen alleen de oproep naar de eigen helpers.
+- **Zoekt u een seniorentoestel met noodknop?** Vergelijk de handleidingen en oefen alleen de oproep naar de eigen helpers.
 - **Draagt uw ouder een hoortoestel?** Zoek de M- en T-klasse in de handleiding. De openbare testuitleg van de Consumentenbond noemt die niet.
 - **Ziet u een site die zich op de Consumentenbond beroept?** Vraag om de pagina en het jaartal. Zonder die twee is het geen bron.

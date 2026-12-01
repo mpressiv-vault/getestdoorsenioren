@@ -1,17 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import site from '../data/site.json';
 ---
-<Base title="Over ons" description="Wie maakt Getest door senioren en hoe houden we de vergelijkingen eerlijk? Over onze redactie, onze werkwijze en ons testpanel.">
+<Base title="Over ons" description="Getest door senioren helpt senioren en hun familie kiezen: producten die het dagelijks leven makkelijker maken, te beginnen met telefoons.">
   <PageHero titel="Over ons" kicker="Over deze site" beeld="thema-telefoon-instellen" lede={`Getest door senioren helpt senioren en hun familie kiezen. We vergelijken producten die het dagelijks leven makkelijker maken, te beginnen met telefoons.`} />
   <div class="wrap narrow prose static-body">
-    <h2>Wie maakt deze site?</h2>
-    <p>We schrijven de vergelijkingen met hulp van AI, op basis van fabrieksgegevens, handleidingen en ervaringen van kopers. Voordat een pagina online komt, controleren we de feiten en de keuzes. De eindredactie ligt bij Melissa van Buuren. We schrijven voor de senior zelf en voor de zoon, dochter of buur die meehelpt kiezen. In gewone taal, met grote letters en een duidelijk advies bovenaan.</p>
+    <h2>Voor wie is deze site?</h2>
+    <p>Voor de senior zelf en voor de zoon, dochter of buur die meehelpt kiezen. In gewone taal, met grote letters en een duidelijk advies bovenaan.</p>
     <h2>Waarom deze naam?</h2>
-    <p>Wat een jonge techneut makkelijk vindt, is niet altijd makkelijk voor iemand van tachtig. Daarom bouwen we een vast panel van senioren op dat producten thuis gebruikt en beoordeelt. Tot dat panel draait, vergelijken we op papier: op de gegevens van de fabrikant, de handleiding en de ervaringen van kopers. Dat staat dan ook boven elke pagina. Een toestel dat ons panel echt gebruikt heeft, krijgt een eigen kenmerk.</p>
-    <h2>Hoe kiezen wij?</h2>
-    <p>Een product staat bovenaan omdat het het best past bij de situatie die we beschrijven. Merken betalen niet voor een plek in onze vergelijkingen en zien onze teksten niet vooraf. Waar we op letten, leest u op <a href="/zo-vergelijken-wij/">Zo vergelijken wij</a>.</p>
-    <h2>Klopt er iets niet?</h2>
-    <p>We controleren prijzen en gegevens regelmatig, maar fouten kunnen gebeuren. Passen we iets aan, dan zetten we de datum van de wijziging bovenaan de pagina en onder "Wat is er veranderd?".</p>
+    <p>Wat een jonge techneut makkelijk vindt, is niet altijd makkelijk voor iemand van tachtig. Daarom bouwen we een vast panel van senioren op dat producten thuis gebruikt en beoordeelt. Tot dat panel draait, vergelijken we op de gegevens van de fabrikant, de handleiding en de ervaringen van kopers.</p>
+    <h2>Waar letten we op?</h2>
+    <p>Op zes punten: makkelijk te bedienen, goed te horen, veilig, doet wat u nodig hebt, zorgeloos en een eerlijke prijs. De uitleg per punt staat bij <a href="/zo-vergelijken-wij/">waar let u op bij een seniorentelefoon</a>.</p>
+    <h2>Contact</h2>
+    <p>Klopt er iets niet, of mist u een toestel? Mail <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
   </div>
 </Base>

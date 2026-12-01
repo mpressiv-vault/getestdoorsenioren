@@ -91,7 +91,7 @@ informatiewinst:
 
 Emporia is een Oostenrijks merk met vijf telefoons in ons overzicht: twee smartphones en drie toestellen met toetsen. Het korte antwoord: wil uw vader of moeder appen en draagt hij of zij een hoortoestel, kies dan de SMART.8. Wil uw ouder alleen bellen, dan is de SIMPLICITYglam.4G het klapmodel met de duidelijkste toetsen.
 
-Een app waarmee familie op afstand helpt, heeft Emporia op 30 november 2026 nog niet. Voor de SMART.8 is die aangekondigd vanaf 4 december. Wij vergelijken op papier, met de gegevens en handleidingen van Emporia.
+Een app waarmee familie op afstand helpt, heeft Emporia op 30 november 2026 nog niet. Voor de SMART.8 is die aangekondigd vanaf 4 december.
 
 ## Wat hebben de vijf Emporia's wel en niet?
 
@@ -127,7 +127,7 @@ Per ongeluk de belronde van Emporia gestart? Houd de rode toets drie seconden in
 
 ## Waar let u op bij een Emporia?
 
-De zes punten van [zo vergelijken wij](/zo-vergelijken-wij/) gelden voor elk merk. Bij Emporia tellen deze vier het zwaarst:
+Bij Emporia tellen vier punten het zwaarst:
 
 - **Smartphone of toetsen?** Alleen een SMART kan apps. De rest belt en sms't.
 - **Wie helpt er bij nood?** De helpers moeten weten dat ze moeten ophangen en terugbellen.
@@ -150,7 +150,7 @@ In de doos zit een beschermhoes, de smartcover. Een tafellader niet: hij laadt m
 
 De SMART.7lite is de kleinere Emporia-smartphone, met een scherm van 5,45 inch. Hij past in de hand van iemand die de SMART.8 te groot vindt. Emporia belooft voor dit toestel updates voor minstens vijf volgende Android-versies.
 
-Emporia verkoopt nu de versie met Android 16. De handleiding van die versie noemt klasse M4/T4 en een oplaadstation in de doos, net als die van de vorige versie. Met een hoortoestel is hij op papier dus even geschikt als de SMART.8, op één punt na. ASHA, het geluid rechtstreeks naar het hoortoestel, noemt alleen de handleiding van de SMART.8.
+Emporia verkoopt nu de versie met Android 16. De handleiding van die versie noemt klasse M4/T4 en een oplaadstation in de doos, net als die van de vorige versie. Met een hoortoestel is hij dus even geschikt als de SMART.8, op één punt na. ASHA, het geluid rechtstreeks naar het hoortoestel, noemt alleen de handleiding van de SMART.8.
 
 **Voor wie wel:** wie wil appen, een kleiner toestel prettig vindt en de telefoon graag in een station terugzet. **Voor wie niet:** wilt u gesprekken rechtstreeks horen op een hoortoestel dat ASHA ondersteunt? Kies dan de SMART.8.
 
@@ -180,7 +180,7 @@ In de doos zit een tafellader, de TL-V227. Dat staat in de handleidingen van bei
 
 De SIMPLICITY LTE is de enige rechte Emporia. Er is geen klep die open moet en geen camera. Er blijven drie snelkeuzetoetsen, verlichte toetsen en de noodknop over. De tafellader zit in de doos. Het scherm is klein: 2,0 inch. De lettergrootte is wel in te stellen.
 
-Let op waar u hem koopt: bij de grote winkels vonden wij hem op 4 november 2026 niet, bij Emporia zelf wel.
+Let op waar u hem koopt: op 4 november 2026 was hij bij Emporia zelf te koop, en bol meldde hem als niet leverbaar.
 
 **Voor wie wel:** wie alleen belt, een hoortoestel draagt en het toestel zo kaal mogelijk wil. **Voor wie niet:** wie slecht ziet en meer tekst op het scherm wil; een klapmodel heeft 2,8 inch.
 
