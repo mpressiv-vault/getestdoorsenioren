@@ -158,12 +158,16 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
   {keuze && <StickyBuy product={keuze} label={d.picks[0] ? 'Onze keuze' : undefined} />}
   <script>
     // Tabellen in de lopende tekst: in een schuifbaar kader dat met het toetsenbord bereikbaar is.
-    document.querySelectorAll<HTMLTableElement>('.prose table').forEach((t) => {
+    document.querySelectorAll<HTMLTableElement>('.prose table').forEach((t, i) => {
       const kader = document.createElement('div');
       kader.className = 'tabel-scroll';
       kader.tabIndex = 0;
       kader.setAttribute('role', 'region');
-      kader.setAttribute('aria-label', 'Tabel. Schuif opzij om alles te zien.');
+      // Elke tabel een eigen naam: de kop erboven, anders een volgnummer.
+      let kop: Element | null = t.previousElementSibling;
+      while (kop && !/^H[23]$/.test(kop.tagName)) kop = kop.previousElementSibling;
+      const naam = kop?.textContent?.trim() || `Tabel ${i + 1}`;
+      kader.setAttribute('aria-label', `Tabel ${i + 1}: ${naam}. Schuif opzij om alles te zien.`);
       t.parentNode!.insertBefore(kader, t);
       kader.appendChild(t);
     });

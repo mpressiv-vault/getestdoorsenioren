@@ -1197,7 +1197,7 @@
   "netwerk": "4G",
   "camera": "50 + 5 + 2 MP achter, 13 MP voor",
   "batterij_mah": 5000,
-  "bijzonderheden": "Opvolger van de A16/A17-lijn; tot 6 OS-upgrades en beveiligingsupdates tot 31 oktober 2032; ASHA-streaming naar Bluetooth-hoortoestellen; instelling Compatibiliteit gehoorapparaat onder Toegankelijkheid; Eenvoudige modus (in het menu Eenvoudige stand, onder Instellingen, Display); SOS noodgeval via de zijknop belt een vooraf ingesteld nummer; 4 GB RAM, 128 GB opslag, microSD tot 2 TB; NFC.",
+  "bijzonderheden": "Opvolger van de A16/A17-lijn; tot 6 OS-upgrades en beveiligingsupdates tot 31 oktober 2032; ASHA-streaming naar Bluetooth-hoortoestellen; instelling Compatibiliteit gehoorapparaat onder Toegankelijkheid; Eenvoudige modus (in het menu Eenvoudige stand, onder Instellingen, Display); SOS noodgeval via de zijknop belt een vooraf ingesteld nummer; 4 GB RAM, 128 GB opslag, microSD tot 2 TB; NFC. IP64: beschermd tegen stof en spatwater, volgens Samsung.",
   "garantie": "2 jaar (fabrieksgarantie volgens Samsung NL)",
   "product_url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185flbdeub/",
   "omschrijving": "Het nieuwste 4G-model in Samsungs goedkoopste A-lijn, met 6,7-inch scherm en software-ondersteuning tot eind 2032. Geschikt voor senioren die een volwaardige smartphone lang willen gebruiken en hoortoestellen via Bluetooth koppelen.",
@@ -1259,6 +1259,10 @@
    {
     "label": "mediamarkt.nl (prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_samsung-galaxy-a18-4g-128-gb-black-1913797.html"
+   },
+   {
+    "label": "samsung.com/nl (IP64, gelezen 02-12-2026)",
+    "url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185flbdeub/"
    }
   ],
   "opgehaald_op": "4 november 2026",

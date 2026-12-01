@@ -1,60 +1,76 @@
 ---
-title: "Senifone S1: voor wie hij past en voor wie niet"
-seo_title: "Senifone S1: voor wie hij past en waar u hem koopt"
-description: "Senifone S1: wat kopers op Trustpilot schrijven, voor wie hij past, en wat u koopt bij MediaMarkt, bol of senifone.nl."
+title: "Senifone S1: voor wie hij past en wanneer de Doro A30 beter is"
+seo_title: "Senifone S1: voor wie hij past en wat kopers schrijven"
+description: "Senifone S1: hoe de noodoproep werkt, wat familie op afstand regelt, wat kopers schrijven en wanneer u beter de Doro Aurora A30 neemt."
 type: product
 hub: telefoons
 primary_kw: "senifone s1 review"
 secondary_kws: ["senifone", "senifone s1", "senifone review", "senifone s1 mediamarkt", "senifone s1 senioren smartphone", "senifone s1 waar te koop", "senifone waar te koop", "senifone s1 aanbieding", "senifone kopen", "senifone s1 kopen", "senifone s1 senioren smartphone review", "senifone ervaringen"]
 products: ["senifone-s1", "doro-aurora-a30", "emporia-smart-8"]
 picks:
-  - situatie: "Voor wie een groot scherm, WhatsApp en hulp van familie op afstand wil"
+  - situatie: "Voor wie WhatsApp wil en familie op afstand laat meehelpen"
     product: "senifone-s1"
-    reden: "Groot scherm van 6,53 inch, Play Store met WhatsApp en een Companion App waarmee familie contacten, volume en meldingen op afstand regelt."
-  - situatie: "Voor wie een hoortoestel draagt"
+    reden: "Na vijf keer drukken op de aan/uit-knop belt de S1 volgens de handleiding de contacten met een groen belicoon; die hebben geen app nodig. Familie beheert de contacten op afstand met de Companion App, nog in bèta en voor één S1 per account."
+  - situatie: "Voor wie een hoortoestel draagt of met een echte knop wil opnemen"
     product: "doro-aurora-a30"
-    reden: "Doro vermeldt een hoortoestelklasse (T4/M4). Bij de Senifone S1 staat die nergens."
-  - situatie: "Voor wie een nieuwere Android-versie en makkelijk opladen wil"
+    reden: "Doro noemt hoortoestelklasse T4/M4 en de A30 neemt op met een groene beltoets. De noodknop stuurt een alarm naar helpers met de app; de eerste die het bevestigt, ziet de laatst bekende plek en kan uw ouder bellen."
+  - situatie: "Voor wie een nieuwere Android-versie en geluid rechtstreeks in het hoortoestel wil"
     product: "emporia-smart-8"
-    reden: "Android 16, draadloos opladen en een noodknop op de achterkant. De S1 draait Android 13 en laadt via een kabel."
+    reden: "Android 16, klasse M4/T4 en streaming naar een geschikt hoortoestel. De noodknop achterop belt de noodcontacten na elkaar, als u ze vooraf opslaat en het noodsysteem inschakelt. Hulp op afstand door familie kondigt Emporia pas aan."
 faq:
   - q: "Is de Senifone S1 geschikt voor senioren?"
-    a: "Ja, voor senioren die een echte smartphone willen met WhatsApp en videobellen. Het startscherm heeft grote knoppen en contactfoto's, en er is een SOS-knop. Wie alleen wil bellen, heeft meer aan een eenvoudige toetsen- of klaptelefoon."
+    a: "Ja, voor wie een smartphone met WhatsApp wil en familie heeft die op afstand meehelpt. Vaste contacten staan als foto op het startscherm. Vijf keer drukken op de aan/uit-knop start de noodoproep naar de contacten met een groen belicoon. Wie alleen wil bellen, heeft meer aan een eenvoudige toetsen- of klaptelefoon."
   - q: "Is Senifone betrouwbaar?"
-    a: "Senifone verkoopt via de eigen webshop en via MediaMarkt en bol. Op Trustpilot staat het merk op 3,8 uit 5, op basis van 1.074 reviews (november 2026). Kopers prijzen het gemak en het geduld van de klantenservice. Klachten gaan vooral over de accu, de snelheid en de oude laadpoort."
+    a: 'Op Trustpilot heeft Senifone gemiddeld 3,8 uit 5, maar die score gaat vooral over bestellen, levering en klantenservice. Over de S1 zelf schrijven weinig kopers. Eén bol-koper noemt het een "mooi groot scherm", één Trustpilot-koper schrijft dat de "Raboapp niet werkt".'
   - q: "Is Senifone een goed merk?"
-    a: "Senifone maakt één toestel, de S1, met een eigen vereenvoudigde schil op Android. De sterke kant is de hulp eromheen: de Companion App en hulp op afstand door de klantenservice. De hardware is eenvoudig, met Android 13 en Micro-USB."
+    a: "Senifone maakt één toestel, de S1. De kracht zit in de software eromheen: de Companion App voor familie en hulp op afstand door de klantenservice. De hardware is eenvoudig, met Android 13 en een Micro-USB-aansluiting."
+  - q: "Heeft de Senifone S1 valdetectie?"
+    a: "Senifone vermeldt geen valdetectie. Wilt u een melding zodra uw ouder valt, kies dan een toestel dat die functie uitdrukkelijk biedt. De Companion App kan wel na een periode zonder gebruik vragen of het goed gaat, en anders de noodcontacten waarschuwen."
   - q: "Welke Android-versie heeft de Senifone S1?"
     a: "De S1 draait Android 13 met de eigen schil SeniOS, volgens senifone.nl."
   - q: "Waar is de Senifone te koop?"
-    a: "Bij senifone.nl, MediaMarkt en bol. De actuele prijzen staan in het prijsblok op deze pagina."
+    a: "Bij senifone.nl, MediaMarkt en bol."
   - q: "Is de Senifone S1 bij MediaMarkt te koop?"
-    a: "Ja, op mediamarkt.nl, in beide uitvoeringen in zwart. Artikel 180770099 is de 32 GB-uitvoering en artikel 180770098 de 64 GB-uitvoering, al staat in het webadres van die laatste ook 32 GB. Kijk dus naar de titel van de pagina. De tekst daar komt van Senifone, als verkoper op de site van MediaMarkt."
+    a: "Ja, in beide uitvoeringen in zwart, verkocht door Senifone zelf. Wilt u de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina: het webadres noemt de kleinere."
   - q: "Welke Senifone S1 kiest u: 32 GB of 64 GB?"
     a: "Kijk naar wat er binnenkomt. Krijgt uw vader of moeder veel foto's en filmpjes in de familie-app, neem dan 64 GB, met ook twee keer zoveel werkgeheugen. Voor bellen en af en toe een bericht noemt Senifone 32 GB genoeg."
   - q: "Wat is Senifone?"
-    a: "Senifone is een merk dat een smartphone voor senioren verkoopt: de Senifone S1. Het is een Android-toestel met grote knoppen, contactfoto's, een SOS-knop en een app waarmee familie meekijkt en helpt."
+    a: "Senifone is een merk dat één smartphone voor senioren verkoopt: de Senifone S1. Het is een Android-toestel met grote knoppen, contactfoto's, een SOS-functie en een app waarmee familie op afstand helpt."
 sources:
   - label: "Senifone S1 productpagina"
     url: "https://senifone.nl/products/senioren-smartphone"
   - label: "Senifone helppagina"
     url: "https://senifone.nl/pages/help"
-  - label: "Senifone Companion App"
+  - label: "Senifone Companion App (bèta, één toestel per account; gelezen 1 december 2026)"
     url: "https://senifone.nl/pages/companion-app"
   - label: "Handleiding Senifone: SOS"
     url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Handleiding Senifone: Companion-app"
+    url: "https://manual.senifone.com/nl/docs/companion/"
   - label: "Handleiding Senifone: hulp door klantenservice"
     url: "https://manual.senifone.com/nl/docs/settings/customer-support/"
-  - label: "Trustpilot: reviews van Senifone (geraadpleegd 4 november 2026)"
+  - label: "bol: kopersreviews Senifone S1, 32 en 64 GB (gelezen 1 december 2026)"
+    url: "https://www.bol.com/nl/nl/p/senifone-s1-senioren-smartphone-zwart-voor-ouderen-64gb-whatsapp-sos-functie/9300000178672780/"
+  - label: "Trustpilot: reviews van Senifone (gelezen 1 december 2026)"
     url: "https://nl.trustpilot.com/review/senifone.nl"
-  - label: "Smartphone.expert: Senifone S1 64 GB (geraadpleegd 30 november 2026)"
-    url: "https://smartphone.expert/smartphones/senifone/s1/64gb/"
+  - label: "Kieskeurig: kopersreviews Senifone S1 (gelezen 1 december 2026)"
+    url: "https://www.kieskeurig.nl/smartphone/product/50887751-senifone-s1-senioren-smartphone-zwart-voor-ouderen-64gb-whatsapp-sos-functie/reviews"
   - label: "MediaMarkt: Senifone S1, 32 GB zwart (artikel 180770099)"
     url: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770099.html"
   - label: "MediaMarkt: Senifone S1, 64 GB zwart (artikel 180770098)"
     url: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770098.html"
+  - label: "Handleiding Doro Aurora A30 (NL v1.2), noodalarm p. 44-47"
+    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
+  - label: "Belsimpel: kopersreviews Doro Aurora A30 (gelezen 1 december 2026)"
+    url: "https://www.belsimpel.nl/doro-aurora-a30-4g/zwart/reviews"
+  - label: "Amazon.de: kopersreviews Doro Aurora A30, Duitse en Europese kopers (gelezen 1 december 2026)"
+    url: "https://www.amazon.de/dp/B0F43NMDTG"
+  - label: "Handleiding Emporia SMART.8 (V2), noodoproep p. 53-55"
+    url: "https://reseller.emporia.at/Products/MOBILES/E8%20emporiaSMART.8/DOC/MANUAL/E8.5G.v1_BDA-V2_11803-NED_WEB.pdf"
+  - label: "Emporia: kopersreviews SMART.8, internationale pagina (gelezen 1 december 2026)"
+    url: "https://www.emporiamobile.com/nl-nl/products/smart-8"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 order: 13
 changelog:
@@ -62,102 +78,129 @@ changelog:
     wat: "Eerste versie"
   - datum: 2026-11-30
     wat: "Nieuwe sectie over de verschillen tussen MediaMarkt, bol en senifone.nl; twee vragen over MediaMarkt en de keuze tussen 32 en 64 GB. MediaMarkt verkoopt beide uitvoeringen. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-01
+    wat: "Herschreven rond de keuze tussen de S1 en de Doro Aurora A30. Nieuw: de noodoproep stap voor stap naast de A30 en de SMART.8, de grens van de Companion App, wat kopers over de S1 zelf schrijven (los van de merkscore op Trustpilot), de tegenstrijdige accuclaims van Senifone en een lijst wanneer u de S1 laat liggen."
 vergeleken_met:
+  - url: "https://doorbelicht.be/review-senifone-smartphone-senioren/"
+    gelezen: 2026-12-01
+    heeft: "Eigen gebruik van een S1 met Android 11 en 32 GB; SOS alleen via het scherm, niet de vijf drukken op de aan/uit-knop; geen Companion App of bèta-grens; geen keuze 32 of 64 GB; geen kopersreviews; vergelijkt met de Aurora A20, niet de A30"
+  - url: "https://langerthuisinhuis.nl/senifone-s1-review/"
+    gelezen: 2026-12-01
+    heeft: "Algemene lofzang met kenmerkentabel; noemt een scherm van 6,1 inch en laden in een houder, wat senifone.nl niet zegt; geen werking van de noodoproep, geen Companion App, geen alternatief, geen kopersreviews"
   - url: "https://senifone.nl/products/senioren-smartphone"
     gelezen: 2026-11-30
     heeft: "Beide uitvoeringen met advies 32 of 64 GB; noemt MediaMarkt en bol niet, geen HAC-klasse"
-  - url: "https://smartphone.expert/smartphones/senifone/s1/64gb/"
-    gelezen: 2026-11-30
-    heeft: "Automatische specpagina; alleen bol als winkel (32 en 64 GB), geen MediaMarkt, geen SOS of Companion App, geen HAC-klasse"
-  - url: "https://www.testbericht.de/produkte/senifone-s1-32gb"
-    gelezen: 2026-11-30
-    heeft: "Duitse prijs- en specpagina zonder test of oordeel; twee winkels (Senifone, Kaufland), noemt een oudere Android-versie dan senifone.nl, geen Companion App, geen MediaMarkt of bol"
 informatiewinst:
-  - wat: "Welke uitvoering u per winkel vindt, welke artikelnummers MediaMarkt gebruikt en wat de verkoper daar over accuduur en hoortoestellen schrijft; geen van de drie pagina's noemt dat"
+  - wat: "Noodoproep in handelingen volgens de handleidingen: S1 vijf drukken op aan/uit, daarna belt hij de contacten met een groen belicoon en de optie Automatisch bellen belt de hulpdiensten; A30 één lange druk achterop, alarm via de app, de eerste helper die bevestigt ziet de plek en kan bellen; SMART.8 belt de noodcontacten na elkaar, de helper hangt op en belt terug. Met wat vooraf ingesteld moet zijn."
+    soort: handelingen-geteld
+    sectie: "Wat gebeurt er als uw vader of moeder SOS gebruikt?"
+    bron: "https://manual.senifone.com/nl/docs/sos/"
+  - wat: "13 kopersreviews over de S1 zelf (bol, Trustpilot, Kieskeurig, oktober 2022 tot juni 2026), los van de merkscore op Trustpilot; losse ervaringen over scherm, opnemen, bank-app, fabrieksreset en hoortoestel"
+    soort: kopersreviews
+    sectie: "Wat schrijven kopers over de S1 zelf?"
+    bron: "https://nl.trustpilot.com/review/senifone.nl"
+  - wat: "Telling van 26 kopersreviews van de Doro Aurora A30 bij Belsimpel, Darty, Fnac, Orange, Sosh en Amazon.de over de bediening (12 positief, 4 kritisch), als tegenwicht in de afweging"
+    soort: kopersreviews
+    sectie: "Senifone S1 of Doro Aurora A30: wat geeft de doorslag?"
+    bron: "https://www.belsimpel.nl/doro-aurora-a30-4g/zwart/reviews"
+  - wat: "Senifone geeft twee accuclaims: twee tot vier dagen op senifone.nl, 'ruim een dag' als verkoper op MediaMarkt"
     soort: onbekend-benoemd
-    sectie: "Wat verschilt er tussen MediaMarkt, bol en senifone.nl?"
+    sectie: "Hoe lang gaat de accu mee?"
+    bron: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770099.html"
+  - wat: "Welke uitvoering u per winkel vindt en dat het MediaMarkt-webadres van de 64 GB-uitvoering 32 GB noemt"
+    soort: onbekend-benoemd
+    sectie: "Welke uitvoering koopt u, en waar?"
     bron: "products.json"
 ---
 
-De Senifone S1 is een gewone Android-smartphone met een eenvoudige schil erover. Hij past bij uw vader of moeder als die WhatsApp wil, foto's wil zien en familie wil laten meehelpen op afstand. Hij past minder goed bij wie een hoortoestel draagt of alleen wil bellen.
+De Senifone S1 past bij een ouder die wil appen, met een noodoproep die gewoon familie opbelt. Drukt uw vader of moeder vijf keer snel op de aan/uit-knop, dan belt de S1 volgens de handleiding de contacten met een groen belicoon. Wie zo gebeld wordt, heeft geen app nodig. Draagt uw ouder een hoortoestel of wil hij of zij met een echte knop opnemen, kijk dan eerst naar de Doro Aurora A30.
 
-## Wat is de Senifone S1?
+## Senifone S1 of Doro Aurora A30: wat geeft de doorslag?
 
-Volgens senifone.nl is de S1 het enige toestel van Senifone. Het draait Android 13 met SeniOS, een eenvoudig startscherm over Android. Op het startscherm staan grote knoppen en foto's van vaste contacten. Uw vader of moeder tikt op een gezicht en belt.
+Kies de S1 ook als u vanaf thuis een nieuw contact op de telefoon van uw ouder wilt zetten. Met de familie-app beheert u voorlopig één toestel per account. Kies de [Doro Aurora A30](/producten/doro-aurora-a30/) als uw vader of moeder een hoortoestel draagt of liever met een echte knop opneemt.
 
-Omdat de Google Play Store erop staat, werkt WhatsApp. U zet het er zelf op via de Play Store. Dat geldt ook voor andere apps, zoals een bank-app of buienradar. Meer over toestellen met WhatsApp leest u in [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
+De noodknop van de A30 belt niemand. Hij stuurt via internet een alarm naar helpers met de app Response by Doro. De eerste helper die het alarm bevestigt, ziet de laatst bekende plek en kan uw ouder bellen.
 
-## Wat zit erop, volgens de fabrikant?
+Wil uw ouder een gesprek met een echte knop aannemen, dan heeft de A30 een groene beltoets onder het scherm. Voor de S1 beschrijft de handleiding niet hoe u met de hand opneemt. Eén bol-koper noemt het een "overzichtelijk beginscherm", maar vond opnemen lastig en de terugpijl klein. Voor vaste bellers kunt u op de S1 wel automatisch opnemen aanzetten.
 
-- **Scherm:** 6,53 inch, groot genoeg voor grote letters en videobellen.
-- **Accu:** 5000 mAh (milliampère-uur: hoe hoger, hoe langer de accu meegaat). Senifone noemt 2 tot 4 dagen.
-- **Camera:** 13 MP achter en 5 MP voor.
-- **Opslag:** twee uitvoeringen, 32 GB met 2 GB werkgeheugen en 64 GB met 4 GB. Een geheugenkaart tot 512 GB past erbij.
-- **Netwerk:** 4G, twee simkaarten, zonder simlock.
-- **Opladen:** via Micro-USB, een oudere stekker die maar op één manier in het toestel past. Lader en kabel zitten in de doos. Een oplaadschaal is er niet.
+Doro noemt voor de A30 een hoortoestelklasse, Senifone voor de S1 niet. De S1 kost wel minder dan de A30.
 
-De S1 heeft geen NFC, de chip voor contactloos betalen. Contactloos betalen met de telefoon kan dus niet.
+Kopers van de A30 zijn het vaakst te spreken over de bediening: 12 prijzen hem, 4 zijn er kritisch over. *(26 kopersreviews bij Belsimpel, Darty, Fnac, Orange, Sosh en Amazon.de, vooral uit Frankrijk en Duitsland, september 2025 tot november 2026, gelezen op 1 december 2026.)*
 
-## Hoe werkt de SOS-knop?
+## Wat gebeurt er als uw vader of moeder SOS gebruikt?
 
-Op het startscherm staat een rode SOS-knop. Volgens de handleiding kan uw vader of moeder hem ook activeren door vijf keer op de aan/uit-knop te drukken. Dat is handig als het scherm niet meteen te zien is.
+| Bij nood | Senifone S1 | Doro Aurora A30 | Emporia SMART.8 |
+|---|---|---|---|
+| Uw ouder | Drukt 5 keer snel op de aan/uit-knop, ook als de telefoon vergrendeld is. Wacht de aftelling af. | Houdt de knop achterop 3 seconden vast. | Houdt de knop achterop 3 seconden vast. Of dat ook met het scherm uit werkt, staat niet in de handleiding. |
+| De telefoon | Belt volgens de handleiding de contacten met een groen belicoon. Stuurt een sms met de plek als u dat aanzet. | Stuurt via internet een alarm met de laatst bekende plek naar de app. Belt zelf niet. | Belt de opgeslagen noodcontacten na elkaar. |
+| De helper | Neemt op. Een app is niet nodig. | Bevestigt het alarm, ziet de plek en kan uw ouder bellen. | Neemt op, hangt op en belt meteen terug. De SMART.8 neemt dat gesprek zelf aan. |
+| Vooraf | SOS aan, ook de route via de aan/uit-knop. Bij de noodcontacten het belicoon op groen. Sms en plek aan als u die wilt. | Internet op de A30. Een account voor uw ouder en elke helper. Helper met de app. | Eenvoudige modus en de knop op Noodoproep. Eerst 1 tot 5 noodcontacten opslaan, dan het noodsysteem inschakelen. Zonder opgeslagen contact belt de knop volgens Emporia 112. |
 
-Een valdetectie noemt Senifone nergens. De Companion App kan wel een melding geven bij inactiviteit. Dat is iets anders dan een valmelding.
+Op de S1 staat ook de optie Automatisch bellen. Volgens de handleiding belt die de hulpdiensten, dus zet hem alleen aan als u dat wilt. Wie liever op het scherm drukt, houdt de rode SOS-knop op het startscherm ingedrukt.
 
-## Wat kan familie op afstand doen?
+Probeer de noodoproep na het instellen één keer samen uit, met Automatisch bellen uit. Zeg de noodcontacten vooraf dat het een proef is. De handleiding zegt niet wat er gebeurt als niemand opneemt, dus spreek af wie de telefoon altijd bij zich heeft.
 
-Hier zit de grootste kracht van de S1. Met de gratis Senifone Companion App, voor iPhone en Android, ziet u als kind:
+Gebruikt de familie ook de Companion App, dan komt daar een SOS-melding binnen. Daarvoor hebben de S1 en de telefoon van de helper internet nodig.
 
-- waar de telefoon is.
-- SOS- en batterijmeldingen.
-- of uw ouder een veilige zone verlaat.
+Senifone vermeldt geen valdetectie. Wilt u een melding zodra uw ouder valt, kies dan een toestel dat die functie uitdrukkelijk biedt. De Companion App kan wel na een vaste periode zonder gebruik op de S1 vragen of het goed gaat. Reageert uw ouder niet, dan krijgen de noodcontacten een waarschuwing; 's nachts staat die controle uit.
 
-U kunt ook contacten en het volume op afstand regelen. Daarnaast kan de klantenservice met een supportcode meekijken en het toestel op afstand bedienen.
+## Wat kan familie op afstand regelen?
 
-Let op: de Companion App is volgens Senifone nog in bèta. Dat betekent dat de app nog in ontwikkeling is. Per account kunt u nu één Senifone koppelen.
+Heeft uw moeder een nieuw nummer van de huisarts nodig? Met de gratis Companion App zet u het vanaf uw eigen telefoon in haar contacten. Aanpassen of weghalen kan ook, zonder dat u haar telefoon in handen hebt.
 
-## Wat schrijven kopers over de Senifone?
+Mist uw vader de beltoon, dan zet u zijn telefoon vanaf thuis harder. Zo blokkeert u ook onbekende bellers en zet u een herinnering voor zijn medicijnen. Verlaat de telefoon een zone die u kiest, dan krijgt u een melding met de plek.
 
-Op Trustpilot heeft Senifone een score van 3,8 uit 5, op basis van 1.074 reviews (stand 4 november 2026). Bijna de helft geeft vijf sterren, 13 procent geeft één ster.
+De app is volgens Senifone nog in bèta, en u koppelt per account één S1. Lukt het u niet, dan kan de klantenservice meekijken en de S1 op afstand bedienen. Uw ouder start die hulp zelf en geeft een supportcode door.
 
-Kopers noemen vaak de simpele bediening en een geduldige klantenservice.
+Bij de A30 ziet een helper in Response by Doro de status van de telefoon en past hij basisinstellingen aan. Voor meer hulp gebruikt Doro TeamViewer.
 
-De klachten gaan over drie dingen. Sommige kopers vinden de accu snel leeg en het toestel traag. Anderen vinden de Micro-USB-poort ouderwets. Een enkeling meldt dat e-mail laat of niet beantwoord werd. Trustpilot keurt niet elke review vooraf goed.
+## Wat schrijven kopers over de S1 zelf?
 
-## Voor wie past de Senifone S1?
+De score van Senifone op Trustpilot gaat vooral over bestellen, levering en de klantenservice. Voor uw keuze zeggen ervaringen met de telefoon zelf meer. Die zijn schaars; de voorbeelden hieronder komen elk van één koper.
 
-De S1 is sterk in bediening, veiligheid en wat hij kan. Bij horen blijft het onzeker. De S1 past bij uw vader of moeder als:
+Eén bol-koper noemt het een "mooi groot scherm", een andere prijst de "grote pictogrammen".
 
-- die WhatsApp, foto's en videobellen wil.
-- een groot scherm prettig is.
-- u als kind graag op afstand meehelpt.
-- die een telefoon met contactfoto's fijner vindt dan een lijst met namen.
+Eén Trustpilot-koper schrijft dat de "Raboapp niet werkt", zonder te zeggen waarom. Moet uw vader of moeder met de telefoon bankieren, probeer de bank-app dan meteen na aankoop.
 
-## Voor wie past hij niet?
+Het eenvoudige startscherm is software van Senifone. Eén koper op Kieskeurig schrijft dat na een fabrieksreset "het programma van Senifone eruit" was, en dat opnieuw installeren geld kostte. Bel bij problemen dus eerst de klantenservice, voordat u de telefoon zelf terugzet.
 
-- **Wie een hoortoestel draagt.** Senifone vermeldt geen HAC-klasse, de M- en T-waarde die aangeeft hoe goed een telefoon samenwerkt met een hoortoestel. Een [Doro Aurora A30](/producten/doro-aurora-a30/) of [Emporia SMART.8](/producten/emporia-smart-8/) noemt die wel. Zie ook [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
-- **Wie alleen wil bellen.** Een smartphone is dan meer dan nodig. Een [simpele telefoon](/simpele-telefoon-voor-ouderen/) met toetsen is rustiger.
-- **Wie lang updates verwacht.** Android 13 is niet de nieuwste versie. Emporia belooft voor de [SMART.7lite](/producten/emporia-smart-7lite/) updates voor minimaal vijf volgende Android-versies. Samsung belooft voor de [Galaxy A18](/producten/samsung-galaxy-a18/) beveiligingsupdates tot eind oktober 2032.
-- **Wie graag in een oplaadschaal zet.** De S1 laadt via een kabel. Een losse magnetische kabel is wel te koop bij Senifone.
+*13 gelezen ervaringen met de S1 bij bol, Trustpilot en Kieskeurig, oktober 2022 tot juni 2026, gelezen op 1 december 2026.*
 
-Twijfelt u tussen de S1 en een Doro? Lees [Senifone of Doro](/senifone-vs-doro/). Wilt u meer opties naast elkaar? Bekijk [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/).
+## Werkt de S1 met een hoortoestel?
 
-## Waar is de Senifone S1 te koop?
+Senifone geeft voor de S1 geen hoortoestelklasse op. Het merk schrijft alleen dat veel hoortoestellen via Bluetooth koppelen.
 
-De S1 is te koop bij senifone.nl, MediaMarkt en bol. De actuele prijzen ziet u in het prijsblok op deze pagina. Er zijn twee uitvoeringen: 32 GB met 2 GB werkgeheugen en 64 GB met 4 GB.
+Eén Trustpilot-koper kreeg een Widex Magnify gekoppeld, maar het geluid werd "niet naar het gehoorapparaat gestreamd". Senifone antwoordt daar dat Widex de combinatie compatibel noemt. Wilt u tijdens het bellen geluid rechtstreeks in het hoortoestel, probeer dat dan meteen na aankoop met het toestel van uw ouder.
 
-Welke kiest u? Belt uw vader of moeder vooral en stuurt die af en toe een bericht, dan is 32 GB genoeg. Komen er veel WhatsApp-foto's en filmpjes binnen, neem dan 64 GB. Senifone noemt die de populairste keuze en zegt zelf dat de 32 GB-uitvoering langzamer is en sneller vol raakt.
+Is een bekende klasse voor u een voorwaarde, kijk dan naar de A30 of de [Emporia SMART.8](/producten/emporia-smart-8/). Beide noemen M4/T4, en de SMART.8 stuurt het gesprek ook rechtstreeks naar een geschikt hoortoestel. Meer leest u bij [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
-Op de S1 zit 2 jaar garantie op defecten die u niet zelf veroorzaakt. Kijk bij aankoop in de voorwaarden van de winkel hoe lang u de telefoon mag terugsturen.
+## Hoe lang gaat de accu mee?
 
-## Wat verschilt er tussen MediaMarkt, bol en senifone.nl?
+Senifone geeft twee antwoorden. Op de eigen site noemt het merk twee tot vier dagen.
 
-Wat verschilt, is de uitvoering die u vindt en de tekst op de winkelpagina.
+Op MediaMarkt, waar Senifone zelf de tekst schrijft, staat "ruim een dag". Ga uit van de kortste belofte en leg de telefoon elke avond aan de lader.
 
-- **senifone.nl** verkoopt beide uitvoeringen. Daar vindt u ook de Companion App. De handleiding zet Senifone online op manual.senifone.com.
-- **MediaMarkt:** verkoopt beide uitvoeringen in zwart. Artikel 180770099 is 32 GB, artikel 180770098 is 64 GB. Let op: in het webadres van de 64 GB-pagina staat ook 32 GB, dus kijk naar de titel. De tekst komt van Senifone als verkoper. Daarin staat dat de accu "ruim een dag" meegaat, terwijl senifone.nl 2 tot 4 dagen noemt. Ook staat er dat de S1 geschikt is voor een hoortoestel, maar zonder HAC-klasse.
-- **bol:** volgens prijsvergelijker Smartphone.expert staan hier beide uitvoeringen.
+Opladen gaat via Micro-USB, een oudere stekker die maar op één manier past. Senifone verkoopt los een magnetische oplaadkabel; een oplaadschaal is er niet. De A30 en de SMART.8 kunnen draadloos laden.
 
-Draagt uw vader of moeder een hoortoestel, reken dan niet op de belofte in de winkeltekst. Lees eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+## Wanneer laat u de S1 liggen?
 
-De S1 naast Emporia staat bij [Senifone of Emporia](/senifone-vs-emporia/), en naast een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Alle seniorentelefoons naast elkaar vindt u op [seniorentelefoons vergelijken](/seniorentelefoons/).
+- **Uw ouder draagt een hoortoestel en u wilt zekerheid vooraf.** Zonder klasse weet u het pas na een proef.
+- **Uw ouder wil alleen bellen.** Een [simpele telefoon](/simpele-telefoon-voor-ouderen/) met toetsen heeft minder schermen om in te verdwalen.
+- **Uw ouder wil met de telefoon betalen.** De S1 heeft geen NFC, dus contactloos betalen kan niet. De A30 en de SMART.8 hebben het wel.
+- **U wilt met een nieuwere Android-versie beginnen.** De S1 draait Android 13; dan past de SMART.8 beter.
+- **U wilt twee ouders in één account volgen.** De Companion App koppelt nu één S1 per account.
+
+## Welke uitvoering koopt u, en waar?
+
+| Uitvoering | 32 GB | 64 GB |
+|---|---|---|
+| Werkgeheugen | 2 GB. | 4 GB. |
+| Past bij | Vooral bellen en af en toe een bericht. | Veel WhatsApp-foto's en filmpjes. |
+
+Kies de ruimere uitvoering als uw ouder veel foto's en filmpjes bewaart; volgens Senifone is de kleinere ook trager. Een geheugenkaart geeft extra opslag, maar maakt de telefoon niet sneller.
+
+U koopt de S1 bij senifone.nl, MediaMarkt en bol. Wilt u bij MediaMarkt de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina; het webadres noemt de kleinere.
+
+Op de S1 zit twee jaar garantie op defecten die u niet zelf veroorzaakt. Hoe lang u hem mag terugsturen, staat in de voorwaarden van de winkel.
+
+Twijfelt u vooral over hulp op afstand? Vergelijk dan [Senifone en Doro](/senifone-vs-doro/). Alle toestellen naast elkaar ziet u bij [seniorentelefoons vergelijken](/seniorentelefoons/).
