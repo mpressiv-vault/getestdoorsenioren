@@ -65,11 +65,13 @@ sources:
   - label: "Emporia SIMPLICITYglam.4G, productpagina Emporia"
     url: "https://www.emporia.eu/nl-nl/products/simplicityglam-4g"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 25 mobiele telefoons, bij 12 een oplaadschaal in de doos (de oude telling van 10 klopte niet meer), bij 1 een bevestigde stekker voor het stopcontact. Bij de Emporia SMART.7lite gaat het om de handleiding van de huidige versie."
 vergeleken_met:
   - url: "https://www.oudersvannu.nl/producten/speelgoed/15x-cadeaus-om-opa-en-oma-te-bedanken-voor-alles-wat-ze-doen"
     gelezen: 2026-11-30
@@ -81,7 +83,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Eén cadeau: een familiekrantje op abonnement. Geen vergelijking, niets over telefoons of retourregels."
 informatiewinst:
-  - wat: "Telling over alle 24 mobiele toestellen in products.json: bij 9 zit geen stekker in de doos, bij 1 wel, bij 14 is het in ons overzicht onbekend; bij 10 zit een oplaadschaal in de doos. Geen van de drie gaat over wat er in de doos zit."
+  - wat: "Telling over alle 25 mobiele toestellen in products.json: bij 10 ontbreekt de stekker, bij 1 zit hij erbij en bij 14 is het onzeker; bij 12 zit een oplaadschaal in de doos. Geen van de drie gaat over wat er in de doos zit."
     soort: vergelijkingsdata
     sectie: "Wat zit er in de doos, en wat niet?"
     bron: "products.json"
@@ -133,10 +135,10 @@ Alle punten waarop wij vergelijken, staan op [zo vergelijken wij](/zo-vergelijke
 
 ## Wat zit er in de doos, en wat niet?
 
-Wij bekeken op papier wat er bij de 24 mobiele telefoons in ons overzicht in de doos zit. Op twee punten verschillen ze sterk.
+Wij bekeken op papier wat er bij de 25 mobiele telefoons in ons overzicht in de doos zit. Op twee punten verschillen ze sterk.
 
-- **Stekker voor het stopcontact: bij 9 van de 24 niet.** Dat geldt voor de drie Doro Aurora's, vijf toestellen van Emporia en de SeniorenTab S616. Alleen Senifone zegt dat de stekker erbij zit. Bij de andere 14 is het in ons overzicht onbekend.
-- **Oplaadschaal: bij 10 van de 24 in de doos.** Dat zijn vooral de klaptelefoons en toetsentelefoons van Doro en Emporia. Bij de Emporia SMART.7lite staat dat in de handleiding van de vorige versie.
+- **Stekker voor het stopcontact: bij 10 van de 25 ontbreekt hij.** Dat zijn de drie Doro Aurora's, de Doro Leva X10, vijf Emporia's en de SeniorenTab S616. Bij de Senifone S1 zit hij erbij. Bij de overige 14 is het onzeker, ook bij de TT970.
+- **Oplaadschaal: bij 12 van de 25 in de doos.** Dat zijn vooral de klaptelefoons en toetsentelefoons van Doro en Emporia. Van de smartphones zijn het de Emporia SMART.7lite, volgens de handleiding van de huidige versie, en het klapmodel [TTfone TT970](/producten/ttfone-tt970/).
 - **Simkaart: bij de SMART.8 niet.** De handleiding zegt het letterlijk. Bij de Leva E22 kan er volgens Doro een simkaart bij zitten, afhankelijk van wat er wordt meegeleverd. De andere toestellen hebben we hierop niet nagekeken.
 
 Ontbreekt de stekker, kijk dan eerst of een lader die al in huis is past. Past die niet, koop dan een losse. De SMART.8 vraagt volgens de handleiding een USB-C-stekker van minimaal 15 watt.

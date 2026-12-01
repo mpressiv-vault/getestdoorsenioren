@@ -40,11 +40,13 @@ sources:
   - label: "Apple: beperkte garantie Nederland (één jaar)"
     url: "https://www.apple.com/legal/warranty/products/netherlands-universal-warranty.html"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: acht seniorensmartphones, waarvan zes met een SOS-knop op de achterkant."
 vergeleken_met:
   - url: "https://www.iphoned.nl/koopadvies/telefoon-voor-ouderen/"
     gelezen: 2026-11-30
@@ -68,7 +70,7 @@ informatiewinst:
     soort: handleiding
     sectie: "Wie mag uw vader of moeder bellen?"
     bron: "https://support.apple.com/nl-nl/guide/assistive-access-iphone/devcd5016d312/ios"
-  - wat: "De iPhone 17e naast de zeven seniorensmartphones in products.json: geen SOS-knop (vijf seniorensmartphones hebben er een op de achterkant), 1 jaar Apple-garantie tegen 2 jaar bij Doro, Emporia en Senifone, geen M- of T-klasse."
+  - wat: "De iPhone 17e naast de acht seniorensmartphones in products.json: geen SOS-knop (zes seniorensmartphones hebben er een op de achterkant), 1 jaar Apple-garantie tegen 2 jaar bij Doro, Emporia, Senifone en TTfone, geen M- of T-klasse."
     soort: vergelijkingsdata
     sectie: "Apple iPhone 17e: voor wie in een iPhone-familie een helper heeft"
     bron: "products.json"
@@ -144,7 +146,7 @@ Apple somt het zelf op. Voor de helper zijn dit de punten die later tellen:
 
 <div data-product="apple-iphone-17e"></div>
 
-De 17e is de iPhone die in ons overzicht staat. Naast de zeven seniorensmartphones valt hij op drie punten anders uit. Er zit geen SOS-knop op; vijf seniorensmartphones hebben er een op de achterkant. Apple geeft één jaar garantie, naast de wettelijke rechten; Doro, Emporia en Senifone noemen twee jaar. En Apple geeft geen M- of T-klasse voor het hoortoestel, wel een telefoonspoel en koppeling met Made for iPhone-hoortoestellen.
+De 17e is de iPhone die in ons overzicht staat. Naast de acht seniorensmartphones valt hij op drie punten anders uit. Er zit geen SOS-knop op; zes seniorensmartphones hebben er een op de achterkant. Apple geeft één jaar garantie, naast de wettelijke rechten; Doro, Emporia, Senifone en TTfone noemen twee jaar. En Apple geeft geen M- of T-klasse voor het hoortoestel, wel een telefoonspoel en koppeling met Made for iPhone-hoortoestellen.
 
 Wat hij wel meebrengt: hij is bestand tegen onderdompelen (IP68). Het grootste voordeel geldt voor elke iPhone, niet alleen de 17e: hij werkt zoals de iPhones van de kinderen. Woont er een kind of kleinkind dichtbij met een iPhone, dan helpt dat bij elke vraag. Het is wel de duurste smartphone in ons overzicht; de actuele prijs staat op de [productpagina](/producten/apple-iphone-17e/).
 

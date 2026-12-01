@@ -26,7 +26,7 @@ picks:
     reden: "Een Android-smartphone in klapvorm met verlichte toetsen. WhatsApp zet u er zelf op via de Play Store."
 faq:
   - q: "Kan een klaptelefoon WhatsApp?"
-    a: "Geen van de acht gewone klaptelefoons op deze pagina kan WhatsApp. Ze draaien op een eigen systeem zonder appwinkel, en WhatsApp werkt volgens WhatsApp alleen op Android en iPhone. Wil uw vader of moeder het klapmodel houden en toch appen, dan is de Doro Aurora A20 de enige in ons overzicht: dat is een smartphone die dichtklapt."
+    a: "Geen van de acht gewone klaptelefoons op deze pagina kan WhatsApp. Ze draaien op een eigen systeem zonder appwinkel, en WhatsApp werkt volgens WhatsApp alleen op Android en iPhone. Wil uw vader of moeder het klapmodel houden en toch appen, dan zijn er in ons overzicht twee: de Doro Aurora A20 en de TTfone TT970. Dat zijn smartphones die dichtklappen."
   - q: "Is de Nokia 2660 Flip nog te koop?"
     a: "Bij HMD niet meer. Op de pagina van de Nokia 2660 Flip staat dat het toestel is stopgezet. De HMD 2660 Flip 4G is de opvolger, met een buitenscherm en een noodtoets. Voor een hoortoestel is dat een punt: HMD geeft voor de nieuwe versie geen hoortoestelklasse op."
   - q: "Welke klaptelefoon werkt het best met een hoortoestel?"
@@ -73,13 +73,15 @@ sources:
   - label: "WhatsApp: ondersteunde apparaten"
     url: "https://faq.whatsapp.com/1150261202542208/"
 published: 2026-11-05
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-05
     wat: "Eerste versie"
   - datum: 2026-11-30
     wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf. De handleidingen van de Emporia JOY-LTE gevonden: er zit een tafellader in de doos (nu zes van de acht met schaal), en de noodknop belt tot vijf nummers en moet eerst aan. Bij de plek in de noodsms van de L30 staan de voorwaarden erbij. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-01
+    wat: "De Doro Aurora A20 is niet meer de enige smartphone met klep en WhatsApp in ons overzicht: de TTfone TT970 kwam erbij."
 vergeleken_met:
   - url: "https://mijnzorgwinkel.nl/klaptelefoon-of-smartphone-senioren/"
     gelezen: 2026-11-05
@@ -215,6 +217,7 @@ Reken wel op meer instellen dan bij de acht klapmodellen hierboven. Een lader zi
 ## Ook goed, maar niet onze keuze
 
 - **Emporia JOY-LTE:** buitenscherm, M4/T4 en een tafellader in de doos, net als de Leva E30. Wij kiezen de E30, omdat een helper daar alleen hoeft op te nemen; bij de JOY-LTE moet hij ophangen en terugbellen.
+- **[TTfone TT970](/producten/ttfone-tt970/):** net als de A20 een smartphone die dichtklapt, met WhatsApp er al op. Letters typt u met de cijfertoetsen, maar er zit geen Google op. Beide staan naast elkaar op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ## Kies zo
 

@@ -61,6 +61,10 @@ sources:
     url: "https://emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
   - label: "Senifone, handleiding SOS"
     url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Samsung Galaxy A15/A16/A17, Nederlandse gebruikershandleiding (SOS noodgeval, Delen in noodgeval)"
+    url: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
+  - label: "Samsung Galaxy A18 (SM-A185F), Nederlandse gebruikershandleiding (SOS noodgeval, Delen in noodgeval)"
+    url: "https://downloadcenter.samsung.com/content/UM/202610/20261001184405381/SM-A185F_DS_UG_Open_17_Dut_Rev.1.0_261001.pdf"
   - label: "Apple: met SOS-noodmelding contact opnemen met de hulpdiensten op de iPhone"
     url: "https://support.apple.com/nl-nl/guide/iphone/iph3c99374c/ios"
   - label: "Fysic FX-9000, productpagina Fysic (geen noodknop)"
@@ -70,11 +74,13 @@ sources:
   - label: "Rijksoverheid: wanneer krijg ik personenalarmering voor thuis vergoed?"
     url: "https://www.rijksoverheid.nl/onderwerpen/zorg-en-ondersteuning-thuis/vraag-en-antwoord/wanneer-krijg-ik-personenalarmering-voor-thuis-vergoed"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 18 van de 25 mobiele telefoons met een aparte noodknop, bij 8 kan de plek mee. 5 hebben een noodfunctie zonder aparte knop, ook de drie Samsungs. De TT970 bij de alternatieven."
 vergeleken_met:
   - url: "https://www.bcc.nl/koopgids/mobiele-telefoon-voor-senioren"
     gelezen: 2026-11-30
@@ -98,7 +104,7 @@ informatiewinst:
     soort: handleiding
     sectie: "Hoe test u de noodknop zonder dat 112 wordt gebeld?"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
-  - wat: "Telling over alle toestellen: 17 van de 24 mobiele telefoons hebben een aparte knop op de behuizing; 2 hebben geen aparte knop maar wel een noodfunctie via gewone knoppen of het scherm (Senifone S1, iPhone 17e); bij 3 Samsungs vonden wij geen bron per model; bij 2 is het onbekend. Bij zeven van de zeventien modellen is bevestigd dat de plek mee kan gaan: bij vier Leva's (L10, L20, L30 en X10) als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken, en bij drie Aurora's via de app; van de 3 huistelefoons heeft er 1 een SOS-toets. De Fysic FX-9000 heeft volgens Fysic geen noodknop."
+  - wat: "Telling over alle toestellen: 18 van de 25 mobiele telefoons hebben een aparte knop op de behuizing; 5 hebben een noodfunctie via het scherm of de gewone knoppen (Senifone S1, iPhone 17e, Galaxy A17, A17 5G en A18); bij 2 is het onbekend. Bij acht van de achttien modellen is bevestigd dat de plek mee kan gaan: bij vier Leva's (L10, L20, L30 en X10) als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken, bij drie Aurora's via de app, en bij de TTfone TT970 als de simkaart bij mobiel bereik kan sms'en en er daarnaast wifi of mobiele data is; van de 3 huistelefoons heeft er 1 een SOS-toets. De Fysic FX-9000 heeft volgens Fysic geen noodknop."
     soort: vergelijkingsdata
     sectie: "Welke telefoons in ons overzicht hebben een noodknop?"
     bron: "products.json"
@@ -106,7 +112,7 @@ informatiewinst:
     soort: situatie-oordeel
     sectie: "Is een noodknop op de telefoon genoeg?"
     bron: "https://www.rijksoverheid.nl/onderwerpen/zorg-en-ondersteuning-thuis/vraag-en-antwoord/wanneer-krijg-ik-personenalarmering-voor-thuis-vergoed"
-  - wat: "Wat we niet konden vinden: hoe de noodtoets van de HMD 2660 Flip werkt, bij Senifone de volgorde van bellen en wat er gebeurt als niemand opneemt, en een bron van Samsung over de noodfunctie van de Galaxy A18."
+  - wat: "Onbekend blijft hoe de noodtoets van de HMD 2660 Flip werkt. Bij Senifone vonden we de belvolgorde niet en ook niet wat er gebeurt als niemand opneemt."
     soort: onbekend-benoemd
     sectie: "Ook goed, maar niet onze keuze"
     bron: "https://manual.senifone.com/nl/docs/sos/"
@@ -131,17 +137,16 @@ Woont uw vader of moeder alleen en wonen de kinderen ver weg? Dan is een telefoo
 
 ## Welke telefoons in ons overzicht hebben een noodknop?
 
-Wij zetten 24 mobiele telefoons en 3 huistelefoons naast elkaar. Een aparte noodknop is iets anders dan een noodfunctie onder de gewone knoppen. Zo ziet het eruit:
+Wij zetten 25 mobiele telefoons en 3 huistelefoons naast elkaar. Een aparte noodknop is iets anders dan een noodfunctie onder de gewone knoppen. Zo ziet het eruit:
 
-- **Aparte noodknop op de behuizing: 17 van de 24 mobiele telefoons.** Alle Doro Leva's, alle Emporia's, de drie Doro Aurora's en de HMD 2660 Flip.
-- **Geen aparte knop, wel een noodfunctie: 2.** De Senifone S1, met een knop op het scherm of vijf keer de aan/uit-knop. De iPhone 17e, met de zijknop en een volumeknop tegelijk, of vijf keer de zijknop als u dat aanzet.
-- **Geen aparte knop, werking niet nagelopen: 3.** De drie Samsungs. Een bron van Samsung over de noodfunctie van precies deze modellen vonden wij niet.
+- **Aparte noodknop op de behuizing: 18 van de 25 mobiele telefoons.** Alle Doro Leva's, alle Emporia's, de drie Doro Aurora's, de HMD 2660 Flip en de TTfone TT970.
+- **Geen aparte knop, wel een noodfunctie: 5.** Bij de Senifone S1 gebruikt u het scherm of de aan/uit-knop. Bij de iPhone 17e gebruikt u de gewone knoppen. Bij de Galaxy A17, A17 5G en A18 kan de zijknop het ingestelde noodnummer bellen. Kijk in de instellingen welk nummer daar staat.
 - **Onbekend: 2.** Bij de SeniorenTab is niet bekend of het een echte knop is, en HMD noemt bij de 3210 geen noodknop.
 - **Huistelefoon met SOS-toets: 1 van de 3.** Alleen de Gigaset E720. De Fysic FX-9000 heeft volgens Fysic geen noodknop, en Alecto noemt er geen bij de CW30.
 
 Wie er gewaarschuwd wordt, verschilt ook. De Doro Leva's, de Gigaset E720 en de eenvoudige Emporia-telefoons bellen de ingestelde nummers. Op de SMART.8 en SMART.7lite werkt dat in de eenvoudige emporia-stand als de knop op Noodoproep staat. De Aurora's sturen een melding naar een app. Na het noodgesprek stuurt de iPhone een bericht naar uw ingestelde noodcontacten, tenzij u dat annuleert. Uw locatie gaat mee als die beschikbaar is. Bij de Senifone hangt het af van de instellingen.
 
-Bij 7 van de 17 toestellen met een aparte knop vonden wij bevestigd dat de plek mee kan gaan. Bij de vier Leva's (L10, L20, L30 en X10) kan de plek mee als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken. De drie Aurora's sturen de plek via de app. Ook de Senifone en de iPhone kunnen de plek sturen.
+Bij 8 van de 18 toestellen met een aparte knop vonden wij bevestigd dat de plek mee kan gaan. Bij de vier Leva's (L10, L20, L30 en X10) kan de plek mee als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken. De drie Aurora's sturen de plek via de app. De TT970 kan de plek in een tweede sms sturen. De simkaart moet bij mobiel bereik kunnen sms'en. Voor de plek is ook wifi of mobiele data nodig. Ook de Senifone en de iPhone kunnen de plek sturen.
 
 ## Wat gebeurt er als uw vader of moeder op de knop drukt?
 
@@ -255,8 +260,9 @@ Dat vraagt meer dan bij een gewone noodknop. Uw vader of moeder heeft internet o
 - **Doro Leva X10:** de X10 kan de plek meesturen als Positie SMS aanstaat en mobiele data beschikbaar zijn. Familie kan de plek ook per sms opvragen. Bedoeld voor geheugenproblemen; meer op [telefoon voor dementie](/telefoon-voor-dementie/).
 - **Emporia JOY-LTE:** de JOY-LTE belt de ingestelde helpers op dezelfde manier als de SIMPLICITY-LTE. Volgens de handleiding werkt de knop ook als de telefoon dichtgeklapt is.
 - **Senifone S1:** een SOS-knop op het scherm, of vijf keer de aan/uit-knop, ook als het scherm op slot zit. De plek kan mee, en met Automatisch bellen belt hij hulpdiensten. In welke volgorde hij contacten belt en wat er gebeurt als niemand opneemt, staat niet in de handleiding.
-- **Samsung Galaxy A18:** geen aparte knop. Hoe de noodfunctie op dit model met de huidige software werkt en wie er gewaarschuwd wordt, vonden wij niet in een bron van Samsung.
+- **Samsung Galaxy A18:** geen aparte knop. De zijknop kan het vooraf ingestelde noodnummer bellen. Met Delen in noodgeval kan de telefoon uw plek een tijdlang naar uw noodcontacten sturen.
 - **HMD 2660 Flip 4G:** heeft een noodtoets, maar de handleiding legt niet uit wat die doet.
+- **[TTfone TT970](/producten/ttfone-tt970/):** een klapmodel met WhatsApp en een knop op de achterkant die familie eerst aanzet. Hij sms't tot vijf nummers en belt ze daarna om de beurt; ook hier stopt een voicemail de reeks. Daarvoor zijn een actieve simkaart, mobiel bereik en zo nodig beltegoed nodig. Over 112 zegt de handleiding niets. Meer op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ## Wat we niet aanraden als noodtelefoon
 

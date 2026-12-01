@@ -50,11 +50,13 @@ sources:
   - label: "Emporia SMART.7lite, productpagina (VoLTE, VoWiFi, nano-simkaart)"
     url: "https://www.emporia.eu/nl-nl/products/smart-7lite"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: bij 12 van de 25 mobiele toestellen een schaal in de doos. De SMART.7lite is niet meer de enige smartphone met een oplaadstation in de doos."
 vergeleken_met:
   - url: "https://mybestsim.com/nl/vaste-telefoon-met-simkaart-koopgids-2026/"
     gelezen: 2026-11-30
@@ -74,7 +76,7 @@ informatiewinst:
     soort: situatie-oordeel
     sectie: "Wat weet 112 van uw adres?"
     bron: "https://www.acm.nl/nl/publicaties/acm-alarmnummer-112-nu-bij-alle-telecomaanbieders-bereikbaar-wifi-bellen-en-4g"
-  - wat: "Uit products.json: geen enkel tafeltoestel met simkaart; de drie huistelefoons werken niet met een simkaart; bij 11 van de 24 mobiele toestellen vermeldt ons overzicht een schaal in de doos, bij 5 is dat onbekend; controleer welke set de winkel levert. Voor de drie gekozen toestellen nagekeken op de Doro-site en in de handleiding van de huidige SMART.7lite. Met een oordeel welke daarvan als vast toestel thuis werkt."
+  - wat: "Uit products.json: geen enkel tafeltoestel met simkaart; de drie huistelefoons werken niet met een simkaart; bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos, bij 5 is dat onbekend; controleer welke set de winkel levert. Voor de drie gekozen toestellen nagekeken op de Doro-site en in de handleiding van de huidige SMART.7lite. Met een oordeel welke daarvan als vast toestel thuis werkt."
     soort: vergelijkingsdata
     sectie: "Welke toestellen uit ons overzicht komen in de buurt?"
     bron: "products.json"
@@ -144,7 +146,7 @@ Een tafeltoestel met simkaart is voor de meldkamer een mobiele telefoon. Het adr
 
 ## Welke toestellen uit ons overzicht komen in de buurt?
 
-Een echt tafeltoestel met simkaart staat niet in ons overzicht. Wat er wel in staat: mobiele telefoons met een oplaadschaal. Bij 11 van de 24 mobiele toestellen vermeldt ons overzicht een schaal in de doos. Bij 5 is dat onbekend. Controleer welke set de winkel levert. Voor de drie toestellen hieronder hebben we het nagekeken bij de fabrikant.
+Een echt tafeltoestel met simkaart staat niet in ons overzicht. Wat er wel in staat: mobiele telefoons met een oplaadschaal. Bij 12 van de 25 mobiele toestellen vermeldt ons overzicht een schaal in de doos. Bij 5 is dat onbekend. Controleer welke set de winkel levert. Voor de drie toestellen hieronder hebben we het nagekeken bij de fabrikant.
 
 Zet u de schaal op een vaste plek, dan staat de telefoon daar als een huistelefoon. Het verschil: hij kan ook mee, en hij heeft geen hoorn aan een snoer. Een stekker voor in het stopcontact zit er bij de E10 en E30 niet bij, schrijft Doro; die heeft u apart nodig.
 
@@ -172,7 +174,7 @@ De E10 kan geen WhatsApp en heeft geen internet nodig om te bellen. Voor wie de 
 
 <div data-product="emporia-smart-7lite"></div>
 
-Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan is de SMART.7lite de enige smartphone in ons overzicht waarbij we een oplaadstation in de doos vonden. Het staat bij de inhoud van de verpakking in de handleiding van de huidige versie, met Android 16. Bij de iPhone 17e en de Samsungs weten we het niet; de andere seniorensmartphones hebben geen schaal in de doos. Op de productpagina staat ook bellen via 4G en via wifi.
+Wil uw vader of moeder op een vaste plek ook WhatsApp lezen en videobellen? Dan is de SMART.7lite een van de twee smartphones in ons overzicht waarbij we een oplaadstation in de doos vonden. De andere is de [TTfone TT970](/producten/ttfone-tt970/), een klapmodel met een klein scherm; meer op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/). De handleiding van de SMART.7lite met Android 16 noemt het oplaadstation bij de inhoud van de doos. Bij de iPhone 17e en de Samsungs weten we het niet; de andere seniorensmartphones hebben geen schaal in de doos. Op de productpagina staat ook bellen via 4G en via wifi.
 
 **Voor wie wel:** wie vaste plek en appen wil combineren. **Voor wie niet:** wie een toestel zoekt dat net zo simpel is als een huistelefoon.
 

@@ -62,11 +62,13 @@ sources:
   - label: "Bright: herken een 2G-telefoon aan de netwerkbalkjes"
     url: "https://www.bright.nl/plusplus/2098913/kan-jouw-oma-straks-nog-wel-bellen-2g-gaat-eruit-dus-check-deze-alternatieven.html"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 25 mobiele toestellen. Bij de TT970 noemt TTfone bellen via 4G niet."
 vergeleken_met:
   - url: "https://www.kpn.com/2g"
     gelezen: 2026-11-30
@@ -151,12 +153,12 @@ Laat het netwerktype nooit op "Alleen 2G" of "3G/2G (Auto)" staan. Doro waarschu
 
 ## Welke seniorentelefoons noemen 4G-bellen?
 
-Alle 24 mobiele toestellen in ons overzicht werken op 4G of 5G. Maar of de fabrikant ook 4G-bellen noemt, verschilt. Dit vonden we in de handleidingen en op de productpagina's:
+Alle 25 mobiele toestellen in ons overzicht werken op 4G of 5G. Maar of de fabrikant ook 4G-bellen noemt, verschilt. Dit vonden we in de handleidingen en op de productpagina's:
 
 - **Doro Leva E10, L20 en X10.** De handleiding heeft een menu VoLTE, zoals hierboven beschreven.
 - **Doro Aurora A30.** De handleiding noemt het pictogram VoLTE, "bellen via het 4G-netwerk".
 - **Emporia SIMPLICITYglam.4G en SMART.7lite.** Op de productpagina staat VoLTE aangevinkt. Bij de SMART.7lite ook bellen via wifi.
-- **Niet genoemd:** de HMD 2660 Flip 4G noemt 2G, 3G en 4G, maar geen VoLTE. Ook bij de Emporia JOY-LTE en SMART.8 vonden we het niet op de productpagina.
+- **Niet genoemd:** de HMD 2660 Flip 4G noemt 2G, 3G en 4G, maar geen VoLTE. Ook bij de Emporia JOY-LTE en SMART.8 vonden we het niet op de productpagina. Bij de [TTfone TT970](/producten/ttfone-tt970/) noemt TTfone het niet met zoveel woorden; Amazon.nl noemt KPN, Vodafone en Odido.
 
 Niet genoemd betekent niet dat het niet kan. Het betekent dat u het controleert voor u het toestel geeft. Bij KPN gaat dat met 1204. Bij een andere provider kijkt u tijdens een gesprek of 4G of LTE blijft staan. Of u vraagt het de provider, met het precieze model erbij.
 

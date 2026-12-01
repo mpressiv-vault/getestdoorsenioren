@@ -30,9 +30,9 @@ faq:
   - q: "Is er een huistelefoon met grote toetsen en foto's?"
     a: "Ja, de Alecto CW30. Die heeft zes toetsen waar u een foto achter zet. Het is een telefoon met snoer, dus u loopt er niet mee door het huis."
   - q: "Zijn grote toetsen ook verlicht?"
-    a: "Niet altijd. Emporia, Gigaset en Fysic noemen verlichte toetsen. Doro noemt bij de Leva-toestellen veel contrast, maar in de handleiding vonden wij alleen verlichting van het scherm. Een koper die de FX-9000 Duo en een extra handset gebruikt, vindt de toetsverlichting door de witte kleur iets onduidelijk."
+    a: "Niet altijd. Emporia, Gigaset, Fysic en TTfone noemen verlichte toetsen. Doro noemt bij de Leva-toestellen veel contrast, maar in de handleiding vonden wij alleen verlichting van het scherm. Een koper die de FX-9000 Duo en een extra handset gebruikt, vindt de toetsverlichting door de witte kleur iets onduidelijk."
   - q: "Heeft een smartphone ook grote toetsen?"
-    a: "Alleen de Doro Aurora A20 heeft in ons overzicht een cijferblok met echte toetsen, en dat is verlicht. De Emporia SMART.8 komt met een hoes met vier functietoetsen, bijvoorbeeld om op te nemen of om vier favorieten te bellen. Een cijferblok is dat niet, en volgens de handleiding reageren die toetsen op de huid. Ook de SMART.7lite heeft vier functietoetsen op de hoes. Daarmee kunt u geen telefoonnummer intoetsen."
+    a: "Twee smartphones in ons overzicht hebben een cijferblok met echte toetsen, allebei klapmodellen: de Doro Aurora A20 en de TTfone TT970, allebei met verlichte toetsen. De Emporia SMART.8 komt met een hoes met vier functietoetsen, bijvoorbeeld om op te nemen of om vier favorieten te bellen. Een cijferblok is dat niet, en volgens de handleiding reageren die toetsen op de huid. Ook de SMART.7lite heeft vier functietoetsen op de hoes. Daarmee kunt u geen telefoonnummer intoetsen."
 sources:
   - label: "Emporia SIMPLICITY-LTE, handleiding (snelkeuzetoetsen, snelkiezen op nummertoetsen)"
     url: "https://www.emporiamobile.com/cdn/shop/files/V27.LTE.v3_BDA-V7_55816-NED.pdf"
@@ -59,11 +59,13 @@ sources:
   - label: "MediaMarkt: beste seniorensmartphone en -gsm (Doro Leva L10)"
     url: "https://www.mediamarkt.nl/nl/content/telefonie-wearables/smartphones/beste-seniorensmartphone-gsm"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "De TTfone TT970 toegevoegd: na de Doro Aurora A20 de tweede smartphone met een cijferblok met echte toetsen. Nu 6 toestellen met verlichte toetsen."
 vergeleken_met:
   - url: "https://www.belsimpel.nl/info/dossiers/senioren-telefoons"
     gelezen: 2026-11-30
@@ -75,7 +77,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Lijst uit oktober 2023 met deels verouderde toestellen. Noemt grote toetsen als uitgangspunt, maar niets over verlichting, sprekende toetsen of vaste telefoons."
 informatiewinst:
-  - wat: "Per toestel wat de fabrikant over de toetsen zegt: verlicht (5 toestellen), verhoogd (2 Emporia's), fototoetsen (alleen Alecto CW30), snelkiestoetsen (3 of 4 per toestel). Geen enkele fabrikant noemt de maat van een toets."
+  - wat: "Per toestel wat de fabrikant over de toetsen zegt: verlicht (6 toestellen, inclusief de TTfone TT970), verhoogd (2 Emporia's), fototoetsen (alleen Alecto CW30), snelkiestoetsen (3 of 4 per toestel). Geen enkele fabrikant noemt de maat van een toets."
     soort: vergelijkingsdata
     sectie: "Wat zeggen de fabrikanten over hun toetsen?"
     bron: "products.json"
@@ -99,7 +101,7 @@ Een telefoon met grote toetsen is er mobiel en vast. Mobiel kiest u voor wie ook
 
 Een maat in millimeters geeft geen enkele fabrikant op. Wat ze wel noemen, verschilt. Wij zetten het naast elkaar:
 
-- **Verlicht: 5 toestellen.** De Emporia SIMPLICITY-LTE en SIMPLICITYglam.4G, de Gigaset E720, de Fysic FX-9000 en het klaptoetsenbord van de Doro Aurora A20.
+- **Verlicht: 6 toestellen.** Naast de twee Emporia's, de Gigaset E720, de Fysic FX-9000 en de Doro Aurora A20 heeft ook de TTfone TT970 verlichte toetsen.
 - **Verhoogd: 2.** Alleen de twee Emporia's. Een verhoogde toets voelt u zonder te kijken.
 - **Ver uit elkaar en met veel contrast: de Doro Leva-lijn.** Of die toetsen ook verlicht zijn, staat niet in de handleiding. MediaMarkt noemt ze bij de L10 wel verlicht.
 - **Foto's op de toetsen: 1.** Alleen de Alecto CW30, met zes fototoetsen.
@@ -175,6 +177,7 @@ Het is een telefoon met snoer, dus zonder accu die leeg raakt. Verlichte toetsen
 - **Fysic FX-9000:** grote verlichte toetsen en vier snelkiestoetsen. Een koper die de FX-9000 Duo en een extra handset gebruikt, noemt de toetsverlichting in een review op fysic.nl door de witte kleur iets onduidelijk.
 - **Doro Leva X10:** vier snelkiestoetsen, maar geen pratende toetsen. Bedoeld voor wie het overzicht kwijtraakt.
 - **Doro Aurora A20:** echte, verlichte toetsen met een smartphone erachter. Meer op de [productpagina van de A20](/producten/doro-aurora-a20/).
+- **TTfone TT970:** ook een klapmodel met echte cijfertoetsen en WhatsApp. Volgens TTfone kunnen de toetsen hardop zeggen welk cijfer u indrukt. Meer op de [productpagina van de TT970](/producten/ttfone-tt970/) en bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ## Wat we niet aanraden voor grote toetsen
 
