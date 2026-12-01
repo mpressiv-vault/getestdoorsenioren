@@ -11,6 +11,10 @@ export const euro = (n?: number | null) =>
 export const datum = (d: Date | string) =>
   new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
 
+/** Korte datum voor smalle schermen: 30 nov 2026. */
+export const datumKort = (d: Date | string) =>
+  new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(d)).replace('.', '');
+
 const UTM = 'utm_source=getestdoorsenioren&utm_medium=referral&utm_campaign=vergelijking';
 
 /** Koopknoppen: partnerlink als die er is, anders gewone link met UTM. */
@@ -24,6 +28,20 @@ export function koopLinks(p: any): { label: string; url: string; affiliate: bool
 }
 
 export const yesNo = (v: any) => (v === true ? 'Ja' : v === false ? 'Nee' : v == null || v === 'onbekend' ? 'Onbekend' : String(v));
+
+/** Koopknoppen gesorteerd op prijs, laagste eerst (zonder prijs achteraan). */
+export const koopLinksOpPrijs = (p: any) => koopLinks(p).map((l, i) => ({ l, i })).sort((a, b) => (a.l.prijs ?? Infinity) - (b.l.prijs ?? Infinity) || a.i - b.i).map((x) => x.l);
+
+/** Hulp op afstand: bij null maar een gevulde toelichting niet "Onbekend", maar "Deels" of "Zie toelichting", met de toelichting erbij. */
+export function beheer(p: any): { waarde: string; detail?: string } {
+  const v = p?.beheer_op_afstand;
+  const d: string = (p?.beheer_detail ?? '').trim();
+  if (v === true || v === false) return { waarde: yesNo(v) };
+  if (!d || /^onbekend\b/i.test(d)) return { waarde: 'Onbekend' };
+  const kort = d.replace(/^deels\s*[,:]\s*/i, '');
+  const detail = kort.charAt(0).toUpperCase() + kort.slice(1).replace(/\s*$/, '') + (/[.!?]$/.test(kort.trim()) ? '' : '.');
+  return { waarde: /^deels\b/i.test(d) ? 'Deels' : 'Zie toelichting', detail };
+}
 
 import fs from 'node:fs';
 /** Productbeelden: studio (officiële foto op warme achtergrond) en sfeer (AI-beeld op basis van die foto). */

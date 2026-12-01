@@ -98,6 +98,17 @@ const over = [
         </nav>
       )}
     </header>
+    {subnav.length > 1 && (
+      <nav class="subnav-m" aria-label={`Onderwerp ${huidig!.titel} (mobiel)`}>
+        <div class="wrap snm-inner">
+          <a class="snm-h" href={huidig!.url}><svg width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 9h22M5 16h22M5 23h14"/></svg>{huidig!.titel}</a>
+          <details class="snm-d">
+            <summary>Alle gidsen</summary>
+            <div class="snm-panel"><ul>{subnav.map((m) => <li><a href={m.href} aria-current={path === m.href ? 'page' : undefined}>{m.label}</a></li>)}</ul></div>
+          </details>
+        </div>
+      </nav>
+    )}
     <main id="inhoud"><slot /></main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
@@ -121,9 +132,10 @@ const over = [
     </footer>
     <script>
       // Sluit het mobiele menu met Escape en na een klik op een anker.
-      const m = document.querySelector<HTMLDetailsElement>('.menu-m');
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && m?.open) { m.open = false; m.querySelector('summary')?.focus(); } });
-      document.addEventListener('click', (e) => { if (m?.open && !m.contains(e.target as Node)) m.open = false; });
+      // Geldt voor het hoofdmenu en de uitklaplijst van de onderwerpbalk.
+      const ms = [...document.querySelectorAll<HTMLDetailsElement>('.menu-m, .snm-d')];
+      document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; ms.forEach((m) => { if (m.open) { m.open = false; m.querySelector('summary')?.focus(); } }); });
+      document.addEventListener('click', (e) => { ms.forEach((m) => { if (m.open && !m.contains(e.target as Node)) m.open = false; }); });
     </script>
   </body>
 </html>

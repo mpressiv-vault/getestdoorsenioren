@@ -25,6 +25,19 @@ for (const e of all) {
   e.data.products.forEach((id: string) => telling.set(id, (telling.get(id) ?? 0) + 1));
 }
 const uitgelicht = [...allProducts].sort((a, b) => (telling.get(b.id) ?? 0) - (telling.get(a.id) ?? 0)).slice(0, 8);
+// Directe ingangen op het eerste scherm: elk onderwerp plus alle toestellen.
+const telArt = (n: number) => `${n} ${n === 1 ? 'artikel' : 'artikelen'}`;
+const ingangen = [
+  ...hubs.map((h) => ({ label: h.label, href: h.url, icoon: h.key, n: telArt(all.filter((e) => e.data.hub === h.key).length) })),
+  { label: 'Toestellen', href: '/producten/', icoon: 'toestellen', n: `Alle ${allProducts.length}` },
+];
+const svg = (d: string) => `<svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" focusable="false">${d}</svg>`;
+const ICOON: Record<string, string> = {
+  telefoons: svg('<rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 24.5h4"/>'),
+  mobiliteit: svg('<circle cx="9" cy="24" r="3.5"/><circle cx="24" cy="24" r="3.5"/><path d="M12.5 24h8M9 20.5l3.5-9h7.5l4 9M12.5 11.5 11 6H8M19 11.5V8h4"/>'),
+  wonen: svg('<path d="M4 15 16 5l12 10"/><path d="M7.5 12.5V27h17V12.5"/><path d="M13.5 27v-7h5v7"/>'),
+  toestellen: svg('<rect x="4" y="7" width="10" height="19" rx="2.5"/><rect x="18" y="7" width="10" height="19" rx="2.5"/><path d="M8 22.5h2M22 22.5h2"/>'),
+};
 const gebruikt = new Set<string>();
 const leadBeeld = artikelBeeld(lead, gebruikt);
 hubs.forEach((h) => h.beeld && gebruikt.add(h.beeld.src));
@@ -32,10 +45,23 @@ hubs.forEach((h) => h.beeld && gebruikt.add(h.beeld.src));
 <Base title="Getest door senioren: eerlijk vergelijken voor senioren en hun familie" description="Welke telefoon, scootmobiel of traplift past bij uw vader of moeder? Getest door senioren vergelijkt in gewone taal, met een duidelijke keuze per situatie.">
   <section class="home-intro">
     <div class="wrap home-intro-inner">
-      <div>
+      <div class="hi-tekst">
         <h1>Eerlijk vergeleken, in gewone taal</h1>
         <p class="home-sub">Voor senioren en hun familie. Wij zetten producten naast elkaar en zeggen per situatie welke past.</p>
+        <form class="home-zoek" action="/zoeken/" method="get" role="search" aria-label="Zoek op de site vanaf de voorpagina">
+          <label for="q-h" class="sr-only">Waar bent u naar op zoek?</label>
+          <input id="q-h" name="q" type="search" placeholder="Waar bent u naar op zoek?" autocomplete="off" />
+          <button type="submit">Zoeken</button>
+        </form>
       </div>
+      <nav class="hi-onderwerpen" aria-labelledby="ow-title">
+        <h2 id="ow-title" class="hi-h">Kies een onderwerp</h2>
+        <ul class="otegels">
+          {ingangen.map((o) => (
+            <li><a class="otegel" href={o.href}><span class="ot-ico" aria-hidden="true"><Fragment set:html={ICOON[o.icoon] ?? ICOON.toestellen} /></span><span class="ot-txt"><span class="ot-l">{o.label}</span><span class="ot-n">{o.n}</span></span></a></li>
+          ))}
+        </ul>
+      </nav>
       <ul class="home-trust" aria-label="Zo werken wij">
         <li>Geen betaalde plekken</li>
         <li>Bronnen bij elk artikel</li>

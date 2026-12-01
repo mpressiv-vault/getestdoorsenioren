@@ -1,11 +1,11 @@
 ---
-import { byId, euro, yesNo } from '../lib';
+import { byId, euro, yesNo, beheer } from '../lib';
 import BuyButtons from './BuyButtons.astro';
 import ProductImg from './ProductImg.astro';
 import Checks from './Checks.astro';
 interface Props { ids: string[] }
 const items = Astro.props.ids.map(byId).filter(Boolean) as any[];
-const rows: [string, (p: any) => string][] = [
+const rows: [string, (p: any) => string, ((p: any) => string | undefined)?][] = [
   ['Soort', (p) => p.type_label ?? p.type],
   ['Prijs vanaf', (p) => euro(p.prijs?.laagste ?? p.prijs?.advies)],
   ['Scherm', (p) => (p.scherm_inch ? `${String(p.scherm_inch).replace('.', ',')} inch` : 'Onbekend')],
@@ -13,7 +13,7 @@ const rows: [string, (p: any) => string][] = [
   ['SOS-knop', (p) => yesNo(p.sos_knop)],
   ['Oplaadschaal', (p) => yesNo(p.oplaadschaal)],
   ['Geschikt voor hoortoestel', (p) => yesNo(p.hac)],
-  ['Familie kan op afstand helpen', (p) => yesNo(p.beheer_op_afstand)],
+  ['Familie kan op afstand helpen', (p) => beheer(p).waarde, (p) => beheer(p).detail],
 ];
 const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee' ? 'v-nee' : undefined);
 ---
@@ -29,32 +29,26 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
         ))}</tr>
       </thead>
       <tbody>
-        {rows.map(([label, f]) => <tr><th scope="row">{label}</th>{items.map((p) => { const v = f(p); return <td class={cls(v)}>{v}</td>; })}</tr>)}
+        {rows.map(([label, f, x]) => <tr><th scope="row">{label}</th>{items.map((p) => { const v = f(p); return <td class={cls(v)}>{v}{x?.(p) && <a class="cel-link" href={`/producten/${p.id}/#spec-title`}>Toelichting<span class="sr-only"> bij de {p.naam}</span></a>}</td>; })}</tr>)}
         <tr><th scope="row">Kopen</th>{items.map((p) => <td><BuyButtons product={p} compact max={1} prijs={false} /></td>)}</tr>
       </tbody>
     </table>
   </div>
   <div class="compare-cards">
-    {[items.slice(0, 3), items.slice(3)].map((groep, gi) => {
-      const kaarten = groep.map((p) => (
+    <details class="ccard-rest">
+      <summary>Bekijk alle {items.length} toestellen naast elkaar</summary>
+      {items.map((p) => (
         <article class="ccard">
           <div class="ccard-head"><ProductImg id={p.id} sizes="80px" alt="" /><div><h3><a href={`/producten/${p.id}/`}>{p.naam}</a></h3><p class="ccard-prijs">{p.type_label ?? p.type} · vanaf <strong>{euro(p.prijs?.laagste ?? p.prijs?.advies)}</strong></p></div></div>
           <Checks product={p} />
           <details class="ccard-more">
             <summary>Alle gegevens</summary>
-            <dl>{rows.slice(2).map(([label, f]) => { const v = f(p); return <div><dt>{label}</dt><dd class={cls(v)}>{v}</dd></div>; })}</dl>
+            <dl>{rows.slice(2).map(([label, f, x]) => { const v = f(p); const d = x?.(p); return <div><dt>{label}</dt><dd class={cls(v)}>{v}</dd>{d && <dd class="spec-detail">{d}</dd>}</div>; })}</dl>
           </details>
           <BuyButtons product={p} compact max={1} prijs={false} />
         </article>
-      ));
-      if (gi === 0) return kaarten;
-      return groep.length > 0 && (
-        <details class="ccard-rest">
-          <summary>Toon de andere {groep.length} toestellen</summary>
-          {kaarten}
-        </details>
-      );
-    })}
+      ))}
+    </details>
   </div>
   <p class="table-note">Gegevens uit de opgave van de fabrikant en winkels. Wat we niet konden controleren, staat er als "Onbekend".</p>
 </section>

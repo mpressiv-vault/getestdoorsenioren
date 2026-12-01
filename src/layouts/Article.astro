@@ -11,7 +11,7 @@ import ProductImg from '../components/ProductImg.astro';
 import Img from '../components/Img.astro';
 import StickyBuy from '../components/StickyBuy.astro';
 import site from '../data/site.json';
-import { datum, byId, euro, hubVan, hubUrl, artikelBeeld, typeLabel, leestijd, iso, koopLinks } from '../lib';
+import { datum, datumKort, byId, euro, hubVan, hubUrl, artikelBeeld, typeLabel, leestijd, iso, koopLinks } from '../lib';
 import { getCollection } from 'astro:content';
 interface Props { entry: any }
 const { entry } = Astro.props;
@@ -70,13 +70,12 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
         <h1>{d.title}</h1>
         <p class="lede">{d.description}</p>
         <ul class="byline">
-          <li>Bijgewerkt op <time datetime={iso(d.updated)}>{datum(d.updated)}</time></li>
-          <li>Redactie: {redacteur}</li>
-          <li>{leestijd(entry)} minuten lezen</li>
-          {d.products.length > 1 && <li class="b-n">{d.products.length} toestellen vergeleken</li>}
+          <li>Bijgewerkt<span class="b-lang"> op</span> <time datetime={iso(d.updated)}><span class="b-lang">{datum(d.updated)}</span><span class="b-kort">{datumKort(d.updated)}</span></time></li>
+          <li><span class="b-lang">Redactie: </span>{redacteur}</li>
+          <li class="b-lees">{leestijd(entry)} min. lezen</li>
         </ul>
         {!d.panel_tested && (d.products.length > 0 || d.picks.length > 0) && (
-          <p class="papier"><span class="papier-ico" aria-hidden="true">i</span><span>Vergeleken op papier<span class="p-lang">: op basis van handleidingen en fabrieksgegevens</span>. <a href="/zo-vergelijken-wij/">Zo vergelijken wij</a></span></p>
+          <p class="papier"><span class="papier-ico" aria-hidden="true">i</span><span>Vergeleken op papier<span class="p-lang">: op basis van handleidingen en fabrieksgegevens</span>. <a href="/zo-vergelijken-wij/" class="nowrap">Zo vergelijken wij</a></span></p>
         )}
       </div>
       {isVs ? (
@@ -89,8 +88,8 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
           ))}
         </div>
       ) : hero && (
-        <figure class="art-hero-img">
-          <Img b={hero} eager sizes="(max-width: 900px) 100vw, 620px" />
+        <figure class="art-hero-img art-fig-d">
+          <Img b={hero} eager alleen={isVs ? undefined : 'desktop'} sizes="(max-width: 900px) 100vw, 620px" />
           <figcaption>{hero.caption}</figcaption>
         </figure>
       )}
@@ -122,6 +121,12 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
             <p class="kort-actie"><a class="btn-cta" href="#picks-title">Bekijk onze keuze per situatie <span aria-hidden="true">↓</span></a></p>
           )}
         </section>
+      )}
+      {!isVs && hero && (
+        <figure class="art-hero-img art-fig-m">
+          <Img b={hero} alleen="mobiel" sizes="100vw" alt="" />
+          <figcaption>{hero.caption}</figcaption>
+        </figure>
       )}
       {tocAll.length >= 4 && (
         <details class="toc-m">

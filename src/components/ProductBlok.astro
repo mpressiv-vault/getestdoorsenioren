@@ -1,6 +1,6 @@
 ---
 // Koopadvies-blok per product: beeld, oordeel, kerngegevens, winkels. Alles uit products.json.
-import { byId, euro, yesNo, heeftBeeld } from '../lib';
+import { byId, euro, yesNo, heeftBeeld, beheer } from '../lib';
 import ProductImg from './ProductImg.astro';
 import BuyButtons from './BuyButtons.astro';
 interface Props { ids: string[]; situatie?: string; nr?: number }
@@ -13,7 +13,7 @@ const specs: [string, string][] = hoofd ? [
   ['SOS-knop', yesNo(hoofd.sos_knop)],
   ['WhatsApp', yesNo(hoofd.whatsapp)],
   ['Hoortoestel', yesNo(hoofd.hac)],
-  ['Hulp op afstand', yesNo(hoofd.beheer_op_afstand)],
+  ['Hulp op afstand', beheer(hoofd).waarde],
 ] : [];
 const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee' ? 'v-nee' : undefined);
 ---

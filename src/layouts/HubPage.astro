@@ -7,7 +7,7 @@ import Img from '../components/Img.astro';
 import Werkwijze from '../components/Werkwijze.astro';
 import site from '../data/site.json';
 import { getCollection } from 'astro:content';
-import { beeldVoor, artikelBeeld, typeLabel, iso, hubUrl, type Hub } from '../lib';
+import { beeldVoor, artikelBeeld, typeLabel, iso, hubUrl, datum, datumKort, type Hub } from '../lib';
 interface Props { hub: Hub }
 const { hub } = Astro.props;
 const items = (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === hub.key)).sort((a, b) => a.data.order - b.data.order || +b.data.updated - +a.data.updated);
@@ -28,7 +28,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
         <p class="kicker">Onderwerp</p>
         <h1>{hub.titel}</h1>
         <p class="lede">{hub.intro}</p>
-        <ul class="byline"><li>{items.length} {items.length === 1 ? 'artikel' : 'artikelen'}</li>{items.length > 0 && <li>Laatst bijgewerkt op <time datetime={iso(laatst)}>{new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }).format(laatst)}</time></li>}</ul>
+        <ul class="byline"><li>{items.length} {items.length === 1 ? 'artikel' : 'artikelen'}</li>{items.length > 0 && <li>Bijgewerkt <time datetime={iso(laatst)}><span class="b-lang">{datum(laatst)}</span><span class="b-kort">{datumKort(laatst)}</span></time></li>}</ul>
       </div>
       {b && <figure class="art-hero-img"><Img b={b} eager sizes="(max-width: 900px) 100vw, 620px" /><figcaption>{b.caption}</figcaption></figure>}
     </div>

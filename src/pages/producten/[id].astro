@@ -7,7 +7,7 @@ import BuyButtons from '../../components/BuyButtons.astro';
 import Checks from '../../components/Checks.astro';
 import ArticleCards from '../../components/ArticleCards.astro';
 import StickyBuy from '../../components/StickyBuy.astro';
-import { heeftBeeld, allProducts, euro, yesNo, hubVan, hubUrl, beeld } from '../../lib';
+import { heeftBeeld, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs } from '../../lib';
 import { getCollection } from 'astro:content';
 import site from '../../data/site.json';
 export function getStaticPaths() {
@@ -16,8 +16,11 @@ export function getStaticPaths() {
 const { p } = Astro.props as any;
 const mentions = (await getCollection('artikelen', (e) => !e.data.draft && e.data.products.includes(p.id))).sort((a, b) => a.data.order - b.data.order);
 const gekozen = mentions.flatMap((e) => e.data.picks.filter((pk: any) => pk.product === p.id).map((pk: any) => ({ situatie: pk.situatie, e })));
+const gekozenIds = new Set(gekozen.map((g: any) => g.e.id));
+const ookIn = mentions.filter((e) => !gekozenIds.has(e.id));
 const hub = hubVan('telefoons');
-const specs: [string, string][] = [
+const hulp = beheer(p);
+const specs: [string, string, string?][] = [
   ['Soort', p.type_label ?? p.type],
   ['Adviesprijs', euro(p.prijs?.advies)],
   ['Scherm', p.scherm_inch ? `${String(p.scherm_inch).replace('.', ',')} inch` : 'Onbekend'],
@@ -27,7 +30,7 @@ const specs: [string, string][] = [
   ['Oplaadschaal', yesNo(p.oplaadschaal)],
   ['Geschikt voor hoortoestel', yesNo(p.hac)],
   ['Valdetectie', yesNo(p.valdetectie)],
-  ['Familie kan op afstand helpen', yesNo(p.beheer_op_afstand)],
+  ['Familie kan op afstand helpen', hulp.waarde, hulp.detail],
   ['Netwerk', p.netwerk ?? 'Onbekend'],
   ['Camera', p.camera ?? 'Onbekend'],
   ['Batterij', p.batterij_mah ? `${p.batterij_mah} mAh` : 'Onbekend'],
@@ -37,32 +40,44 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
 const alternatieven = allProducts.filter((x: any) => x.type === p.type && x.id !== p.id).slice(0, 4);
 const title = `${p.naam}: kenmerken, prijs en voor wie hij past`;
 const description = `${p.naam} op een rij: ${p.kort ?? ''}`.slice(0, 155);
+const studio = heeftBeeld('studio', p.id);
 const sfeer = heeftBeeld('sfeer', p.id);
-const jsonld = heeftBeeld('studio', p.id) ? [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${site.url}/producten/${p.id}/`, inLanguage: 'nl-NL', primaryImageOfPage: new URL(beeld('studio', p.id).src.replace('-400', '-800'), site.url).href }] : [];
+const winkels = koopLinksOpPrijs(p);
+const laagste = p.prijs?.laagste ?? p.prijs?.advies;
+const GEKOZEN_ZICHTBAAR = 4;
+const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${site.url}/producten/${p.id}/`, inLanguage: 'nl-NL', primaryImageOfPage: new URL(beeld('studio', p.id).src.replace('-400', '-800'), site.url).href }] : [];
 ---
 <Base title={title} description={description} jsonld={jsonld} hub="telefoons">
   <section class="prod-hero">
     <div class="wrap">
       <Breadcrumbs items={[{ label: hub.titel, href: hubUrl(hub) }, { label: 'Alle toestellen', href: '/producten/' }, { label: p.naam }]} />
       <div class="prod-hero-grid">
-        <div class="prod-fotos">
-          {heeftBeeld('studio', p.id) && <div class="prod-studio"><ProductImg id={p.id} eager sizes="(max-width: 700px) 70vw, 380px" /></div>}
-          {sfeer && <figure class="prod-sfeer"><ProductImg id={p.id} soort="sfeer" sizes="(max-width: 700px) 100vw, 420px" /><figcaption>Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.</figcaption></figure>}
-        </div>
-        <div class="prod-info">
+        <div class="prod-kop">
           <p class="kicker">{p.merk} · {p.type_label ?? p.type}</p>
           <h1>{p.naam}</h1>
           {p.kort && <p class="lede">{p.kort}</p>}
-          <Checks product={p} />
-          {gekozen.length > 0 && (
-            <div class="prod-gekozen">
-              <p class="sub">Onze keuze in</p>
-              <ul>{gekozen.map((g: any) => <li><a href={`/${g.e.id}/`}>{g.e.data.title.split(':')[0]}</a><span>{g.situatie}</span></li>)}</ul>
+        </div>
+        {(studio || sfeer) && (
+          <div class="galerij" data-galerij>
+            <div class="gal-main">
+              {studio && <div class="gal-panel gal-studio" id="gal-studio"><ProductImg id={p.id} eager sizes="(max-width: 700px) 80vw, 560px" /></div>}
+              {sfeer && <div class="gal-panel gal-sfeer" id="gal-sfeer" hidden={studio}><ProductImg id={p.id} soort="sfeer" eager={!studio} sizes="(max-width: 700px) 100vw, 560px" /></div>}
             </div>
-          )}
-          <div class="prod-koop">
-            <p class="prod-prijs"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
-            <BuyButtons product={p} />
+            {studio && sfeer && (
+              <ul class="gal-thumbs" aria-label="Foto's">
+                <li><button type="button" class="gal-thumb" aria-pressed="true" aria-controls="gal-studio" data-cap="Fabrieksfoto."><ProductImg id={p.id} sizes="96px" alt="" /><span class="sr-only">Toon de fabrieksfoto</span></button></li>
+                <li><button type="button" class="gal-thumb" aria-pressed="false" aria-controls="gal-sfeer" data-cap="Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto."><ProductImg id={p.id} soort="sfeer" sizes="96px" alt="" /><span class="sr-only">Toon het sfeerbeeld</span></button></li>
+              </ul>
+            )}
+            <p class="gal-cap" aria-live="polite">{studio ? 'Fabrieksfoto.' : 'Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.'}{studio && sfeer && <span class="gal-cap-n"> 1 van 2</span>}</p>
+          </div>
+        )}
+        <div class="prod-koopkol">
+          <Checks product={p} />
+          <div class="prod-koop" id="prijzen">
+            <p class="prod-prijs"><span class="pk-label">Laagste prijs</span> {euro(laagste)}</p>
+            {winkels.length > 0 && <p class="pk-n">Bij {winkels.length} {winkels.length === 1 ? 'winkel' : 'winkels'}, laagste eerst</p>}
+            <BuyButtons product={p} max={3} opPrijs />
           </div>
           <p class="papier"><span class="papier-ico" aria-hidden="true">i</span><span>Vergeleken op papier: op basis van handleidingen en fabrieksgegevens. <a href="/zo-vergelijken-wij/">Zo vergelijken wij</a></span></p>
         </div>
@@ -72,7 +87,7 @@ const jsonld = heeftBeeld('studio', p.id) ? [{ '@context': 'https://schema.org',
   <div class="wrap prod-body">
     <div class="prod-main">
       {(p.voor_wie || p.niet_voor) && (
-        <section aria-labelledby="fit-title">
+        <section aria-labelledby="fit-title" class="prod-fit">
           <h2 id="fit-title">Voor wie past de {p.naam}?</h2>
           <div class="fit">
             {p.voor_wie && <div class="fit-yes"><h3 class="sub">Past bij</h3><p>{p.voor_wie}</p></div>}
@@ -91,17 +106,38 @@ const jsonld = heeftBeeld('studio', p.id) ? [{ '@context': 'https://schema.org',
       )}
       <section aria-labelledby="spec-title">
         <h2 id="spec-title">Alle kenmerken</h2>
-        <dl class="spec-list">{specs.map(([k, v]) => <div><dt>{k}</dt><dd class={cls(v)}>{v}</dd></div>)}</dl>
+        <dl class="spec-list">{specs.map(([k, v, x]) => <div><dt>{k}</dt><dd class={cls(v)}>{v}</dd>{x && <dd class="spec-detail">{x}</dd>}</div>)}</dl>
         <p class="table-note">Gegevens uit de opgave van de fabrikant en winkels. Wat we niet konden controleren, staat er als "Onbekend".</p>
       </section>
+      {gekozen.length > 0 && (
+        <section aria-labelledby="gk-title" class="prod-gekozen">
+          <h2 id="gk-title">Onze keuze in {gekozen.length === 1 ? 'één artikel' : `${gekozen.length} artikelen`}</h2>
+          <p class="sec-sub">In deze artikelen kozen wij de {p.naam} voor een bepaalde situatie.</p>
+          <ul class="gk-list">{gekozen.slice(0, GEKOZEN_ZICHTBAAR).map((g: any) => <li><a href={`/${g.e.id}/`}>{g.e.data.title.split(':')[0]}</a><span>{g.situatie}</span></li>)}</ul>
+          {gekozen.length > GEKOZEN_ZICHTBAAR && (
+            <details class="gk-meer">
+              <summary>Toon de andere {gekozen.length - GEKOZEN_ZICHTBAAR}</summary>
+              <ul class="gk-list">{gekozen.slice(GEKOZEN_ZICHTBAAR).map((g: any) => <li><a href={`/${g.e.id}/`}>{g.e.data.title.split(':')[0]}</a><span>{g.situatie}</span></li>)}</ul>
+            </details>
+          )}
+        </section>
+      )}
       <Sources items={(p.bronnen ?? []).map((b: any) => ({ label: b.label, url: b.url }))} />
     </div>
+    <aside class="prod-side" aria-label={`Prijs van de ${p.naam}`}>
+      <div class="side-pick">
+        <p class="side-pick-h">Laagste prijs</p>
+        <p class="side-prijs">{euro(laagste)}</p>
+        {winkels[0] && <a class="btn-buy btn-block" href={winkels[0].url} rel="sponsored nofollow noopener" target="_blank">Bekijk bij {winkels[0].label}<span class="sr-only"> (opent een andere website)</span> <span aria-hidden="true">→</span></a>}
+        {winkels.length > 1 && <p class="side-meer"><a href="#prijzen">Alle {winkels.length} winkels</a></p>}
+      </div>
+    </aside>
   </div>
-  {mentions.length > 0 && (
+  {ookIn.length > 0 && (
     <section class="band related-band" aria-labelledby="m-title">
       <div class="wrap">
-        <div class="sec-head"><h2 id="m-title" class="sec-h">De {p.naam} in onze vergelijkingen</h2></div>
-        <ArticleCards items={mentions} gebruikt={new Set()} />
+        <div class="sec-head"><h2 id="m-title" class="sec-h">Ook vergeleken in</h2></div>
+        <ArticleCards items={ookIn} gebruikt={new Set(sfeer ? [beeld('sfeer', p.id).src] : [])} />
       </div>
     </section>
   )}
@@ -121,4 +157,25 @@ const jsonld = heeftBeeld('studio', p.id) ? [{ '@context': 'https://schema.org',
     </section>
   )}
   <StickyBuy product={p} />
+  <script>
+    // Fotogalerij: miniaturen wisselen de hoofdfoto.
+    document.querySelectorAll<HTMLElement>('[data-galerij]').forEach((g) => {
+      const knoppen = [...g.querySelectorAll<HTMLButtonElement>('.gal-thumb')];
+      const cap = g.querySelector<HTMLElement>('.gal-cap');
+      knoppen.forEach((k, i) => k.addEventListener('click', () => {
+        knoppen.forEach((b) => {
+          const aan = b === k;
+          b.setAttribute('aria-pressed', String(aan));
+          const paneel = document.getElementById(b.getAttribute('aria-controls')!);
+          if (paneel) paneel.hidden = !aan;
+        });
+        if (cap) {
+          const n = document.createElement('span');
+          n.className = 'gal-cap-n';
+          n.textContent = ` ${i + 1} van ${knoppen.length}`;
+          cap.replaceChildren(k.dataset.cap ?? '', n);
+        }
+      }));
+    });
+  </script>
 </Base>

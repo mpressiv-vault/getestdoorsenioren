@@ -1,8 +1,8 @@
 ---
-import { koopLinks, euro } from '../lib';
-interface Props { product: any; compact?: boolean; max?: number; prijs?: boolean }
-const { product, compact = false, max, prijs = true } = Astro.props;
-const alle = koopLinks(product);
+import { koopLinks, koopLinksOpPrijs, euro } from '../lib';
+interface Props { product: any; compact?: boolean; max?: number; prijs?: boolean; opPrijs?: boolean }
+const { product, compact = false, max, prijs = true, opPrijs = false } = Astro.props;
+const alle = opPrijs ? koopLinksOpPrijs(product) : koopLinks(product);
 const links = max ? alle.slice(0, max) : alle;
 const overig = max ? alle.slice(max) : [];
 ---

@@ -1,6 +1,11 @@
 ---
 import type { KaartBeeld } from '../lib';
-interface Props { b: KaartBeeld | null; sizes?: string; eager?: boolean; class?: string; alt?: string }
-const { b, sizes = '(max-width: 700px) 100vw, 400px', eager = false, class: cls, alt } = Astro.props;
+interface Props { b: KaartBeeld | null; sizes?: string; eager?: boolean; class?: string; alt?: string; alleen?: 'desktop' | 'mobiel' }
+const { b, sizes = '(max-width: 700px) 100vw, 400px', eager = false, class: cls, alt, alleen } = Astro.props;
+// Leeg beeldje voor de breedte waarop dit beeld niet getoond wordt: de browser laadt het grote beeld dan niet.
+const LEEG = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+const media = alleen === 'desktop' ? '(max-width: 640px)' : alleen === 'mobiel' ? '(min-width: 641px)' : null;
 ---
-{b && <img class:list={['kimg', `kimg-${b.soort}`, cls]} src={b.src} srcset={b.srcset} sizes={sizes} width={b.width} height={b.height} alt={alt ?? b.alt} loading={eager ? 'eager' : 'lazy'} decoding={eager ? undefined : 'async'} fetchpriority={eager && !cls?.includes('klein') ? 'high' : undefined} />}
+{b && media ? (
+  <picture><source media={media} srcset={LEEG} /><img class:list={['kimg', `kimg-${b.soort}`, cls]} src={b.src} srcset={b.srcset} sizes={sizes} width={b.width} height={b.height} alt={alt ?? b.alt} loading={eager ? 'eager' : 'lazy'} decoding={eager ? undefined : 'async'} fetchpriority={eager && !cls?.includes('klein') ? 'high' : undefined} /></picture>
+) : b && <img class:list={['kimg', `kimg-${b.soort}`, cls]} src={b.src} srcset={b.srcset} sizes={sizes} width={b.width} height={b.height} alt={alt ?? b.alt} loading={eager ? 'eager' : 'lazy'} decoding={eager ? undefined : 'async'} fetchpriority={eager && !cls?.includes('klein') ? 'high' : undefined} />}
