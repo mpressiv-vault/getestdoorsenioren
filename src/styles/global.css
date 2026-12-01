@@ -727,3 +727,4 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 
 /* Lange modelnamen (SIMPLICITYglam.4G) mogen op smalle schermen afbreken, anders wordt de pagina breder dan het scherm. */
 .pblok-top *, .prodrail *, .pickcards *, .prodgrid *, .ptable *, .vs-kop * { overflow-wrap: anywhere; }
+h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; }
