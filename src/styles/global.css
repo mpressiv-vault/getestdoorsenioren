@@ -29,7 +29,7 @@
   --shadow: 0 1px 2px rgba(20, 32, 46, 0.06), 0 8px 24px rgba(20, 32, 46, 0.07);
   --shadow-h: 0 2px 4px rgba(20, 32, 46, 0.08), 0 14px 32px rgba(20, 32, 46, 0.12);
   --font-body: "Atkinson Hyperlegible Next", "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-head: "Source Serif 4 Variable", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-head: "Source Serif 4 Variable", "Source Serif 4", "Source Serif Fallback", Georgia, "Times New Roman", serif;
   --fs: 1.25rem;
   --fs-s: 1.0625rem;
   --measure: 41rem;
@@ -848,3 +848,12 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .pblok-top *, .prodrail *, .pickcards *, .prodgrid *, .ptable *, .vs-kop * { overflow-wrap: anywhere; }
 h1, h2, h3 { overflow-wrap: anywhere; }
 @media (max-width: 480px) { h1, h2, h3 { hyphens: auto; } }
+
+/* Subnavigatie blijft op één regel, ook met het reservelettertype: anders springt de pagina 52 px bij het laden. */
+.subnav-inner { min-height: 3.25rem; }
+.subnav ul { flex-wrap: nowrap; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
+.subnav ul::-webkit-scrollbar { display: none; }
+.subnav-h { white-space: nowrap; flex: none; }
+
+/* Reservelettertype voor koppen met dezelfde breedte als Source Serif 4 Bold (maten uit @capsizecss/metrics: 0,494 em tegen 0,519 em voor Georgia Bold), zodat koppen niet verspringen als het lettertype binnenkomt. */
+@font-face { font-family: "Source Serif Fallback"; font-weight: 700; src: local("Georgia Bold"), local("Georgia-Bold"), local("Georgia"); size-adjust: 95.3%; ascent-override: 108.7%; descent-override: 35.2%; line-gap-override: 0%; }
