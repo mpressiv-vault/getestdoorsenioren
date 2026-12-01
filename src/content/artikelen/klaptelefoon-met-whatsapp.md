@@ -213,7 +213,7 @@ De stap van een klaptelefoon is wel groot. Er is geen klep en geen enkele echte 
 ## Ook goed, maar niet onze keuze
 
 - **Doro Aurora A10:** de A20 zonder klep en zonder echte toetsen, met hetzelfde kleine scherm.
-- **Apple iPhone 17e:** met Assistive Access kiest een helper welke apps zichtbaar zijn, maar WhatsApp staat daarin in de gewone vorm. Een aparte noodknop heeft de iPhone niet.
+- **Apple iPhone 17e:** met Hulpbedieningstoegang kiest een helper welke apps zichtbaar zijn, maar WhatsApp staat daarin in de gewone vorm. Een aparte noodknop heeft de iPhone niet.
 - **SeniorenTab S616:** vaste grote tegels en een servicedesk, maar bij de Knox-uitvoeringen betaalt u na het eerste jaar een abonnement.
 - **Emporia SMART.7lite:** klein, met een noodknop en volgens de handleiding M4/T4, maar zonder klep en zonder echte cijfertoetsen.
 - **Samsung Galaxy A18:** een gewone smartphone met een eenvoudige modus; prima voor wie al eens een smartphone had, te druk voor een eerste overstap.

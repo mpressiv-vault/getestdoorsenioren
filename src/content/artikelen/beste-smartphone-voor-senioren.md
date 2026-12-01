@@ -23,7 +23,7 @@ picks:
     reden: "Eenvoudige stand in de instellingen en volgens Samsung beveiligingsupdates tot eind oktober 2032."
   - situatie: "Voor wie in een iPhone-gezin wil meedoen"
     product: "apple-iphone-17e"
-    reden: "De modus Assistive Access maakt het scherm eenvoudig. Een helper stelt die modus in."
+    reden: "De stand Hulpbedieningstoegang maakt het scherm eenvoudig. Een helper stelt die modus in."
 faq:
   - q: "Wat is de beste simpele smartphone?"
     a: "Voor wie weinig ervaring heeft, werkt een seniorensmartphone met een vast, eenvoudig startscherm het best. Denk aan een Doro Aurora, de Senifone S1 of een Emporia SMART. Wie al een beetje met een smartphone kan, redt zich ook met een Samsung Galaxy A18 in de Eenvoudige stand."
@@ -71,7 +71,7 @@ sources:
   - label: "Apple: Assistive Access instellen"
     url: "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -80,6 +80,8 @@ changelog:
     wat: "Sectie over een gewone smartphone eenvoudiger maken toegevoegd, plus vragen over het verschil met een seniorensmartphone, de accu en spatwater"
   - datum: 2026-11-30
     wat: "Volgens de Nederlandse handleiding vindt u Eenvoudige stand onder Instellingen > Display. SOS noodgeval belt een vooraf ingesteld nummer na het aantal drukken dat op het instellingenscherm staat. De Emporia SMART.7lite heeft volgens de handleiding M4/T4 en een oplaadstation in de doos. Voor de SMART.8 kondigt Emporia hulp op afstand aan vanaf 4 december 2026. De SOS-knop van de Doro Aurora werkt via internet en de app Response by Doro. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-01
+    wat: "De eenvoudige stand van de iPhone heet nu bij zijn Nederlandse naam: Hulpbedieningstoegang."
 ---
 
 De beste smartphone voor senioren is er een met een rustig startscherm en hulp als het even niet lukt. Voor de meeste mensen is dat een seniorensmartphone met een SOS-knop. Wie al wat gewend is, redt zich ook met een gewone smartphone in eenvoudige stand.
@@ -149,7 +151,7 @@ De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) is een gewone smartphone
 
 <div data-product="apple-iphone-17e"></div>
 
-De [iPhone 17e](/producten/apple-iphone-17e/) heeft een scherm van 6,1 inch. Met de modus Assistive Access ziet het scherm er eenvoudig uit, met grote knoppen. Een vertrouwde helper stelt dat in. De iPhone werkt met Made for iPhone-hoortoestellen.
+De [iPhone 17e](/producten/apple-iphone-17e/) heeft een scherm van 6,1 inch. Met de stand Hulpbedieningstoegang ziet het scherm er eenvoudig uit, met grote knoppen. Een vertrouwde helper stelt dat in. De iPhone werkt met Made for iPhone-hoortoestellen.
 
 **Voor wie wel:** wie familie heeft met iPhones die kan helpen. **Voor wie niet:** wie een SOS-knop wil of een budget heeft. Hij is het duurste toestel in dit overzicht; de actuele prijs staat in de tabel hierboven. Er is geen aparte SOS-knop. Apple geeft één jaar garantie, naast uw wettelijke rechten.
 
@@ -159,7 +161,7 @@ Ja, tot op zekere hoogte. Heeft uw vader of moeder al een smartphone, of krijgt 
 
 Op een Samsung opent u Instellingen, kiest u Display en zet u de Eenvoudige stand aan. Letters en pictogrammen worden dan groter. Voor nood is er SOS noodgeval: na een aantal keer drukken op de zijknop belt de telefoon een vooraf ingesteld nummer. Hoe vaak, ziet u op het instellingenscherm. Hoe u dat stap voor stap instelt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 
-Op een iPhone heet de eenvoudige stand Assistive Access. Een vertrouwde helper stelt die in en helpt kiezen welke apps op het scherm staan. Die apps verschijnen dan als grote knoppen. Hoe u dat stap voor stap doet, leest u bij [iPhone voor ouderen](/iphone-voor-ouderen/).
+Op een iPhone heet de eenvoudige stand Hulpbedieningstoegang. In het Engels is dat Assistive Access. Een vertrouwde helper stelt die in en helpt kiezen welke apps op het scherm staan. Die apps verschijnen dan als grote knoppen. Hoe u dat stap voor stap doet, leest u bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 
 Raakt uw vader of moeder snel in de war van meldingen of menu's? Dan helpt een eenvoudige stand vaak niet genoeg. Een seniorensmartphone met een vast startscherm past dan beter.
 
