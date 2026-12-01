@@ -8,7 +8,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemLi
 ---
 <nav class="crumbs" aria-label="Kruimelpad">
   <ol>
-    {all.map((it) => <li>{it.href ? <a href={it.href}>{it.label}</a> : <span aria-current="page">{it.label}</span>}</li>)}
+    {all.map((it, i) => <li>{it.href ? <a href={it.href}>{it.label}</a> : <span aria-current="page">{i === all.length - 1 && it.label.length > 48 ? it.label.split(':')[0] : it.label}</span>}</li>)}
   </ol>
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </nav>

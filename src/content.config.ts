@@ -26,6 +26,7 @@ const artikelen = defineCollection({
     changelog: z.array(z.object({ datum: z.coerce.date(), wat: z.string() })).default([]),
     order: z.number().default(50),
     draft: z.boolean().default(false),
+    bedragen_met_bron: z.boolean().optional(),
   }),
 });
 

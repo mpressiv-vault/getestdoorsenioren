@@ -1,0 +1,56 @@
+[
+  {
+    "key": "telefoons",
+    "label": "Telefoons",
+    "titel": "Seniorentelefoons",
+    "pillar": "seniorentelefoons",
+    "intro": "Mobiele telefoons, smartphones, klaptelefoons en huistelefoons voor senioren, vergeleken op bellen, horen en veiligheid.",
+    "beeld": "emporia-smart-8",
+    "menu": [
+      {
+        "label": "Overzicht",
+        "href": "/seniorentelefoons/"
+      },
+      {
+        "label": "Smartphones",
+        "href": "/beste-smartphone-voor-senioren/"
+      },
+      {
+        "label": "Klaptelefoons",
+        "href": "/klaptelefoon-voor-senioren/"
+      },
+      {
+        "label": "Simpele telefoons",
+        "href": "/simpele-telefoon-voor-ouderen/"
+      },
+      {
+        "label": "Met WhatsApp",
+        "href": "/seniorentelefoon-met-whatsapp/"
+      },
+      {
+        "label": "Huistelefoons",
+        "href": "/huistelefoon-voor-ouderen/"
+      },
+      {
+        "label": "Alle toestellen",
+        "href": "/producten/"
+      }
+    ]
+  },
+  {
+    "key": "mobiliteit",
+    "label": "Mobiliteit",
+    "titel": "Mobiliteit",
+    "pillar": null,
+    "intro": "Scootmobiel, rollator en ander vervoer voor wie minder goed ter been is: wat kost het, wat regelt de gemeente en waar let u op bij het kiezen.",
+    "beeld": "thema-rollator"
+  },
+  {
+    "key": "wonen",
+    "label": "Wonen",
+    "titel": "Langer thuis wonen",
+    "pillar": null,
+    "intro": "Traplift, aanpassingen in huis en hulpmiddelen om veilig thuis te blijven wonen: kosten, vergoedingen en keuzes op een rij.",
+    "beeld": "thema-traplift"
+  }
+]

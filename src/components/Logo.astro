@@ -1,0 +1,11 @@
+---
+// Logo A (keurmerk met vinkje). De zichtbare tekst is ook de toegankelijke naam: geen aria-label (axe label-content-name-mismatch).
+interface Props { plain?: boolean }
+const { plain = false } = Astro.props;
+const svg = (s: number) => `<svg class="logo-mark" width="${s}" height="${s}" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="#0C2643"/><circle cx="32" cy="32" r="25" fill="none" stroke="#F2A900" stroke-width="3"/><circle cx="32" cy="32" r="19.5" fill="#F2A900"/><path d="M23.5 32.5l6 6 11-12.5" fill="none" stroke="#12355B" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+---
+{plain ? (
+  <span class="logo logo-plain"><Fragment set:html={svg(40)} /><span class="logo-text"><span class="logo-t">Getest door</span> <span class="logo-s">senioren</span></span></span>
+) : (
+  <a class="logo" href="/"><Fragment set:html={svg(48)} /><span class="logo-text"><span class="logo-t">Getest door</span> <span class="logo-s">senioren</span></span></a>
+)}

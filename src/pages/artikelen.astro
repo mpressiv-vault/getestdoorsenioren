@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ArticleCards from '../components/ArticleCards.astro';
+import site from '../data/site.json';
+import { getCollection } from 'astro:content';
+import { actieveHubs, hubUrl } from '../lib';
+const all = (await getCollection('artikelen', (e) => !e.data.draft));
+const hubs = actieveHubs(all).map((h) => ({ ...h, url: hubUrl(h), items: all.filter((e) => e.data.hub === h.key).sort((a, b) => a.data.order - b.data.order) }));
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Alle artikelen', url: `${site.url}/artikelen/`, inLanguage: 'nl-NL', isPartOf: { '@id': `${site.url}/#site` } }];
+---
+<Base title="Alle artikelen: koopadvies, vergelijkingen en gidsen" description={`Alle ${all.length} artikelen van Getest door senioren op een rij: koopadvies, vergelijkingen en gidsen, per onderwerp.`} jsonld={jsonld}>
+  <section class="page-top">
+    <div class="wrap">
+      <Breadcrumbs items={[{ label: 'Alle artikelen' }]} />
+      <h1>Alle artikelen</h1>
+      <p class="lede">{all.length} artikelen over {hubs.map((h) => h.label.toLowerCase()).join(', ').replace(/, ([^,]*)$/, ' en $1')}. Elk artikel begint met het korte antwoord.</p>
+      {hubs.length > 1 && <ul class="jumplist">{hubs.map((h) => <li><a href={`#h-${h.key}`}>{h.titel} <span class="muted-s">({h.items.length})</span></a></li>)}</ul>}
+    </div>
+  </section>
+  <div class="wrap hub-body">
+    {hubs.map((h) => (
+      <section class="hub-groep" aria-labelledby={`h-${h.key}`}>
+        <div class="sec-head"><h2 id={`h-${h.key}`} class="sec-h">{h.titel}</h2><p class="more"><a href={h.url}>Naar {h.titel.toLowerCase()} <span aria-hidden="true">→</span></a></p></div>
+        <ArticleCards items={h.items} gebruikt={new Set()} />
+      </section>
+    ))}
+  </div>
+</Base>

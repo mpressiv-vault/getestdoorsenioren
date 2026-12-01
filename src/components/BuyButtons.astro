@@ -8,9 +8,9 @@ const overig = max ? alle.slice(max) : [];
 ---
 {alle.length > 0 && (
   <div class:list={['buy', { compact }]}>
-    {links.map((l) => (
-      <a class="btn-buy" href={l.url} rel="sponsored nofollow noopener" target="_blank" aria-label={`Bekijk bij ${l.label}${l.prijs != null ? ', ' + euro(l.prijs) : ''} (opent een andere website)`}>
-        <span>Bekijk bij {l.label}{prijs && l.prijs != null && <span class="buy-p">{euro(l.prijs)}</span>}</span><span aria-hidden="true">→</span>
+    {links.map((l, i) => (
+      <a class:list={['btn-buy', { 'btn-buy-2': i > 0 }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
+        <span class="buy-l">Bekijk bij {l.label}</span>{prijs && l.prijs != null && <span class="buy-p">{euro(l.prijs)}</span>}<span class="sr-only"> (opent een andere website)</span><span class="buy-arrow" aria-hidden="true">→</span>
       </a>
     ))}
     {overig.length > 0 && (
@@ -18,7 +18,6 @@ const overig = max ? alle.slice(max) : [];
         <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{l.prijs != null && ` (${euro(l.prijs)})`}</a>{i < overig.length - 2 ? ', ' : i === overig.length - 2 ? ' en ' : ''}</>
       ))}</p>
     )}
-    {!compact && <span class="ext-hint">Opent de website van de winkel.</span>}
     {!compact && product.prijs?.datum && <p class="price-note">Prijs gecontroleerd op {product.prijs.datum}. Prijzen kunnen veranderen.</p>}
   </div>
 )}

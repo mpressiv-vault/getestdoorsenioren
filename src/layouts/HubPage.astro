@@ -1,0 +1,45 @@
+---
+// Overzichtspagina van een hub zonder pillar: intro met beeld, artikelen per soort.
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ArticleCards from '../components/ArticleCards.astro';
+import Img from '../components/Img.astro';
+import Werkwijze from '../components/Werkwijze.astro';
+import site from '../data/site.json';
+import { getCollection } from 'astro:content';
+import { beeldVoor, artikelBeeld, typeLabel, iso, hubUrl, type Hub } from '../lib';
+interface Props { hub: Hub }
+const { hub } = Astro.props;
+const items = (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === hub.key)).sort((a, b) => a.data.order - b.data.order || +b.data.updated - +a.data.updated);
+const b = beeldVoor(hub.beeld) ?? (items[0] ? artikelBeeld(items[0]) : null);
+const volgorde = ['vergelijking', 'gids', 'vs', 'product', 'pagina'];
+const kopVan: Record<string, string> = { vergelijking: 'Koopadvies', gids: 'Gidsen en uitleg', vs: 'Vergelijkingen', product: 'Uitgelicht', pagina: 'Overig' };
+const groepen = volgorde.map((t) => ({ t, items: items.filter((e) => e.data.type === t) })).filter((g) => g.items.length);
+const url = new URL(hubUrl(hub), site.url).href;
+const laatst = items.reduce((m, e) => (+e.data.updated > +m ? e.data.updated : m), new Date(0));
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.titel, description: hub.intro, url, inLanguage: 'nl-NL', isPartOf: { '@id': `${site.url}/#site` },
+  mainEntity: { '@type': 'ItemList', itemListElement: items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/${e.id}/`, name: e.data.title })) } }];
+---
+<Base title={`${hub.titel}: koopadvies en uitleg voor senioren`} description={hub.intro.slice(0, 158)} jsonld={jsonld} hub={hub.key}>
+  <section class="art-hero hub-hero">
+    <div class="wrap art-hero-grid">
+      <div class="art-hero-text">
+        <Breadcrumbs items={[{ label: hub.titel }]} />
+        <p class="kicker">Onderwerp</p>
+        <h1>{hub.titel}</h1>
+        <p class="lede">{hub.intro}</p>
+        <ul class="byline"><li>{items.length} {items.length === 1 ? 'artikel' : 'artikelen'}</li>{items.length > 0 && <li>Laatst bijgewerkt op <time datetime={iso(laatst)}>{new Intl.DateTimeFormat('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' }).format(laatst)}</time></li>}</ul>
+      </div>
+      {b && <figure class="art-hero-img"><Img b={b} eager sizes="(max-width: 900px) 100vw, 620px" /><figcaption>{b.caption}</figcaption></figure>}
+    </div>
+  </section>
+  <div class="wrap hub-body">
+    {groepen.map((g) => (
+      <section class="hub-groep" aria-labelledby={`g-${g.t}`}>
+        <h2 id={`g-${g.t}`} class="sec-h">{kopVan[g.t] ?? typeLabel[g.t]}</h2>
+        <ArticleCards items={g.items} gebruikt={new Set()} />
+      </section>
+    ))}
+  </div>
+  <Werkwijze />
+</Base>

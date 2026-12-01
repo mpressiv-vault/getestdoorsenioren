@@ -9,21 +9,21 @@ const { picks, titel = 'Onze keuze per situatie', ankers = [] } = Astro.props;
 <section class="picks" aria-labelledby="picks-title">
   <h2 id="picks-title">{titel}</h2>
   <ol class="pick-list">
-    {picks.map((pk) => {
+    {picks.map((pk, i) => {
       const p = byId(pk.product);
       if (!p) return null;
       return (
         <li class="pick">
-          <a class="pick-img" href={`/producten/${p.id}/`} tabindex="-1" aria-hidden="true"><ProductImg id={p.id} sizes="(max-width: 600px) 40vw, 180px" /></a>
+          <div class="pick-img"><ProductImg id={p.id} sizes="(max-width: 600px) 34vw, 170px" alt="" /></div>
           <div class="pick-info">
-            <p class="badge">{pk.situatie}</p>
-            <h3><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
+            <p class="pick-sit"><span class="pick-nr" aria-hidden="true">{i + 1}</span>{pk.situatie}</p>
+            <h3 class="pick-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
             <p class="pick-reden">{pk.reden}</p>
             <Checks product={p} />
-            {ankers.includes(p.id) && <p class="pick-anker"><a href={`#p-${p.id}`}>Lees ons oordeel <span aria-hidden="true">↓</span></a></p>}
+            {ankers.includes(p.id) && <p class="pick-anker"><a href={`#p-${p.id}`}>Lees ons oordeel over de {p.naam} <span aria-hidden="true">↓</span></a></p>}
           </div>
           <div class="pick-aside">
-            <p class="pick-price"><span class="muted-s">Vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+            <p class="pick-price"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
             <BuyButtons product={p} compact max={1} prijs={false} />
           </div>
         </li>

@@ -1,0 +1,20 @@
+---
+// Kop voor vaste pagina's: kruimelpad, titel, inleiding en een sfeerbeeld.
+import Breadcrumbs from './Breadcrumbs.astro';
+import Img from './Img.astro';
+import { beeldVoor } from '../lib';
+interface Props { titel: string; lede: string; kicker?: string; beeld?: string }
+const { titel, lede, kicker, beeld } = Astro.props;
+const b = beeldVoor(beeld);
+---
+<section class="art-hero">
+  <div class="wrap art-hero-grid">
+    <div class="art-hero-text">
+      <Breadcrumbs items={[{ label: titel }]} />
+      {kicker && <p class="kicker">{kicker}</p>}
+      <h1>{titel}</h1>
+      <p class="lede">{lede}</p>
+    </div>
+    {b && <figure class="art-hero-img"><Img b={b} eager sizes="(max-width: 900px) 100vw, 620px" /><figcaption>{b.caption}</figcaption></figure>}
+  </div>
+</section>

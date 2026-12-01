@@ -1,0 +1,13 @@
+{
+  "_uitleg": "Kaartbeeld per artikel dat geen hero en geen toestel heeft: slug -> thema-id (public/img/thema/<id>-800.webp). Anders valt het terug op het beeld van de hub uit hubs.json.",
+  "artikel": {
+    "telefoon-instellen-voor-ouderen": "thema-telefoon-instellen",
+    "whatsapp-uitleg-voor-senioren": "thema-whatsapp",
+    "seniorentelefoon-met-abonnement": "thema-simkaart",
+    "huistelefoon-met-simkaart": "thema-huistelefoon",
+    "2g-netwerk-stopt": "thema-simkaart",
+    "seniorentelefoon-test": "thema-vergelijken",
+    "scootmobiel-wmo": "thema-scootmobiel",
+    "wat-kost-een-traplift": "thema-traplift"
+  }
+}

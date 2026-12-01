@@ -1,95 +1,177 @@
 ---
 import Base from './Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import Disclosure from '../components/Disclosure.astro';
 import TopPicks from '../components/TopPicks.astro';
 import CompareTable from '../components/CompareTable.astro';
 import Faq from '../components/Faq.astro';
 import Sources from '../components/Sources.astro';
-import SfeerFoto from '../components/SfeerFoto.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import ProductBlok from '../components/ProductBlok.astro';
+import ProductImg from '../components/ProductImg.astro';
+import Img from '../components/Img.astro';
+import StickyBuy from '../components/StickyBuy.astro';
 import site from '../data/site.json';
-import { datum, byId } from '../lib';
+import { datum, byId, euro, hubVan, hubUrl, artikelBeeld, typeLabel, leestijd, iso, koopLinks } from '../lib';
 import { getCollection } from 'astro:content';
 interface Props { entry: any }
 const { entry } = Astro.props;
 const d = entry.data;
 const url = new URL(`/${entry.id}/`, site.url).href;
 const redacteur: string = d.redacteur ?? site.redacteur;
-const hasCommerce = d.products.length > 0 || d.picks.length > 0;
+const hub = hubVan(d.hub);
+const isPillar = d.type === 'pillar';
+const isVs = d.type === 'vs' && d.products.length >= 2;
+const hero = artikelBeeld(entry);
 const jsonld: object[] = [{
   '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: 'nl-NL',
-  datePublished: d.published.toISOString().slice(0, 10), dateModified: d.updated.toISOString().slice(0, 10), mainEntityOfPage: url,
+  datePublished: iso(d.published), dateModified: iso(d.updated), mainEntityOfPage: url,
+  ...(hero ? { image: new URL(hero.src, site.url).href } : {}),
+  articleSection: hub.titel,
   author: { '@type': 'Organization', name: 'Redactie Getest door senioren', url: `${site.url}/over-ons/` },
   editor: { '@type': 'Person', name: redacteur },
   publisher: { '@id': `${site.url}/#org` },
 }];
 if (d.products.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: d.title,
   itemListElement: d.products.map((id: string, i: number) => ({ '@type': 'ListItem', position: i + 1, name: byId(id)?.naam ?? id, url: `${site.url}/producten/${id}/` })) });
-const related = d.type === 'pillar' ? (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === d.hub && e.id !== entry.id)).sort((a, b) => a.data.order - b.data.order) : [];
-const hubLabel = d.hub === 'telefoons' ? 'Seniorentelefoons' : d.hub;
-const heroId: string | undefined = d.hero ?? d.picks[0]?.product ?? d.products[0];
-// Koopadvies: <div data-product="id[,id]"></div> in de markdown wordt een productblok.
+
+// Verwante artikelen: zelfde hub, eerst de pillar, dan op volgorde. Bij de pillar: alle artikelen van de hub.
+const hubArt = (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === d.hub && e.id !== entry.id)).sort((a, b) => a.data.order - b.data.order);
+const related = isPillar ? hubArt : hubArt.slice(0, 6);
+
+// Inhoud: tekst vóór de eerste H2 wordt het korte antwoord; <div data-product="id[,id]"></div> wordt een productblok.
 const html: string = entry.rendered?.html ?? '';
+const i2 = html.search(/<h2[\s>]/);
+const intro = i2 > 0 ? html.slice(0, i2).trim() : '';
+const rest = i2 > 0 ? html.slice(i2) : html;
 const RE = /<div data-product="([^"]+)"[^>]*>\s*<\/div>/;
-const delen: string[] = RE.test(html) ? html.split(new RegExp(RE.source, 'g')) : [];
+const delen: string[] = RE.test(rest) ? rest.split(new RegExp(RE.source, 'g')) : [rest];
 const blokIds = delen.filter((_, i) => i % 2 === 1).map((x) => x.split(',')[0].trim());
 const pickVan = (id: string) => d.picks.findIndex((pk: any) => pk.product === id);
 const toc = (entry.rendered?.metadata?.headings ?? []).filter((h: any) => h.depth === 2);
-const crumbs = d.type === 'pillar' ? [{ label: hubLabel }] : [{ label: hubLabel, href: '/seniorentelefoons/' }, { label: d.title }];
+const crumbs = isPillar ? [{ label: hub.titel }] : [{ label: hub.titel, href: hubUrl(hub) }, { label: d.title }];
+const keuze = d.picks[0] ? byId(d.picks[0].product) : (d.type === 'product' && d.products[0] ? byId(d.products[0]) : null);
+const keuzeLink = keuze ? koopLinks(keuze)[0] : null;
+const extraToc = [
+  ...(d.picks.length ? [{ slug: 'picks-title', text: 'Onze keuze per situatie' }] : []),
+  ...(d.products.length > 1 ? [{ slug: 'compare-title', text: 'Alle toestellen naast elkaar' }] : []),
+];
+const eindToc = [
+  ...(d.faq.length ? [{ slug: 'faq-title', text: 'Veelgestelde vragen' }] : []),
+  ...(d.sources.length ? [{ slug: 'src-title', text: 'Bronnen' }] : []),
+];
+const tocAll = [...extraToc, ...toc, ...eindToc];
 ---
-<Base title={d.seo_title ?? d.title} description={d.description} jsonld={jsonld} type="article">
-  <section class="page-hero">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
+<Base title={d.seo_title ?? d.title} description={d.description} jsonld={jsonld} type="article" hub={d.hub}>
+  <section class:list={['art-hero', { 'art-hero-vs': isVs }]}>
+    <div class="wrap art-hero-grid">
+      <div class="art-hero-text">
         <Breadcrumbs items={crumbs} />
+        <p class="kicker">{hub.label} · {typeLabel[d.type] ?? 'Artikel'}</p>
         <h1>{d.title}</h1>
         <p class="lede">{d.description}</p>
-        <p class="byline">{d.products.length > 0 && <span>{d.products.length} toestellen vergeleken op papier · </span>}Bijgewerkt op <time datetime={d.updated.toISOString().slice(0, 10)}>{datum(d.updated)}</time> · Redactie: {redacteur} · <a href="/zo-vergelijken-wij/">Zo vergelijken wij</a></p>
+        <ul class="byline">
+          <li>Bijgewerkt op <time datetime={iso(d.updated)}>{datum(d.updated)}</time></li>
+          <li>Redactie: {redacteur}</li>
+          <li>{leestijd(entry)} minuten lezen</li>
+          {d.products.length > 1 && <li class="b-n">{d.products.length} toestellen vergeleken</li>}
+        </ul>
+        {!d.panel_tested && (d.products.length > 0 || d.picks.length > 0) && (
+          <p class="papier"><span class="papier-ico" aria-hidden="true">i</span><span>Vergeleken op papier<span class="p-lang">: op basis van handleidingen en fabrieksgegevens</span>. <a href="/zo-vergelijken-wij/">Zo vergelijken wij</a></span></p>
+        )}
       </div>
-      <SfeerFoto id={heroId} eager />
+      {isVs ? (
+        <div class="vs-visual" aria-hidden="true">
+          {d.products.slice(0, 2).map((id: string, i: number) => (
+            <>
+              {i === 1 && <span class="vs-of">of</span>}
+              <div class="vs-item"><ProductImg id={id} eager sizes="(max-width: 700px) 40vw, 260px" alt="" /><span class="vs-naam">{byId(id)?.naam}</span></div>
+            </>
+          ))}
+        </div>
+      ) : hero && (
+        <figure class="art-hero-img">
+          <Img b={hero} eager sizes="(max-width: 900px) 100vw, 620px" />
+          <figcaption>{hero.caption}</figcaption>
+        </figure>
+      )}
     </div>
   </section>
-  {!d.panel_tested && hasCommerce && <div class="wrap narrow"><Disclosure /></div>}
-  {d.picks.length > 0 && <div class="wrap mid"><TopPicks picks={d.picks} titel={blokIds.length ? 'In het kort: onze keuze per situatie' : undefined} ankers={blokIds} /></div>}
-  {d.products.length > 0 && <div class="wrap"><CompareTable ids={d.products} /></div>}
-  <div class="wrap body-grid">
-    <article class="prose">
-      {toc.length >= 4 && (
+
+  <div class="wrap art-grid">
+    {tocAll.length >= 4 && (
+      <aside class="art-side">
+        {keuze && (
+          <div class="side-pick">
+            <p class="side-pick-h">{d.picks[0] ? `Onze keuze ${d.picks[0].situatie.charAt(0).toLowerCase()}${d.picks[0].situatie.slice(1)}` : 'Dit toestel'}</p>
+            <a class="side-pick-prod" href={`/producten/${keuze.id}/`}><ProductImg id={keuze.id} sizes="96px" alt="" /><span><strong>{keuze.naam}</strong><span class="muted-s">vanaf {euro(keuze.prijs?.laagste ?? keuze.prijs?.advies)}</span></span></a>
+            {keuzeLink && <a class="btn-buy btn-block" href={keuzeLink.url} rel="sponsored nofollow noopener" target="_blank">Bekijk bij {keuzeLink.label} <span aria-hidden="true">→</span></a>}
+          </div>
+        )}
+        <nav class="toc-d" aria-label="Op deze pagina">
+          <p class="toc-h">Op deze pagina</p>
+          <ol>{tocAll.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      </aside>
+    )}
+    <div class="art-main">
+      {intro && (
+        <section class="kort" aria-labelledby="kort-title">
+          <h2 id="kort-title" class="kort-h">Het korte antwoord</h2>
+          <div class="kort-body" set:html={intro} />
+          {keuze && d.picks.length > 0 && (
+            <p class="kort-actie"><a class="btn-cta" href="#picks-title">Bekijk onze keuze per situatie <span aria-hidden="true">↓</span></a></p>
+          )}
+        </section>
+      )}
+      {tocAll.length >= 4 && (
         <details class="toc-m">
-          <summary>Op deze pagina <span class="muted-s">({toc.length} onderdelen)</span></summary>
-          <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          <summary>Op deze pagina <span class="muted-s">({tocAll.length} onderdelen)</span></summary>
+          <ol>{tocAll.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
         </details>
       )}
-      {delen.length > 0 ? delen.map((deel, i) => {
-        if (i % 2 === 0) return <Fragment set:html={deel} />;
-        const ids = deel.split(',').map((x) => x.trim());
-        const k = pickVan(ids[0]);
-        return <ProductBlok ids={ids} situatie={k >= 0 ? d.picks[k].situatie : undefined} nr={k >= 0 ? k + 1 : undefined} />;
-      }) : <slot />}
-    </article>
-    {toc.length >= 4 && (
-      <nav class="toc-d" aria-label="Op deze pagina">
-        <p class="toc-h">Op deze pagina</p>
-        <ol>{toc.map((h: any) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-      </nav>
-    )}
+      {d.picks.length > 0 && <TopPicks picks={d.picks} titel="Onze keuze per situatie" ankers={blokIds} />}
+      {d.products.length > 1 && <CompareTable ids={d.products} />}
+      <article class="prose">
+        {delen.map((deel, i) => {
+          if (i % 2 === 0) return <Fragment set:html={deel} />;
+          const ids = deel.split(',').map((x) => x.trim());
+          const k = pickVan(ids[0]);
+          return <ProductBlok ids={ids} situatie={k >= 0 ? d.picks[k].situatie : undefined} nr={k >= 0 ? k + 1 : undefined} />;
+        })}
+      </article>
+      <Faq items={d.faq} />
+      <section class="over-art" aria-labelledby="over-title">
+        <h2 id="over-title" class="over-h">Over dit artikel</h2>
+        <p>Geschreven door de redactie van Getest door senioren. Eindredactie: {redacteur}. Gepubliceerd op <time datetime={iso(d.published)}>{datum(d.published)}</time>, bijgewerkt op <time datetime={iso(d.updated)}>{datum(d.updated)}</time>. Klopt er iets niet? Mail <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+        {d.changelog.length > 0 && (
+          <details class="changelog">
+            <summary>Wat is er veranderd?</summary>
+            <ul>{[...d.changelog].sort((a: any, b: any) => +b.datum - +a.datum).map((c: any) => <li><time datetime={iso(c.datum)}>{datum(c.datum)}</time>: {c.wat}</li>)}</ul>
+          </details>
+        )}
+      </section>
+      <Sources items={d.sources} />
+    </div>
   </div>
+
   {related.length > 0 && (
-    <section class="wrap related-a" aria-labelledby="rel-title">
-      <h2 id="rel-title">Meer hulp bij het kiezen</h2>
-      <ArticleCards items={related} />
+    <section class="band related-band" aria-labelledby="rel-title">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="rel-title" class="sec-h">{isPillar ? `Alle artikelen over ${hub.label.toLowerCase()}` : `Meer over ${hub.label.toLowerCase()}`}</h2>
+          {!isPillar && <p class="more"><a href={hubUrl(hub)}>Alles over {hub.label.toLowerCase()} <span aria-hidden="true">→</span></a></p>}</div>
+        <ArticleCards items={related} gebruikt={new Set(hero ? [hero.src] : [])} />
+      </div>
     </section>
   )}
-  <div class="wrap narrow">
-    <Faq items={d.faq} />
-    {d.changelog.length > 0 && (
-      <details class="changelog">
-        <summary>Wat is er veranderd?</summary>
-        <ul>{[...d.changelog].sort((a: any, b: any) => +b.datum - +a.datum).map((c: any) => <li><time datetime={c.datum.toISOString().slice(0, 10)}>{datum(c.datum)}</time>: {c.wat}</li>)}</ul>
-      </details>
-    )}
-    <Sources items={d.sources} />
-  </div>
+  {keuze && <StickyBuy product={keuze} label={d.picks[0] ? 'Onze keuze' : undefined} />}
+  <script>
+    // Inhoudsopgave op desktop: markeer het onderdeel dat in beeld is.
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc-d a')];
+    const doelen = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean) as HTMLElement[];
+    if (links.length && 'IntersectionObserver' in window && matchMedia('(min-width: 1101px)').matches) {
+      const zet = (id: string) => links.forEach((a) => a.classList.toggle('actief', a.hash === `#${id}`));
+      const io = new IntersectionObserver((es) => { const z = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0]; if (z) zet(z.target.id); }, { rootMargin: '0px 0px -70% 0px' });
+      doelen.forEach((d) => io.observe(d));
+    }
+  </script>
 </Base>

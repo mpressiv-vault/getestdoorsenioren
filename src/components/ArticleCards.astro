@@ -1,21 +1,23 @@
 ---
-import ProductImg from './ProductImg.astro';
-import { heeftBeeld } from '../lib';
-interface Props { items: any[] }
-const { items } = Astro.props;
-const beeldVan = (e: any) => e.data.hero ?? e.data.picks?.[0]?.product ?? e.data.products?.[0];
+// Artikelkaarten met beeld. variant: grid (standaard), list (compact met kleine foto), lead (groot).
+import Img from './Img.astro';
+import { artikelBeeld, datum, hubVan, typeLabel, iso } from '../lib';
+interface Props { items: any[]; variant?: 'grid' | 'list'; kop?: 'h2' | 'h3'; toonHub?: boolean; cols?: 2 | 3 | 4; eager?: boolean; gebruikt?: Set<string> }
+const { items, variant = 'grid', kop = 'h3', toonHub = false, cols = 3, eager = false, gebruikt } = Astro.props;
+const H = kop;
 ---
-<ul class="acards">
+<ul class:list={['acards', `acards-${variant}`, `cols-${cols}`]}>
   {items.map((e) => {
-    const id = beeldVan(e);
-    const soort = heeftBeeld('sfeer', id) ? 'sfeer' : 'studio';
+    const b = artikelBeeld(e, gebruikt);
     return (
-      <li>
-        <a class="acard" href={`/${e.id}/`}>
-          <span class:list={['acard-img', `acard-${soort}`]}>{id && <ProductImg id={id} soort={soort} sizes="(max-width: 600px) 100vw, 360px" alt="" />}</span>
-          <span class="acard-title">{e.data.title}</span>
-          <span class="acard-more" aria-hidden="true">Lees verder →</span>
-        </a>
+      <li class="acard">
+        <span class:list={['acard-img', b && `acard-${b.soort}`]}><Img b={b} alt="" eager={eager} class="klein" sizes={variant === 'list' ? '140px' : '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px'} /></span>
+        <div class="acard-body">
+          <p class="kicker">{toonHub ? `${hubVan(e.data.hub).label} · ` : ''}{typeLabel[e.data.type] ?? 'Artikel'}</p>
+          <H class="acard-title"><a href={`/${e.id}/`}>{e.data.title}</a></H>
+          {variant === 'grid' && <p class="acard-desc">{e.data.description}</p>}
+          <p class="acard-meta">Bijgewerkt <time datetime={iso(e.data.updated)}>{datum(e.data.updated)}</time></p>
+        </div>
       </li>
     );
   })}

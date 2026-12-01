@@ -1,12 +1,35 @@
 ---
 import Head from '../components/Head.astro';
+import Logo from '../components/Logo.astro';
 import site from '../data/site.json';
+import { getCollection } from 'astro:content';
+import { actieveHubs, hubUrl } from '../lib';
 import '@fontsource/atkinson-hyperlegible-next/400.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
+import '@fontsource-variable/source-serif-4/wght.css';
 import '../styles/global.css';
-interface Props { title: string; description: string; jsonld?: object[]; noindex?: boolean; type?: string }
+interface Props { title: string; description: string; jsonld?: object[]; noindex?: boolean; type?: string; hub?: string; image?: string }
 const props = Astro.props;
 const path = Astro.url.pathname;
+const artikelen = (await getCollection('artikelen', (e) => !e.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const hubs = actieveHubs(artikelen).map((h) => {
+  const items = artikelen.filter((e) => e.data.hub === h.key && e.id !== h.pillar);
+  return { ...h, url: hubUrl(h), items };
+});
+const isHier = (h: any) => props.hub === h.key || path === h.url;
+// Subnavigatie van de huidige hub (zoals de categoriebalk bij consumentenbond.nl). Alleen links naar pagina's die bestaan.
+const bestaat = (href: string) => href === '/producten/' || artikelen.some((e) => `/${e.id}/` === href) || hubs.some((h) => h.url === href);
+const huidig = hubs.find((h) => isHier(h));
+const subnav = huidig ? (huidig.menu?.filter((m) => bestaat(m.href)) ?? [{ label: 'Overzicht', href: huidig.url }, ...huidig.items.slice(0, 5).map((e) => ({ label: e.data.title.split(':')[0], href: `/${e.id}/` }))]) : [];
+const vast = [
+  { label: 'Alle artikelen', href: '/artikelen/' },
+  { label: 'Alle toestellen', href: '/producten/' },
+];
+const over = [
+  { label: 'Zo vergelijken wij', href: '/zo-vergelijken-wij/' },
+  { label: 'Over ons', href: '/over-ons/' },
+  { label: 'Privacy en cookies', href: '/privacy/' },
+];
 ---
 <!doctype html>
 <html lang="nl">
@@ -14,44 +37,93 @@ const path = Astro.url.pathname;
   <body>
     <a class="skip" href="#inhoud">Direct naar de inhoud</a>
     <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="logo" href="/" aria-label="Getest door senioren, naar de homepage">
-          <svg class="logo-mark" width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#0C2643"/><circle cx="32" cy="32" r="25" fill="none" stroke="#F2A900" stroke-width="3"/><circle cx="32" cy="32" r="19.5" fill="#F2A900"/><path d="M23.5 32.5l6 6 11-12.5" fill="none" stroke="#12355B" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span class="logo-text"><span class="logo-t">Getest door</span> <span class="logo-s">senioren</span></span>
-        </a>
-        <span class="header-tag">Onafhankelijk vergeleken</span>
-        <nav class="main-nav" aria-label="Hoofdmenu">
-          <ul>{site.nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}</ul>
-        </nav>
-        <details class="menu-m">
-          <summary><span class="menu-ico" aria-hidden="true"></span>Menu</summary>
-          <nav aria-label="Menu">
-            <ul>{site.nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}</ul>
-          </nav>
-        </details>
+      <div class="wrap header-top">
+        <Logo />
+        <form class="search-d" action="/zoeken/" method="get" role="search" aria-label="Zoek op de site">
+          <label for="q-d" class="sr-only">Zoek op de site</label>
+          <input id="q-d" name="q" type="search" placeholder="Zoek een toestel of onderwerp" autocomplete="off" />
+          <button type="submit">Zoeken</button>
+        </form>
+        <ul class="header-links">
+          {over.slice(0, 2).map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+        </ul>
+        <div class="header-m">
+          <a class="icon-btn" href="/zoeken/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Zoeken</span></a>
+          <details class="menu-m">
+            <summary><span class="menu-ico" aria-hidden="true"></span><span>Menu</span></summary>
+            <div class="menu-panel">
+              <form class="search-m" action="/zoeken/" method="get" role="search" aria-label="Zoek op de site via het menu">
+                <label for="q-m" class="sr-only">Zoek op de site</label>
+                <input id="q-m" name="q" type="search" placeholder="Zoek een toestel of onderwerp" autocomplete="off" />
+                <button type="submit">Zoeken</button>
+              </form>
+              <nav aria-label="Menu">
+                {hubs.map((h) => (
+                  <div class="mp-hub">
+                    <a class="mp-hub-link" href={h.url} aria-current={path === h.url ? 'page' : undefined}>{h.titel}</a>
+                    {h.items.length > 0 && <ul>{h.items.slice(0, 6).map((e) => <li><a href={`/${e.id}/`} aria-current={path === `/${e.id}/` ? 'page' : undefined}>{e.data.title.split(':')[0]}</a></li>)}</ul>}
+                  </div>
+                ))}
+                <ul class="mp-vast">{[...vast, ...over].map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}</ul>
+              </nav>
+            </div>
+          </details>
+        </div>
       </div>
+      <nav class="catbar" aria-label="Categorieën">
+        <ul class="wrap catbar-list">
+          {hubs.map((h) => (
+            <li class="cat-item-nav">
+              <a href={h.url} aria-current={path === h.url ? 'page' : isHier(h) ? 'true' : undefined}>{h.label}</a>
+              {h.items.length > 0 && (
+                <div class="mega">
+                  <div class="mega-inner">
+                    <p class="mega-h">{h.titel}</p>
+                    <ul>{h.items.slice(0, 10).map((e) => <li><a href={`/${e.id}/`}>{e.data.title.split(':')[0]}</a></li>)}</ul>
+                    <p class="mega-all"><a href={h.url}>Alles over {h.label.toLowerCase()} <span aria-hidden="true">→</span></a></p>
+                  </div>
+                </div>
+              )}
+            </li>
+          ))}
+          {vast.map((n) => <li><a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a></li>)}
+        </ul>
+      </nav>
+      {subnav.length > 1 && (
+        <nav class="subnav" aria-label={`Onderwerp ${huidig!.titel}`}>
+          <div class="wrap subnav-inner">
+            <a class="subnav-h" href={huidig!.url}>{huidig!.titel}</a>
+            <ul>{subnav.map((m) => <li><a href={m.href} aria-current={path === m.href ? 'page' : undefined}>{m.label}</a></li>)}</ul>
+          </div>
+        </nav>
+      )}
     </header>
     <main id="inhoud"><slot /></main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
-        <div>
-          <p class="footer-brand"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#12355B"/><circle cx="32" cy="32" r="25" fill="none" stroke="#F2A900" stroke-width="3"/><circle cx="32" cy="32" r="19.5" fill="#F2A900"/><path d="M23.5 32.5l6 6 11-12.5" fill="none" stroke="#12355B" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Getest door senioren</p>
-          <p>Onafhankelijke vergelijkingen van producten voor senioren, geschreven voor senioren en hun familie.</p>
+        <div class="footer-about">
+          <p class="footer-brand"><Logo plain /></p>
+          <p>Onafhankelijke vergelijkingen van producten voor senioren, geschreven voor senioren en hun familie. In gewone taal en met grote letters.</p>
+          <p><a href="/zo-vergelijken-wij/">Lees hoe wij vergelijken</a></p>
         </div>
-        <div>
-          <p class="footer-h">Vergelijkingen</p>
-          <ul><li><a href="/seniorentelefoons/">Seniorentelefoons</a></li></ul>
-        </div>
+        {hubs.map((h) => (
+          <div>
+            <p class="footer-h"><a href={h.url}>{h.titel}</a></p>
+            <ul>{h.items.slice(0, 8).map((e) => <li><a href={`/${e.id}/`}>{e.data.title.split(':')[0]}</a></li>)}</ul>
+          </div>
+        ))}
         <div>
           <p class="footer-h">Over deze site</p>
-          <ul>
-            <li><a href="/zo-vergelijken-wij/">Zo vergelijken wij</a></li>
-            <li><a href="/over-ons/">Over ons</a></li>
-            <li><a href="/privacy/">Privacy en cookies</a></li>
-          </ul>
+          <ul>{[...vast, ...over].map((n) => <li><a href={n.href}>{n.label}</a></li>)}</ul>
         </div>
       </div>
-      <div class="wrap footer-small"><p>Deze site gebruikt geen trackingcookies.</p></div>
+      <div class="wrap footer-small"><p>Getest door senioren. Deze site gebruikt geen trackingcookies.</p></div>
     </footer>
+    <script>
+      // Sluit het mobiele menu met Escape en na een klik op een anker.
+      const m = document.querySelector<HTMLDetailsElement>('.menu-m');
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && m?.open) { m.open = false; m.querySelector('summary')?.focus(); } });
+      document.addEventListener('click', (e) => { if (m?.open && !m.contains(e.target as Node)) m.open = false; });
+    </script>
   </body>
 </html>

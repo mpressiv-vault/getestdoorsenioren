@@ -1,90 +1,128 @@
 ---
 import Base from '../layouts/Base.astro';
-import TopPicks from '../components/TopPicks.astro';
-import SfeerFoto from '../components/SfeerFoto.astro';
+import Img from '../components/Img.astro';
 import ArticleCards from '../components/ArticleCards.astro';
 import ProductImg from '../components/ProductImg.astro';
+import Werkwijze from '../components/Werkwijze.astro';
 import { getCollection } from 'astro:content';
-import { allProducts, datum, euro } from '../lib';
-import home from '../data/home.json';
-const all = (await getCollection('artikelen', (e) => !e.data.draft)).sort((a, b) => a.data.order - b.data.order);
-const pillar = all.find((e) => e.data.type === 'pillar');
-const situaties = all.filter((e) => e.data.type !== 'pillar' && e.data.type !== 'product').slice(0, 6);
-const recent = [...all].sort((a, b) => +b.data.updated - +a.data.updated).slice(0, 4);
-const soorten = [
-  { label: 'Seniorensmartphones', f: (p: any) => p.type === 'seniorensmartphone' },
-  { label: 'Gewone smartphones', f: (p: any) => p.type === 'smartphone' },
-  { label: 'Toetsen- en klaptelefoons', f: (p: any) => /toets|klap/.test(p.type) },
-  { label: 'Huistelefoons', f: (p: any) => /huis|vast|dect/.test(p.type) },
-];
-const ingedeeld = new Set<string>();
-const groepen = soorten.map((s) => { const items = allProducts.filter((p) => !ingedeeld.has(p.id) && s.f(p)); items.forEach((p) => ingedeeld.add(p.id)); return { ...s, items }; });
-const rest = allProducts.filter((p) => !ingedeeld.has(p.id));
-if (rest.length) groepen.push({ label: 'Overig', f: () => true, items: rest });
+import { allProducts, byId, datum, euro, iso, artikelBeeld, actieveHubs, hubUrl, hubVan, typeLabel, beeldVoor, kortType } from '../lib';
+const all = (await getCollection('artikelen', (e) => !e.data.draft));
+const opDatum = [...all].sort((a, b) => +b.data.published - +a.data.published || +b.data.updated - +a.data.updated || a.data.order - b.data.order);
+// Hoofdverhaal: het nieuwste koopadvies of de nieuwste gids; de pillar staat al in de categorieblokken.
+const lead = opDatum.find((e) => ['vergelijking', 'gids', 'vs'].includes(e.data.type)) ?? opDatum[0];
+const nieuw = opDatum.filter((e) => e !== lead).slice(0, 4);
+const meer = opDatum.filter((e) => e !== lead && !nieuw.includes(e)).slice(0, 6);
+const hubs = actieveHubs(all).map((h) => {
+  const items = all.filter((e) => e.data.hub === h.key && e.id !== h.pillar).sort((a, b) => a.data.order - b.data.order);
+  return { ...h, url: hubUrl(h), items, beeld: beeldVoor(h.beeld) ?? (items[0] ? artikelBeeld(items[0]) : null) };
+});
+const pillar = all.find((e) => e.data.type === 'pillar' && e.data.hub === 'telefoons');
+const picks = (pillar?.data.picks ?? []).map((pk: any) => ({ ...pk, p: byId(pk.product) })).filter((x: any) => x.p).slice(0, 4);
+// Uitgelichte toestellen: hoe vaker gekozen of genoemd, hoe hoger.
+const telling = new Map<string, number>();
+for (const e of all) {
+  e.data.picks.forEach((pk: any) => telling.set(pk.product, (telling.get(pk.product) ?? 0) + 3));
+  e.data.products.forEach((id: string) => telling.set(id, (telling.get(id) ?? 0) + 1));
+}
+const uitgelicht = [...allProducts].sort((a, b) => (telling.get(b.id) ?? 0) - (telling.get(a.id) ?? 0)).slice(0, 8);
+const gebruikt = new Set<string>();
+const leadBeeld = artikelBeeld(lead, gebruikt);
+hubs.forEach((h) => h.beeld && gebruikt.add(h.beeld.src));
 ---
-<Base title="Getest door senioren: eerlijk vergelijken voor senioren en hun familie" description="Welke telefoon past bij uw vader of moeder? Getest door senioren vergelijkt seniorentelefoons in gewone taal, met eerlijk advies per situatie.">
-  <section class="page-hero home">
-    <div class="wrap hero-grid">
-      <div class="hero-text">
-        <p class="eyebrow">{allProducts.length} seniorentelefoons naast elkaar gezet</p>
-        <h1>Kies een telefoon die uw vader of moeder echt gebruikt</h1>
-        <p class="lede">Wij vergelijken seniorentelefoons op wat telt: makkelijk bellen, goed horen, veilig voelen. In gewone taal, met een keuze per situatie.</p>
-        <div class="hero-actions">
-          <a class="btn-cta" href="/seniorentelefoons/">Naar de vergelijking</a>
-          <a class="btn-ghost" href="/zo-vergelijken-wij/">Zo vergelijken wij</a>
-        </div>
+<Base title="Getest door senioren: eerlijk vergelijken voor senioren en hun familie" description="Welke telefoon, scootmobiel of traplift past bij uw vader of moeder? Getest door senioren vergelijkt in gewone taal, met een duidelijke keuze per situatie.">
+  <section class="home-intro">
+    <div class="wrap home-intro-inner">
+      <div>
+        <h1>Eerlijk vergeleken, in gewone taal</h1>
+        <p class="home-sub">Voor senioren en hun familie. Wij zetten producten naast elkaar en zeggen per situatie welke past.</p>
       </div>
-      <SfeerFoto id={home.hero} eager />
+      <ul class="home-trust" aria-label="Zo werken wij">
+        <li>Merken betalen niet</li>
+        <li>Bronnen bij elk artikel</li>
+        <li>{allProducts.length} toestellen naast elkaar</li>
+        <li>Prijzen met controledatum</li>
+      </ul>
     </div>
   </section>
 
-  {pillar && pillar.data.picks.length > 0 && (
-    <div class="wrap mid home-picks">
-      <TopPicks picks={pillar.data.picks} titel="Onze keuze per situatie" />
-      <p class="more"><a href="/seniorentelefoons/">Bekijk alle {pillar.data.products.length} toestellen naast elkaar →</a></p>
+  <section class="wrap home-top" aria-label="Uitgelicht">
+    {lead && (
+      <article class="lead-story">
+        <div class="lead-img"><Img b={leadBeeld} eager alt="" sizes="(max-width: 900px) 100vw, 760px" /></div>
+        <div class="lead-body">
+          <p class="kicker">{hubVan(lead.data.hub).label} · {typeLabel[lead.data.type]}</p>
+          <h2 class="lead-title"><a href={`/${lead.id}/`}>{lead.data.title}</a></h2>
+          <p class="lead-desc">{lead.data.description}</p>
+          <p class="acard-meta">Bijgewerkt <time datetime={iso(lead.data.updated)}>{datum(lead.data.updated)}</time></p>
+        </div>
+      </article>
+    )}
+    <aside class="home-new" aria-labelledby="new-title">
+      <h2 id="new-title" class="sec-h">Nieuw en bijgewerkt</h2>
+      <ArticleCards items={nieuw} variant="list" toonHub eager gebruikt={gebruikt} />
+      <p class="more"><a href="/artikelen/">Alle artikelen <span aria-hidden="true">→</span></a></p>
+    </aside>
+  </section>
+
+  <section class="band" aria-labelledby="cat-title">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="cat-title" class="sec-h">Koopadvies per onderwerp</h2><p class="sec-sub">Kies een onderwerp. Elke gids begint met het korte antwoord.</p></div>
+      <div class:list={['hubtiles', `n-${hubs.length}`]}>
+        {hubs.map((h, i) => (
+          <section class:list={['hubtile', { 'hubtile-main': i === 0 }]} aria-labelledby={`hub-${h.key}`}>
+            <div class="hubtile-img"><Img b={h.beeld} alt="" sizes="(max-width: 700px) 100vw, 560px" /></div>
+            <div class="hubtile-body">
+              <h3 id={`hub-${h.key}`} class="hubtile-title"><a href={h.url}>{h.titel}</a></h3>
+              <p class="hubtile-intro">{h.intro}</p>
+              <ul class="linklist">{h.items.slice(0, i === 0 ? 8 : 5).map((e) => <li><a href={`/${e.id}/`}>{e.data.title.split(':')[0]}</a></li>)}</ul>
+              <p class="more"><a href={h.url}>Alles over {h.label.toLowerCase()} <span aria-hidden="true">→</span></a></p>
+            </div>
+          </section>
+        ))}
+      </div>
     </div>
+  </section>
+
+  {picks.length > 0 && pillar && (
+    <section class="wrap home-picks" aria-labelledby="picks-title">
+      <div class="sec-head"><h2 id="picks-title" class="sec-h">Snel kiezen: welke telefoon past?</h2><p class="sec-sub">Onze keuze per situatie, uit {pillar.data.products.length} vergeleken toestellen.</p></div>
+      <ul class="pickcards">
+        {picks.map((x: any) => (
+          <li class="pickcard">
+            <div class="pickcard-img"><ProductImg id={x.p.id} sizes="(max-width: 700px) 40vw, 220px" alt="" /></div>
+            <p class="pickcard-sit">{x.situatie}</p>
+            <h3 class="pickcard-naam"><a href={`/producten/${x.p.id}/`}>{x.p.naam}</a></h3>
+            <p class="pickcard-prijs"><span class="muted-s">vanaf</span> {euro(x.p.prijs?.laagste ?? x.p.prijs?.advies)}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="more"><a href={`/${pillar.id}/`}>Naar de volledige vergelijking <span aria-hidden="true">→</span></a></p>
+    </section>
   )}
 
-  <section class="band" aria-labelledby="start-title">
+  {meer.length > 0 && (
+    <section class="wrap home-more" aria-labelledby="meer-title">
+      <div class="sec-head"><h2 id="meer-title" class="sec-h">Meer koopadvies en gidsen</h2></div>
+      <ArticleCards items={meer} toonHub gebruikt={gebruikt} />
+    </section>
+  )}
+
+  <section class="band band-paper" aria-labelledby="dev-title">
     <div class="wrap">
-      <h2 id="start-title">Waar zoekt u een telefoon voor?</h2>
-      <ArticleCards items={situaties} />
+      <div class="sec-head"><h2 id="dev-title" class="sec-h">Toestellen die wij vergelijken</h2><p class="sec-sub">Met fabrieksfoto, kenmerken en de laagste prijs die wij vonden.</p></div>
+      <ul class="prodrail">
+        {uitgelicht.map((p: any) => (
+          <li class="prodcard">
+            <div class="prodcard-img"><ProductImg id={p.id} sizes="(max-width: 700px) 45vw, 240px" alt="" /></div>
+            <p class="kicker">{kortType(p)}</p>
+            <h3 class="prodcard-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
+            <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="more"><a href="/producten/">Alle {allProducts.length} toestellen <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
-  <section class="wrap catalogus" aria-labelledby="cat-title">
-    <h2 id="cat-title">Alle toestellen die wij vergelijken</h2>
-    {groepen.filter((g) => g.items.length).map((g) => (
-      <section class="cat-groep">
-        <h3>{g.label} <span class="cat-n">{g.items.length}</span></h3>
-        <ul class="cat-list">
-          {g.items.map((p: any) => (
-            <li><a class="cat-item" href={`/producten/${p.id}/`}>
-              <ProductImg id={p.id} sizes="160px" alt="" />
-              <span class="cat-naam">{p.naam}</span>
-              <span class="cat-prijs">vanaf {euro(p.prijs?.laagste ?? p.prijs?.advies)}</span>
-            </a></li>
-          ))}
-        </ul>
-      </section>
-    ))}
-  </section>
-
-  <section class="band trust" aria-labelledby="trust-title">
-    <div class="wrap">
-      <h2 id="trust-title" class="sr-only">Zo werken wij</h2>
-      <div class="trust-grid">
-        <div><h3>Geschreven voor senioren</h3><p>Grote letters, korte zinnen en een duidelijk advies bovenaan. Zo kunt u het samen met uw vader of moeder lezen.</p></div>
-        <div><h3>Onafhankelijk gekozen</h3><p>Merken betalen niet voor een plek. Een product staat bovenaan omdat het het best past bij de situatie die we beschrijven.</p></div>
-        <div><h3>Een panel van senioren</h3><p>We bouwen een vast testpanel van senioren op. Tot dat draait, vergelijken we op papier en zeggen we dat ook.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap home-recent" aria-labelledby="recent-title">
-    <h2 id="recent-title">Net bijgewerkt</h2>
-    <ul class="recent-list">
-      {recent.map((e) => <li><a href={`/${e.id}/`}>{e.data.title}</a> <span class="muted">{datum(e.data.updated)}</span></li>)}
-    </ul>
-  </section>
+  <Werkwijze />
 </Base>

@@ -1,12 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
 ---
 <Base title="Zo vergelijken wij seniorentelefoons" description="Op welke punten beoordelen wij telefoons voor senioren, waar komen de gegevens vandaan, en hoe gaat ons testpanel van senioren straks te werk?">
-  <div class="wrap narrow prose">
-    <Breadcrumbs items={[{ label: 'Zo vergelijken wij' }]} />
-    <h1>Zo vergelijken wij</h1>
-    <p class="lede">Een goede telefoon voor een senior is een telefoon die hij of zij ook echt gebruikt. Daar draait onze vergelijking om, niet om het snelste scherm of de meeste functies.</p>
+  <PageHero titel="Zo vergelijken wij" kicker="Onze werkwijze" beeld="thema-vergelijken" lede={`Een goede telefoon voor een senior is een telefoon die hij of zij ook echt gebruikt. Daar draait onze vergelijking om, niet om het snelste scherm of de meeste functies.`} />
+  <div class="wrap narrow prose static-body">
     <h2>Waar letten we op?</h2>
     <ol>
       <li><strong>Makkelijk te bedienen.</strong> Grote knoppen of een eenvoudig startscherm, duidelijke tekst, weinig menu's.</li>

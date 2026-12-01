@@ -1,0 +1,44 @@
+---
+// Zoeken zonder externe dienst: alle artikelen en toestellen staan in de HTML, een klein script filtert op ?q=.
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getCollection } from 'astro:content';
+import { allProducts, hubVan, typeLabel } from '../lib';
+const all = (await getCollection('artikelen', (e) => !e.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const items = [
+  ...all.map((e) => ({ href: `/${e.id}/`, titel: e.data.title, sub: `${hubVan(e.data.hub).label} · ${typeLabel[e.data.type] ?? 'Artikel'}`, tekst: [e.data.title, e.data.description, e.data.primary_kw, ...e.data.secondary_kws].join(' ') })),
+  ...allProducts.map((p: any) => ({ href: `/producten/${p.id}/`, titel: p.naam, sub: `Toestel · ${p.type_label ?? p.type}`, tekst: [p.naam, p.merk, p.type_label, p.kort].join(' ') })),
+];
+---
+<Base title="Zoeken" description="Zoek in alle vergelijkingen, gidsen en toestellen van Getest door senioren." noindex>
+  <section class="page-top">
+    <div class="wrap narrow-l">
+      <Breadcrumbs items={[{ label: 'Zoeken' }]} />
+      <h1>Zoeken</h1>
+      <form class="search-big" action="/zoeken/" method="get" role="search" aria-label="Zoekopdracht">
+        <label for="q">Waar zoekt u naar?</label>
+        <div class="search-row"><input id="q" name="q" type="search" placeholder="Bijvoorbeeld: klaptelefoon, WhatsApp, Doro" autocomplete="off" /><button type="submit">Zoeken</button></div>
+      </form>
+      <p class="search-status" aria-live="polite" data-status>Alle {items.length} artikelen en toestellen.</p>
+    </div>
+  </section>
+  <div class="wrap narrow-l">
+    <ul class="search-results">
+      {items.map((it) => <li data-t={it.tekst.toLowerCase()}><a href={it.href}>{it.titel}</a><span class="muted-s">{it.sub}</span></li>)}
+    </ul>
+  </div>
+  <script>
+    const q = new URLSearchParams(location.search).get('q')?.trim().toLowerCase() ?? '';
+    const input = document.querySelector<HTMLInputElement>('#q');
+    const status = document.querySelector<HTMLElement>('[data-status]');
+    const rows = [...document.querySelectorAll<HTMLElement>('.search-results li')];
+    const filter = (v: string) => {
+      const w = v.split(/\s+/).filter(Boolean);
+      let n = 0;
+      rows.forEach((r) => { const ok = w.every((x) => r.dataset.t!.includes(x)); r.hidden = !ok; if (ok) n++; });
+      if (status) status.textContent = w.length ? (n ? `${n} resultaten voor "${v}".` : `Niets gevonden voor "${v}". Probeer een ander woord, of kijk bij alle artikelen.`) : `Alle ${rows.length} artikelen en toestellen.`;
+    };
+    if (input) { input.value = q; input.addEventListener('input', () => filter(input.value.trim().toLowerCase())); }
+    if (q) filter(q);
+  </script>
+</Base>

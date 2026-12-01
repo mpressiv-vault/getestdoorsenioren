@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ProductImg from '../../components/ProductImg.astro';
+import Checks from '../../components/Checks.astro';
+import site from '../../data/site.json';
+import { allProducts, euro } from '../../lib';
+const soorten = [
+  { label: 'Seniorensmartphones', f: (p: any) => p.type === 'seniorensmartphone' },
+  { label: 'Gewone smartphones', f: (p: any) => p.type === 'smartphone' },
+  { label: 'Klaptelefoons', f: (p: any) => /klap/.test(p.type) },
+  { label: 'Toetsentelefoons', f: (p: any) => /toets/.test(p.type) },
+  { label: 'Huistelefoons', f: (p: any) => /huis|vast|dect/.test(p.type) },
+];
+const ingedeeld = new Set<string>();
+const groepen = soorten.map((s) => { const items = allProducts.filter((p) => !ingedeeld.has(p.id) && s.f(p)); items.forEach((p) => ingedeeld.add(p.id)); return { ...s, items }; });
+const rest = allProducts.filter((p) => !ingedeeld.has(p.id));
+if (rest.length) groepen.push({ label: 'Overig', f: () => true, items: rest });
+const zicht = groepen.filter((g) => g.items.length);
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Alle toestellen', url: `${site.url}/producten/`, inLanguage: 'nl-NL',
+  mainEntity: { '@type': 'ItemList', itemListElement: allProducts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/producten/${p.id}/`, name: p.naam })) } }];
+---
+<Base title="Alle toestellen die wij vergelijken" description={`Alle ${allProducts.length} telefoons voor senioren die wij vergelijken: seniorensmartphones, klaptelefoons, toetsentelefoons en huistelefoons, met kenmerken en prijs.`} jsonld={jsonld} hub="telefoons">
+  <section class="page-top">
+    <div class="wrap">
+      <Breadcrumbs items={[{ label: 'Alle toestellen' }]} />
+      <h1>Alle toestellen</h1>
+      <p class="lede">{allProducts.length} telefoons voor senioren, per soort. Klik op een toestel voor alle kenmerken en de winkels.</p>
+      <ul class="jumplist">{zicht.map((g, i) => <li><a href={`#s-${i}`}>{g.label} <span class="muted-s">({g.items.length})</span></a></li>)}</ul>
+    </div>
+  </section>
+  <div class="wrap hub-body">
+    {zicht.map((g, i) => (
+      <section class="hub-groep" aria-labelledby={`s-${i}`}>
+        <h2 id={`s-${i}`} class="sec-h">{g.label}</h2>
+        <ul class="prodgrid">
+          {g.items.map((p: any) => (
+            <li class="prodcard">
+              <div class="prodcard-img"><ProductImg id={p.id} sizes="(max-width: 700px) 45vw, 240px" alt="" /></div>
+              <p class="kicker">{p.merk}</p>
+              <h3 class="prodcard-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
+              <Checks product={p} />
+              <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

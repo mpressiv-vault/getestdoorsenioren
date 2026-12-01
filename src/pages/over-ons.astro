@@ -1,12 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageHero from '../components/PageHero.astro';
 ---
 <Base title="Over ons" description="Wie maakt Getest door senioren en hoe houden we de vergelijkingen eerlijk? Over onze redactie, onze werkwijze en ons testpanel.">
-  <div class="wrap narrow prose">
-    <Breadcrumbs items={[{ label: 'Over ons' }]} />
-    <h1>Over ons</h1>
-    <p class="lede">Getest door senioren helpt senioren en hun familie kiezen. We vergelijken producten die het dagelijks leven makkelijker maken, te beginnen met telefoons.</p>
+  <PageHero titel="Over ons" kicker="Over deze site" beeld="thema-telefoon-instellen" lede={`Getest door senioren helpt senioren en hun familie kiezen. We vergelijken producten die het dagelijks leven makkelijker maken, te beginnen met telefoons.`} />
+  <div class="wrap narrow prose static-body">
     <h2>Wie maakt deze site?</h2>
     <p>We schrijven de vergelijkingen met hulp van AI, op basis van fabrieksgegevens, handleidingen en ervaringen van kopers. Voordat een pagina online komt, controleren we de feiten en de keuzes. De eindredactie ligt bij Melissa van Buuren. We schrijven voor de senior zelf en voor de zoon, dochter of buur die meehelpt kiezen. In gewone taal, met grote letters en een duidelijk advies bovenaan.</p>
     <h2>Waarom deze naam?</h2>

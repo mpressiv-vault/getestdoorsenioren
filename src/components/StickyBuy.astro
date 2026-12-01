@@ -1,0 +1,28 @@
+---
+// Vaste koopbalk onderin op mobiel: verschijnt na de kop van de pagina, verdwijnt bij de voettekst.
+import ProductImg from './ProductImg.astro';
+import { euro, koopLinks } from '../lib';
+interface Props { product: any; label?: string }
+const { product: p, label } = Astro.props;
+const l = koopLinks(p)[0];
+---
+<div class="stickybuy" data-stickybuy hidden>
+  <a class="sb-prod" href={`/producten/${p.id}/`}>
+    <ProductImg id={p.id} sizes="56px" alt="" />
+    <span class="sb-txt">{label && <span class="sb-label">{label}</span>}<strong>{p.naam}</strong><span class="sb-prijs">vanaf {euro(p.prijs?.laagste ?? p.prijs?.advies)}</span></span>
+  </a>
+  {l ? <a class="btn-buy sb-btn" href={l.url} rel="sponsored nofollow noopener" target="_blank">Bekijk<span class="sr-only"> bij {l.label} (opent een andere website)</span></a>
+     : <a class="btn-buy sb-btn" href={`/producten/${p.id}/`}>Bekijk</a>}
+</div>
+<script>
+  const bar = document.querySelector<HTMLElement>('[data-stickybuy]');
+  const top = document.querySelector('.art-hero, .prod-hero');
+  const foot = document.querySelector('.site-footer');
+  if (bar && top && 'IntersectionObserver' in window) {
+    bar.hidden = false;
+    let voorbijTop = false, bijVoet = false;
+    const zet = () => bar.classList.toggle('on', voorbijTop && !bijVoet);
+    new IntersectionObserver(([e]) => { voorbijTop = !e.isIntersecting && e.boundingClientRect.top < 0; zet(); }).observe(top);
+    if (foot) new IntersectionObserver(([e]) => { bijVoet = e.isIntersecting; zet(); }).observe(foot);
+  }
+</script>

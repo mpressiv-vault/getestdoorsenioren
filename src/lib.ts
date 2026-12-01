@@ -32,5 +32,59 @@ const MATEN: Record<BeeldSoort, [number, number, number]> = { studio: [400, 800,
 export const heeftBeeld = (soort: BeeldSoort, id?: string) => !!id && fs.existsSync(`public/img/${soort}/${id}-${MATEN[soort][0]}.webp`);
 export const beeld = (soort: BeeldSoort, id: string) => {
   const [s, l, h] = MATEN[soort];
-  return { src: `/img/${soort}/${id}-${s}.webp`, srcset: `/img/${soort}/${id}-${s}.webp ${s}w, /img/${soort}/${id}-${l}.webp ${l}w`, width: l, height: h };
+  const klein = soort === 'sfeer' && fs.existsSync(`public/img/sfeer/${id}-400.webp`) ? `/img/sfeer/${id}-400.webp 400w, ` : '';
+  return { src: `/img/${soort}/${id}-${s}.webp`, srcset: `${klein}/img/${soort}/${id}-${s}.webp ${s}w, /img/${soort}/${id}-${l}.webp ${l}w`, width: l, height: h };
 };
+
+/* ---------- Hubs (categorieën) ---------- */
+import hubsData from './data/hubs.json';
+import beeldenData from './data/beelden.json';
+export type Hub = { key: string; label: string; titel: string; pillar: string | null; intro: string; beeld: string; menu?: { label: string; href: string }[] };
+export const hubs = hubsData as Hub[];
+const onbekendeHub = (key: string): Hub => ({ key, label: key.charAt(0).toUpperCase() + key.slice(1), titel: key.charAt(0).toUpperCase() + key.slice(1), pillar: null, intro: '', beeld: '' });
+export const hubVan = (key?: string): Hub => hubs.find((h) => h.key === (key ?? 'telefoons')) ?? onbekendeHub(key ?? 'telefoons');
+/** URL van de hub: de pillar als die er is, anders de overzichtspagina /<key>/. */
+export const hubUrl = (h: Hub) => `/${h.pillar ?? h.key}/`;
+/** Hubs met minstens één gepubliceerd artikel, in de volgorde van het register (onbekende hubs achteraan). */
+export function actieveHubs(artikelen: any[]): Hub[] {
+  const keys = new Set(artikelen.map((e) => e.data.hub));
+  const bekend = hubs.filter((h) => keys.has(h.key));
+  const extra = [...keys].filter((k) => !hubs.some((h) => h.key === k)).map(onbekendeHub);
+  return [...bekend, ...extra];
+}
+
+/* ---------- Kaartbeeld per artikel ---------- */
+export const heeftThema = (id?: string) => !!id && fs.existsSync(`public/img/thema/${id}-800.webp`);
+export const themaBeeld = (id: string) => ({ src: `/img/thema/${id}-800.webp`, srcset: `/img/thema/${id}-400.webp 400w, /img/thema/${id}-800.webp 800w, /img/thema/${id}-1200.webp 1200w`, width: 1200, height: 900 });
+export type KaartBeeld = { src: string; srcset: string; width: number; height: number; soort: 'sfeer' | 'studio' | 'thema'; alt: string; caption: string };
+/** Beeld bij een product-id of thema-id: sfeer > studio > thema. */
+export function beeldVoor(id?: string): KaartBeeld | null {
+  if (!id) return null;
+  const p = byId(id);
+  if (heeftBeeld('sfeer', id)) return { ...beeld('sfeer', id), soort: 'sfeer', alt: `${p?.naam ?? id}, sfeerbeeld (met AI gemaakt)`, caption: `${p?.naam ?? id}. Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.` };
+  if (heeftBeeld('studio', id)) return { ...beeld('studio', id), soort: 'studio', alt: `${p?.naam ?? id}, productfoto`, caption: `${p?.naam ?? id}, fabrieksfoto.` };
+  if (heeftThema(id)) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: 'Sfeerbeeld, met AI gemaakt.' };
+  return null;
+}
+/** Kaartbeeld van een artikel: hero, anders eerste keuze of toestel, anders koppeling in beelden.json, anders beeld van de hub. */
+export function artikelBeeld(e: any, gebruikt?: Set<string>): KaartBeeld | null {
+  const d = e.data;
+  const kandidaten = [d.hero, ...(d.picks ?? []).map((p: any) => p.product), ...(d.products ?? []), (beeldenData as any).artikel?.[e.id], hubVan(d.hub).beeld].filter(Boolean);
+  let eerste: KaartBeeld | null = null;
+  for (const k of kandidaten) {
+    const b = beeldVoor(k);
+    if (!b) continue;
+    eerste ??= b;
+    // Binnen één pagina liever geen twee kaarten met hetzelfde beeld.
+    if (!gebruikt || !gebruikt.has(b.src)) { gebruikt?.add(b.src); return b; }
+  }
+  return eerste;
+}
+
+/* ---------- Labels ---------- */
+export const typeLabel: Record<string, string> = { pillar: 'Overzicht', vergelijking: 'Koopadvies', product: 'Toestel', vs: 'Vergelijking', gids: 'Gids', pagina: 'Pagina' };
+export const leestijd = (e: any) => Math.max(2, Math.round((e.body ?? '').split(/\s+/).length / 200));
+export const iso = (d: Date) => d.toISOString().slice(0, 10);
+const KORT: Record<string, string> = { seniorensmartphone: 'Seniorensmartphone', smartphone: 'Smartphone', klaptelefoon: 'Klaptelefoon', toetsentelefoon: 'Toetsentelefoon', huistelefoon: 'Huistelefoon' };
+/** Korte soortnaam voor kaarten. */
+export const kortType = (p: any) => KORT[p?.type] ?? p?.type_label ?? p?.type ?? '';

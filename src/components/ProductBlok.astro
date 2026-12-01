@@ -7,7 +7,6 @@ interface Props { ids: string[]; situatie?: string; nr?: number }
 const { ids, situatie, nr } = Astro.props;
 const [hoofd, ...rest] = ids.map(byId).filter(Boolean) as any[];
 const o = { plus: hoofd?.sterk, min: hoofd?.zwak };
-const soort = heeftBeeld('sfeer', hoofd?.id) ? 'sfeer' : 'studio';
 const specs: [string, string][] = hoofd ? [
   ['Scherm', hoofd.scherm_inch ? `${String(hoofd.scherm_inch).replace('.', ',')} inch` : 'Onbekend'],
   ['Accu', hoofd.batterij_mah ? `${hoofd.batterij_mah} mAh` : 'Onbekend'],
@@ -21,24 +20,28 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
 {hoofd && (
   <section class="pblok" id={`p-${hoofd.id}`} aria-label={hoofd.naam}>
     <div class="pblok-top">
-      <figure class:list={['pblok-img', `pblok-${soort}`]}>
-        <ProductImg id={hoofd.id} soort={soort} sizes="(max-width: 700px) 100vw, 38rem" />
-      </figure>
+      <div class="pblok-img">
+        <ProductImg id={hoofd.id} soort="studio" sizes="(max-width: 700px) 60vw, 260px" />
+      </div>
       <div class="pblok-kop">
-        {situatie && <p class="badge">{nr ? `${nr}. ` : ''}{situatie}</p>}
+        {situatie && <p class="pick-sit">{nr && <span class="pick-nr" aria-hidden="true">{nr}</span>}{situatie}</p>}
         <p class="pblok-naam">{hoofd.naam}</p>
-        <p class="pblok-prijs"><span class="muted-s">Vanaf</span> {euro(hoofd.prijs?.laagste ?? hoofd.prijs?.advies)}</p>
+        <p class="pblok-type">{hoofd.type_label ?? hoofd.type}</p>
+        <p class="pblok-prijs"><span class="muted-s">vanaf</span> {euro(hoofd.prijs?.laagste ?? hoofd.prijs?.advies)}</p>
+        <BuyButtons product={hoofd} max={1} prijs={false} compact />
       </div>
     </div>
     {(o.plus?.length || o.min?.length) && (
       <div class="pblok-oordeel">
-        {o.plus?.length > 0 && <div><p class="sub">Dit vinden we goed</p><ul class="pros">{o.plus.map((t: string) => <li>{t}</li>)}</ul></div>}
-        {o.min?.length > 0 && <div><p class="sub">Minder goed</p><ul class="cons">{o.min.map((t: string) => <li>{t}</li>)}</ul></div>}
+        {o.plus?.length > 0 && <div><p class="sub sub-plus">Pluspunten</p><ul class="pros">{o.plus.map((t: string) => <li>{t}</li>)}</ul></div>}
+        {o.min?.length > 0 && <div><p class="sub sub-min">Minpunten</p><ul class="cons">{o.min.map((t: string) => <li>{t}</li>)}</ul></div>}
       </div>
     )}
     <dl class="pblok-specs">{specs.map(([k, v]) => <div><dt>{k}</dt><dd class={cls(v)}>{v}</dd></div>)}</dl>
-    <BuyButtons product={hoofd} max={2} prijs={true} />
-    <p class="pblok-meer"><a href={`/producten/${hoofd.id}/`}>Alle kenmerken van de {hoofd.naam}</a></p>
+    <div class="pblok-foot">
+      <BuyButtons product={hoofd} max={3} prijs={true} />
+      <p class="pblok-meer"><a href={`/producten/${hoofd.id}/`}>Alle kenmerken van de {hoofd.naam}</a></p>
+    </div>
     {rest.length > 0 && (
       <div class="pblok-serie">
         <p class="sub">Ook in deze serie</p>

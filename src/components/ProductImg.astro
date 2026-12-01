@@ -7,4 +7,4 @@ const ok = heeftBeeld(soort, id);
 const b = ok ? beeld(soort, id) : null;
 const tekst = alt ?? (soort === 'studio' ? `${p?.naam ?? id}, productfoto` : `${p?.naam ?? id}, sfeerbeeld (met AI gemaakt)`);
 ---
-{b && <img class:list={['pimg', `pimg-${soort}`, cls]} src={b.src} srcset={b.srcset} sizes={sizes} width={b.width} height={b.height} alt={tekst} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} />}
+{b && <img class:list={['pimg', `pimg-${soort}`, cls]} src={b.src} srcset={b.srcset} sizes={sizes} width={b.width} height={b.height} alt={tekst} loading={eager ? 'eager' : 'lazy'} decoding={eager ? undefined : 'async'} fetchpriority={eager ? 'high' : undefined} />}
