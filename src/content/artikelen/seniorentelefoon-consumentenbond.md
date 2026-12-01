@@ -48,11 +48,13 @@ sources:
   - label: "Doro Aurora A30, handleiding (Doro Secure Button)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Aantal toestellen bijgewerkt naar 28 na de toevoeging van de TTfone TT970; die hebben we niet bij de Consumentenbond opgezocht."
 vergeleken_met:
   - url: "https://www.consumentenbond.nl/smartphone/beste"
     gelezen: 2026-11-30
@@ -64,7 +66,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Uitleg uit 2022 over soorten toestellen (gsm of smartphone). Geen toestellen, geen testuitslagen, geen criteria."
 informatiewinst:
-  - wat: "Welke van de 27 toestellen in ons overzicht wij op 30-11-2026 in een openbare onafhankelijke test vonden: twee in de smartphonevergelijker van de Consumentenbond, nul in de seniorentest van Stiftung Warentest uit 2021; geen van de drie concurrenten zegt dit"
+  - wat: "Welke van de 27 toen onderzochte toestellen wij op 30 november 2026 in een openbare onafhankelijke test vonden: twee in de smartphonevergelijker van de Consumentenbond, nul in de seniorentest van Stiftung Warentest uit 2021; geen van de drie concurrenten zegt dit"
     soort: vergelijkingsdata
     sectie: "Welke toestellen uit ons overzicht staan bij de Consumentenbond?"
     bron: "https://www.consumentenbond.nl/smartphone/producten/samsung/galaxy-a17-5g-black"
@@ -100,12 +102,12 @@ Wij hebben geen lidmaatschap gebruikt voor deze pagina. Wij noemen daarom geen u
 
 ## Welke toestellen uit ons overzicht staan bij de Consumentenbond?
 
-Wij vergelijken 27 toestellen. Bij de Consumentenbond vonden wij op 30 november 2026 een productpagina voor twee daarvan:
+Wij vergelijken 28 toestellen. Bij de Consumentenbond vonden wij op 30 november 2026 een productpagina voor twee daarvan:
 
 - **[Samsung Galaxy A17 5G](/producten/samsung-galaxy-a17-5g/).** De pagina meldt "professioneel getest". De uitslag is alleen voor leden.
 - **[Apple iPhone 17e](/producten/apple-iphone-17e/).** Ook hier staat "professioneel getest", met de uitslag achter het lidmaatschap.
 
-Voor de gewone Galaxy A17 en de Galaxy A18 vonden wij geen pagina. Voor de 23 seniorentoestellen, klap- en toetsentelefoons en huistelefoons in ons overzicht ook niet.
+Voor de gewone Galaxy A17 en de Galaxy A18 vonden wij geen pagina. Voor de 23 seniorentoestellen, klap- en toetsentelefoons en huistelefoons in ons overzicht ook niet. De TTfone TT970 kwam op 1 december 2026 in ons overzicht; die hebben we bij de Consumentenbond niet opgezocht.
 
 Geeft de Consumentenbond de A17 5G of de iPhone 17e een goed cijfer? Dan weet u dat het toestel als gewone smartphone sterk is. Of uw vader of moeder er goed mee overweg kan, staat er niet in. Hoe u een gewone Samsung eenvoudiger maakt, leest u bij [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/). Voor de iPhone staat dat bij [iPhone voor ouderen](/iphone-voor-ouderen/).
 

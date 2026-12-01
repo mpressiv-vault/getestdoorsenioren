@@ -44,5 +44,13 @@
  "gigaset.com": {
   "naam": "Gigaset",
   "link_template": null
+ },
+ "amazon": {
+  "naam": "Amazon.nl",
+  "link_template": null
+ },
+ "ttfone": {
+  "naam": "TTfone",
+  "link_template": null
  }
 }

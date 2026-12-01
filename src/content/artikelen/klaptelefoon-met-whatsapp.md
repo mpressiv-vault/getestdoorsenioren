@@ -1,26 +1,31 @@
 ---
 title: "Klaptelefoon met WhatsApp: welke kan het nog, en wat is het alternatief?"
 seo_title: "Klaptelefoon met WhatsApp (2026): welke kan het echt?"
-description: "Klaptelefoon met WhatsApp gezocht? Drie klapmodellen met toetsen die het kunnen, hoe u er een bericht op typt, en waarom de meeste het niet kunnen."
+description: "Klaptelefoon met WhatsApp gezocht? Vergelijk de Doro Aurora A20 en TTfone TT970. Op welke typt u met de toetsen, en hoe lang werkt WhatsApp nog?"
 type: vergelijking
 hub: telefoons
 order: 23
 hero: "doro-aurora-a20"
 primary_kw: "klaptelefoon met whatsapp"
 secondary_kws: ["dumbphone met whatsapp", "simpele telefoon met whatsapp", "toetsentelefoon met whatsapp"]
-products: ["doro-aurora-a20", "doro-aurora-a10", "senifone-s1", "apple-iphone-17e", "seniorentab-s616", "emporia-smart-7lite", "samsung-galaxy-a18"]
+products: ["doro-aurora-a20", "ttfone-tt970", "doro-aurora-a10", "senifone-s1", "apple-iphone-17e", "seniorentab-s616", "emporia-smart-7lite", "samsung-galaxy-a18"]
 picks:
   - situatie: "Voor wie de klep en echte toetsen wil houden"
     product: "doro-aurora-a20"
-    reden: "De enige telefoon in onze vergelijking die dichtklapt en WhatsApp kan. Bellen gaat met echte toetsen; een bericht typt u op het scherm of spreekt u in."
+    reden: "Klapt dicht en kan WhatsApp, met Google en de Play Store. Bellen gaat met echte toetsen; een bericht typt u op het scherm of spreekt u in."
+  - situatie: "Voor wie letters met de cijfertoetsen wil typen"
+    product: "ttfone-tt970"
+    reden: "Klapmodel met cijfertoetsen en woordvoorspelling, en WhatsApp staat er al op. Hij draait Android 8.1 zonder Google; hoe lang WhatsApp die versie blijft steunen, is niet bekend."
   - situatie: "Voor wie de klep kan missen en vooral wil appen"
     product: "senifone-s1"
     reden: "Een groot scherm met grote knoppen en contactfoto's. Familie kan via de Companion App op afstand helpen."
 faq:
   - q: "Welke dumbphone heeft WhatsApp?"
-    a: "Geen van de dertien gewone klap- en toetsentelefoons in ons overzicht. Drie klapmodellen met toetsen kunnen het wel: de Doro Aurora A20 uit onze vergelijking, en volgens de fabrikanten de Emporia TOUCHsmart.3 en de TTfone TT970. Die laatste twee hebben wij nog niet naast de andere toestellen gezet."
+    a: "Geen van de dertien gewone klap- en toetsentelefoons in ons overzicht. Twee klapmodellen met toetsen uit onze vergelijking die in Nederland te koop zijn, kunnen het wel: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep. Ook de Emporia TOUCHsmart.3 kan WhatsApp volgens zijn handleiding. We vonden hem niet nieuw bij de Nederlandse winkels die we konden controleren."
   - q: "Kan WhatsApp op een klaptelefoon zonder Google?"
-    a: "Ja. Bij de TT970 en de TOUCHsmart.3 hebt u hiervoor geen Google-account nodig. Ook voor Android biedt WhatsApp de app rechtstreeks aan. De TTfone TT970 heeft geen Play Store; WhatsApp staat er volgens TTfone al op. De Emporia TOUCHsmart.3 is niet aan een Google-account gekoppeld. Daardoor kunt u volgens Emporia geen back-up van de berichten maken. Op de Doro Aurora A20 installeert u WhatsApp meestal via de Play Store, en dan hebt u een Google-account nodig."
+    a: "Ja. Op de TTfone TT970 staat WhatsApp er volgens TTfone al op, zonder Play Store en zonder Google-account. Bijwerken gaat via een eigen appwinkel in het menu. Of u daar een back-up van de chats kunt maken, zegt TTfone niet. Naar Google Drive gaat het zonder Google-account waarschijnlijk niet. Op de Doro Aurora A20 installeert u WhatsApp meestal via de Play Store, en dan hebt u wel een Google-account nodig."
+  - q: "Hoe lang blijft WhatsApp werken op de TTfone TT970?"
+    a: "Dat weet niemand nu. WhatsApp vraagt Android 6.0 of nieuwer, en de TT970 heeft Android 8.1. Volgens WhatsApp kijkt het elk jaar welke versies het nog ondersteunt; oude versies met weinig gebruikers kunnen afvallen. Vooraf krijgt u dan een melding in WhatsApp. Hoe lang TTfone nog updates stuurt, zegt TTfone niet."
   - q: "Werkt WhatsApp nog op een Nokia-klaptelefoon?"
     a: "Op de nieuwe klapmodellen van HMD niet. HMD schrijft bij de 2660 Flip dat er geen apps voor social media op staan. Oudere Nokia's met KaiOS konden WhatsApp vroeger wel. Volgens WhatsApp is de app op KaiOS niet meer beschikbaar."
   - q: "Kan WhatsApp via een gekoppeld apparaat op een toetsentelefoon?"
@@ -30,7 +35,7 @@ faq:
   - q: "Kan iemand op de Doro Aurora A20 een bericht inspreken?"
     a: "Ja. De handleiding noemt spraakinvoer: u tikt op het spraaksymbool en spreekt het bericht in. Dat scheelt veel typen op het kleine schermtoetsenbord."
 sources:
-  - label: "WhatsApp: informatie over ondersteunde besturingssystemen"
+  - label: "WhatsApp: informatie over ondersteunde besturingssystemen (minimale versies, jaarlijkse controle)"
     url: "https://faq.whatsapp.com/1150261202542208/"
   - label: "WhatsApp: informatie over ondersteunde apparaten"
     url: "https://faq.whatsapp.com/2366980643469578/"
@@ -40,10 +45,22 @@ sources:
     url: "https://faq.whatsapp.com/420008397294796/"
   - label: "Doro Aurora A20, handleiding (opvouwbaar toetsenbord, tekst invoeren, Slimme toetsen, Google-account)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a20_nl_v12_r23900_ua.pdf"
+  - label: "TTfone TT970, productpagina TTfone (besturingssysteem, WhatsApp, appwinkel, veelgestelde vragen)"
+    url: "https://ttfone.com/products/ttfone-tt970"
+  - label: "TTfone TT970, handleiding (noodknop, opnemen met de klep, tekst invoeren, hoortoestelklasse, updates)"
+    url: "https://cdn.shopify.com/s/files/1/0651/2345/1131/files/TT970UM_6L.pdf?v=1724873913"
+  - label: "TTfone, verzendbeleid (levering in de EU, ook naar Nederland)"
+    url: "https://www.ttfone.com/policies/shipping-policy"
+  - label: "TTfone TT970 bij Amazon.nl (leverbaar in Nederland)"
+    url: "https://www.amazon.nl/dp/B09R29PYCL"
   - label: "Emporia TOUCHsmart.3, handleiding (ChatApp-toets, tekst schrijven, messenger-app, noodoproep)"
     url: "https://www.emporiamobile.com/cdn/shop/files/V188.LTE.v3_BDA-V1_56201-001.pdf"
-  - label: "TTfone TT970, productpagina TTfone (besturingssysteem, WhatsApp, Aurora Store, veelgestelde vragen)"
-    url: "https://ttfone.com/products/ttfone-tt970"
+  - label: "Emporia, featurephones in de Nederlandse webshop (geen TOUCHsmart.3 meer)"
+    url: "https://www.emporiamobile.com/en-nl/collections/feature-phones"
+  - label: "Belsimpel: Emporia TOUCHsmart.3 niet meer leverbaar"
+    url: "https://www.belsimpel.nl/emporia-touchsmart-3/los-toestel"
+  - label: "NieuweMobiel.nl: Emporia TOUCHsmart.3 niet meer leverbaar"
+    url: "https://www.nieuwemobiel.nl/telefoons/emporia/touchsmart.3/los"
   - label: "Apple: Assistive Access instellen"
     url: "https://support.apple.com/nl-nl/guide/assistive-access-iphone/devcd5016d31/ios"
   - label: "HMD 2660 Flip, productpagina HMD"
@@ -53,11 +70,13 @@ sources:
   - label: "Androidplanet: dumbphones met WhatsApp"
     url: "https://www.androidplanet.nl/koopadvies/dumbphones-met-whatsapp/"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "TTfone TT970 toegevoegd. Voor de Emporia TOUCHsmart.3 vonden we bij de gecontroleerde winkels geen nieuw exemplaar."
 vergeleken_met:
   - url: "https://www.androidplanet.nl/koopadvies/dumbphones-met-whatsapp/"
     gelezen: 2026-11-30
@@ -69,11 +88,11 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Forumvraag uit 2019 naar een toetsentelefoon met WhatsApp. Antwoord: WhatsApp moet uit een appwinkel komen, dus kies een simpele smartphone. Geen modellen, verouderd."
 informatiewinst:
-  - wat: "Drie klapmodellen met toetsen en WhatsApp naast elkaar, uit de bronnen van de fabrikant: hoe u letters typt (A20 op het scherm of met spraak, TOUCHsmart.3 met de cijfertoetsen, TT970 met woordvoorspelling), hoe WhatsApp erop komt (Play Store, ChatApp-toets, vooraf geïnstalleerd), Google of niet en wat dat betekent voor back-ups, en dat openklappen bij de TT970 geen WhatsApp-gesprek aanneemt."
+  - wat: "De twee in Nederland verkrijgbare klapmodellen met toetsen en WhatsApp uit onze vergelijking naast elkaar, uit de bronnen van de fabrikant: hoe u letters typt (A20 op het scherm of met spraak, TT970 met de cijfertoetsen en woordvoorspelling), hoe WhatsApp erop komt (Play Store of vooraf geïnstalleerd), Google of niet, en dat openklappen bij de TT970 geen WhatsApp-gesprek aanneemt. Bij Emporia Nederland, Belsimpel en NieuweMobiel.nl vonden we geen nieuw exemplaar van de TOUCHsmart.3."
     soort: handleiding
     sectie: "Welke klaptelefoons met toetsen kunnen WhatsApp?"
-    bron: "https://www.emporiamobile.com/cdn/shop/files/V188.LTE.v3_BDA-V1_56201-001.pdf"
-  - wat: "Telling over alle 24 mobiele toestellen in products.json: 13 klap- en toetsentelefoons op een eigen systeem van Doro (8), Emporia (3) en HMD (2), geen enkele op KaiOS en geen met WhatsApp; 11 smartphones met WhatsApp, waarvan 1 met klep en echte toetsen."
+    bron: "https://cdn.shopify.com/s/files/1/0651/2345/1131/files/TT970UM_6L.pdf?v=1724873913"
+  - wat: "Telling over alle 25 mobiele toestellen in products.json: 13 klap- en toetsentelefoons op een eigen systeem van Doro (8), Emporia (3) en HMD (2), geen enkele op KaiOS en geen met WhatsApp; 12 smartphones met WhatsApp, waarvan 2 met klep en echte toetsen."
     soort: vergelijkingsdata
     sectie: "Welke telefoons in ons overzicht kunnen WhatsApp?"
     bron: "products.json"
@@ -85,29 +104,32 @@ informatiewinst:
     soort: handleiding
     sectie: "Waarom werkt WhatsApp niet op de meeste klap- en toetsentelefoons?"
     bron: "https://faq.whatsapp.com/1150261202542208/"
-  - wat: "Beslisboom: klep met typen op het scherm, letters met de cijfertoetsen, groot scherm zonder klep, kleine Doro zonder klep, of toch geen WhatsApp."
+  - wat: "Wat bij de TTfone TT970 onzeker is: hoe lang WhatsApp Android 8.1 blijft ondersteunen (WhatsApp controleert dat jaarlijks), of een back-up van de chats kan, of hij via 4G belt, en tegenstrijdige opgaven over batterij en laadaansluiting. Plus hoe de noodknop volgens de handleiding werkt: eerst aanzetten, bellen en sms'en vragen een actieve simkaart en mobiel bereik, een voicemail telt als opgenomen, de plek vraagt daarnaast wifi of data, 112 niet genoemd."
+    soort: onbekend-benoemd
+    sectie: "TTfone TT970: voor wie letters met de cijfertoetsen wil typen"
+    bron: "https://cdn.shopify.com/s/files/1/0651/2345/1131/files/TT970UM_6L.pdf?v=1724873913"
+  - wat: "Beslisboom: klep met typen op het scherm, klep met letters op de cijfertoetsen, groot scherm zonder klep, kleine Doro zonder klep, of toch geen WhatsApp."
     soort: beslisboom
     sectie: "Kies zo"
     bron: "products.json"
 ---
 
-Er zijn nog klaptelefoons met echte toetsen waarop WhatsApp werkt, maar het zijn er weinig. In onze vergelijking is dat alleen de Doro Aurora A20: een smartphone met een klep en een cijferblok. Daarnaast bestaan de Emporia TOUCHsmart.3 en de TTfone TT970. Op de dertien gewone klap- en toetsentelefoons in ons overzicht komt WhatsApp niet.
+Er zijn nog klaptelefoons met echte toetsen waarop WhatsApp werkt, maar het zijn er weinig. In onze vergelijking zijn het er twee: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep en een cijferblok. Op de dertien gewone klap- en toetsentelefoons in ons overzicht komt WhatsApp niet.
 
-Wil uw vader of moeder vooral appen en hoeft de klep niet? Dan is een eenvoudige smartphone vaak makkelijker. Ook die vindt u hieronder.
+Het korte antwoord: wil uw vader of moeder typen op het schermpje of een bericht inspreken, kies dan de Doro Aurora A20. Wil hij of zij letters met de cijfertoetsen typen, zoals vroeger een sms, dan past de TTfone TT970 beter. Die werkt wel zonder Google, en hoe lang WhatsApp erop blijft werken, is minder zeker. Hoeft de klep niet, dan is een eenvoudige smartphone vaak makkelijker. Ook die vindt u hieronder.
 
 ## Welke klaptelefoons met toetsen kunnen WhatsApp?
 
-Drie toestellen hebben een klep, echte toetsen en WhatsApp. Ze verschillen vooral in hoe u een bericht typt en hoe WhatsApp erop komt.
+Twee toestellen in onze vergelijking hebben een klep, echte toetsen en WhatsApp. Ze verschillen vooral in hoe u een bericht typt en hoe WhatsApp erop komt.
 
 - **Doro Aurora A20.** Een smartphone met Android in de vorm van een klaptelefoon. Bellen en cijfers gaan met de toetsen. Letters typt u op het aanraakscherm, of u spreekt het bericht in. WhatsApp zet u er zelf op, meestal via de Play Store. Te koop bij Doro en MediaMarkt; Belsimpel verkocht hem begin november niet meer.
-- **Emporia TOUCHsmart.3.** Een klaptelefoon met cijfertoetsen en een aanraakscherm. Volgens de handleiding installeert u met de ChatApp-toets WhatsApp, Signal of Telegram; daarna opent die toets de app meteen. Letters typt u met de cijfertoetsen, door een toets een paar keer in te drukken. Een toetsenbord op het scherm kunt u aanzetten.
-- **TTfone TT970.** Een klaptelefoon met grote toetsen en een aanraakscherm, met een vereenvoudigde versie van Android 8.1. WhatsApp staat er volgens TTfone al op. Bij het typen helpt woordvoorspelling, en de cijfertoetsen kunnen hardop zeggen welk cijfer u indrukt.
+- **TTfone TT970.** Een klaptelefoon met grote toetsen en een klein aanraakscherm, op een vereenvoudigde versie van Android 8.1 zonder Google. WhatsApp staat er volgens TTfone al op. Letters typt u met de cijfertoetsen. Of de woordvoorspelling Nederlands kent, bevestigt TTfone niet. De toetsen kunnen hardop zeggen welk cijfer u indrukt. Te koop via Amazon.nl en de webshop van TTfone, die gratis naar Nederland levert.
 
-Twee verschillen merkt u pas na de aankoop. De TT970 heeft geen Play Store van Google; WhatsApp bijwerken gaat via de Aurora Store. De TOUCHsmart.3 is niet aan een Google-account gekoppeld, en daarom kunt u volgens Emporia geen back-up van de berichten maken. Raakt die telefoon kwijt of gaat hij stuk, dan kunt u de oude chats dus niet terugzetten.
+Het grootste verschil merkt u pas na de aankoop. De A20 haalt apps uit de Play Store, en daarvoor maakt u een Google-account aan. De TT970 heeft geen Play Store en geen Google-account. WhatsApp bijwerken gaat daar via een eigen appwinkel in het menu App.
 
-Ook opnemen werkt verschillend. Op alle drie kan openklappen een gewoon telefoongesprek aannemen; bij de A20 en de TOUCHsmart.3 zet u dat eerst aan. Een WhatsApp-gesprek neemt de TT970 volgens TTfone niet aan met de klep, daarvoor tikt u op het scherm. Doro en Emporia zeggen daar niets over.
+Ook opnemen werkt verschillend. Op allebei kan openklappen een gewoon telefoongesprek aannemen. Bij de A20 zet u dat eerst aan; bij de TT970 staat het volgens de handleiding al aan. Een WhatsApp-gesprek neemt de TT970 volgens TTfone niet aan met de klep, daarvoor tikt u op het scherm. Doro zegt daar niets over.
 
-De TOUCHsmart.3 en de TT970 staan niet in onze tabel en niet bij onze keuzes. Wij hebben van die twee nog geen gegevens zoals prijs, winkels en scherm naast de andere toestellen gezet. Wat hierboven staat, komt uit de handleiding van Emporia en de productpagina van TTfone. Of de Emporia in Nederland nog te koop is, konden wij niet vaststellen; Androidplanet noemt hem slecht leverbaar. TTfone vermeldt de TT970 in zijn webshop. Of u hem op dit moment bij een Nederlandse winkel kunt kopen, hebben wij niet vastgesteld.
+Een derde toestel kon het ook: de Emporia TOUCHsmart.3, een klaptelefoon met cijfertoetsen en een eigen toets voor WhatsApp. Bij de Nederlandse winkels die we konden controleren, vonden we op 1 december 2026 geen nieuw exemplaar. Op 1 december 2026 stond hij niet meer in de Nederlandse webshop van Emporia, en Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar. Komt u hem tweedehands tegen: volgens Emporia kunt u op dit toestel geen back-up van de berichten maken.
 
 ## Waarom werkt WhatsApp niet op de meeste klap- en toetsentelefoons?
 
@@ -124,22 +146,22 @@ Twee andere wegen helpen ook niet:
 
 ## Welke telefoons in ons overzicht kunnen WhatsApp?
 
-Wij zetten 24 mobiele telefoons naast elkaar. Zo ziet dat eruit:
+Wij zetten 25 mobiele telefoons naast elkaar. Zo ziet dat eruit:
 
 - **Klap- en toetsentelefoons: 13, waarvan 0 met WhatsApp.** Acht van Doro, drie van Emporia en twee van HMD, elk op een eigen systeem. Geen enkele draait op KaiOS.
-- **Smartphones: 11, allemaal met WhatsApp.** Doro, Emporia, Senifone, SeniorenTab, Samsung en Apple.
-- **Met klep en echte toetsen én WhatsApp: 1.** De Doro Aurora A20.
+- **Smartphones: 12, allemaal met WhatsApp.** Doro, Emporia, Senifone, SeniorenTab, TTfone, Samsung en Apple.
+- **Met klep en echte toetsen én WhatsApp: 2.** De Doro Aurora A20 en de TTfone TT970.
 
-Reken erop dat u WhatsApp er zelf op zet, via de Play Store of de App Store. Alleen bij het Knox Voordeelpakket van de SeniorenTab staat het volgens MediaMarkt al klaar; bij de andere smartphones vonden wij dat niet.
+Reken erop dat u WhatsApp er meestal zelf op zet, via de Play Store of de App Store. Op de TT970 staat het er volgens TTfone al op. Bij het Knox Voordeelpakket van de SeniorenTab staat het volgens MediaMarkt klaar. Bij de andere smartphones vonden wij dat niet.
 
 ## Waar let u op bij een telefoon met WhatsApp en weinig gedoe?
 
 Alle punten staan op [zo vergelijken wij](/zo-vergelijken-wij/). Komt uw vader of moeder van een klap- of toetsentelefoon, dan tellen deze vier het meest:
 
-- **Hoe typt hij of zij?** Echte toetsen zijn fijn voor bellen. Letters met de cijfertoetsen typen kan volgens de fabrikanten op de TOUCHsmart.3 en de TT970, maar niet op de A20. Op de A20 kunt u een bericht wel inspreken.
-- **Kan familie op afstand helpen?** Na de overstap komen er vragen. Bij Doro en Senifone kan een helper meekijken of dingen instellen.
-- **Is er een echte noodknop?** Op een klaptelefoon zat die er vaak op. Doro en Emporia hebben hem ook op hun smartphones; Apple heeft geen aparte knop.
-- **Werkt hij met een hoortoestel?** Kijk naar de hoortoestelklasse. Meer op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+- **Hoe typt hij of zij?** Echte toetsen zijn fijn voor bellen. Letters met de cijfertoetsen typen kan volgens TTfone op de TT970, maar niet op de A20. Op de A20 kunt u een bericht wel inspreken.
+- **Kan familie op afstand helpen?** Na de overstap komen er vragen. Bij Doro en Senifone kan een helper meekijken of dingen instellen. Bij de TT970 kan dat volgens TTfone niet.
+- **Is er een echte noodknop?** Op een klaptelefoon zat die er vaak op. Doro, Emporia en TTfone hebben hem ook op hun smartphones; Apple heeft geen aparte knop. De knop van de A20 waarschuwt familie via een app en internet. Die van de TT970 sms't en belt zelf via het mobiele net, met een actieve simkaart en bereik. Voor de plek is daarnaast wifi of mobiele data nodig.
+- **Werkt hij met een hoortoestel?** Kijk naar de hoortoestelklasse. De handleiding van de TT970 noemt M4/T4, Doro geeft de A20 T4/M3. Meer op [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
 
 ## Hoe typt u een WhatsApp-bericht op de Doro Aurora A20?
 
@@ -156,11 +178,27 @@ Twee dingen regelt familie het best op de eerste dag. Opnemen door de klep te op
 
 <div data-product="doro-aurora-a20"></div>
 
-Belt uw moeder al jaren met een klaptelefoon? Dan verandert er met de A20 voor bellen weinig. Het nieuwe zit binnenin: een klein touchscreen voor WhatsApp en foto's van de kleinkinderen. Zo leert zij één ding tegelijk.
+Wil uw moeder blijven bellen met toetsen en liever een bericht inspreken dan typen? Op de A20 kan allebei. Het nieuwe zit binnenin: een klein touchscreen voor WhatsApp en foto's van de kleinkinderen. Zo leert zij één ding tegelijk.
 
-Het scherm is wel klein voor lange berichten. Wie veel wil lezen of typen, zit beter met een groter scherm. De SOS-knop op de achterkant stuurt een melding naar familie die de app Response by Doro heeft.
+De A20 staat bovenaan omdat hij op een gewone, nieuwere Android draait, met de Play Store en een Google-account. Daarmee lopen updates van WhatsApp en een back-up van de chats via de bekende weg. Het scherm is wel klein voor lange berichten. Wie letters liever met de toetsen typt, kijkt naar de TT970 hieronder. De SOS-knop op de achterkant stuurt een melding naar familie die de app Response by Doro heeft.
 
 **Voor wie wel:** wie het klapgevoel wil houden en vooral korte berichten, spraakberichten en foto's wil. **Voor wie niet:** wie lange berichten typt of slecht ziet.
+
+## TTfone TT970: voor wie letters met de cijfertoetsen wil typen
+
+<div data-product="ttfone-tt970"></div>
+
+Typt uw vader of moeder al jaren sms'jes met de cijfertoetsen? Dan hoeft hij of zij op de TT970 weinig nieuws te leren om te appen. Druk voor een letter zo nodig meermaals op dezelfde toets. Met de #-toets kunt u ook woordvoorspelling kiezen. TTfone bevestigt geen Nederlandse woordvoorspelling of Nederlandse menu's. WhatsApp heeft een eigen sneltoets. Op de klep ziet u de naam van een opgeslagen beller. Hebt u een foto bij dat contact gezet, dan ziet u die ook.
+
+Daar staat een oude basis tegenover. Het toestel draait Android 8.1, zonder Google en zonder Play Store. WhatsApp vraagt nu Android 6.0 of nieuwer, dus het werkt. Maar WhatsApp kijkt elk jaar welke versies het nog ondersteunt, en oude versies met weinig gebruikers kunnen afvallen. Hoe lang dat voor deze versie goed gaat, weet niemand nu. Hoe lang TTfone nog updates stuurt, zegt TTfone ook niet. Kopers op Amazon.nl melden dat het bijwerken van WhatsApp soms niet lukte; dat hebben wij niet zelf vastgesteld.
+
+Of u een back-up van de chats kunt maken, zegt TTfone niet. Zonder Google-account gaat een back-up naar Google Drive waarschijnlijk niet. Raakt de telefoon kwijt, dan zijn de oude berichten dus mogelijk weg. Familie kan de telefoon volgens TTfone ook niet op afstand instellen; dat doet u bij uw vader of moeder thuis.
+
+Drie dingen zijn nog niet zeker. Dat de TT970 via 4G belt, schrijft TTfone niet met zoveel woorden. Er zijn aanwijzingen dat het werkt: TTfone verkoopt hem in Groot-Brittannië, waar 3G al uit staat, en Amazon.nl noemt KPN, Vodafone en Odido. Verder noemen TTfone en Amazon.nl een andere batterij en een andere aansluiting voor de lader: USB-C of micro-USB. Voor dagelijks laden maakt dat weinig uit, want de laadschaal zit in de doos.
+
+De noodknop zit op de achterkant. Zet de knop eerst aan en sla één tot vijf nummers op. Voor het bellen en sms'en hebt u een actieve simkaart, mobiel bereik en zo nodig voldoende beltegoed nodig. Houdt uw vader of moeder de knop ingedrukt, dan gaat er een sms naar alle nummers. Daarna belt de telefoon ze om de beurt, hoogstens drie rondes, tot iemand opneemt. Neemt een voicemail op, dan telt dat als opgenomen en stopt het bellen. Kies dus helpers die echt opnemen. Een tweede sms met de plek gaat alleen mee als de telefoon daarnaast wifi of mobiele data heeft. Over 112 zegt de handleiding niets.
+
+**Voor wie wel:** wie de klep en het cijferblok wil houden, letters met de toetsen wil typen en WhatsApp vooral voor korte berichten en bellen gebruikt. Ook met een hoortoestel, want de handleiding noemt M4/T4. **Voor wie niet:** wie zeker wil zijn dat WhatsApp over een paar jaar nog werkt, of de chats wil kunnen terugzetten. Ook niet als familie op afstand moet helpen. Kies dan de A20.
 
 ## Senifone S1: voor wie de klep kan missen en vooral wil appen
 
@@ -174,10 +212,10 @@ De stap van een klaptelefoon is wel groot. Er is geen klep en geen enkele echte 
 
 ## Ook goed, maar niet onze keuze
 
-- **Doro Aurora A10:** de A20 zonder klep en zonder echte toetsen. Samen met de A20 heeft hij het kleinste scherm van de smartphones in ons overzicht.
+- **Doro Aurora A10:** de A20 zonder klep en zonder echte toetsen, met hetzelfde kleine scherm.
 - **Apple iPhone 17e:** met Assistive Access kiest een helper welke apps zichtbaar zijn, maar WhatsApp staat daarin in de gewone vorm. Een aparte noodknop heeft de iPhone niet.
 - **SeniorenTab S616:** vaste grote tegels en een servicedesk, maar bij de Knox-uitvoeringen betaalt u na het eerste jaar een abonnement.
-- **Emporia SMART.7lite:** klein en met een noodknop, maar de hoortoestelklasse van de huidige versie is niet zeker.
+- **Emporia SMART.7lite:** klein, met een noodknop en volgens de handleiding M4/T4, maar zonder klep en zonder echte cijfertoetsen.
 - **Samsung Galaxy A18:** een gewone smartphone met een eenvoudige modus; prima voor wie al eens een smartphone had, te druk voor een eerste overstap.
 
 ## Wat we niet aanraden voor WhatsApp
@@ -187,7 +225,7 @@ Alle dertien klap- en toetsentelefoons in ons overzicht. Ze zijn goed voor belle
 ## Kies zo
 
 - Moet de klep blijven, en mag typen op het scherm of met de stem? Kies de **Doro Aurora A20**.
-- Wil uw vader of moeder letters met de cijfertoetsen typen? Dat kan op de A20 niet. Kijk dan naar de Emporia TOUCHsmart.3 of de TTfone TT970 hierboven; die twee hebben wij nog niet vergeleken.
+- Moet de klep blijven, en wil uw vader of moeder letters met de cijfertoetsen typen? Kies de **TTfone TT970**. Reken op een toestel zonder Google en zonder hulp op afstand.
 - Mag de klep weg, en is appen de hoofdzaak? Kies de **Senifone S1**.
 - Liever een kleine Doro zonder klep? Kies de **Doro Aurora A10**.
 - Is WhatsApp eigenlijk niet nodig? Houd dan een klaptelefoon; die is eenvoudiger.

@@ -1,7 +1,7 @@
 ---
 title: "Seniorentelefoon kiezen: mobiel, smartphone en klapmodel vergeleken"
-seo_title: "Senioren telefoon kiezen (2026): 27 toestellen per situatie"
-description: "Senioren telefoon kiezen: 27 toestellen op papier geteld, van toetsentelefoon tot smartphone en huistelefoon. Met een keuze per situatie."
+seo_title: "Senioren telefoon kiezen (2026): 28 toestellen per situatie"
+description: "Senioren telefoon kiezen: 28 toestellen op papier geteld, van toetsentelefoon tot smartphone en huistelefoon. Met een keuze per situatie."
 type: pillar
 hub: telefoons
 hero: "emporia-smart-8"
@@ -26,13 +26,13 @@ faq:
   - q: "Wat is een makkelijke telefoon voor ouderen?"
     a: "Makkelijk is een telefoon die maar doet wat uw vader of moeder nodig heeft. Voor alleen bellen is dat een toetsen- of klaptelefoon: 12 van de 13 in ons overzicht hebben een noodknop. Voor WhatsApp is het een seniorensmartphone met een vast startscherm. Een gewone smartphone met grote letters blijft vol meldingen."
   - q: "Welke telefoon is geschikt voor ouderen?"
-    a: "Dat hangt af van twee dingen: wil uw vader of moeder appen, en draagt hij of zij een hoortoestel. Alleen bellen en een hoortoestel? Dan is een toestel waarvan ook de handleiding M4/T4 zegt de veilige keus, zoals de Emporia SIMPLICITY-LTE of de Doro Leva E20, E22 en E30. Appen en een hoortoestel? Dan blijven er van de elf smartphones drie over met die klasse: de Doro Aurora A30 en de Emporia SMART.7lite en SMART.8."
+    a: "Dat hangt af van twee dingen: wil uw vader of moeder appen, en draagt hij of zij een hoortoestel. Alleen bellen en een hoortoestel? Dan is een toestel waarvan ook de handleiding M4/T4 zegt de veilige keus, zoals de Emporia SIMPLICITY-LTE of de Doro Leva E20, E22 en E30. Appen en een hoortoestel? Dan blijven er van de twaalf smartphones vier over met die klasse: de Doro Aurora A30, de Emporia SMART.7lite en SMART.8 en de TTfone TT970, een klapmodel."
   - q: "Welke telefoon is het meest geschikt voor ouderen?"
     a: "Eén winnaar is er niet, want een klaptelefoon en een smartphone lossen een ander probleem op. Op papier is de Doro Leva L30 het meest complete toestel voor alleen bellen. Voor WhatsApp is dat de Doro Aurora A30. De keuze per situatie staat bovenaan deze pagina."
   - q: "Is Doro een mobiele telefoon?"
     a: "Ja, Doro maakt mobiele telefoons voor senioren. In ons overzicht staan er elf: acht Leva-toestellen met toetsen en zonder apps, en drie Aurora-smartphones met Android. Op een Aurora werkt WhatsApp, op een Leva niet."
   - q: "Welke Android-telefoons zijn geschikt voor ouderen?"
-    a: "Van de elf smartphones in ons overzicht draaien er tien op Android. Zeven daarvan zijn gemaakt voor senioren: de Doro Aurora A10, A20 en A30, de Emporia SMART.7lite en SMART.8, de Senifone S1 en de SeniorenTab S616. De Samsung Galaxy A17 en A18 zijn gewone toestellen met een Eenvoudige modus."
+    a: "Van de twaalf smartphones in ons overzicht draaien er elf op Android. Acht daarvan zijn gemaakt voor senioren: de Doro Aurora A10, A20 en A30, de Emporia SMART.7lite en SMART.8, de Senifone S1, de SeniorenTab S616 en de TTfone TT970. De Samsung Galaxy A17 en A18 zijn gewone toestellen met een Eenvoudige modus."
   - q: "Welke smartphone is volgens de Consumentenbond de beste koop?"
     a: "Dat kunnen wij niet zeggen. De Consumentenbond heeft een keuzehulp voor senioren boven op de gewone smartphonetest, maar de uitslag staat achter een betaalmuur. Openbaar noemt de bond geen modellen. Een aparte test van toestellen met toetsen en een noodknop vonden we er niet. Wij vergelijken op papier, ook op noodknop, hoortoestelklasse en hulp op afstand."
 sources:
@@ -77,7 +77,7 @@ sources:
   - label: "Consumentenbond, keuzehulp mobiele telefoon voor senioren"
     url: "https://www.consumentenbond.nl/smartphone/keuzehulp-mobiele-telefoon-voor-senioren"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -88,6 +88,8 @@ changelog:
     wat: "Omgebouwd tot overzichtspagina: keuze per situatie, telling over alle 27 toestellen, soorten in het kort, beslisboom en wat we niet konden vinden"
   - datum: 2026-11-30
     wat: "Hoortoestelklasse van de Doro Leva E10 en L10 (M3/T3) en L20 en L30 (M3/T4) volgens de handleiding; de tellingen zijn daarop aangepast. Hulp op afstand bij de SeniorenTab is een servicedesk. De Emporia SIMPLICITY-LTE belt 112 als er geen noodcontact in staat. Een algemene Samsung-instructie voor de SOS is weggehaald. Tellingen bijgewerkt: de Emporia SMART.7lite heeft volgens de handleiding M4/T4 (nu drie smartphones, acht toestellen zonder M- of T-cijfer) en de Emporia JOY-LTE een tafellader in de doos (zes klaptelefoons met schaal). Hulp op afstand via Xplora Senior staat in de handleidingen van zeven Doro Leva's; voor de Emporia SMART.8 kondigt Emporia die hulp aan vanaf 4 december 2026. Bij de plek in de noodsms staan de voorwaarden erbij. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-01
+    wat: "Tellingen bijgewerkt na de toevoeging van de TTfone TT970: 28 toestellen, 25 mobiel, 8 seniorensmartphones en 12 smartphones. Korte uitleg over de TT970 bij de seniorensmartphones."
 vergeleken_met:
   - url: "https://id.nl/huis-en-entertainment/mobiel/smartphone-en-tablet/dit-zijn-de-beste-mobiele-telefoons-voor-senioren"
     gelezen: 2026-11-11
@@ -99,15 +101,15 @@ vergeleken_met:
     gelezen: 2026-11-11
     heeft: "Top 5 (Senifone S1, Doro 8100, Doro 8200, Swissvoice, Beafon), oppervlakkig onderscheid bellen of chatten. Geen hoortoestelklasse, geen telling, geen beslisboom, geen FAQ."
 informatiewinst:
-  - wat: "Telling over alle 24 mobiele toestellen in products.json per soort: WhatsApp, echte noodknop, klasse M4/T4, oplaadschaal in de doos, hulp op afstand. Plus: alleen de Emporia SMART.7lite heeft WhatsApp en een schaal in de doos. Geen van de drie telt iets."
+  - wat: "Telling over alle 25 mobiele toestellen in products.json per soort: WhatsApp, echte noodknop, klasse M4/T4, oplaadschaal in de doos, hulp op afstand. Plus: alleen de Emporia SMART.7lite en de TTfone TT970 hebben WhatsApp en een schaal in de doos. Geen van de drie telt iets."
     soort: vergelijkingsdata
-    sectie: "Wat hebben de 24 mobiele toestellen wel en niet?"
+    sectie: "Wat hebben de 25 mobiele toestellen wel en niet?"
     bron: "products.json"
   - wat: "Wat de fabrikanten niet opgeven: gespreksvolume bij smartphones, valdetectie, garantie bij HMD en SeniorenTab, en of de SOS van de SeniorenTab een knop is. Plus de tegenspraak over de hoortoestelklasse van vier Doro Leva's."
     soort: onbekend-benoemd
     sectie: "Wat konden we niet vinden?"
     bron: "products.json"
-  - wat: "Bij 8 van de 24 mobiele toestellen geeft de fabrikant geen M- of T-cijfer, met de namen erbij."
+  - wat: "Bij 8 van de 25 mobiele toestellen geeft de fabrikant geen M- of T-cijfer, met de namen erbij."
     soort: onbekend-benoemd
     sectie: "Waar let u op, welk type het ook wordt?"
     bron: "products.json"
@@ -137,16 +139,16 @@ Voor elke situatie hebben we een apart koopadvies. Daar staan de toestellen in v
 - **Vooral thuis.** Een vast toestel dat altijd op dezelfde plek staat. Lees [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
 - **Er ligt al een Samsung.** Met de Eenvoudige modus wordt het scherm rustiger. Lees [Samsung telefoon voor ouderen](/samsung-telefoon-voor-ouderen/).
 
-## Wat hebben de 24 mobiele toestellen wel en niet?
+## Wat hebben de 25 mobiele toestellen wel en niet?
 
-In onze gegevens staan 27 toestellen, waarvan 24 mobiel. Die 24 hebben we op papier geteld, per soort. De tabel bovenaan toont er tien. Bron is meestal de fabrikant of de handleiding, soms de winkel, opgehaald op 4 november 2026.
+In onze gegevens staan 28 toestellen, waarvan 25 mobiel. Die 25 hebben we op papier geteld, per soort. De tabel bovenaan toont er tien. Bron is meestal de fabrikant of de handleiding, soms de winkel, opgehaald op 4 november 2026; bij de TTfone TT970 op 1 december 2026.
 
 - **Toetsentelefoons (5):** geen WhatsApp. Vier met een echte noodknop, één met klasse M4/T4, vier met een schaal in de doos.
 - **Klaptelefoons (8):** geen WhatsApp. Alle acht met een noodknop, vijf met M4/T4, zes met een schaal in de doos. Bij de Doro Leva L20 en L30 zegt de handleiding M3/T4 en de productpagina T4/M4.
-- **Seniorensmartphones (7):** allemaal WhatsApp. Vijf met een echte noodknop, drie met M4/T4, één met een schaal in de doos. Bij vier past familie op afstand instellingen aan; bij de SeniorenTab doet een servicedesk dat.
+- **Seniorensmartphones (8):** allemaal WhatsApp. Zes met een echte noodknop, vier met M4/T4, twee met een schaal in de doos. Bij vier past familie op afstand instellingen aan; bij de SeniorenTab doet een servicedesk dat.
 - **Gewone smartphones (4):** allemaal WhatsApp, geen aparte noodknop, geen M- of T-cijfer. Een schaal en hulp op afstand noemen de fabrikanten niet.
 
-Drie dingen vallen op. WhatsApp en een oplaadschaal in de doos gaan bijna nooit samen: alleen de Emporia SMART.7lite heeft allebei. De hoogste hoortoestelklasse zit vooral op toestellen met toetsen: 6 van de 13, plus de Leva L20 en L30 waarover de bronnen het oneens zijn. Van de 11 smartphones hebben alleen de Doro Aurora A30 en de Emporia SMART.7lite en SMART.8 hem.
+Drie dingen vallen op. WhatsApp en een oplaadschaal in de doos gaan bijna nooit samen: alleen de Emporia SMART.7lite en de TTfone TT970 hebben allebei. De hoogste hoortoestelklasse zit vooral op toestellen met toetsen: 6 van de 13, plus de Leva L20 en L30 waarover de bronnen het oneens zijn. Van de 12 smartphones hebben alleen de Doro Aurora A30, de Emporia SMART.7lite en SMART.8 en de TTfone TT970 hem.
 
 Ook bij sommige toestellen met toetsen kan familie op afstand helpen. Op de Doro Leva E10, E20, E22, E30, L10, L20 en L30 kan dat volgens de handleidingen met mobiele data en een betaald Xplora Senior-abonnement. U kiest zelf of familie bijvoorbeeld de letters groter mag zetten. Bij de Doro Leva X10 kan een helper wel per sms de plek opvragen, als dat in het beheermenu aanstaat.
 
@@ -162,7 +164,9 @@ Hetzelfde soort systeem, maar het toestel klapt dicht. Openklappen is opnemen, a
 
 ### Seniorensmartphone
 
-Een Android-toestel met een eigen, rustig startscherm. Zeven staan er in ons overzicht, van Doro, Emporia, Senifone en SeniorenTab. Op alle zeven werkt WhatsApp. Vier hebben een app waarmee familie op afstand meekijkt of instellingen aanpast. Voor de Emporia SMART.8 kondigt Emporia zo'n app aan vanaf 4 december 2026. Bij de SeniorenTab helpt een servicedesk op afstand. Bij Doro en Emporia zit de noodknop op de achterkant; bij de Senifone S1 staat hij op het scherm. Past bij wie wil appen, maar van een gewone smartphone in de war raakt.
+Een Android-toestel met een eigen, rustig startscherm. Acht staan er in ons overzicht, van Doro, Emporia, Senifone, SeniorenTab en TTfone. Op alle acht werkt WhatsApp. Vier hebben een app waarmee familie op afstand meekijkt of instellingen aanpast. Voor de Emporia SMART.8 kondigt Emporia zo'n app aan vanaf 4 december 2026. Bij de SeniorenTab helpt een servicedesk op afstand. Bij Doro, Emporia en TTfone zit de noodknop op de achterkant; bij de Senifone S1 staat hij op het scherm. Past bij wie wil appen, maar van een gewone smartphone in de war raakt.
+
+Een buitenbeentje is de [TTfone TT970](/producten/ttfone-tt970/). Dat is een klapmodel met cijfertoetsen en een klein aanraakscherm, waarop WhatsApp al klaarstaat, maar zonder Google en zonder hulp op afstand. Hoe hij zich verhoudt tot de Doro Aurora A20, leest u bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ### Gewone smartphone in eenvoudige stand
 
@@ -177,7 +181,7 @@ Een vast toestel voor thuis, met snoer of draadloos. In ons overzicht staan er d
 Op [zo vergelijken wij](/zo-vergelijken-wij/) staan al onze punten. Bij de eerste keuze tellen er vier.
 
 - **Wat doet de noodknop?** Een knop op de achterkant vindt u op de tast. Een knop op het scherm zoekt u met de ogen. Bij de Senifone S1 werkt de SOS ook door vijf keer op de aan/uit-knop te drukken, en die knop vindt u wel op de tast. Om familie te alarmeren moeten er vaste contacten in staan. Dat regelt de familie op de eerste dag. Bij de Emporia SIMPLICITY-LTE en SIMPLICITYglam.4G kan de ingeschakelde noodknop 112 proberen te bellen. Dat gebeurt als er geen noodcontact is opgeslagen, het beltegoed op is of het eigen netwerk geen bereik heeft. De oproep komt alleen door als de telefoon een geschikt netwerk bereikt.
-- **Welke hoortoestelklasse geeft de fabrikant op?** Bij 8 van de 24 mobiele toestellen staat er geen M- of T-cijfer. Dat geldt voor de Senifone S1, de SeniorenTab S616, de iPhone 17e, alle drie de Samsungs en beide HMD-toestellen. Draagt uw vader of moeder een hoortoestel, kies dan een toestel met een cijfer.
+- **Welke hoortoestelklasse geeft de fabrikant op?** Bij 8 van de 25 mobiele toestellen staat er geen M- of T-cijfer. Dat geldt voor de Senifone S1, de SeniorenTab S616, de iPhone 17e, alle drie de Samsungs en beide HMD-toestellen. Draagt uw vader of moeder een hoortoestel, kies dan een toestel met een cijfer.
 - **Hoe laadt hij op?** Een schaal is neerzetten. Een stekkertje vraagt goede ogen en vaste vingers. Bij de Doro Aurora's en de SeniorenTab zit geen lader in de doos, bij de Emporia-toestellen geen stekker voor het stopcontact.
 - **Wie helpt er?** Een smartphone vraagt in het begin instellen. Woont de familie ver weg, kies dan een toestel waarop zij op afstand kunnen meekijken.
 
@@ -186,7 +190,7 @@ Op [zo vergelijken wij](/zo-vergelijken-wij/) staan al onze punten. Bij de eerst
 Niet alles staat bij de fabrikant. Dit missen we, en dat zeggen we liever hier dan dat we het invullen.
 
 - **Hoe hard het gesprek klinkt.** Doro noemt een gespreksvolume voor de Leva's, Apple een versterking voor de iPhone. Bij de andere mobiele toestellen staat alleen de beltoon of de luidspreker erbij, of niets.
-- **Valdetectie.** Geen fabrikant van de 24 mobiele toestellen noemt een functie die een val vanzelf meldt.
+- **Valdetectie.** Geen fabrikant van de 25 mobiele toestellen noemt een functie die een val vanzelf meldt.
 - **Garantie.** HMD en SeniorenTab noemen geen termijn op hun site.
 - **De hoortoestelklasse van vier Doro Leva's.** Bij de E10 en L10 noemt de handleiding M3/T3 en de productpagina M4/T4. Bij de L20 en L30 noemt de handleiding M3/T4 en de productpagina T4/M4. In de telling volgen we bij alle vier de handleiding. Wilt u zeker zijn van M4/T4, kies dan een toestel waarvan ook de handleiding dat zegt, zoals de Doro Leva E20, E22 of E30 of de Emporia SIMPLICITY-LTE.
 - **Of de SOS-functie van de SeniorenTab S616 een echte knop is.** Dat staat niet in de specificaties die we konden openen.

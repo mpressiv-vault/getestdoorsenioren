@@ -706,6 +706,110 @@
   ]
  },
  {
+  "id": "ttfone-tt970",
+  "merk": "TTfone",
+  "model": "TT970",
+  "naam": "TTfone TT970",
+  "type": "seniorensmartphone",
+  "type_label": "Seniorensmartphone",
+  "prijs": {
+   "advies": 119.99,
+   "laagste": 119.99,
+   "winkel": "Amazon.nl",
+   "datum": "1 december 2026"
+  },
+  "scherm_inch": 2.8,
+  "scherm": "2,8 inch (TFT, touchscreen, 240 x 320), plus een klein buitenscherm op de klep",
+  "os": "Android 8.1 (vereenvoudigd, zonder Google)",
+  "whatsapp": true,
+  "whatsapp_detail": "ja (voorgeïnstalleerd; geen Play Store en geen Google-account; bijwerken via de appwinkel in het menu App)",
+  "sos_knop": true,
+  "sos_detail": "ja (knop op de achterkant, ingedrukt houden; eerst aanzetten en minstens één nummer instellen, maximaal vijf. Bellen en sms'en gaan via het mobiele net: daarvoor zijn een actieve simkaart, mobiel bereik en zo nodig beltegoed nodig. Bij indrukken gaat er een sms naar alle nummers, daarna belt de telefoon ze om de beurt, tot drie rondes, tot iemand opneemt. De locatie gaat in een tweede sms mee; die vraagt daarnaast wifi of mobiele data. Wifi alleen is niet genoeg. De telefoon laat ook een alarmtoon horen. Neemt een voicemail op, dan telt dat als opgenomen en stopt het bellen. 112 noemt de handleiding niet)",
+  "oplaadschaal": true,
+  "oplaadschaal_detail": "ja (meegeleverd)",
+  "hac": "ja, M4/T4",
+  "volume": "beltoon 94 dB, gesprek 80 dB, luidspreker 105 dB (TTfone, meetafstand niet genoemd); versterkingsknop geeft tot 25 dB extra",
+  "valdetectie": null,
+  "beheer_op_afstand": false,
+  "beheer_detail": "nee (volgens TTfone kan het toestel niet op afstand worden beheerd)",
+  "netwerk": "4G",
+  "camera": "8 MP achter, VGA voor",
+  "batterij_mah": 1750,
+  "bijzonderheden": "Klaptoestel met cijfertoetsen en een touchscreen. Op de klep ziet u de naam van een opgeslagen beller. Zijn foto verschijnt als u die bij het contact hebt ingesteld. Lampjes melden gemiste oproepen en berichten. Opnemen door open te klappen staat volgens de handleiding standaard aan en kan uit (Instellingen, Flip Answer); een WhatsApp-gesprek neemt u niet met de klep aan, maar op het scherm. Sneltoetsen voor WhatsApp, fotocontacten en camera; letters typt u met de cijfertoetsen, met woordvoorspelling; cijfertoetsen kunnen hardop zeggen welk cijfer u indrukt. Verder Facebook Lite, YouTube, een mail-app, een browser, een zaklamp, Bluetooth 4.2, wifi en een hotspot. Eén nano-simkaart, 8 GB opslag (microSD tot 32 GB), 1 GB RAM, 132,5 gram. Geen MMS. De laadschaal en USB-kabel zitten in de doos. Of de Nederlandse set ook een stekker voor het stopcontact bevat, is onzeker.",
+  "garantie": "2 jaar",
+  "product_url": "https://www.ttfone.com/products/ttfone-tt970-eu",
+  "omschrijving": "Klaptelefoon met grote cijfertoetsen, een touchscreen en WhatsApp dat er al op staat, op een uitgeklede versie van Android zonder Google. Met noodknop, laadschaal en hoortoestelklasse M4/T4.",
+  "onzeker": [
+   "Bellen via 4G (VoLTE) noemt TTfone niet met zoveel woorden. Aanwijzingen dat het werkt: TTfone verkoopt het toestel in het Verenigd Koninkrijk, waar 3G is uitgeschakeld, en zegt dat het op het Three-netwerk werkt; de Nederlandse Amazon-tekst noemt KPN, Vodafone en Odido. Niet zelf vastgesteld.",
+   "Batterij: de productpagina van TTfone noemt 1750 mAh (TT-B25); Amazon.nl en Kieskeurig noemen 1400 mAh. Wij volgen de fabrikant.",
+   "Laadaansluiting: TTfone noemt USB-C, Amazon.nl noemt micro-USB.",
+   "Appwinkel: de productpagina en de veelgestelde vragen noemen de Aurora Store; de handleiding (versie 28-03-2024) noemt Aptoide. Welke er nu op staat, hangt mogelijk af van de software-update.",
+   "Back-up van WhatsApp-chats: TTfone zegt er niets over. Het toestel heeft geen Google-account, en daarmee waarschijnlijk geen back-up naar Google Drive. Niet vastgesteld.",
+   "Updates: het toestel kan zelf naar updates zoeken (menu App, Wireless Update). Amazon.nl noemt 'gegarandeerde software-updates tot 16 januari 2022'. Hoe lang TTfone nog updates levert, is onbekend.",
+   "WhatsApp eist Android 6.0 of nieuwer; de TT970 draait 8.1 en zit daar dus boven. Recensies op Amazon.nl (september 2026) melden dat een WhatsApp-update soms niet lukte; niet zelf vastgesteld.",
+   "Valdetectie: niet genoemd door TTfone.",
+   "Stekker voor het stopcontact: TTfone bevestigt de laadschaal en USB-kabel, maar noemt in de doosinhoud geen netadapter. Amazon.nl toont 'Geen oplader' en noemt in de onderdelenlijst toch een lader. Of de Nederlandse set een stekker bevat, is onzeker.",
+   "Taal: TTfone noemt Nederlands niet bij de menutalen van de TT970. Of de telefoon Nederlandse woorden kan voorspellen, is niet bevestigd.",
+   "bol, Coolblue, MediaMarkt en Belsimpel verkopen de TT970 niet of waren niet te controleren (bol: HTTP 403)."
+  ],
+  "koop": [
+   {
+    "partner": "amazon",
+    "naam": "Amazon.nl",
+    "url": "https://www.amazon.nl/dp/B09R29PYCL",
+    "prijs": 119.99
+   },
+   {
+    "partner": "ttfone",
+    "naam": "TTfone webshop",
+    "url": "https://www.ttfone.com/products/ttfone-tt970-eu",
+    "prijs": 119.99
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "ttfone.com (scherm, besturingssysteem, camera, batterij, volume, WhatsApp, noodknop, laadschaal, beheer op afstand, prijs en fabrieksgarantie)",
+    "url": "https://www.ttfone.com/products/ttfone-tt970-eu"
+   },
+   {
+    "label": "ttfone.com handleiding (hac, sos_knop, opnemen met klep, tekst invoeren, whatsapp, appwinkel, updates)",
+    "url": "https://cdn.shopify.com/s/files/1/0651/2345/1131/files/TT970UM_6L.pdf?v=1724873913"
+   },
+   {
+    "label": "ttfone.com (gratis levering vanuit Frankrijk naar Nederland)",
+    "url": "https://www.ttfone.com/policies/shipping-policy"
+   },
+   {
+    "label": "amazon.nl (laagste_prijs, verkoper, leverbaar)",
+    "url": "https://www.amazon.nl/dp/B09R29PYCL"
+   },
+   {
+    "label": "faq.whatsapp.com (whatsapp, minimale Android-versie)",
+    "url": "https://faq.whatsapp.com/1150261202542208/"
+   }
+  ],
+  "opgehaald_op": "1 december 2026",
+  "leverbaar": true,
+  "panel_test": null,
+  "kort": "Klaptelefoon met grote toetsen en een klein touchscreen, met WhatsApp dat er al op staat. Een laadschaal en een noodknop op de achterkant horen erbij.",
+  "voor_wie": "Voor wie de klep en echte toetsen wil houden, letters met de cijfertoetsen wil typen en WhatsApp vooral voor berichten en bellen gebruikt.",
+  "niet_voor": "Minder geschikt als u andere apps wilt installeren, familie de telefoon op afstand wil instellen, of als u een groot scherm wilt voor foto's en videobellen.",
+  "sterk": [
+   "WhatsApp staat er al op; u hebt geen Google-account nodig",
+   "Letters typen met de cijfertoetsen, met woordvoorspelling",
+   "Laadschaal in de doos: neerzetten is genoeg om op te laden",
+   "Hoortoestelklasse M4/T4 en een knop die het gesprek tot 25 dB luider zet",
+   "Noodknop sms't en belt tot vijf nummers, ook als niemand opneemt bij de eerste"
+  ],
+  "zwak": [
+   "Scherm van 2,8 inch: klein voor foto's en videobellen",
+   "Geen Play Store: alleen de apps van TTfone en wat de eigen appwinkel aanbiedt",
+   "Een WhatsApp-gesprek neemt u niet aan door de klep te openen",
+   "Familie kan de telefoon niet op afstand instellen",
+   "Niet bij de grote Nederlandse winkels; te koop via Amazon.nl en de webshop van TTfone"
+  ]
+ },
+ {
   "id": "apple-iphone-17e",
   "merk": "Apple",
   "model": "iPhone 17e",

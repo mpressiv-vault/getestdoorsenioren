@@ -23,15 +23,15 @@ picks:
     reden: "Bij het Knox Voordeelpakket staat WhatsApp er volgens MediaMarkt al op. Na het eerste jaar is een abonnement verplicht."
 faq:
   - q: "Welke makkelijke telefoon is geschikt voor ouderen met WhatsApp?"
-    a: "Een seniorensmartphone met een vast startscherm, waarop WhatsApp als grote knop staat. In ons overzicht zijn dat de Senifone S1, de Doro Aurora A10, A20 en A30, de Emporia SMART.7lite en SMART.8 en de SeniorenTab S616. Op een gewone iPhone blijft WhatsApp er in de eenvoudige stand uitzien zoals altijd."
+    a: "Een seniorensmartphone met een vast startscherm, waarop WhatsApp als grote knop staat. In ons overzicht zijn dat de Senifone S1, de Doro Aurora A10, A20 en A30, de Emporia SMART.7lite en SMART.8 en de SeniorenTab S616. Ook de TTfone TT970 hoort erbij, een klapmodel met een eigen WhatsApp-toets. Op een gewone iPhone blijft WhatsApp er in de eenvoudige stand uitzien zoals altijd."
   - q: "Welke seniorentelefoon heeft WhatsApp?"
-    a: "Elf van de 27 toestellen in ons overzicht kunnen WhatsApp: zeven seniorensmartphones en vier gewone smartphones. Kant-en-klaar staat het er volgens de verkoper alleen op bij de SeniorenTab S616 Knox Voordeelpakket. Op de andere tien installeert u het zelf via de Play Store of de App Store."
+    a: "Twaalf van de 28 toestellen in ons overzicht kunnen WhatsApp: acht seniorensmartphones en vier gewone smartphones. Kant-en-klaar staat het er alleen op bij de SeniorenTab S616 Knox Voordeelpakket, volgens de verkoper, en bij de TTfone TT970, volgens TTfone. Op de andere tien installeert u het zelf via de Play Store of de App Store."
   - q: "Welke simpele telefoon kan ik alleen WhatsApp gebruiken?"
-    a: "Een toestel met alleen toetsen en WhatsApp vonden we niet. WhatsApp vraagt minimaal Android 6.0 of iOS 15.5, en de toets- en klaptelefoons in ons overzicht hebben geen van beide. Ze hebben een eigen systeem. Wel kunt u een seniorensmartphone zo inrichten dat alleen bellen, WhatsApp en foto's op het startscherm staan."
+    a: "Een toestel met alleen toetsen en WhatsApp vonden we niet. WhatsApp vraagt minimaal Android 6.0 of iOS 15.5, en de toets- en klaptelefoons in ons overzicht hebben geen van beide. Ze hebben een eigen systeem. Wel kunt u een seniorensmartphone zo inrichten dat alleen bellen, WhatsApp en foto's op het startscherm staan. Het dichtst bij een toetsentelefoon komt de TTfone TT970: een klapmodel met cijfertoetsen en een klein aanraakscherm, met WhatsApp er al op."
   - q: "Kan ik WhatsApp gebruiken met mijn Doro-telefoon?"
     a: "Op een Doro Aurora wel, al staat het er niet standaard op. De handleiding van de A20 beschrijft een eenvoudige zoekfunctie voor apps in de Play Store. Daarna zet u WhatsApp op het startscherm met het plusje bij Apps organiseren. Op een Doro Leva met toetsen kan het niet."
   - q: "Welke telefoons worden in 2026 niet meer ondersteund door WhatsApp?"
-    a: "Volgens WhatsApp werkt de app op Android 6.0 en nieuwer. Voor een iPhone is sinds 30 november 2026 iOS 15.5 of nieuwer nodig; daarvoor was dat iOS 15.1. Alle smartphones op deze pagina waarvan de versie bekend is, draaien een veel nieuwere versie. Van de SeniorenTab S616 noemt de verkoper geen versie."
+    a: "Volgens WhatsApp werkt de app op Android 6.0 en nieuwer. Voor een iPhone is sinds 30 november 2026 iOS 15.5 of nieuwer nodig; daarvoor was dat iOS 15.1. De smartphones in de tabel op deze pagina draaien, voor zover bekend, een veel nieuwere versie. Van de SeniorenTab S616 noemt de verkoper geen versie. De TTfone TT970 heeft Android 8.1 en zit er dichter bij."
 sources:
   - label: "WhatsApp: ondersteunde apparaten"
     url: "https://faq.whatsapp.com/1150261202542208/"
@@ -72,7 +72,7 @@ sources:
   - label: "Samsung Galaxy A17 5G, productpagina (OS-upgrades, beveiligingsupdates)"
     url: "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a17-5g-gray-128gb-sm-a176bzaaeub/"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -81,6 +81,8 @@ changelog:
     wat: "Omgebouwd tot koopadvies: per toestel een oordeel voor WhatsApp, uit de handleidingen hoe WhatsApp op het startscherm komt, minimale Android- en iOS-versie, en wat we niet konden vinden"
   - datum: 2026-11-30
     wat: "Toegevoegd: hoe lang WhatsApp per toestel blijft werken, met nieuwe Android-versies en beveiligingsupdates per fabrikant, en hoe u WhatsApp veilig instelt. Keuze voor de Doro Aurora A30 scherper onderbouwd. Minimumversie voor de iPhone bijgewerkt naar iOS 15.5. Bij de Emporia SMART.8: hulp op afstand staat niet in de handleiding, maar Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Bij de Doro Aurora: de SOS-knop werkt via internet en belt zelf niemand. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-01
+    wat: "TTfone TT970 toegevoegd aan de telling: 12 van de 28 toestellen kunnen WhatsApp, en op twee staat het er al op. De TT970 genoemd als klapmodel met toetsen en WhatsApp."
 vergeleken_met:
   - url: "https://senifone.nl/blogs/nieuws/mobiele-telefoon-voor-ouderen-met-whatsapp"
     gelezen: 2026-11-16
@@ -96,9 +98,9 @@ informatiewinst:
     soort: handleiding
     sectie: "Staat WhatsApp er al op, en hoe komt het op het startscherm?"
     bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a20_nl_v12_r23900_ua.pdf"
-  - wat: "Telling over alle 27 toestellen: 11 kunnen WhatsApp, op 1 staat het er volgens de verkoper al op, 13 toestellen met toetsen kunnen het niet. Plus de minimale Android- en iOS-versie volgens WhatsApp."
+  - wat: "Telling over alle 28 toestellen: 12 kunnen WhatsApp, op 2 staat het er volgens verkoper of fabrikant al op, 13 klap- en toetsentelefoons zonder Android of iOS kunnen het niet. Plus de minimale Android- en iOS-versie volgens WhatsApp."
     soort: vergelijkingsdata
-    sectie: "Welke van de 27 toestellen kunnen WhatsApp?"
+    sectie: "Welke van de 28 toestellen kunnen WhatsApp?"
     bron: "https://faq.whatsapp.com/1150261202542208/"
   - wat: "Wat we niet konden vinden: een Nederlandse Samsung-uitleg om een app in de Eenvoudige modus te zetten, een Senifone-stap voor een WhatsApp-tegel, en een beschrijving van WhatsApp in de Companion App."
     soort: onbekend-benoemd
@@ -118,13 +120,13 @@ Een seniorentelefoon met WhatsApp is altijd een smartphone. Het korte antwoord: 
 
 Op bijna geen van deze toestellen staat WhatsApp er al op. Het installeren en op het startscherm zetten is werk voor de eerste middag. Hieronder staat per toestel hoe dat volgens de handleiding gaat.
 
-## Welke van de 27 toestellen kunnen WhatsApp?
+## Welke van de 28 toestellen kunnen WhatsApp?
 
-Elf van de 27 toestellen in onze gegevens kunnen het: de zeven seniorensmartphones en de vier gewone smartphones. De dertien toets- en klaptelefoons zonder Android of iOS kunnen het niet, en de drie huistelefoons ook niet. Let op: de Doro Aurora A20 klapt ook dicht, maar is een Android-smartphone en kan WhatsApp wel.
+Twaalf van de 28 toestellen in onze gegevens kunnen het: de acht seniorensmartphones en de vier gewone smartphones. De dertien toets- en klaptelefoons zonder Android of iOS kunnen het niet, en de drie huistelefoons ook niet. Let op: de Doro Aurora A20 en de [TTfone TT970](/producten/ttfone-tt970/) klappen ook dicht, maar zijn Android-smartphones en kunnen WhatsApp wel. Die twee staan naast elkaar op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
-WhatsApp schrijft zelf dat de app werkt op Android 6.0 en nieuwer. Voor een iPhone is sinds 30 november 2026 iOS 15.5 of nieuwer nodig. Van de elf smartphones zitten er tien daar ruim boven. Van de SeniorenTab S616 noemt de verkoper geen versie.
+WhatsApp schrijft zelf dat de app werkt op Android 6.0 en nieuwer. Voor een iPhone is sinds 30 november 2026 iOS 15.5 of nieuwer nodig. Van de twaalf smartphones zitten er tien daar ruim boven. De TTfone TT970 heeft Android 8.1: genoeg, maar met de minste ruimte. Van de SeniorenTab S616 noemt de verkoper geen versie.
 
-Kant-en-klaar staat WhatsApp er alleen op bij de SeniorenTab S616 Knox Voordeelpakket. Dat schrijft MediaMarkt in de productomschrijving. Bij de andere tien zet u het er zelf op.
+Kant-en-klaar staat WhatsApp er op bij twee toestellen. Bij de SeniorenTab S616 Knox Voordeelpakket schrijft MediaMarkt dat in de productomschrijving. Bij de TTfone TT970 zegt TTfone het zelf. Bij de andere tien zet u het er zelf op.
 
 WhatsApp hangt het account aan een telefoonnummer. Een toestel dat alleen op wifi kan, kan volgens WhatsApp geen nieuw account aanmaken. Er moet dus een simkaart in. Daarna werkt WhatsApp via mobiele data, en thuis ook via wifi.
 
@@ -181,7 +183,7 @@ Op de app-pagina zet u WhatsApp vast in een vak, door er lang op te tikken. Hulp
 
 <div data-product="seniorentab-s616"></div>
 
-Dit is het enige toestel waarop WhatsApp er volgens de verkoper al op staat, bij het Knox Voordeelpakket. Simkaart erin, koppelen, klaar. Voor wie zelf niemand heeft die de eerste middag komt helpen, scheelt dat veel. Een servicedesk neemt het helpen daarna over.
+Bij het Knox Voordeelpakket staat WhatsApp er volgens de verkoper al op. Van de smartphones met een groot scherm is dit de enige waarvoor dat geldt. Simkaart erin, koppelen, klaar. Voor wie zelf niemand heeft die de eerste middag komt helpen, scheelt dat veel. Een servicedesk neemt het helpen daarna over.
 
 Dat gemak heeft een prijs die doorloopt. Bij de Knox-uitvoeringen is na het eerste jaar een abonnement verplicht. De site van SeniorenTab zelf konden we niet openen. Wat de servicedesk precies doet, hebben we dus niet bij de fabrikant gelezen.
 
@@ -194,7 +196,7 @@ Dat gemak heeft een prijs die doorloopt. Bij de Knox-uitvoeringen is na het eers
 
 ## Wat raden we niet aan?
 
-- **Een toets- of klaptelefoon zonder Android of iOS voor WhatsApp.** De dertien toestellen van die soort in ons overzicht kunnen het niet. Wil uw vader of moeder toch dichtklappen, kijk dan naar de Aurora A20 hierboven: een Android-smartphone in klapvorm of naar [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/).
+- **Een toets- of klaptelefoon zonder Android of iOS voor WhatsApp.** De dertien toestellen van die soort in ons overzicht kunnen het niet. Wil uw vader of moeder toch dichtklappen, kijk dan naar de Aurora A20 hierboven of de TTfone TT970: Android-smartphones in klapvorm. Of kijk naar [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/).
 
 ## Hoe lang blijft WhatsApp werken op deze toestellen?
 

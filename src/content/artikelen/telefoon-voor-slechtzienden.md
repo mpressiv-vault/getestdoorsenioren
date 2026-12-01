@@ -90,11 +90,13 @@ sources:
   - label: "Expert-zorg, telefoons voor blinden en slechtzienden (aanbod BlindShell)"
     url: "https://expert-zorg.nl/blinden-slechtzienden/telefoons-blinden-slechtzienden/"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-01
+    wat: "Aantal toestellen bijgewerkt naar 28 na de toevoeging van de TTfone TT970; de telling over de handleidingen blijft over dezelfde 21 toestellen."
 vergeleken_met:
   - url: "https://expert-zorg.nl/blinden-slechtzienden/telefoons-blinden-slechtzienden/"
     gelezen: 2026-11-30
@@ -106,7 +108,7 @@ vergeleken_met:
     gelezen: 2026-11-30
     heeft: "Korte FAQ: Odido verkoopt geen telefoons voor slechtzienden en verwijst naar twee webwinkels. Geen toestellen, geen functies."
 informatiewinst:
-  - wat: "Telling uit de handleidingen van 21 van de 27 toestellen: 8 die elk ingetoetst cijfer uitspreken (7 Doro Leva's en de Gigaset E720), 5 die zeggen wie er belt (Gigaset E720, Doro Aurora A10, A20, A30 en de iPhone 17e met VoiceOver), 6 met een schermlezer in de handleiding of op de fabriekspagina (Samsung A17, A17 5G en A18, Emporia SMART.8 en SMART.7lite, iPhone 17e). Wij laten per toestel zien welke voorleesfunctie we in de handleiding of op de hulppagina van de fabrikant vonden."
+  - wat: "Telling uit de handleidingen van 21 van de 28 toestellen: 8 die elk ingetoetst cijfer uitspreken (7 Doro Leva's en de Gigaset E720), 5 die zeggen wie er belt (Gigaset E720, Doro Aurora A10, A20, A30 en de iPhone 17e met VoiceOver), 6 met een schermlezer in de handleiding of op de fabriekspagina (Samsung A17, A17 5G en A18, Emporia SMART.8 en SMART.7lite, iPhone 17e). Wij laten per toestel zien welke voorleesfunctie we in de handleiding of op de hulppagina van de fabrikant vonden."
     soort: vergelijkingsdata
     sectie: "Welke telefoon leest voor, vergroot of licht op?"
     bron: "products.json"
@@ -145,7 +147,7 @@ Op [zo vergelijken wij](/zo-vergelijken-wij/) staan al onze punten. Bij slecht z
 
 ## Welke telefoon leest voor, vergroot of licht op?
 
-Van 21 van de 27 toestellen in ons overzicht lazen we de handleiding of de hulppagina van de fabrikant. Daarin zochten we naar functies voor slecht zien. De telling gaat over deze 21 toestellen. De andere zes zijn niet meegeteld. Dit kwam eruit:
+Van 21 van de 28 toestellen in ons overzicht lazen we de handleiding of de hulppagina van de fabrikant. Daarin zochten we naar functies voor slecht zien. De telling gaat over deze 21 toestellen. De andere zeven zijn niet meegeteld. Dit kwam eruit:
 
 - **Cijfers hardop bij het intoetsen: 8 toestellen met echte toetsen.** Alle Doro Leva-toestellen behalve de X10 (de instelling Pratende toetsen), en de Gigaset E720 (Gesproken toets). Op een smartphone doet de schermlezer dit.
 - **Zeggen wie er belt: 5 toestellen.** De Gigaset E720 en de Doro Aurora A10, A20 en A30 hebben er een aparte instelling voor. Bij de E720 werkt het alleen als het nummer van de beller wordt meegestuurd. Bij de iPhone 17e zegt VoiceOver wie er belt.
