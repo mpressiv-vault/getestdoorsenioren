@@ -724,3 +724,6 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 /* Weggeschoven koopbalk: niet zichtbaar en niet bereikbaar met het toetsenbord */
 .stickybuy:not(.on) { visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s; }
 .stickybuy.on { visibility: visible; transition: transform .25s ease, visibility 0s; }
+
+/* Lange modelnamen (SIMPLICITYglam.4G) mogen op smalle schermen afbreken, anders wordt de pagina breder dan het scherm. */
+.pblok-top *, .prodrail *, .pickcards *, .prodgrid *, .ptable *, .vs-kop * { overflow-wrap: anywhere; }
