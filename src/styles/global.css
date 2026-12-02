@@ -418,6 +418,21 @@ figcaption { font-size: var(--fs-s); color: var(--muted); margin-top: 0.5rem; li
 .prose table { border-collapse: collapse; width: 100%; font-size: 1.0625rem; margin: 0; background: #fff; }
 .prose .tabel-scroll { overflow-x: auto; margin: 1rem 0 1.5rem; }
 .prose .tabel-scroll:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+.tabel-zoek { margin: 1.25rem 0 0.5rem; }
+.tabel-zoek label { display: block; font-weight: 700; margin-bottom: 0.35rem; }
+.tabel-zoek input { width: 100%; max-width: 26rem; min-height: 48px; padding: 0.6rem 0.8rem; font: inherit; border: 2px solid var(--ink); border-radius: var(--radius); background: #fff; }
+.tabel-zoek input:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+.tabel-zoek-n { margin: 0.35rem 0 0; color: var(--ink-soft); font-size: var(--fs-s); min-height: 1.2em; }
+@media (max-width: 640px) {
+  .prose .tabel-scroll:has(> table.stapel) { overflow-x: visible; }
+  .prose table.stapel, .prose table.stapel tbody, .prose table.stapel tr, .prose table.stapel td { display: block; width: 100%; }
+  .prose table.stapel thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .prose table.stapel tr { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; padding: 0.75rem 0.9rem; margin: 0 0 0.75rem; }
+  .prose table.stapel tr[hidden] { display: none; }
+  .prose table.stapel td { border: 0; padding: 0.3rem 0; text-align: left; }
+  .prose table.stapel td:first-child { font-weight: 700; font-size: 1.125rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--line); margin-bottom: 0.3rem; }
+  .prose table.stapel td:not(:first-child)[data-label]::before { content: attr(data-label); display: block; font-size: var(--fs-s); font-weight: 700; color: var(--ink-soft); }
+}
 .prose > table { display: block; overflow-x: auto; margin: 1rem 0 1.5rem; }
 .prose th, .prose td { border: 1px solid var(--line); padding: 0.6rem 0.8rem; text-align: left; vertical-align: top; }
 .prose thead th { background: var(--paper); }

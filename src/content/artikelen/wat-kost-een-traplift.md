@@ -7,7 +7,7 @@ hub: wonen
 order: 10
 bedragen_met_bron: true
 primary_kw: "kosten traplift"
-secondary_kws: ["wat kost een traplift", "prijs traplift", "traplift vergoeding", "traplift wmo", "traplift huren", "traplift kosten", "traplift met bocht kosten"]
+secondary_kws: ["wat kost een traplift", "prijs traplift", "traplift huren", "traplift kosten", "traplift met bocht kosten"]
 faq:
   - q: "Vergoedt de gemeente een traplift?"
     a: "Dat kan, via de Wmo. Volgens Regelhulp vergoedt de gemeente grotere woningaanpassingen zoals een traplift, als u die nodig heeft om zelfstandig te wonen. U vraagt het aan bij het Wmo-loket. Koop niets voordat de gemeente heeft beslist."
@@ -131,7 +131,7 @@ Hoe vaak een beurt nodig is en wanneer een accu op is, staat niet in de lijst. V
 
 ## Wat betaalt u als de gemeente de traplift regelt?
 
-Volgens Regelhulp kan de gemeente een traplift vergoeden via de Wmo. U betaalt dan een eigen bijdrage aan het CAK. Volgens de Rijksoverheid is dat in 2026 hooguit € 21,80 per maand, en in 2027 € 22,40. Hoe u een scootmobiel via de Wmo aanvraagt, leest u bij [scootmobiel via de Wmo](/scootmobiel-wmo/).
+Volgens Regelhulp kan de gemeente een traplift vergoeden via de Wmo. Hoe u dat aanvraagt en wat de 25 grootste gemeenten daarover in hun regels zetten, leest u bij [traplift vergoeding](/traplift-vergoeding/). U betaalt dan een eigen bijdrage aan het CAK. Volgens de Rijksoverheid is dat in 2026 hooguit € 21,80 per maand, en in 2027 € 22,40. Hoe u een scootmobiel via de Wmo aanvraagt, leest u bij [scootmobiel via de Wmo](/scootmobiel-wmo/).
 
 De eigen bijdrage voor de traplift mag in totaal niet hoger zijn dan de kostprijs; dat staat in de Wmo 2015. Uw gemeente bepaalt hoe zij die prijs berekent. Volgens zijn regels voor 2026 rekent Wageningen € 21,80 per maand, tot de kostprijs van de traplift is bereikt.
 

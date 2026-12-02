@@ -106,6 +106,8 @@ Er zijn uitzonderingen, en dan gaat u naar een ander loket:
 
 ## Hoe vraagt u een scootmobiel aan?
 
+De stappen hieronder gelden voor elke aanvraag bij de Wmo. Het hele traject, met de termijnen uit de wet en hoe u zich per gemeente meldt, staat bij [Wmo aanvragen](/wmo-aanvragen/).
+
 1. **U meldt zich bij de gemeente.** Dat heet een melding. In Leeuwarden kan dat online met DigiD of met een papieren formulier. In Utrecht vult u een hulpvraagformulier in en belt de gemeente binnen 5 werkdagen terug.
 2. **De gemeente onderzoekt uw situatie.** Meestal is dat een gesprek, aan de telefoon of bij u thuis. Volgens de Rijksoverheid moet dat binnen 6 weken na uw melding gebeuren.
 3. **U neemt iemand mee.** Dat mag een familielid zijn. U kunt ook een onafhankelijke cliëntondersteuner vragen. Die regelt de gemeente voor u, en die is gratis.

@@ -170,6 +170,31 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
       kader.setAttribute('aria-label', `Tabel ${i + 1}: ${naam}. Schuif opzij om alles te zien.`);
       t.parentNode!.insertBefore(kader, t);
       kader.appendChild(t);
+      // Brede tabellen: op de telefoon wordt elke rij een eigen blok, met de kop als label per cel.
+      const koppen = [...t.querySelectorAll('thead th')].map((th) => th.textContent?.trim() ?? '');
+      if (koppen.length >= 4) {
+        t.classList.add('stapel');
+        t.querySelectorAll('tbody tr').forEach((tr) => {
+          [...tr.children].forEach((td, k) => { if (koppen[k]) td.setAttribute('data-label', koppen[k]); });
+        });
+      }
+      // Lange tabellen per gemeente of toestel: een zoekveld dat de rijen filtert.
+      const rijen = [...t.querySelectorAll('tbody tr')] as HTMLTableRowElement[];
+      if (rijen.length >= 15) {
+        const id = `tabelzoek-${i + 1}`;
+        const veld = document.createElement('div');
+        veld.className = 'tabel-zoek';
+        veld.innerHTML = `<label for="${id}">Zoek in deze tabel, bijvoorbeeld uw gemeente</label><input id="${id}" type="search" autocomplete="off" /><p class="tabel-zoek-n" aria-live="polite"></p>`;
+        kader.parentNode!.insertBefore(veld, kader);
+        const inp = veld.querySelector('input')!;
+        const n = veld.querySelector('.tabel-zoek-n')!;
+        inp.addEventListener('input', () => {
+          const q = inp.value.trim().toLowerCase();
+          let zicht = 0;
+          rijen.forEach((tr) => { const ja = !q || (tr.cells[0]?.textContent ?? '').toLowerCase().includes(q); tr.hidden = !ja; if (ja) zicht++; });
+          n.textContent = q ? (zicht ? `${zicht} van de ${rijen.length} rijen` : 'Niet in deze tabel. Kijk hieronder hoe u de regels van uw gemeente vindt.') : '';
+        });
+      }
     });
     // Inhoudsopgave op desktop: markeer het onderdeel dat in beeld is.
     const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc-d a')];
