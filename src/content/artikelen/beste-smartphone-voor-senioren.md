@@ -27,10 +27,16 @@ picks:
 faq:
   - q: "Wat is de beste smartphone voor senioren?"
     a: "Dat hangt af van wat er bij nood moet gebeuren. Moet de noodknop achterop zitten, en gebruikt een helper de app Response by Doro, kies dan de Doro Aurora A30. Moet de telefoon na het aftellen zelf een noodcontact bellen, kies dan de Senifone S1. Belt uw vader of moeder met een hoortoestel dat ASHA ondersteunt, dan past de Emporia SMART.8 het best."
+  - q: "Wat is de makkelijkste senioren telefoon?"
+    a: "Van de smartphones hier lijkt de Senifone S1 het meest op een simpele telefoon. Op het startscherm staan grote knoppen en foto's van de mensen die uw ouder belt. Wil uw vader of moeder echte toetsen, dan heeft de Doro Aurora A20 een klapmodel met een fysiek toetsenbord. Wil uw ouder alleen bellen, dan is een toetsentelefoon nog makkelijker dan elke smartphone."
+  - q: "Wat is de beste simpele smartphone?"
+    a: "Hier is dat het toestel waarvan de noodknop past bij de helpers. Hebben die allemaal een smartphone en willen ze de plek zien, dan de Doro Aurora A30. Moet de telefoon bij nood gewoon opbellen, dan de Senifone S1. Bij een hoortoestel met ASHA de Emporia SMART.8."
   - q: "Welke seniorensmartphone belt zelf bij nood?"
     a: "De Senifone S1 belt na vijf drukken op de aan/uit-knop en een aftelling de noodcontacten bij wie het belicoon groen staat. De Emporia SMART.8 en SMART.7lite bellen in de eenvoudige modus van Emporia tot vijf noodcontacten op volgorde; staat er geen contact in, dan bellen ze 112. De Doro Aurora's bellen niet zelf: een helper krijgt een alarm in de app en kan terugbellen."
   - q: "Welke makkelijke telefoon is geschikt voor ouderen met WhatsApp?"
     a: "Alle smartphones in dit overzicht kunnen WhatsApp gebruiken. Op de Doro Aurora's en de Senifone S1 zet een helper de app er eerst op via de Play Store. Toetsen- en klaptelefoons zonder apps kunnen geen WhatsApp."
+  - q: "Welke Android-telefoons zijn geschikt voor ouderen?"
+    a: "Op deze pagina draaien alle toestellen op Android behalve de iPhone 17e. Het verschil zit in wat er bij nood gebeurt. De Senifone S1 en de Emporia SMART.8 en SMART.7lite bellen zelf een helper. De Doro Aurora A30 stuurt een alarm naar een app. De Samsung Galaxy A18 belt na een paar drukken op de zijknop één vooraf ingesteld nummer."
   - q: "Welke smartphone voor senioren werkt het best met een hoortoestel?"
     a: "Vraag eerst de audicien of het hoortoestel ASHA ondersteunt. Zo ja, kies dan de Emporia SMART.8: die stuurt het gesprek rechtstreeks naar het hoortoestel, met hoortoestelklasse M4/T4. Weegt makkelijk opladen zwaarder, kies dan de SMART.7lite, met dezelfde klasse en een oplaadstation in de doos. Senifone en Samsung noemen voor de S1 en de Galaxy A18 geen klasse."
   - q: "Kunt u een gewone smartphone eenvoudiger maken?"
@@ -89,7 +95,7 @@ sources:
   - label: "Apple: Assistive Access instellen"
     url: "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
 published: 2026-11-04
-updated: 2026-12-01
+updated: 2026-12-02
 panel_tested: false
 vergeleken_met:
   - url: "https://seniorenveiligwonen.nl/5-beste-senioren-smartphones/"
@@ -98,6 +104,9 @@ vergeleken_met:
   - url: "https://www.mediamarkt.nl/nl/content/telefonie-wearables/smartphones/beste-seniorensmartphone-gsm"
     gelezen: 2026-12-01
     heeft: "5 toestellen, waarvan 1 smartphone (Galaxy A17 4G); per toestel één minpunt. Geen seniorensmartphone met noodknop, geen stappen voor de noodoproep, geen kopersreviews geteld."
+  - url: "https://www.androidplanet.nl/koopadvies/beste-smartphone-senioren/"
+    gelezen: 2026-12-02
+    heeft: "Top 4 (Senifone S1, Maxcom MS601, SeniorenTAB M, Emporia Smart.5 Mini), bijgewerkt 23 november 2026. Bij de S1 alleen 'er is een noodknop', hoortoestelklasse alleen bij de Emporia. Geen Doro Aurora, Galaxy A18 en A17 alleen als naam, geen stappen voor de noodoproep, geen kopersreviews, geen FAQ."
 informatiewinst:
   - wat: "Noodoproep per smartphone uit de handleidingen: wat de gebruiker doet, wat er gebeurt, wat de helper doet en wat vooraf aan moet. Aurora A30 één lange druk en een app-alarm, S1 vijf drukken en na de aftelling een oproep naar de noodcontacten met een groen belicoon, Emporia ophangen en terugbellen, iPhone met Hulpbedieningstoegang via de zijknop acht handelingen naar 112, S616 nergens beschreven."
     soort: handelingen-geteld
@@ -126,6 +135,8 @@ changelog:
     wat: "De eenvoudige stand van de iPhone heet nu bij zijn Nederlandse naam: Hulpbedieningstoegang."
   - datum: 2026-12-01
     wat: "Herschreven rond de keuze tussen de Doro Aurora A30 en de Senifone S1. Nieuw: per smartphone wat er bij een noodoproep gebeurt volgens de handleiding, en wat kopers schrijven over de A30, SMART.8 en SMART.7lite. De sectie over een gewone smartphone eenvoudiger maken staat nu in de vragen."
+  - datum: 2026-12-02
+    wat: "Nieuwe vragen: de makkelijkste seniorentelefoon, de beste simpele smartphone en welke Android-telefoons passen, beantwoord vanuit wat er bij nood gebeurt."
 ---
 
 Moet bij nood één knop achterop genoeg zijn, en krijgt de familie het alarm in een app, kies dan de Doro Aurora A30. Wilt u dat de telefoon na het aftellen zelf een noodcontact opbelt, kies dan de Senifone S1. Draagt uw vader of moeder een hoortoestel, begin dan bij de Emporia SMART.8.
