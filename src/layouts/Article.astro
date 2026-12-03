@@ -61,7 +61,7 @@ const eindToc = [
 ];
 const tocAll = [...extraToc, ...toc, ...eindToc];
 ---
-<Base title={d.seo_title ?? d.title} description={d.description} jsonld={jsonld} type="article" hub={d.hub}>
+<Base title={d.seo_title ?? d.title} description={d.description} jsonld={jsonld} type="article" hub={d.hub} image={hero?.src}>
   <section class:list={['art-hero', { 'art-hero-vs': isVs }]}>
     <div class="wrap art-hero-grid">
       <div class="art-hero-text">

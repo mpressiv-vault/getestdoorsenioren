@@ -12,7 +12,7 @@ Gebruik:
 
 Het beeld komt via Codex op het ChatGPT-abonnement (geen API-kosten, wel Codex-venster). Ruwe PNG's blijven in
 ~/outputs/crew/senioren-affiliate/beelden-ruw/. Bekijk het beeld voor je het publiceert."""
-import argparse, json, os, shutil, subprocess, sys, tempfile
+import argparse, glob, json, os, re, shutil, subprocess, sys, tempfile
 from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -50,13 +50,26 @@ def omzetten(beeld_id: str, png: str) -> None:
         im.resize((b, b * 3 // 4), Image.LANCZOS).save(os.path.join(ROOT, f'public/img/thema/{beeld_id}-{b}.webp'), 'WEBP', quality=80, method=6)
 
 
-def koppel(slug: str, beeld_id: str, sectie: str) -> None:
-    pad = os.path.join(ROOT, 'src/data/beelden.json')
-    d = json.load(open(pad, encoding='utf-8'))
+def eigenaar(beeld_id: str, slug: str, sectie: str):
+    """Pagina die dit beeld al heeft (koppeling in beelden.json, hero van een artikel of beeld van een onderwerp), of None."""
+    d = json.load(open(os.path.join(ROOT, 'src/data/beelden.json'), encoding='utf-8'))
     for s in ('artikel', 'pagina'):
         for k, v in d.get(s, {}).items():
             if v == beeld_id and not (s == sectie and k == slug):
-                sys.exit(f'{beeld_id} hoort al bij {s} {k}. Elk beeld hoort bij één pagina.')
+                return f'{s} {k}'
+    for h in json.load(open(os.path.join(ROOT, 'src/data/hubs.json'), encoding='utf-8')):
+        if h.get('beeld') == beeld_id:
+            return f"onderwerp {h['key']}"
+    for md in glob.glob(os.path.join(ROOT, 'src/content/artikelen/*.md')):
+        k = os.path.basename(md)[:-3]
+        if k != slug and re.search(rf'^hero:\s*"?{re.escape(beeld_id)}"?\s*$', open(md, encoding='utf-8').read().split('---')[1], re.M):
+            return f'artikel {k} (hero)'
+    return None
+
+
+def koppel(slug: str, beeld_id: str, sectie: str) -> None:
+    pad = os.path.join(ROOT, 'src/data/beelden.json')
+    d = json.load(open(pad, encoding='utf-8'))
     d.setdefault(sectie, {})[slug] = beeld_id
     with open(pad, 'w', encoding='utf-8') as f:
         json.dump(d, f, indent=2, ensure_ascii=False)
@@ -76,6 +89,9 @@ if __name__ == '__main__':
         sys.exit(f'{beeld_id} bestaat al. Kies een andere --id.')
     if not a.png and not a.scene:
         sys.exit('Geef een scène of --png.')
+    al = eigenaar(beeld_id, a.slug, 'pagina' if a.pagina else 'artikel')
+    if al:
+        sys.exit(f'{beeld_id} hoort al bij {al}. Elk beeld hoort bij één pagina; kies een andere --id.')
     png = a.png or maak(beeld_id, a.scene)
     omzetten(beeld_id, png)
     koppel(a.slug, beeld_id, 'pagina' if a.pagina else 'artikel')

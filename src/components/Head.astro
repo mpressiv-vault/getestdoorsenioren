@@ -3,8 +3,10 @@ import site from '../data/site.json';
 import f700 from '@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-700-normal.woff2?url';
 import f400 from '@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-400-normal.woff2?url';
 import fSerif from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url';
-interface Props { title: string; description: string; canonical?: string; jsonld?: object[]; noindex?: boolean; type?: string }
-const { title, description, jsonld = [], noindex = false, type = 'website' } = Astro.props;
+interface Props { title: string; description: string; canonical?: string; jsonld?: object[]; noindex?: boolean; type?: string; image?: string }
+const { title, description, jsonld = [], noindex = false, type = 'website', image } = Astro.props;
+// Deelbeeld: het eigen beeld van de pagina, anders het algemene og.png.
+const ogImage = image ? new URL(image, site.url).href : `${site.url}/og.png`;
 const canonical = Astro.props.canonical ?? new URL(Astro.url.pathname, site.url).href;
 const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
 const base = [
@@ -30,7 +32,7 @@ const base = [
 <meta property="og:url" content={canonical} />
 <meta property="og:site_name" content={site.name} />
 <meta property="og:locale" content="nl_NL" />
-<meta property="og:image" content={`${site.url}/og.png`} />
+<meta property="og:image" content={ogImage} />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

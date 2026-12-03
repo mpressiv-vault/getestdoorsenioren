@@ -19,7 +19,7 @@ const laatst = items.reduce((m, e) => (+e.data.updated > +m ? e.data.updated : m
 const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.titel, description: hub.intro, url, inLanguage: 'nl-NL', isPartOf: { '@id': `${site.url}/#site` },
   mainEntity: { '@type': 'ItemList', itemListElement: items.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/${e.id}/`, name: e.data.title })) } }];
 ---
-<Base title={`${hub.titel}: koopadvies en uitleg voor senioren`} description={hub.intro.slice(0, 158)} jsonld={jsonld} hub={hub.key}>
+<Base title={`${hub.titel}: koopadvies en uitleg voor senioren`} description={hub.intro.slice(0, 158)} jsonld={jsonld} hub={hub.key} image={b?.src}>
   <section class="art-hero hub-hero">
     <div class="wrap art-hero-grid">
       <div class="art-hero-text">
