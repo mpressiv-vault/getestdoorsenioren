@@ -81,22 +81,54 @@ export function beeldVoor(id?: string): KaartBeeld | null {
   const p = byId(id);
   if (heeftBeeld('sfeer', id)) return { ...beeld('sfeer', id), soort: 'sfeer', alt: `${p?.naam ?? id}, sfeerbeeld (met AI gemaakt)`, caption: `${p?.naam ?? id}. Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.` };
   if (heeftBeeld('studio', id)) return { ...beeld('studio', id), soort: 'studio', alt: `${p?.naam ?? id}, productfoto`, caption: `${p?.naam ?? id}, fabrieksfoto.` };
+  if (heeftThema(id) && id.startsWith('vs-')) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: "Fabrieksfoto's van beide toestellen." };
   if (heeftThema(id)) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: 'Sfeerbeeld, met AI gemaakt.' };
   return null;
 }
-/** Kaartbeeld van een artikel: vaste koppeling in beelden.json, anders hero, eerste keuze of toestel, anders beeld van de hub. */
-export function artikelBeeld(e: any, gebruikt?: Set<string>): KaartBeeld | null {
+
+/* ---------- Eén beeld, één pagina ----------
+   Elk sfeer- of themabeeld hoort bij precies één pagina: een artikel, een onderwerp of een vaste pagina.
+   Kaarten tonen het beeld van de pagina waar ze naartoe linken. Fabrieksfoto's (studio, vrij, aanzicht)
+   vallen erbuiten: die tonen het toestel zelf in tabellen en keuzelijsten. */
+const vastPerArtikel: Record<string, string> = (beeldenData as any).artikel ?? {};
+const vastPerPagina: Record<string, string> = (beeldenData as any).pagina ?? {};
+/** Hoofdbeeld van een artikel: vaste koppeling in beelden.json, anders hero, anders eerste keuze of toestel. Geen terugval op het beeld van het onderwerp: zo kregen negen artikelen hetzelfde traplift-beeld. */
+export function artikelBeeld(e: any): KaartBeeld | null {
   const d = e.data;
-  const kandidaten = [(beeldenData as any).artikel?.[e.id], d.hero, ...(d.picks ?? []).map((p: any) => p.product), ...(d.products ?? []), hubVan(d.hub).beeld].filter(Boolean);
-  let eerste: KaartBeeld | null = null;
-  for (const k of kandidaten) {
+  for (const k of [vastPerArtikel[e.id], d.hero, ...(d.picks ?? []).map((p: any) => p.product), ...(d.products ?? [])]) {
     const b = beeldVoor(k);
-    if (!b) continue;
-    eerste ??= b;
-    // Binnen één pagina liever geen twee kaarten met hetzelfde beeld.
-    if (!gebruikt || !gebruikt.has(b.src)) { gebruikt?.add(b.src); return b; }
+    if (b) return b;
   }
-  return eerste;
+  return null;
+}
+/** Beeld van een vaste pagina (over-ons, zo-vergelijken-wij), vastgelegd in beelden.json onder "pagina". */
+export const paginaBeeld = (slug: string) => beeldVoor(vastPerPagina[slug]);
+/** Wie bezit welk beeld: src -> URL van de pagina. Stopt de build bij een dubbel of een artikel zonder eigen beeld. */
+export function beeldEigenaars(artikelen: any[]): Map<string, string> {
+  const eigenaar = new Map<string, string>();
+  const fouten: string[] = [];
+  const claim = (src: string, url: string) => {
+    const al = eigenaar.get(src);
+    if (al && al !== url) fouten.push(`${src} staat op ${al} en op ${url}`);
+    else eigenaar.set(src, url);
+  };
+  for (const e of artikelen) {
+    const b = artikelBeeld(e);
+    if (b) claim(b.src, `/${e.id}/`);
+    else fouten.push(`/${e.id}/ heeft geen eigen beeld`);
+  }
+  for (const h of actieveHubs(artikelen)) {
+    const b = beeldVoor(h.beeld);
+    if (b) claim(b.src, hubUrl(h));
+    else fouten.push(`onderwerp ${h.key} heeft geen beeld in hubs.json`);
+  }
+  for (const slug of Object.keys(vastPerPagina)) {
+    const b = paginaBeeld(slug);
+    if (b) claim(b.src, `/${slug}/`);
+    else fouten.push(`/${slug}/: beeld ${vastPerPagina[slug]} bestaat niet`);
+  }
+  if (fouten.length) throw new Error(`Beelden niet uniek. Elk beeld hoort bij één pagina. Kies een toestel waarvan het sfeerbeeld nog vrij is, of maak een eigen beeld: python3 scripts/themabeeld.py <slug> \"<scène>\"\n- ${fouten.join('\n- ')}`);
+  return eigenaar;
 }
 
 /* ---------- Labels ---------- */
@@ -110,8 +142,9 @@ export const kortType = (p: any) => KORT[p?.type] ?? p?.type_label ?? p?.type ??
 /* ---------- Aanzichten per toestel (scripts/aanzichten.py) ---------- */
 export type Aanzicht = { soort: string; src: string; srcset: string; width: number; height: number; label: string; bijschrift: string; alt: string; vorm: 'vrij' | 'scherm' | 'achter' | 'sfeer' };
 const LABEL: Record<string, string> = { scherm: 'Scherm van dichtbij', achter: 'Ander aanzicht' };
-/** Beelden voor de galerij op de productpagina: fabrieksfoto strak om het toestel, close-up, tweede aanzicht, sfeerbeeld. Ontbreekt iets, dan slaat hij het over. */
-export function aanzichten(p: any): Aanzicht[] {
+/** Beelden voor de galerij op de productpagina: fabrieksfoto strak om het toestel, close-up, tweede aanzicht, sfeerbeeld. Ontbreekt iets, dan slaat hij het over.
+ *  Het sfeerbeeld alleen als geen artikel het als eigen beeld gebruikt (zie beeldEigenaars). */
+export function aanzichten(p: any, eigenaars?: Map<string, string>): Aanzicht[] {
   const id = p.id;
   const naam = p.naam ?? id;
   const uit: Aanzicht[] = [];
@@ -129,7 +162,7 @@ export function aanzichten(p: any): Aanzicht[] {
     const label = a.soort === 'scherm' ? (toetsen ? 'Toetsen van dichtbij' : LABEL.scherm) : (a.label ?? (/^Achter/.test(a.bijschrift) ? 'Achterkant' : LABEL.achter));
     uit.push({ soort: a.soort, vorm: a.soort === 'scherm' ? 'scherm' : 'achter', src: a.srcset[a.srcset.length - 1].split(' ')[0], srcset: a.srcset.join(', '), width: a.w, height: a.h, label, bijschrift: a.bijschrift, alt: `${naam}, ${label.toLowerCase()} (${a.bijschrift.replace(/\.$/, '').toLowerCase()})` });
   }
-  if (heeftBeeld('sfeer', id)) {
+  if (heeftBeeld('sfeer', id) && !eigenaars?.has(beeld('sfeer', id).src)) {
     const b = beeld('sfeer', id);
     uit.push({ soort: 'sfeer', vorm: 'sfeer', ...b, label: 'Sfeerbeeld', bijschrift: 'Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.', alt: `${naam}, sfeerbeeld (met AI gemaakt)` });
   }

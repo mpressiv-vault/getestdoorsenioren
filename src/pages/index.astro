@@ -14,11 +14,13 @@ all.forEach((e) => telHub.set(e.data.hub, (telHub.get(e.data.hub) ?? 0) + 1));
 const grootste = [...telHub.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
 const vast = (home as any).hoofdverhaal ? all.find((e) => e.id === (home as any).hoofdverhaal) : undefined;
 const lead = vast ?? opDatum.find((e) => e.data.hub === grootste && ['vergelijking', 'gids', 'vs'].includes(e.data.type)) ?? opDatum[0];
-const nieuw = opDatum.filter((e) => e !== lead).slice(0, 4);
-const meer = opDatum.filter((e) => e !== lead && !nieuw.includes(e)).slice(0, 9);
+// De pillar van een onderwerp staat al als onderwerptegel (met zijn beeld) op de pagina; geen tweede kaart.
+const pillars = new Set(actieveHubs(all).map((h) => h.pillar).filter(Boolean));
+const nieuw = opDatum.filter((e) => e !== lead && !pillars.has(e.id)).slice(0, 4);
+const meer = opDatum.filter((e) => e !== lead && !pillars.has(e.id) && !nieuw.includes(e)).slice(0, 9);
 const hubs = actieveHubs(all).map((h) => {
   const items = all.filter((e) => e.data.hub === h.key && e.id !== h.pillar).sort((a, b) => a.data.order - b.data.order);
-  return { ...h, url: hubUrl(h), items, beeld: beeldVoor(h.beeld) ?? (items[0] ? artikelBeeld(items[0]) : null) };
+  return { ...h, url: hubUrl(h), items, beeld: beeldVoor(h.beeld) };
 });
 const pillar = all.find((e) => e.data.type === 'pillar' && e.data.hub === 'telefoons');
 const picks = (pillar?.data.picks ?? []).map((pk: any) => ({ ...pk, p: byId(pk.product) })).filter((x: any) => x.p).slice(0, 4);
@@ -42,15 +44,7 @@ const ICOON: Record<string, string> = {
   wonen: svg('<path d="M4 15 16 5l12 10"/><path d="M7.5 12.5V27h17V12.5"/><path d="M13.5 27v-7h5v7"/>'),
   toestellen: svg('<rect x="4" y="7" width="10" height="19" rx="2.5"/><rect x="18" y="7" width="10" height="19" rx="2.5"/><path d="M8 22.5h2M22 22.5h2"/>'),
 };
-const gebruikt = new Set<string>();
-const leadBeeld = artikelBeeld(lead, gebruikt);
-// Geen twee keer hetzelfde beeld bovenaan: valt het onderwerpbeeld samen met het hoofdverhaal, neem dan dat van een artikel uit het onderwerp.
-hubs.forEach((h) => {
-  if (h.beeld && h.beeld.src === leadBeeld?.src) {
-    for (const e of h.items) { const b = artikelBeeld(e); if (b && !gebruikt.has(b.src)) { h.beeld = b; break; } }
-  }
-  if (h.beeld) gebruikt.add(h.beeld.src);
-});
+const leadBeeld = artikelBeeld(lead);
 ---
 <Base title="Getest door senioren: eerlijk vergelijken voor senioren en hun familie" description="Welke telefoon, scootmobiel of traplift past bij uw vader of moeder? Getest door senioren vergelijkt in gewone taal, met een duidelijke keuze per situatie.">
   <section class="home-intro">
@@ -89,7 +83,7 @@ hubs.forEach((h) => {
     )}
     <aside class="home-new" aria-labelledby="new-title">
       <h2 id="new-title" class="sec-h">Nieuw en bijgewerkt</h2>
-      <ArticleCards items={nieuw} variant="list" toonHub eager gebruikt={gebruikt} />
+      <ArticleCards items={nieuw} variant="list" toonHub eager />
       <p class="more"><a href="/artikelen/">Alle artikelen <span aria-hidden="true">→</span></a></p>
     </aside>
   </section>
@@ -133,7 +127,7 @@ hubs.forEach((h) => {
   {meer.length > 0 && (
     <section class="wrap home-more" aria-labelledby="meer-title">
       <div class="sec-head"><h2 id="meer-title" class="sec-h">Meer koopadvies en gidsen</h2><p class="more"><a href="/artikelen/">Alle {all.length} artikelen <span aria-hidden="true">→</span></a></p></div>
-      <ArticleCards items={meer} toonHub gebruikt={gebruikt} />
+      <ArticleCards items={meer} toonHub />
     </section>
   )}
 

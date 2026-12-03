@@ -5,7 +5,7 @@ description: "Klaptelefoon met WhatsApp gezocht? Vergelijk de Doro Aurora A20 en
 type: vergelijking
 hub: telefoons
 order: 23
-hero: "doro-aurora-a20"
+hero: "ttfone-tt970"
 primary_kw: "klaptelefoon met whatsapp"
 secondary_kws: ["dumbphone met whatsapp", "simpele telefoon met whatsapp", "toetsentelefoon met whatsapp"]
 products: ["doro-aurora-a20", "ttfone-tt970", "doro-aurora-a10", "senifone-s1", "apple-iphone-17e", "seniorentab-s616", "emporia-smart-7lite", "samsung-galaxy-a18"]

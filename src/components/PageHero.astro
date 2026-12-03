@@ -2,10 +2,11 @@
 // Kop voor vaste pagina's: kruimelpad, titel, inleiding en een sfeerbeeld.
 import Breadcrumbs from './Breadcrumbs.astro';
 import Img from './Img.astro';
-import { beeldVoor } from '../lib';
-interface Props { titel: string; lede: string; kicker?: string; beeld?: string }
-const { titel, lede, kicker, beeld } = Astro.props;
-const b = beeldVoor(beeld);
+import { paginaBeeld } from '../lib';
+interface Props { titel: string; lede: string; kicker?: string; pagina?: string }
+const { titel, lede, kicker, pagina } = Astro.props;
+// Beeld uit beelden.json ("pagina"), zodat de controle op dubbele beelden het ook ziet.
+const b = pagina ? paginaBeeld(pagina) : null;
 ---
 <section class="art-hero">
   <div class="wrap art-hero-grid">

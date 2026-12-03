@@ -22,7 +22,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
     {hubs.map((h) => (
       <section class="hub-groep" aria-labelledby={`h-${h.key}`}>
         <div class="sec-head"><h2 id={`h-${h.key}`} class="sec-h">{h.titel}</h2><p class="more"><a href={h.url}>Naar {h.titel.toLowerCase()} <span aria-hidden="true">→</span></a></p></div>
-        <ArticleCards items={h.items} gebruikt={new Set()} />
+        <ArticleCards items={h.items} />
       </section>
     ))}
   </div>

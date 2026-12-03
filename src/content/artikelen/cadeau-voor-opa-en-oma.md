@@ -5,7 +5,7 @@ description: "Cadeau voor opa en oma: wat ouderen waarderen volgens het Ouderenf
 type: vergelijking
 hub: telefoons
 order: 20
-hero: "emporia-smart-8"
+hero: "emporia-simplicityglam-4g"
 primary_kw: "cadeau voor opa en oma"
 secondary_kws: ["kerstcadeau opa en oma", "cadeau oma", "cadeau opa", "cadeau voor oma 80 jaar", "sinterklaascadeau opa en oma", "telefoon cadeau opa", "telefoon cadeau oma"]
 products: ["emporia-smart-8", "senifone-s1", "doro-leva-e22", "gigaset-e720", "doro-aurora-a30", "emporia-simplicityglam-4g"]

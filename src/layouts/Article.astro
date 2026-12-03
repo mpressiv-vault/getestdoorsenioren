@@ -151,7 +151,7 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
       <div class="wrap">
         <div class="sec-head"><h2 id="rel-title" class="sec-h">{isPillar ? `Alle artikelen over ${hub.label.toLowerCase()}` : `Meer over ${hub.label.toLowerCase()}`}</h2>
           {!isPillar && <p class="more"><a href={hubUrl(hub)}>Alles over {hub.label.toLowerCase()} <span aria-hidden="true">→</span></a></p>}</div>
-        <ArticleCards items={related} gebruikt={new Set(hero ? [hero.src] : [])} />
+        <ArticleCards items={related} />
       </div>
     </section>
   )}

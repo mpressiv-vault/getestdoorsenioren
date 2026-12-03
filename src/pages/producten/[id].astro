@@ -8,7 +8,7 @@ import Checks from '../../components/Checks.astro';
 import ArticleCards from '../../components/ArticleCards.astro';
 import StickyBuy from '../../components/StickyBuy.astro';
 import PhoneIcon from '../../components/PhoneIcon.astro';
-import { heeftBeeld, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs, aanzichten, bronLabel } from '../../lib';
+import { heeftBeeld, beeldEigenaars, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs, aanzichten, bronLabel } from '../../lib';
 import { getCollection } from 'astro:content';
 import site from '../../data/site.json';
 export function getStaticPaths() {
@@ -42,12 +42,12 @@ const alternatieven = allProducts.filter((x: any) => x.type === p.type && x.id !
 const title = `${p.naam}: kenmerken, prijs en voor wie hij past`;
 const description = `${p.naam} op een rij: ${p.kort ?? ''}`.slice(0, 155);
 const studio = heeftBeeld('studio', p.id);
-const sfeer = heeftBeeld('sfeer', p.id);
 const winkels = koopLinksOpPrijs(p);
 const laagste = p.prijs?.laagste ?? p.prijs?.advies;
 const GEKOZEN_ZICHTBAAR = 4;
 // Galerij: fabrieksfoto strak om het toestel, close-up, ander aanzicht, sfeerbeeld (wat er is).
-const fotos = aanzichten(p);
+// Het sfeerbeeld valt weg als een artikel het als eigen beeld heeft: elk beeld staat op één pagina.
+const fotos = aanzichten(p, beeldEigenaars(await getCollection('artikelen', (e) => !e.data.draft)));
 // Geschiktheid direct onder de naam: het begin van de zin wordt het vette label.
 const zin = (t: string | undefined, re: RegExp, label: string) => {
   if (!t) return null;
@@ -142,7 +142,7 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
     <section class="band related-band" aria-labelledby="m-title">
       <div class="wrap">
         <div class="sec-head"><h2 id="m-title" class="sec-h">Ook vergeleken in</h2></div>
-        <ArticleCards items={ookIn} gebruikt={new Set(sfeer ? [beeld('sfeer', p.id).src] : [])} />
+        <ArticleCards items={ookIn} />
       </div>
     </section>
   )}

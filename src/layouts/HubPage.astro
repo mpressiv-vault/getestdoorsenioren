@@ -6,11 +6,11 @@ import ArticleCards from '../components/ArticleCards.astro';
 import Img from '../components/Img.astro';
 import site from '../data/site.json';
 import { getCollection } from 'astro:content';
-import { beeldVoor, artikelBeeld, typeLabel, iso, hubUrl, datum, datumKort, type Hub } from '../lib';
+import { beeldVoor, typeLabel, iso, hubUrl, datum, datumKort, type Hub } from '../lib';
 interface Props { hub: Hub }
 const { hub } = Astro.props;
 const items = (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === hub.key)).sort((a, b) => a.data.order - b.data.order || +b.data.updated - +a.data.updated);
-const b = beeldVoor(hub.beeld) ?? (items[0] ? artikelBeeld(items[0]) : null);
+const b = beeldVoor(hub.beeld);
 const volgorde = ['vergelijking', 'gids', 'vs', 'product', 'pagina'];
 const kopVan: Record<string, string> = { vergelijking: 'Koopadvies', gids: 'Gidsen en uitleg', vs: 'Vergelijkingen', product: 'Uitgelicht', pagina: 'Overig' };
 const groepen = volgorde.map((t) => ({ t, items: items.filter((e) => e.data.type === t) })).filter((g) => g.items.length);
@@ -36,7 +36,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
     {groepen.map((g) => (
       <section class="hub-groep" aria-labelledby={`g-${g.t}`}>
         <h2 id={`g-${g.t}`} class="sec-h">{kopVan[g.t] ?? typeLabel[g.t]}</h2>
-        <ArticleCards items={g.items} gebruikt={new Set()} />
+        <ArticleCards items={g.items} />
       </section>
     ))}
   </div>

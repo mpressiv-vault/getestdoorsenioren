@@ -2,9 +2,11 @@
 import { getCollection, render } from 'astro:content';
 import Article from '../layouts/Article.astro';
 import HubPage from '../layouts/HubPage.astro';
-import { actieveHubs } from '../lib';
+import { actieveHubs, beeldEigenaars } from '../lib';
 export async function getStaticPaths() {
   const items = await getCollection('artikelen', (e) => !e.data.draft);
+  // Elk beeld hoort bij één pagina; bij een dubbel stopt de build met een lijst van wat er mis is.
+  beeldEigenaars(items);
   const artikelen = items.map((entry) => ({ params: { slug: entry.id }, props: { entry, hub: null } }));
   // Overzichtspagina per hub zonder pillar (bijvoorbeeld /mobiliteit/), alleen als de hub artikelen heeft en de slug vrij is.
   const slugs = new Set(items.map((e) => e.id));

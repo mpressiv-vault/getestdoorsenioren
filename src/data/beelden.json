@@ -1,13 +1,27 @@
 {
-  "_uitleg": "Vast kaartbeeld per artikel: slug -> thema-id (public/img/thema/<id>-800.webp) of product-id. Gaat voor hero en toestellen. Zonder regel hier: hero, dan eerste keuze of toestel, dan het beeld van de hub uit hubs.json.",
+  "_uitleg": "Elk sfeer- of themabeeld hoort bij precies één pagina; de build stopt bij een dubbel (beeldEigenaars in src/lib.ts). artikel: slug -> thema-id (public/img/thema/<id>-800.webp) of product-id, gaat voor hero. Zonder regel hier: hero, dan eerste keuze of toestel. Geen terugval op het beeld van het onderwerp. pagina: vaste pagina's. vs-<slug>: fabrieksfoto's van beide toestellen naast elkaar (scripts/vs_beelden.py).",
   "artikel": {
     "2g-netwerk-stopt": "thema-simkaart",
     "huistelefoon-met-simkaart": "thema-huistelefoon",
     "telefoon-instellen-voor-ouderen": "thema-telefoon-instellen",
     "whatsapp-voor-senioren": "thema-whatsapp",
-    "seniorentelefoon-consumentenbond": "thema-vergelijken",
     "scootmobiel-wmo": "thema-scootmobiel",
-    "wat-kost-een-traplift": "thema-traplift"
+    "wat-kost-een-traplift": "thema-traplift",
+    "traplift-vergoeding": "thema-traplift-vergoeding",
+    "eigen-bijdrage-wmo": "thema-eigen-bijdrage",
+    "pgb-aanvragen": "thema-pgb",
+    "wmo-aanvragen": "thema-wmo-aanvragen",
+    "wmo-amsterdam": "thema-wmo-amsterdam",
+    "wmo-den-haag": "thema-wmo-den-haag",
+    "wmo-rotterdam": "thema-wmo-rotterdam",
+    "doro-vs-emporia": "vs-doro-vs-emporia",
+    "senifone-vs-doro": "vs-senifone-vs-doro",
+    "senifone-vs-emporia": "vs-senifone-vs-emporia",
+    "senifone-vs-samsung-eenvoudige-modus": "vs-senifone-vs-samsung-eenvoudige-modus"
+  },
+  "pagina": {
+    "over-ons": "thema-redactie",
+    "zo-vergelijken-wij": "thema-vergelijken"
   },
   "_aanzichten": "Gemaakt door scripts/aanzichten.py: vrij = strak om het toestel; aanzichten = close-up en extra fabrieksfoto per toestel.",
   "vrij": {

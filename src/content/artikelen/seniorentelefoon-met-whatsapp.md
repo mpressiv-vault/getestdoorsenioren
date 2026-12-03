@@ -2,6 +2,7 @@
 title: "Seniorentelefoon met WhatsApp: welke toestellen het echt kunnen"
 seo_title: "Seniorentelefoon met WhatsApp (2026): 10 toestellen"
 description: "Seniorentelefoon met WhatsApp kiezen: op welk toestel staat het er al op, hoe komt het op het startscherm en wie helpt op afstand? Volgens de handleidingen."
+hero: "seniorentab-s616"
 type: vergelijking
 hub: telefoons
 order: 30

@@ -2,13 +2,13 @@
 // Artikelkaarten met beeld. variant: grid (standaard), list (compact met kleine foto), lead (groot).
 import Img from './Img.astro';
 import { artikelBeeld, datum, hubVan, typeLabel, iso } from '../lib';
-interface Props { items: any[]; variant?: 'grid' | 'list'; kop?: 'h2' | 'h3'; toonHub?: boolean; cols?: 2 | 3 | 4; eager?: boolean; gebruikt?: Set<string> }
-const { items, variant = 'grid', kop = 'h3', toonHub = false, cols = 3, eager = false, gebruikt } = Astro.props;
+interface Props { items: any[]; variant?: 'grid' | 'list'; kop?: 'h2' | 'h3'; toonHub?: boolean; cols?: 2 | 3 | 4; eager?: boolean }
+const { items, variant = 'grid', kop = 'h3', toonHub = false, cols = 3, eager = false } = Astro.props;
 const H = kop;
 ---
 <ul class:list={['acards', `acards-${variant}`, `cols-${cols}`]}>
   {items.map((e) => {
-    const b = artikelBeeld(e, gebruikt);
+    const b = artikelBeeld(e);
     return (
       <li class="acard">
         <span class:list={['acard-img', b && `acard-${b.soort}`]}><Img b={b} alt="" eager={eager} class="klein" sizes={variant === 'list' ? '140px' : '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 380px'} /></span>

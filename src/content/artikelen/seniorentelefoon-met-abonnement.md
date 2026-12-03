@@ -5,7 +5,7 @@ description: "Welke KPN senioren telefoon? KPN verkoopt de Emporia JOY-LTE 4G 20
 type: gids
 hub: telefoons
 order: 62
-hero: "emporia-joy-lte"
+hero: "hmd-2660-flip-4g"
 primary_kw: "kpn senioren telefoon"
 secondary_kws: ["seniorentelefoon met abonnement", "sim only voor ouderen", "prepaid voor ouderen", "abonnement voor senioren", "kpn seniorentelefoon", "seniorentelefoon kpn"]
 products: ["emporia-joy-lte", "emporia-simplicityglam-4g", "doro-leva-l20", "doro-leva-l30", "doro-leva-x10", "doro-aurora-a30", "emporia-smart-8", "apple-iphone-17e", "senifone-s1", "hmd-2660-flip-4g"]
