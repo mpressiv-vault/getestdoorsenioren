@@ -17,10 +17,13 @@ from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 RUW = os.path.expanduser('~/outputs/crew/senioren-affiliate/beelden-ruw')
-STIJL = ("Stijl: Fotorealistische productfoto voor een Nederlandse consumentenwebsite. Liggend 4:3. Warm natuurlijk "
-         "daglicht door een raam, zachte schaduwen, licht ondiepe scherptediepte, rustige warme kleuren, Nederlands "
-         "interieur of straatbeeld. Geen mensen, geen handen, geen lichaamsdelen. Geen tekst, geen logo's, geen "
-         "merknamen, geen watermerk. Het moet eruitzien als een echte foto, niet als een render of illustratie.")
+STIJL = ("Stijl: redactionele documentairefoto voor een Nederlands consumentenblad, gemaakt met een gewone systeemcamera "
+         "(35 mm, rond f/5.6), liggend 4:3. Natuurlijk licht zoals het echt in een Nederlands huis of straat valt, neutrale "
+         "kleuren zonder filter of kleurcorrectie-look. Echt en een beetje onvolmaakt: gebruikssporen, een snoer, een krasje, "
+         "dingen die net niet recht staan, een gewoon rommelig huishouden. Verboden: gloed, bloom, zachte waas, lichtstralen, "
+         "overdreven onscherpe achtergrond, verzadigde of warme filterkleuren, perfecte symmetrie, glanzende plasticachtige "
+         "oppervlakken, alles wat er als AI-beeld of render uitziet. Geen mensen, geen handen. Geen tekst, letters, logo's of "
+         "merknamen. Het beeld laat zelf zien waar het stuk over gaat. Het moet niet te onderscheiden zijn van een echte foto.")
 
 
 def maak(beeld_id: str, scene: str) -> str:

@@ -82,6 +82,8 @@ export function beeldVoor(id?: string): KaartBeeld | null {
   if (heeftBeeld('sfeer', id)) return { ...beeld('sfeer', id), soort: 'sfeer', alt: `${p?.naam ?? id}, sfeerbeeld (met AI gemaakt)`, caption: `${p?.naam ?? id}. Sfeerbeeld, met AI gemaakt op basis van de fabrieksfoto.` };
   if (heeftBeeld('studio', id)) return { ...beeld('studio', id), soort: 'studio', alt: `${p?.naam ?? id}, productfoto`, caption: `${p?.naam ?? id}, fabrieksfoto.` };
   if (heeftThema(id) && id.startsWith('vs-')) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: "Fabrieksfoto's van beide toestellen." };
+  if (heeftThema(id) && id.startsWith('opstelling-')) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: "Fabrieksfoto's van de toestellen in dit artikel." };
+  if (heeftThema(id) && id.startsWith('foto-')) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: 'Met AI gemaakt.' };
   if (heeftThema(id)) return { ...themaBeeld(id), soort: 'thema', alt: '', caption: 'Sfeerbeeld, met AI gemaakt.' };
   return null;
 }
