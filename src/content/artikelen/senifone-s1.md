@@ -1,7 +1,7 @@
 ---
 title: "Senifone S1: voor wie hij past en wanneer de Doro A30 beter is"
-seo_title: "Senifone S1: voor wie hij past en wat kopers schrijven"
-description: "Senifone S1: hoe de noodoproep werkt, wat familie op afstand regelt, wat kopers schrijven en wanneer u beter de Doro Aurora A30 neemt."
+seo_title: "Senifone S1 kopen: MediaMarkt, bol of senifone.nl?"
+description: "Senifone S1 te koop bij MediaMarkt, bol en senifone.nl: welke uitvoering u kiest, hoe de noodoproep werkt en wanneer de Doro Aurora A30 beter past."
 type: product
 hub: telefoons
 primary_kw: "senifone s1 review"
@@ -109,7 +109,7 @@ informatiewinst:
     bron: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770099.html"
   - wat: "Welke uitvoering u per winkel vindt en dat het MediaMarkt-webadres van de 64 GB-uitvoering 32 GB noemt"
     soort: onbekend-benoemd
-    sectie: "Welke uitvoering koopt u, en waar?"
+    sectie: "Waar is de Senifone S1 te koop, en welke uitvoering kiest u?"
     bron: "products.json"
 ---
 
@@ -190,7 +190,7 @@ Opladen gaat via Micro-USB, een oudere stekker die maar op één manier past. Se
 - **U wilt met een nieuwere Android-versie beginnen.** De S1 draait Android 13; dan past de SMART.8 beter.
 - **U wilt twee ouders in één account volgen.** De Companion App koppelt nu één S1 per account.
 
-## Welke uitvoering koopt u, en waar?
+## Waar is de Senifone S1 te koop, en welke uitvoering kiest u?
 
 | Uitvoering | 32 GB | 64 GB |
 |---|---|---|
