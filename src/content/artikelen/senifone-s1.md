@@ -1,11 +1,11 @@
 ---
-title: "Senifone S1: voor wie hij past en wanneer de Doro A30 beter is"
+title: "Senifone S1 kopen: voor wie hij past en wanneer de Doro A30 beter is"
 seo_title: "Senifone S1 kopen: MediaMarkt, bol of senifone.nl?"
 description: "Senifone S1 te koop bij MediaMarkt, bol en senifone.nl: welke uitvoering u kiest, hoe de noodoproep werkt en wanneer de Doro Aurora A30 beter past."
 type: product
 hub: telefoons
-primary_kw: "senifone s1 review"
-secondary_kws: ["senifone", "senifone s1", "senifone review", "senifone s1 mediamarkt", "senifone s1 senioren smartphone", "senifone s1 waar te koop", "senifone waar te koop", "senifone s1 aanbieding", "senifone kopen", "senifone s1 kopen", "senifone s1 senioren smartphone review", "senifone ervaringen"]
+primary_kw: "senifone s1 mediamarkt"
+secondary_kws: ["senifone s1 review", "senifone", "senifone s1", "senifone review", "senifone s1 senioren smartphone", "senifone s1 waar te koop", "senifone waar te koop", "senifone s1 aanbieding", "senifone kopen", "senifone s1 kopen", "senifone s1 senioren smartphone review", "senifone ervaringen"]
 products: ["senifone-s1", "doro-aurora-a30", "emporia-smart-8"]
 picks:
   - situatie: "Voor wie WhatsApp wil en familie op afstand laat meehelpen"
@@ -70,7 +70,7 @@ sources:
   - label: "Emporia: kopersreviews SMART.8, internationale pagina (gelezen 1 december 2026)"
     url: "https://www.emporiamobile.com/nl-nl/products/smart-8"
 published: 2026-11-04
-updated: 2026-12-01
+updated: 2026-12-14
 panel_tested: false
 order: 13
 changelog:
@@ -80,6 +80,8 @@ changelog:
     wat: "Nieuwe sectie over de verschillen tussen MediaMarkt, bol en senifone.nl; twee vragen over MediaMarkt en de keuze tussen 32 en 64 GB. MediaMarkt verkoopt beide uitvoeringen. Interne links naar nieuwe artikelen."
   - datum: 2026-12-01
     wat: "Herschreven rond de keuze tussen de S1 en de Doro Aurora A30. Nieuw: de noodoproep stap voor stap naast de A30 en de SMART.8, de grens van de Companion App, wat kopers over de S1 zelf schrijven (los van de merkscore op Trustpilot), de tegenstrijdige accuclaims van Senifone en een lijst wanneer u de S1 laat liggen."
+  - datum: 2026-12-14
+    wat: "Titel en korte inleiding gericht op kopen: waar de S1 te koop is (senifone.nl, MediaMarkt, bol) en in welke uitvoeringen."
 vergeleken_met:
   - url: "https://doorbelicht.be/review-senifone-smartphone-senioren/"
     gelezen: 2026-12-01
@@ -113,7 +115,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-De Senifone S1 past bij een ouder die wil appen, met een noodoproep die gewoon familie opbelt. Drukt uw vader of moeder vijf keer snel op de aan/uit-knop, dan belt de S1 volgens de handleiding de contacten met een groen belicoon. Wie zo gebeld wordt, heeft geen app nodig. Draagt uw ouder een hoortoestel of wil hij of zij met een echte knop opnemen, kijk dan eerst naar de Doro Aurora A30.
+De Senifone S1 past bij een ouder die wil appen, met een noodoproep die gewoon familie opbelt. Drukt uw vader of moeder vijf keer snel op de aan/uit-knop, dan belt de S1 volgens de handleiding de contacten met een groen belicoon. Wie zo gebeld wordt, heeft geen app nodig. Draagt uw ouder een hoortoestel of wil hij of zij met een echte knop opnemen, kijk dan eerst naar de Doro Aurora A30. U koopt de S1 bij senifone.nl, MediaMarkt en bol, met 32 of 64 GB: [welke uitvoering u waar vindt](#waar-is-de-senifone-s1-te-koop-en-welke-uitvoering-kiest-u).
 
 ## Senifone S1 of Doro Aurora A30: wat geeft de doorslag?
 
