@@ -201,7 +201,7 @@ Opladen gaat via Micro-USB, een oudere stekker die maar op één manier past. Se
 
 Kies de ruimere uitvoering als uw ouder veel foto's en filmpjes bewaart; volgens Senifone is de kleinere ook trager. Een geheugenkaart geeft extra opslag, maar maakt de telefoon niet sneller.
 
-U koopt de S1 bij senifone.nl, MediaMarkt en bol. Wilt u bij MediaMarkt de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina; het webadres noemt de kleinere.
+Wilt u bij MediaMarkt de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina; het webadres noemt de kleinere.
 
 Op de S1 zit twee jaar garantie op defecten die u niet zelf veroorzaakt. Hoe lang u hem mag terugsturen, staat in de voorwaarden van de winkel.
 

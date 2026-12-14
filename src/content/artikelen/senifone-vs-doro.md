@@ -109,7 +109,7 @@ Het grootste verschil zit dus in wat er na de noodknop gebeurt. De S1 belt. De A
 
 ## Hoeveel handelingen kost de noodknop?
 
-| | Senifone S1 | Doro Aurora A30 |
+| Wat | Senifone S1 | Doro Aurora A30 |
 |---|---|---|
 | Instellen op de telefoon van uw ouder | SOS aanzetten: 4 tikken. Elk noodcontact: 5 tikken, waarvan één om het belicoon groen te maken. | De uitnodiging van de helper accepteren: 7 stappen, met een sms-code. |
 | Instellen bij de helper | Niets. Een gewone telefoon is genoeg. | App installeren en een account maken met een mobiel nummer: 5 stappen. Uw ouder uitnodigen: 3 stappen. |
