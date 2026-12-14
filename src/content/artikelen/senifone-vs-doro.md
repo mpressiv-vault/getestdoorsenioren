@@ -1,44 +1,56 @@
 ---
 title: "Senifone of Doro: de verschillen op een rij"
 seo_title: "Senifone of Doro? De verschillen op een rij (2026)"
-description: "Senifone vs Doro: de Senifone S1 naast de Doro Aurora A10, A20 en A30. Scherm, SOS-knop, hoortoestel, WhatsApp en hulp op afstand vergeleken."
+description: "Senifone vs Doro: de S1 belt bij nood zelf familie, de Aurora A30 stuurt een alarm naar een app. Hoortoestel, instellen en opladen naast elkaar."
 type: vs
 hub: telefoons
 primary_kw: "senifone vs doro"
-secondary_kws: []
+secondary_kws: ["senifone of doro", "doro of senifone"]
 products: ["senifone-s1", "doro-aurora-a30", "doro-aurora-a20", "doro-aurora-a10"]
 picks:
-  - situatie: "Voor wie een groot scherm wil en hulp van familie op afstand"
+  - situatie: "Voor wie wil dat de noodknop zelf familie belt"
     product: "senifone-s1"
-    reden: "Groot scherm, contactfoto's op het startscherm en een Companion App waarmee familie contacten en volume regelt."
-  - situatie: "Voor wie een hoortoestel draagt en een groot scherm wil"
+    reden: "Na de aftelling belt de S1 elk noodcontact met een groen belicoon. De helper hoeft niets te installeren; een gewone telefoon volstaat."
+  - situatie: "Voor wie met een hoortoestel belt"
     product: "doro-aurora-a30"
-    reden: "Hoortoestelklasse T4/M4, scherm van 6,1 inch, een SOS-knop op de achterkant en draadloos opladen."
-  - situatie: "Voor wie gewend is aan een klaptelefoon maar WhatsApp wil"
+    reden: "Doro noemt hoortoestelklasse T4/M4, Senifone noemt voor de S1 geen klasse. De noodknop zit achterop en is op de tast te vinden."
+  - situatie: "Voor wie de klep van de oude telefoon niet wil missen"
     product: "doro-aurora-a20"
-    reden: "Klapmodel met echte toetsen en een touchscreen. Een Senifone in klapvorm bestaat niet."
+    reden: "Een smartphone in klapvorm met een verlicht cijferblok. Senifone heeft geen klapmodel."
 faq:
   - q: "Is Doro een mobiele telefoon?"
-    a: "Ja. Doro is een merk dat mobiele telefoons voor senioren maakt. De Aurora-lijn bestaat uit smartphones met Android. De Leva-lijn bestaat uit eenvoudige toetsen- en klaptelefoons voor bellen en sms'en."
+    a: "Ja. Wie Doro naast Senifone legt, kijkt naar de Aurora: dat is de smartphone-lijn van Doro, net als de S1 met Android en WhatsApp. De Doro Leva is een gewone toetsen- of klaptelefoon zonder apps, en daar heeft Senifone niets tegenover."
   - q: "Kan ik WhatsApp gebruiken met mijn Doro-telefoon?"
-    a: "Met een Doro Aurora wel, want die draait Android. Met een Doro Leva kan het niet: die toestellen hebben geen appwinkel."
+    a: "Op een Aurora A10, A20 of A30 wel. Op een Leva niet. Bij de Aurora en bij de Senifone S1 staat WhatsApp er niet vanzelf op: iemand installeert het via de Play Store en zet het op het startscherm."
+  - q: "Belt de Doro bij nood zelf mijn familie, net als de Senifone?"
+    a: "Nee, de Aurora belt niet. Hij stuurt via internet een alarm naar helpers met de app Response by Doro. Alle helpers krijgen de laatst bekende plek; wie het eerst bevestigt, belt terug. De Senifone S1 belt na de aftelling zelf de noodcontacten met een groen belicoon."
+  - q: "Is de Senifone of de Doro beter met een hoortoestel?"
+    a: "De Doro Aurora A30. Doro noemt hoortoestelklasse T4/M4. Senifone noemt voor de S1 geen klasse, en één koper meldt dat het gesprek niet naar het hoortoestel ging. Probeer de S1 met het eigen hoortoestel voordat u hem houdt."
 sources:
-  - label: "Senifone S1 productpagina"
+  - label: "Senifone S1, handleiding: SOS (aanzetten, noodcontacten, activeren)"
+    url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Senifone S1, productpagina en veelgestelde vragen (Micro-USB, lader in de doos, geen NFC)"
     url: "https://senifone.nl/products/senioren-smartphone"
-  - label: "Senifone Companion App"
+  - label: "Senifone Companion App (bèta, één toestel per account, beide telefoons internet)"
     url: "https://senifone.nl/pages/companion-app"
-  - label: "Doro Aurora A10 productpagina"
-    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a10-827c4b20/"
-  - label: "Doro Aurora A20 productpagina"
-    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a20-659c1e61/"
-  - label: "Doro Aurora A20 handleiding (WhatsApp, Response by Doro)"
-    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a20_nl_v12_r23900_ua.pdf"
-  - label: "Doro Aurora A30 productpagina"
-    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a30-a4af12c0/"
-  - label: "Doro Aurora A30 handleiding (WhatsApp, Response by Doro)"
+  - label: "Doro Aurora A30, Nederlandse handleiding v1.2 (Secure Button p. 44, Response by Doro p. 45-48)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
+  - label: "Doro Aurora A20, Nederlandse handleiding v1.2 (opnemen door openklappen, Response by Doro)"
+    url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a20_nl_v12_r23900_ua.pdf"
+  - label: "Doro Aurora A30, productpagina Doro"
+    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a30-a4af12c0/"
+  - label: "Doro Aurora A20, productpagina Doro"
+    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a20-659c1e61/"
+  - label: "Doro Aurora A10, productpagina Doro"
+    url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a10-827c4b20/"
+  - label: "Senifone S1, kopersreviews bol"
+    url: "https://www.bol.com/nl/nl/p/senifone-s1-senioren-smartphone-zwart-voor-ouderen-64gb-whatsapp-sos-functie/9300000178672780/"
+  - label: "Senifone, reviews op Trustpilot (S1 en hoortoestel, juni 2026)"
+    url: "https://nl.trustpilot.com/review/senifone.nl?page=2"
+  - label: "Doro Aurora A20, kopersreviews Fnac (Frankrijk)"
+    url: "https://www.fnac.com/Smartphone-Doro-Aurora-A20-4-5-Double-nano-SIM-64-Go-Graphite/a21859916/avis"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-02
 panel_tested: false
 order: 14
 changelog:
@@ -46,75 +58,125 @@ changelog:
     wat: "Eerste versie"
   - datum: 2026-11-30
     wat: "Uitgelegd hoe de SOS-knop van de Doro Aurora werkt volgens de handleiding: via internet en de app Response by Doro, de telefoon belt zelf niemand. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-02
+    wat: "Omgebouwd tot vergelijking per toestel, met productblokken. Nieuw: hoeveel handelingen het instellen van de noodknop kost bij de S1 en de Aurora, bij uw ouder en bij de helper, en dat de Aurora bij een alarm vanzelf op de luidspreker springt."
+vergeleken_met:
+  - url: "https://seniorenveiligwonen.nl/5-beste-senioren-smartphones/"
+    gelezen: 2026-12-02
+    heeft: "Senifone S1 en Doro Leva X10 in een top 5; de enige vergelijking is één zin dat wie WhatsApp wil beter de S1 neemt. Bij de S1 alleen 'stel vooraf in wie de oproep of melding ontvangt'. Geen Aurora, geen hoortoestelklasse, niets over de apps voor familie, opladen of NFC."
+  - url: "https://id.nl/huis-en-entertainment/mobiel/smartphone-en-tablet/dit-zijn-de-beste-mobiele-telefoons-voor-senioren"
+    gelezen: 2026-12-02
+    heeft: "Lijst uit oktober 2023 met de Senifone S1 en de Doro 8200 als losse tips. Bij beide alleen 'een SOS-knop' of 'assistentieknop', zonder hoe die werkt. Geen vergelijking, geen hoortoestelklasse, geen FAQ."
+  - url: "https://slimster.nl/mobiele-telefoons/beste-smartphone-voor-ouderen/"
+    gelezen: 2026-12-02
+    heeft: "Ranglijst met Senifone S1 op 1 en Doro 8100 en 8200 op 2 en 3. Eén algemene zin dat de noodknop een contact belt, voor alle toestellen tegelijk. Geen Aurora, geen hoortoestelklasse per toestel, geen FAQ."
+informatiewinst:
+  - wat: "Handelingen voor het instellen en gebruiken van de noodknop, bij uw ouder en bij de helper, uit de handleidingen: S1 vier tikken om SOS aan te zetten en vijf per noodcontact, helper niets; Aurora A30 zeven stappen op de telefoon om de uitnodiging te accepteren, bij de helper vijf stappen voor het account en drie om uit te nodigen. Geen van de drie vergeleken pagina's beschrijft wat de helper moet doen."
+    soort: handelingen-geteld
+    sectie: "Hoeveel handelingen kost de noodknop?"
+    bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
+  - wat: "Uit de handleiding van de A30: bij een alarm springt de telefoon vanzelf op de luidspreker, en het account bij Response by Doro vraagt een mobiel nummer met sms-code."
+    soort: handleiding
+    sectie: "Doro Aurora A30: voor wie met een hoortoestel belt"
+    bron: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
+  - wat: "Tabel per criterium met een winnaar: wat de noodknop doet, hoortoestel, hulp op afstand, opladen, contactloos betalen. De vergeleken pagina's zetten Senifone en Doro nergens naast elkaar."
+    soort: vergelijkingsdata
+    sectie: "Waar wint de S1 en waar de Aurora?"
+    bron: "products.json"
+  - wat: "Beslisboom over vier modellen, op wie de noodoproep krijgt, hoortoestel, klapmodel en schermmaat."
+    soort: beslisboom
+    sectie: "Senifone of Doro: hoe kiest u?"
+    bron: "products.json"
 ---
 
-Kiest u tussen een Senifone en een Doro? Dan vergelijkt u bijna altijd de Senifone S1 met een Doro Aurora. Beide zijn Android-smartphones met WhatsApp, een SOS-knop en hulp op afstand voor familie.
+Kies de **Senifone S1** als de telefoon bij nood zelf familie moet opbellen, ook familie zonder smartphone. Kies de **Doro Aurora A30** als uw vader of moeder met een hoortoestel belt, of de noodknop zonder kijken wil vinden. Moet het een klapmodel zijn, dan wordt het de **Aurora A20**: Senifone maakt er geen.
 
-De Senifone heeft het grotere scherm en de uitgebreidere app voor familie. Doro vermeldt een hoortoestelklasse, laadt via USB-C en heeft ook een klapmodel.
+Het grootste verschil zit dus in wat er na de noodknop gebeurt. De S1 belt. De Aurora stuurt een alarm naar een app, en een helper belt terug.
 
-## Welke toestellen vergelijkt u?
+## Waar wint de S1 en waar de Aurora?
 
-Senifone maakt één toestel: de [Senifone S1](/senifone-s1/). Doro heeft drie Aurora-smartphones:
+| Waar het om gaat | Senifone S1 | Doro Aurora A30 | Beter |
+|---|---|---|---|
+| Wat de noodknop doet | Belt na de aftelling de noodcontacten met een groen belicoon. | Stuurt via internet een alarm naar helpers met de app Response by Doro. | S1, als niet elke helper de app heeft. |
+| Waar de noodknop zit | Rode knop op het startscherm, of vijf keer de aan/uit-knop. | Aparte knop achterop. | A30, als u hem op de tast wilt vinden. |
+| Hoortoestel | Geen klasse genoemd. | T4/M4. | A30. |
+| Familie helpt op afstand | Companion App: plek, meldingen, contacten en volume. Nog in bèta. | Response by Doro: status, geluid en weergave. Plus QuickSupport om mee te kijken. | Gelijk; hangt af van wat u wilt regelen. |
+| Opladen | Micro-USB, lader in de doos. | USB-C en draadloos, lader niet in de doos. | A30. |
+| Contactloos betalen | Kan niet, geen NFC. | Kan, met NFC. | A30. |
+| Scherm | 6,53 inch. | 6,1 inch. | Nauwelijks verschil. |
 
-- **Aurora A10:** klein bar-model met een scherm van 4,5 inch.
-- **Aurora A20:** klaptelefoon met toetsen en een touchscreen van 4,5 inch.
-- **Aurora A30:** het grootste model, met een scherm van 6,1 inch.
+*Bron: handleidingen en productpagina's van Senifone en Doro, gelezen op 2 december 2026.*
 
-Doro maakt daarnaast de Leva-telefoons. Dat zijn eenvoudige toetsen- en klaptelefoons zonder WhatsApp. Die vergelijkt u beter met andere [simpele telefoons voor ouderen](/simpele-telefoon-voor-ouderen/). Alle Doro-reeksen op een rij staan bij [Doro telefoon](/doro-telefoon/).
+## Hoeveel handelingen kost de noodknop?
 
-## Wat zijn de grootste verschillen?
+| | Senifone S1 | Doro Aurora A30 |
+|---|---|---|
+| Instellen op de telefoon van uw ouder | SOS aanzetten: 4 tikken. Elk noodcontact: 5 tikken, waarvan één om het belicoon groen te maken. | De uitnodiging van de helper accepteren: 7 stappen, met een sms-code. |
+| Instellen bij de helper | Niets. Een gewone telefoon is genoeg. | App installeren en een account maken met een mobiel nummer: 5 stappen. Uw ouder uitnodigen: 3 stappen. |
+| Bij nood: uw ouder | 5 keer snel op de aan/uit-knop, of de rode knop vasthouden. Daarna loopt een aftelling. | Knop achterop 3 seconden vasthouden, of 3 keer drukken binnen 1 seconde. Na 5 seconden gaat het alarm. |
+| Bij nood: de helper | Neemt op. | Bevestigt het alarm in de app en belt terug. |
 
-De tabel op deze pagina zet alle gegevens naast elkaar. Dit zijn de verschillen die het meest tellen:
+*Bron: Senifone-handleiding (SOS) en Doro-handleiding van de A30, p. 44-48. Een stap is een genummerde stap in de handleiding; een tik is één keer op het scherm tikken.*
 
-- **Scherm.** Senifone S1: 6,53 inch. Aurora A30: 6,1 inch. Aurora A10 en A20: 4,5 inch.
-- **Android.** De S1 draait Android 13 met SeniOS. De Aurora-toestellen draaien Android 14.
-- **SOS-knop.** Bij Senifone op het scherm. Bij Doro als knop op de achterkant.
-- **Hoortoestel.** Senifone vermeldt geen HAC-klasse, het getal dat aangeeft hoe goed een telefoon samenwerkt met een hoortoestel. Doro noemt T4/M4 voor de A30 en T4/M3 voor de A10 en A20.
-- **Accu.** De S1 en de A30 hebben 5000 mAh (milliampère-uur: hoe hoger, hoe langer de accu meegaat). De A10 en A20 hebben 3000 mAh.
+Bij de S1 zit al het werk op de telefoon van uw vader of moeder. Bij de Aurora moet elke helper zelf een account aanmaken en uw ouder uitnodigen. Heeft de buurvrouw of een broer geen smartphone, dan kan die bij een Aurora geen alarm krijgen.
 
-## Welk scherm is prettiger?
+Spreek bij beide merken af wanneer u de knop samen probeert. Zeg de helpers vooraf dat het een proef is.
 
-De S1 heeft met 6,53 inch het grootste scherm. Dat helpt bij grote letters, foto's en videobellen. De Aurora A30 komt daar dichtbij met 6,1 inch.
+## Senifone S1: voor wie wil dat de noodknop familie opbelt
 
-De A10 en A20 zijn veel kleiner, met 4,5 inch. Dat is prettig in de broekzak, maar minder fijn bij slechte ogen.
+<div data-product="senifone-s1"></div>
 
-## Wie belt beter met een hoortoestel?
+De S1 past als de mensen die bij nood moeten komen, gewoon gebeld willen worden. Heeft een helper een iPhone of een gewone mobiel, dan gaat die over zolang het belicoon groen staat. Daar is geen app of account voor nodig.
 
-Hier wint Doro. De Aurora A30 heeft klasse T4/M4, de A10 en A20 T4/M3. Hoe hoger het getal, hoe beter het toestel samenwerkt met een hoortoestel.
+De rode knop op het startscherm wordt pas rood als SOS aan staat; geel betekent uit. Kijk daar na het instellen even naar.
 
-Senifone vermeldt geen klasse. De fabrikant schrijft alleen dat veel hoortoestellen via Bluetooth koppelen. Draagt uw vader of moeder een hoortoestel, dan is een Doro de veiligere keuze. Meer leest u in [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).
+Wat de S1 minder goed doet dan de Aurora: Senifone noemt geen hoortoestelklasse, en hij laadt met een Micro-USB-stekker die maar op één manier past. Eén koper op Trustpilot noemt dat stekkertje lastig. Een koper op bol vindt het beginscherm overzichtelijk, maar de terugpijl klein en oproepen aannemen lastig.
 
-## Hoe werkt de SOS-knop bij elk merk?
+Wilt u met de Companion App meekijken, dan hebben de S1 en uw eigen telefoon allebei internet nodig. Per account koppelt u in de bètafase één S1.
 
-Bij de Doro Aurora zit de SOS-knop op de achterkant. Doro noemt die de Secure Button. U voelt hem zonder te kijken.
+**Voor wie wel:** wie bij nood familie aan de lijn wil, ook familie zonder smartphone.
 
-Volgens de handleiding belt de Aurora bij een druk op die knop zelf niemand. Het alarm gaat via internet naar helpers die de app Response by Doro hebben, met de laatst bekende plek van de telefoon. De helper die het alarm als eerste bevestigt, kan terugbellen. Zonder internet of zonder een helper met de app komt het alarm dus niet aan.
+**Voor wie niet:** wie met een hoortoestel belt, of contactloos wil betalen met de telefoon. Dan past de A30 beter.
 
-Bij de Senifone staat een rode SOS-knop op het startscherm. Volgens de handleiding werkt ook vijf keer drukken op de aan/uit-knop. Geen van beide merken noemt valdetectie.
+## Doro Aurora A30: voor wie met een hoortoestel belt
 
-## Welke app voor familie is sterker?
+<div data-product="doro-aurora-a30,doro-aurora-a10"></div>
 
-Beide merken laten familie op afstand meehelpen. De aanpak verschilt.
+Belt uw vader of moeder met een hoortoestel, dan is de A30 de veiligere gok. Doro noemt een klasse, Senifone niet. De noodknop zit apart achterop, zodat uw ouder hem ook in het donker vindt.
 
-Met de **Senifone Companion App** ziet u de locatie, SOS- en batterijmeldingen en veilige zones. U regelt ook contacten en volume op afstand. De klantenservice kan met een supportcode meekijken. De app is volgens Senifone nog in bèta. Dat betekent dat de app nog in ontwikkeling is.
+Reken wel op het instelwerk bij de helpers. Elk van hen maakt een account in Response by Doro, met een mobiel nummer en een sms-code, en nodigt uw ouder uit. Pas daarna komt een alarm aan.
 
-Met **Response by Doro** ziet u de status van de telefoon en past u basisinstellingen aan. Daarnaast werkt TeamViewer QuickSupport voor hulp op afstand. Voor Response hebben uw ouder en de helpers elk een account nodig.
+Bij een alarm springt de A30 vanzelf op de luidspreker. Volgens de handleiding kan dat erg hard klinken: houd hem dan niet tegen het oor.
 
-## Wat zijn de kleine verschillen die later tellen?
+De **[Aurora A10](/producten/doro-aurora-a10/)** heeft dezelfde knop en app in een kleiner toestel. Kies hem als de A30 niet prettig in de hand ligt. Voor het hoortoestel noemt Doro daar M3 in plaats van M4.
 
-- **Opladen.** Alle drie de Aurora's laden via USB-C, de nieuwe stekker die u er op twee manieren in steekt, en draadloos. De S1 gebruikt het oudere Micro-USB, dat maar op één manier past. Bij Doro zit geen lader in de doos, bij Senifone wel.
-- **Betalen.** Alle drie de Aurora's hebben NFC, de chip voor contactloos betalen met de telefoon. De S1 heeft geen NFC.
-- **WhatsApp.** Op beide werkt WhatsApp. Bij de S1 en bij de Aurora's zet u het er zelf op via de Play Store.
-- **Verkoop.** De S1 is te koop bij senifone.nl, MediaMarkt en bol. Doro verkoopt onder meer via de eigen webshop en MediaMarkt. Coolblue had op 4 november 2026 geen Doro's.
+**Voor wie wel:** wie met een hoortoestel belt en helpers heeft die een smartphone gebruiken.
 
-Prijzen ziet u in het prijsblok op deze pagina.
+**Voor wie niet:** wie wil dat de knop zelf iemand belt. De A30 stuurt een alarm en wacht op een helper.
 
-## Welke past bij uw vader of moeder?
+## Doro Aurora A20: voor wie de klep niet wil missen
 
-Kies de **Senifone S1** als een groot scherm en hulp van familie het belangrijkst zijn. Ook als uw ouder graag op een contactfoto tikt om te bellen.
+<div data-product="doro-aurora-a20"></div>
 
-Kies de **Doro Aurora A30** als uw ouder een hoortoestel draagt of een SOS-knop wil die hij of zij zonder kijken voelt. Ook als u USB-C en contactloos betalen wilt.
+Had uw vader of moeder jaren een klaptelefoon, dan voelt de A20 het meest vertrouwd. Klep open, cijfers op echte toetsen, en met de juiste instelling neemt hij op zodra de klep opengaat. Senifone heeft niets in die vorm.
 
-Kies de **Doro Aurora A20** als uw ouder jarenlang een klaptelefoon had. De vertrouwde vorm maakt de overstap naar WhatsApp kleiner.
+Daarvoor levert u schermruimte in. Voor foto's en videobellen is het scherm een stuk kleiner dan dat van de S1. Een koper bij Fnac stuurde hem terug omdat bellen via de favorieten meer handelingen vroeg dan op de oude telefoon.
 
-Senifone tegen Emporia leest u bij [Senifone of Emporia](/senifone-vs-emporia/); Senifone tegen een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Meer toestellen naast elkaar vindt u bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/) en in het [overzicht van seniorentelefoons](/seniorentelefoons/).
+De noodknop werkt net als bij de A30: alarm naar de app, de helper belt terug.
+
+**Voor wie wel:** wie een klapmodel gewend is en nu ook WhatsApp wil.
+
+**Voor wie niet:** wie veel foto's bekijkt of videobelt. Kies dan de S1 of de A30.
+
+## Senifone of Doro: hoe kiest u?
+
+- **Moet de telefoon bij nood zelf familie bellen, ook zonder app bij de helper?** Senifone S1.
+- **Belt uw ouder met een hoortoestel?** Doro Aurora A30. Te groot in de hand: Aurora A10.
+- **Moet het een klapmodel zijn?** Doro Aurora A20.
+- **Wilt u contactloos betalen met de telefoon, of laden met USB-C?** Een Aurora.
+
+## Geen van beide?
+
+Draagt uw vader of moeder een hoortoestel dat gesprekken draadloos ontvangt, kijk dan ook naar de Emporia SMART.8 bij [Doro of Emporia](/doro-vs-emporia/). Senifone naast Emporia staat bij [Senifone of Emporia](/senifone-vs-emporia/), en naast een Samsung bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/).
+
+Alle smartphones per situatie staan bij [de beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Meer over de S1 leest u bij [Senifone S1](/senifone-s1/), alle Doro-reeksen bij [Doro telefoon](/doro-telefoon/) en alle soorten toestellen in het [overzicht van seniorentelefoons](/seniorentelefoons/).
