@@ -2915,5 +2915,565 @@
    "Geen antwoordapparaat",
    "Gespreksversterking in dB is niet bekend"
   ]
+ },
+ {
+  "id": "fitform-574-02-vario",
+  "soort": "sta-op-stoel",
+  "merk": "FITFORM",
+  "model": "574-02 Vario",
+  "naam": "FITFORM 574-02 Vario",
+  "type": "sta-op-stoel",
+  "type_label": "Sta-op-stoel op maat",
+  "prijs": {
+   "advies": null,
+   "laagste": 3271.65,
+   "winkel": "Medipoint",
+   "datum": "15 december 2026"
+  },
+  "motoren": 3,
+  "max_gebruiker_kg": 150,
+  "zithoogte_cm": "onbekend",
+  "zitbreedte_cm": 51,
+  "op_maat": true,
+  "maten": "Wordt op maat gemaakt. Zithoogte 40 tot 60 cm (optioneel 38 of 39 cm), zitdiepte 43 tot 53 cm in stappen van 2 cm, zitbreedte standaard 51 cm (optioneel 45, 57 of 63 cm), rughoogte 84 cm (optioneel 72 cm).",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie, los te koop",
+  "bekleding": "Stof, kunstleer of leer in veel kleuren; Medipoint noemt 14 soorten.",
+  "garantie": "10 jaar Garantie Waarborg van FITFORM (hoe die per onderdeel is verdeeld, staat er niet bij)",
+  "koop": [
+   {
+    "partner": "medipoint.nl",
+    "naam": "Medipoint",
+    "url": "https://www.medipoint.nl/product/sta-opstoel-fitform-574.html",
+    "prijs": 3271.65
+   },
+   {
+    "partner": "welzijnswarenhuis.nl",
+    "naam": "Het Welzijnswarenhuis",
+    "url": "https://www.welzijnswarenhuis.nl/product/sta-op-relax-fauteuil-fitform-574-vario/",
+    "prijs": 3699
+   },
+   {
+    "partner": "motionmobility.nl",
+    "naam": "Motion Mobility",
+    "url": "https://www.motionmobility.nl/sta-op-stoel-fitform-vario-574.html",
+    "prijs": 3699
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "fitform.nl (functies, opties, op maat, garantie)",
+    "url": "https://www.fitform.nl/collectie/wellness-collectie/fitform-574-02-vario"
+   },
+   {
+    "label": "fitform.nl specsheet PDF (motoren, maten, accu als optie, draaiplateau als optie)",
+    "url": "https://www.fitform.nl/download_file/view/3705/1415"
+   },
+   {
+    "label": "medipoint.nl (prijs, max gebruikersgewicht, bekleding)",
+    "url": "https://www.medipoint.nl/product/sta-opstoel-fitform-574.html"
+   },
+   {
+    "label": "welzijnswarenhuis.nl (vanaf-prijs, 3 motoren, levertijd)",
+    "url": "https://www.welzijnswarenhuis.nl/product/sta-op-relax-fauteuil-fitform-574-vario/"
+   },
+   {
+    "label": "fitform.nl (garantie)",
+    "url": "https://www.fitform.nl/kwaliteit-en-garantie/fitform-duurzaamheid-waarborg"
+   }
+  ],
+  "foto_url": "https://www.fitform.nl/application/files/4117/5688/8835/Collectie_foto_574-02_Vario.jpg",
+  "foto_bron": "https://www.fitform.nl/collectie/wellness-collectie/fitform-574-02-vario",
+  "kort": "Een sta-op-stoel die helemaal op uw lichaam wordt afgesteld, met drie motoren en veel extra opties.",
+  "voor_wie": "Voor wie een stoel wil die precies op de eigen lengte en bouw past en elke beweging apart wil kunnen bedienen.",
+  "niet_voor": "Minder geschikt als u een stoel snel nodig hebt of een kleiner budget hebt.",
+  "sterk": [
+   "Zithoogte, zitdiepte, armleuningen en lendensteun worden op maat gezet",
+   "Drie motoren, dus rug, beensteun en kantelen apart te bedienen",
+   "Ook breed te krijgen: zitbreedte tot 63 cm",
+   "Armleuningen kantelen mee en blijven op dezelfde plek"
+  ],
+  "zwak": [
+   "Prijs ligt boven de 3.000 euro",
+   "Accu en draaiplateau kosten extra",
+   "Levertijd volgens een winkel ongeveer 8 weken"
+  ],
+  "onzeker": [
+   "Er is geen standaard zithoogte, want die wordt op maat gezet, daarom staat bij zithoogte onbekend",
+   "Het maximale gewicht van 150 kg komt van een winkel, niet van FITFORM",
+   "Een accu voor gebruik zonder snoer is een optie; of die ook werkt bij stroomuitval, staat er niet bij",
+   "Een vlakke ligstand wordt niet genoemd, alleen een diepe ruststand",
+   "De prijs bij Medipoint is een actieprijs (normaal 3.849 euro) en hangt af van de uitvoering"
+  ],
+  "product_url": "https://www.fitform.nl/collectie/wellness-collectie/fitform-574-02-vario",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische relaxfauteuil met sta-opfunctie en drie motoren uit de Wellness Collectie van FITFORM, die op maat wordt gemaakt."
+ },
+ {
+  "id": "fitform-633",
+  "soort": "sta-op-stoel",
+  "merk": "FITFORM",
+  "model": "Wellness 633",
+  "naam": "FITFORM Wellness 633",
+  "type": "draaibare-sta-op-stoel",
+  "type_label": "Draaibare sta-op-stoel op maat",
+  "prijs": {
+   "advies": null,
+   "laagste": 3824.15,
+   "winkel": "Medipoint",
+   "datum": "15 december 2026"
+  },
+  "motoren": 3,
+  "max_gebruiker_kg": 130,
+  "zithoogte_cm": "onbekend",
+  "zitbreedte_cm": 51,
+  "op_maat": true,
+  "maten": "Wordt op maat gemaakt. Zithoogte 41 tot 53 cm, zitdiepte 43 tot 53 cm in stappen van 2 cm, zitbreedte standaard 51 cm (optioneel 45 cm), rughoogte 84 cm (optioneel 72, 89 of 94 cm).",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie, los te koop",
+  "bekleding": "Stof, kunstleer of leer in verschillende kleuren; Medipoint noemt 9 soorten.",
+  "garantie": "10 jaar Garantie Waarborg van FITFORM (hoe die per onderdeel is verdeeld, staat er niet bij)",
+  "koop": [
+   {
+    "partner": "medipoint.nl",
+    "naam": "Medipoint",
+    "url": "https://www.medipoint.nl/product/sta-opstoel-fitform-633.html",
+    "prijs": 3824.15
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "fitform.nl (functies, draaischijf, maten, garantie)",
+    "url": "https://www.fitform.nl/collectie/wellness-collectie/fitform-633"
+   },
+   {
+    "label": "fitform.nl specsheet PDF (motoren, maten, accu als optie, onderstel)",
+    "url": "https://www.fitform.nl/download_file/view/3697/1394"
+   },
+   {
+    "label": "medipoint.nl (prijs, max gebruikersgewicht, bekleding)",
+    "url": "https://www.medipoint.nl/product/sta-opstoel-fitform-633.html"
+   },
+   {
+    "label": "zorgdrager.com (verkoop alleen na advies, accu als optie)",
+    "url": "https://www.zorgdrager.com/product/sta-op-stoel-fitform-633-wellness/"
+   }
+  ],
+  "foto_url": "https://www.fitform.nl/application/files/1617/2424/4222/Collectie_foto_633.png",
+  "foto_bron": "https://www.fitform.nl/collectie/wellness-collectie/fitform-633",
+  "kort": "Een draaibare sta-op-stoel op maat, met drie motoren en een ronde draaivoet.",
+  "voor_wie": "Voor wie vanuit de stoel makkelijk wil draaien naar de tafel, de tv of het raam, en een stoel op maat wil.",
+  "niet_voor": "Minder geschikt als u zwaarder bent dan 130 kg of een stoel met een lagere prijs zoekt.",
+  "sterk": [
+   "Draait op een draaischijf die standaard is meegeleverd",
+   "Drie motoren, dus elke beweging apart te bedienen",
+   "Zithoogte, zitdiepte en armleuningen op maat",
+   "Zijkant kan als optie wegklappen, handig bij overstappen uit een rolstoel"
+  ],
+  "zwak": [
+   "Duurder dan de 574-02 Vario",
+   "Smallere keuze in zitbreedte: 45 of 51 cm",
+   "Accu kost extra"
+  ],
+  "onzeker": [
+   "Er is geen standaard zithoogte, want die wordt op maat gezet, daarom staat bij zithoogte onbekend",
+   "Het maximale gewicht van 130 kg komt van een winkel, niet van FITFORM",
+   "Een vlakke ligstand wordt niet genoemd, alleen een diepe ruststand",
+   "Een accu is een optie; of die ook werkt bij stroomuitval, staat er niet bij",
+   "De prijs bij Medipoint is een actieprijs (normaal 4.499 euro); andere winkels tonen in zoekresultaten lagere prijzen, maar die pagina's waren niet te openen"
+  ],
+  "product_url": "https://www.fitform.nl/collectie/wellness-collectie/fitform-633",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische, draaibare relaxfauteuil met sta-opfunctie en drie motoren uit de Wellness Collectie van FITFORM, die op maat wordt gemaakt."
+ },
+ {
+  "id": "prominent-c-100",
+  "soort": "sta-op-stoel",
+  "merk": "Prominent",
+  "model": "C-100",
+  "naam": "Prominent C-100 sta-op-stoel",
+  "type": "sta-op-stoel",
+  "type_label": "Sta-op-stoel op maat",
+  "prijs": {
+   "advies": null,
+   "laagste": 2885,
+   "winkel": "Prominent",
+   "datum": "15 december 2026"
+  },
+  "motoren": "onbekend",
+  "max_gebruiker_kg": "onbekend",
+  "zithoogte_cm": "onbekend",
+  "zitbreedte_cm": "onbekend",
+  "op_maat": true,
+  "maten": "Maat XS tot en met XL, gekozen na een zitanalyse; zithoogte en armhoogte kunnen worden aangepast. Afmetingen per maat staan niet online.",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie, los te koop",
+  "bekleding": "Stof of leer, ruim 200 combinaties van materiaal en kleur; voet in metaal, RVS of hout",
+  "garantie": "2 jaar CBW-garantie; tegen betaling een fullservice-plan van 5 jaar",
+  "koop": [
+   {
+    "partner": "prominent",
+    "naam": "Prominent",
+    "url": "https://www.prominent.nu/product/sta-op-stoel-c-100",
+    "prijs": 2885
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "prominent.nu (prijs, relaxstand, accu als optie, opties, bekleding, garantie, foto)",
+    "url": "https://www.prominent.nu/product/sta-op-stoel-c-100/goud-stof-9900005764697"
+   },
+   {
+    "label": "prominent.nu (maten XS t/m XL, op maat, vanaf-prijzen)",
+    "url": "https://www.prominent.nu/stoelen/sta-op-stoelen"
+   },
+   {
+    "label": "prominent.nu (garantie CBW en fullservice)",
+    "url": "https://www.prominent.nu/klantenservice/garantie"
+   },
+   {
+    "label": "prominent.nu (uitleg vanaf-prijs)",
+    "url": "https://www.prominent.nu/klantenservice/productinformatie"
+   }
+  ],
+  "foto_url": "https://content.cylindo.com/api/v2/6341/products/9900005764611/frames/4/9900005764611.webp?feature=UPHOLSTERY:9900000551766&feature=LEG+TYPE:9900000493950&size=1024&ignoreunknownfeatures=true",
+  "foto_bron": "https://www.prominent.nu/product/sta-op-stoel-c-100/goud-stof-9900005764697",
+  "kort": "Slanke sta-op-stoel die Prominent na een zitanalyse in een van vijf maten bouwt.",
+  "voor_wie": "Voor wie een sta-op-stoel wil die op lengte en postuur wordt gebouwd en eerst in de winkel of thuis wil proefzitten.",
+  "niet_voor": "Minder geschikt als u vooraf maten en draagvermogen wilt vergelijken, want die staan niet online.",
+  "sterk": [
+   "Gebouwd op maat, van XS tot XL",
+   "Voetenklep en rugleuning elektrisch verstelbaar",
+   "Verwarming, massage en accu als optie",
+   "Keuze uit ruim 200 stoffen en leersoorten"
+  ],
+  "zwak": [
+   "Draagvermogen, zithoogte en aantal motoren staan niet online",
+   "Duurder dan sta-op-stoelen in een vaste maat",
+   "Alleen te koop bij Prominent zelf"
+  ],
+  "onzeker": [
+   "Aantal motoren staat niet op de site",
+   "Maximaal gewicht van de gebruiker staat niet op de site",
+   "Afmetingen per maat (XS t/m XL) zijn niet gepubliceerd",
+   "Accu is een optie; of die werkt als noodaccu bij stroomuitval staat er niet",
+   "De site spreekt van een relaxstand, niet van een volledige ligstand",
+   "De prijs van 2885 euro is een vanaf-prijs inclusief actiekorting; de doorgestreepte prijs is 3485 euro en heet geen adviesprijs",
+   "Prominent verkoopt alleen via eigen winkels en webshop; een andere Nederlandse winkel met deze stoel nieuw is niet gevonden",
+   "De vanaf-prijs in leer staat niet op de bekeken pagina"
+  ],
+  "product_url": "https://www.prominent.nu/product/sta-op-stoel-c-100",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische sta-op-stoel van Prominent met verstelbare voetenklep en rugleuning, op maat gemaakt in stof of leer."
+ },
+ {
+  "id": "prominent-hennessy",
+  "soort": "sta-op-stoel",
+  "merk": "Prominent",
+  "model": "Hennessy",
+  "naam": "Prominent Hennessy sta-op-stoel",
+  "type": "sta-op-stoel",
+  "type_label": "Sta-op-stoel op maat (leer of stof)",
+  "prijs": {
+   "advies": null,
+   "laagste": 2165,
+   "winkel": "Prominent",
+   "datum": "15 december 2026"
+  },
+  "motoren": "onbekend",
+  "max_gebruiker_kg": "onbekend",
+  "zithoogte_cm": "onbekend",
+  "zitbreedte_cm": "onbekend",
+  "op_maat": true,
+  "maten": "Maat XS tot en met XL, gekozen na een zitanalyse; afmetingen per maat staan niet online.",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie, los te koop",
+  "bekleding": "Leer (onder meer Altissimo in diverse kleuren) of stof; voet in metaal, RVS of hout",
+  "garantie": "2 jaar CBW-garantie; tegen betaling een fullservice-plan van 5 jaar, ook voor kleine schade aan het leer",
+  "koop": [
+   {
+    "partner": "prominent",
+    "naam": "Prominent",
+    "url": "https://www.prominent.nu/product/sta-op-stoel-hennessy/beige-leer-9900005765823",
+    "prijs": 2165
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "prominent.nu (prijs in leer en stof, relaxstand, accu als optie, verwarming, bekleding, garantie, foto)",
+    "url": "https://www.prominent.nu/product/sta-op-stoel-hennessy/beige-leer-9900005765823"
+   },
+   {
+    "label": "prominent.nu (maten XS t/m XL, op maat, vanaf-prijzen)",
+    "url": "https://www.prominent.nu/stoelen/sta-op-stoelen"
+   },
+   {
+    "label": "prominent.nu (garantie CBW en fullservice leer)",
+    "url": "https://www.prominent.nu/klantenservice/garantie"
+   }
+  ],
+  "foto_url": "https://content.cylindo.com/api/v2/6341/products/9900005765557/frames/4/9900005765557.webp?feature=UPHOLSTERY:9900000508333&feature=LEG+TYPE:9900000061845&size=1024&ignoreunknownfeatures=true",
+  "foto_bron": "https://www.prominent.nu/product/sta-op-stoel-hennessy/beige-leer-9900005765823",
+  "kort": "Sta-op-stoel die Prominent na een zitanalyse in een van vijf maten bouwt; de getoonde prijs geldt voor leer.",
+  "voor_wie": "Voor wie een leren sta-op-stoel van Prominent zoekt en de maat door een adviseur wil laten bepalen.",
+  "niet_voor": "Minder geschikt als u massage wilt, want Prominent noemt bij dit model alleen verwarming als optie.",
+  "sterk": [
+   "In leer goedkoper dan de C-100 in stof",
+   "Gebouwd op maat, van XS tot XL",
+   "Voetenklep en rugleuning verstelbaar, verwarming en accu als optie",
+   "Fullservice-plan dekt ook kleine schade aan het leer"
+  ],
+  "zwak": [
+   "Geen massage genoemd, alleen verwarming",
+   "Draagvermogen en maten staan niet online",
+   "Alleen te koop bij Prominent zelf"
+  ],
+  "onzeker": [
+   "Aantal motoren staat niet op de site",
+   "Maximaal gewicht van de gebruiker staat niet op de site",
+   "Afmetingen per maat (XS t/m XL) zijn niet gepubliceerd",
+   "Accu is een optie; of die werkt als noodaccu bij stroomuitval staat er niet",
+   "De site spreekt van een relaxstand, niet van een volledige ligstand",
+   "2165 euro is de vanaf-prijs in leer inclusief actiekorting (doorgestreept 2765 euro); in stof vanaf 1565 euro",
+   "Prominent verkoopt alleen via eigen winkels en webshop; een andere Nederlandse winkel met deze stoel nieuw is niet gevonden"
+  ],
+  "product_url": "https://www.prominent.nu/product/sta-op-stoel-hennessy",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische sta-op-stoel van Prominent met relaxstand, verkrijgbaar in leer en stof, op maat gemaakt."
+ },
+ {
+  "id": "velderhof-torette",
+  "soort": "sta-op-stoel",
+  "merk": "Velderhof",
+  "model": "Torette",
+  "naam": "Velderhof Torette",
+  "type": "draaibare-sta-op-stoel",
+  "type_label": "Draaibare sta-op-stoel op maat",
+  "prijs": {
+   "advies": null,
+   "laagste": 3319,
+   "winkel": "Velderhof",
+   "datum": "15 december 2026"
+  },
+  "motoren": "onbekend",
+  "max_gebruiker_kg": "onbekend",
+  "zithoogte_cm": "onbekend",
+  "zitbreedte_cm": "onbekend",
+  "op_maat": true,
+  "maten": "Op maat gemaakt op basis van 21 lichaamsmaten; geen vaste maten genoemd",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie (accu of snoer)",
+  "bekleding": "Stof of leer, meer dan 100 kleuren",
+  "garantie": "3 jaar volgens de productpagina, uit te breiden met 2 jaar service (de veelgestelde vragen noemen 2 jaar)",
+  "koop": [
+   {
+    "partner": "velderhof.nl",
+    "naam": "Velderhof",
+    "url": "https://www.velderhof.nl/product/sta-op-stoel-torette/torette-groen-leer",
+    "prijs": 3319
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "velderhof.nl (prijs, functies, draaibaar, op maat, bekleding, garantie, foto)",
+    "url": "https://www.velderhof.nl/product/sta-op-stoel-torette/torette-groen-leer"
+   },
+   {
+    "label": "velderhof.nl (positie 1 in lijst meest verkocht)",
+    "url": "https://www.velderhof.nl/sta-op-stoelen"
+   },
+   {
+    "label": "velderhof.nl (garantie 2 jaar CBW, accu of snoer, levertijd 6 tot 8 weken)",
+    "url": "https://www.velderhof.nl/veelgestelde-vragen"
+   }
+  ],
+  "foto_url": "https://productionimages.velderhof.nl/Velderhof/Torette/gespiegeld/Velderhof-Torette-staopstoel-arm2-leer-positano-olive-3M-M500black-B.png",
+  "foto_bron": "https://www.velderhof.nl/product/sta-op-stoel-torette/torette-groen-leer",
+  "kort": "Sta-op-stoel die Velderhof op uw lichaamsmaten bouwt en die rond kan draaien.",
+  "voor_wie": "Voor wie een stoel op maat wil die naar tafel of tv kan draaien, en advies thuis of in de winkel prettig vindt.",
+  "niet_voor": "Minder geschikt als u snel een stoel nodig heeft of vooraf technische gegevens wilt vergelijken.",
+  "sterk": [
+   "Op maat gemaakt op 21 lichaamsmaten",
+   "Met draaivoet 360 graden te draaien",
+   "Ruime keuze in stof en leer"
+  ],
+  "zwak": [
+   "Aantal motoren en draagvermogen staan niet op de site",
+   "Alleen te koop bij Velderhof zelf",
+   "Levertijd 6 tot 8 weken"
+  ],
+  "onzeker": [
+   "Aantal motoren en maximaal gewicht staan niet op de site.",
+   "Of er een accu bij zit is onbekend; de veelgestelde vragen zeggen alleen dat accu of snoer kan.",
+   "Lendensteun en hartwaagstand zijn opties.",
+   "Garantie: de productpagina zegt 3 jaar, de veelgestelde vragen zeggen 2 jaar.",
+   "De draaivoet staat bij de functies, maar de tekst noemt ook een vaste voet als keuze.",
+   "Velderhof verkoopt alleen via eigen winkels; een andere Nederlandse winkel is niet gevonden.",
+   "De getoonde prijs van 3319 euro is de vanaf-prijs in leer, passend bij de kooplink. In de goedkoopste stof vanaf 2446 euro met actiekorting (doorgestreept 3096 euro)."
+  ],
+  "product_url": "https://www.velderhof.nl/product/sta-op-stoel-torette/torette-groen-leer",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische sta-op-stoel van Velderhof die op maat wordt gemaakt, met draaivoet en keuze uit stof of leer."
+ },
+ {
+  "id": "vidaxl-sta-op-stoel-3206763",
+  "soort": "sta-op-stoel",
+  "merk": "vidaXL",
+  "model": "Sta-op-stoel elektrisch kunstleer zwart (SKU 3206763)",
+  "naam": "vidaXL Sta-op-stoel elektrisch kunstleer zwart",
+  "type": "sta-op-stoel",
+  "type_label": "Sta-op-stoel",
+  "prijs": {
+   "advies": null,
+   "laagste": 304.99,
+   "winkel": "vidaXL.nl",
+   "datum": "15 december 2026"
+  },
+  "motoren": 1,
+  "max_gebruiker_kg": 110,
+  "zithoogte_cm": 42,
+  "zitbreedte_cm": 50,
+  "op_maat": false,
+  "maten": "Eén maat: zittend 66 x 89,5 x 95,5 cm (b x d x h), liggend 66 x 146 x 76,5 cm; zithoogte 42 tot 44,5 cm, zitdiepte 55,5 cm",
+  "ligstand": true,
+  "noodaccu": false,
+  "bekleding": "Kunstleer (60% polyurethaan, 30% polyester, 10% katoen), zwart",
+  "garantie": "Wettelijke garantie via vidaXL.nl; geen extra fabrieksgarantie gevonden",
+  "koop": [
+   {
+    "partner": "vidaxl",
+    "naam": "vidaXL.nl",
+    "url": "https://www.vidaxl.nl/e/vidaxl-sta-op-stoel-elektrisch-kunstleer-zwart/8721012219922.html",
+    "prijs": 304.99
+   },
+   {
+    "partner": "bol",
+    "naam": "bol.com (verkoper vidaXL.nl)",
+    "url": "https://www.bol.com/nl/nl/p/sta-op-stoel-elektrisch-kunstleer-zwart/9300000176181333/",
+    "prijs": 304.99
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "vidaxl.nl (prijs, specificaties, maten, draagvermogen, materiaal, SKU, EAN)",
+    "url": "https://www.vidaxl.nl/e/vidaxl-sta-op-stoel-elektrisch-kunstleer-zwart/8721012219922.html"
+   },
+   {
+    "label": "bol.com (prijs, verkoper, levertijd, garantie)",
+    "url": "https://www.bol.com/nl/nl/p/sta-op-stoel-elektrisch-kunstleer-zwart/9300000176181333/"
+   }
+  ],
+  "foto_url": "https://vdxl.im/8721012219922_g_en_r458.jpg",
+  "foto_bron": "https://www.vidaxl.nl/e/vidaxl-sta-op-stoel-elektrisch-kunstleer-zwart/8721012219922.html",
+  "kort": "Eenvoudige elektrische sta-op-stoel in kunstleer met één motor, die u zelf in elkaar zet.",
+  "voor_wie": "Voor wie een sta-op-stoel wil proberen zonder veel geld uit te geven en tot 110 kg weegt.",
+  "niet_voor": "Minder geschikt als u zwaarder bent dan 110 kg, een stoel op uw lengte wilt of hulp bij het neerzetten nodig hebt.",
+  "sterk": [
+   "Prijs ver onder die van de merkstoelen op maat",
+   "Kunstleer is makkelijk schoon te vegen",
+   "Zit- en ligstand met een knop aan de zijkant",
+   "Zijvak voor afstandsbediening of bril"
+  ],
+  "zwak": [
+   "Draagt maximaal 110 kg",
+   "U moet de stoel zelf monteren",
+   "Rugleuning en voetsteun bewegen niet los van elkaar",
+   "Geen extra fabrieksgarantie gevonden, geen accu"
+  ],
+  "onzeker": [
+   "Aantal motoren staat niet letterlijk vermeld; de specificatie noemt één elektromotor",
+   "Duur van de garantie staat niet op de productpagina",
+   "Geen handleiding als pdf gevonden, alleen een veiligheidsdocument",
+   "Prijs schommelt per kleur en per dag"
+  ],
+  "product_url": "https://www.vidaxl.nl/e/vidaxl-sta-op-stoel-elektrisch-kunstleer-zwart/8721012219922.html",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische sta-op-stoel van vidaXL in zwart kunstleer, met een zithoogte van 42 tot 44,5 cm en een draagvermogen van 110 kg."
+ },
+ {
+  "id": "finlandic-f-102",
+  "soort": "sta-op-stoel",
+  "merk": "Finlandic",
+  "model": "F-102 zwart PU leder (2-motorig)",
+  "naam": "Finlandic F-102 sta-op stoel zwart kunstleer",
+  "type": "sta-op-stoel",
+  "type_label": "Sta-op-stoel",
+  "prijs": {
+   "advies": null,
+   "laagste": 659,
+   "winkel": "bol.com",
+   "datum": "15 december 2026"
+  },
+  "motoren": 2,
+  "max_gebruiker_kg": 120,
+  "zithoogte_cm": 43,
+  "zitbreedte_cm": 48,
+  "op_maat": false,
+  "maten": "Eén maat: zithoogte 43 cm, zitdiepte 44 cm, zitbreedte 48 cm; stoel 68 cm breed en 116 cm hoog (bol.com)",
+  "ligstand": "onbekend",
+  "noodaccu": "Optie, los te koop",
+  "bekleding": "PU leder (kunstleer), zwart, vuil- en waterafstotend",
+  "garantie": "1 jaar volledige garantie aan huis, 2 jaar op elektronica; te verlengen tot 5 jaar op elektronica voor 67,90 euro",
+  "koop": [
+   {
+    "partner": "bol",
+    "naam": "bol.com (verkoper Finlandic)",
+    "url": "https://www.bol.com/nl/nl/p/finlandic-elektrische-sta-op-en-relax-stoel-gebruiksklaar-afgeleverd-verrijdbaar-2-motorig-zwart-vegan-leder-f-102/9300000053140031/",
+    "prijs": 659
+   },
+   {
+    "partner": "finlandic",
+    "naam": "Finlandic",
+    "url": "https://finlandic.com/products/relax-en-sta-op-stoel-verrijdbaar-f-102-zwart-pu-leder-2-motorig",
+    "prijs": 679
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "finlandic.com (prijs, motoren, zitmaten, draagvermogen, garantie, levering)",
+    "url": "https://finlandic.com/products/relax-en-sta-op-stoel-verrijdbaar-f-102-zwart-pu-leder-2-motorig"
+   },
+   {
+    "label": "bol.com (prijs, levertijd, buitenmaten, EAN, optionele accu)",
+    "url": "https://www.bol.com/nl/nl/p/finlandic-elektrische-sta-op-en-relax-stoel-gebruiksklaar-afgeleverd-verrijdbaar-2-motorig-zwart-vegan-leder-f-102/9300000053140031/"
+   },
+   {
+    "label": "finlandic.com (accu als los accessoire, 99 euro)",
+    "url": "https://finlandic.com/collections/all"
+   }
+  ],
+  "foto_url": "https://finlandic.com/cdn/shop/products/Finlandic202109005LR.jpg?v=1634046581&width=1782",
+  "foto_bron": "https://finlandic.com/products/relax-en-sta-op-stoel-verrijdbaar-f-102-zwart-pu-leder-2-motorig",
+  "kort": "Budget-sta-op-stoel met twee motoren die gebruiksklaar in de kamer wordt neergezet.",
+  "voor_wie": "Voor wie tot 120 kg weegt en rug en voetsteun los van elkaar wil instellen.",
+  "niet_voor": "Minder geschikt als u een ingebouwde accu wilt of een stoel op maat zoekt.",
+  "sterk": [
+   "Twee motoren: rug en voetsteun apart te bedienen",
+   "Bezorgd, uitgepakt en uitgelegd, oude stoel gaat gratis mee",
+   "Bediening met vier grote knoppen",
+   "Wielen meegeleverd"
+  ],
+  "zwak": [
+   "Ruim twee keer zo duur als de vidaXL",
+   "Accu kost extra",
+   "Geen massage, niet draaibaar"
+  ],
+  "onzeker": [
+   "Of de stoel een volledige ligstand haalt, staat nergens",
+   "Diepte van de hele stoel is onduidelijk; bol.com noemt 44 cm, gelijk aan de zitdiepte",
+   "Geen handleiding als pdf gevonden",
+   "Geen huuroptie gevonden",
+   "Of de meegeleverde wielen al gemonteerd zijn bij levering, staat er niet bij"
+  ],
+  "product_url": "https://finlandic.com/products/relax-en-sta-op-stoel-verrijdbaar-f-102-zwart-pu-leder-2-motorig",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Elektrische sta-op-stoel van Finlandic met twee motoren, zwart kunstleer, een zithoogte van 43 cm en een draagvermogen van 120 kg."
  }
 ]
