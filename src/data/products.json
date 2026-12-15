@@ -3475,5 +3475,622 @@
   "leverbaar": true,
   "opgehaald_op": "15 december 2026",
   "omschrijving": "Elektrische sta-op-stoel van Finlandic met twee motoren, zwart kunstleer, een zithoogte van 43 cm en een draagvermogen van 120 kg."
+ },
+ {
+  "id": "csi-personenalarm-flexibel",
+  "soort": "personenalarmering",
+  "merk": "CSI",
+  "model": "Personenalarm Flexibel (pakket 2)",
+  "naam": "CSI Personenalarm Flexibel",
+  "type": "alarmering-met-zorgcentrale",
+  "type_label": "Alarmering met zorgcentrale",
+  "apparaat": "Basisstation met 4G-simkaart plus een alarmknop die u met halskoord of polsband draagt",
+  "opvolging": "Een professionele meldcentrale neemt het alarm 24/7 aan en schakelt de hulp in die u vooraf kiest: familie, buren, thuiszorg (als dat is afgesproken) of de hulpdiensten. Wie langskomt is dus een eigen contact of uw zorgverlener.",
+  "aansluitkosten": "eenmalig 84 euro opstartkosten (vergoed bij medische indicatie)",
+  "valdetectie": false,
+  "buitenshuis": false,
+  "spreek_luister": true,
+  "opzegtermijn": "één maand, abonnement voor onbepaalde tijd en maandelijks opzegbaar",
+  "prijs": {
+   "advies": 31.99,
+   "laagste": 31.99,
+   "winkel": "CSI Persoonsalarmering",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "csi",
+    "naam": "CSI Persoonsalarmering",
+    "url": "https://csipersoonsalarmering.nl/product/pakket-2-personenalarm-flexibel/",
+    "prijs": 31.99
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "csipersoonsalarmering.nl (prijs, opstartkosten, apparaat, opvolging, opzegtermijn, garantie, stroomuitval, spreek-luister, geen GPS)",
+    "url": "https://csipersoonsalarmering.nl/product/pakket-2-personenalarm-flexibel/"
+   },
+   {
+    "label": "csipersoonsalarmering.nl (vergelijking drie pakketten, valdetector als optie, geen geïntegreerde valdetectie)",
+    "url": "https://csipersoonsalarmering.nl/pakketten-vergelijken/"
+   },
+   {
+    "label": "csipersoonsalarmering.nl (valdetector 10,58 euro per maand)",
+    "url": "https://csipersoonsalarmering.nl/product/valdetector/"
+   },
+   {
+    "label": "csipersoonsalarmering.nl (vergoeding zorgverzekering: apparatuur basisverzekering, abonnement soms aanvullend)",
+    "url": "https://csipersoonsalarmering.nl/vergoeding-zorgverzekering/"
+   },
+   {
+    "label": "csipersoonsalarmering.nl (betaling per kwartaal, apparatuur in bruikleen)",
+    "url": "https://csipersoonsalarmering.nl/veelgestelde-vragen/"
+   }
+  ],
+  "foto_url": "https://csipersoonsalarmering.nl/wp-content/uploads/2026/04/Pakket-2-Personenalarm-Flexibel-1.webp",
+  "foto_bron": "https://csipersoonsalarmering.nl/product/pakket-2-personenalarm-flexibel/",
+  "kort": "Alarmkastje voor thuis met een draagbare knop, dat via het mobiele netwerk de meldcentrale belt.",
+  "voor_wie": "Voor wie thuis en in de tuin snel hulp wil kunnen roepen en familie, buren of thuiszorg als hulpverlener heeft.",
+  "niet_voor": "Minder geschikt als u ook buitenshuis een alarmknop wilt, of als u niemand heeft die binnen korte tijd bij u kan zijn.",
+  "sterk": [
+   "Blijft werken bij stroomuitval (tot 2 dagen) en bij internetuitval, dankzij accu en simkaart",
+   "Meldcentrale neemt dag en nacht op en u kunt via het kastje met de centralist praten",
+   "Knop hoeft niet opgeladen te worden en mag mee onder de douche",
+   "Maandelijks opzegbaar en reparatie bij normaal gebruik zit in de prijs"
+  ],
+  "zwak": [
+   "Werkt alleen in en rond het huis, geen GPS",
+   "Valdetectie kost een losse valdetector van 10,58 euro per maand extra",
+   "Wie komt helpen zijn uw eigen contacten of thuiszorg, geen eigen hulpverleners van CSI",
+   "Duurder dan het Basis-pakket (27,42 euro), dat wel een internetkabel in de woonkamer vraagt"
+  ],
+  "onzeker": [
+   "CSI noemt niet welke meldcentrale de alarmen aanneemt; een zorgaanbieder (Kennemerhart, 2024) noemt Eurocross als alarmcentrale bij CSI-apparatuur, maar dat is niet bevestigd voor dit pakket.",
+   "Gekozen voor pakket 2 omdat CSI het 'meest gekozen' noemt; pakket 1 Basis (27,42 euro) is goedkoper maar werkt via internetkabel en niet bij stroom- of internetuitval.",
+   "Pakket 3 Zonder Grenzen is de mobiele variant (18,85 euro sociaal of 26,89 euro professioneel) met GPS en ingebouwde valdetectie, maar zonder vergoeding via de zorgverzekering.",
+   "Hoeveel de zorgverzekeraar vergoedt verschilt per polis; apparatuur en opstartkosten vallen bij medische indicatie onder de basisverzekering, het abonnement soms onder de aanvullende verzekering.",
+   "De productfoto heeft een grijze achtergrond met de tekst 'Model bij plaatsing kan afwijken'; het getoonde kastje is van Careium."
+  ],
+  "garantie": "Werkend apparaat gegarandeerd zolang het abonnement loopt; reparatie of vervanging bij normaal gebruik zonder kosten",
+  "product_url": "https://csipersoonsalarmering.nl/product/pakket-2-personenalarm-flexibel/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Abonnement op een 4G-basisstation met hals- of polsknop, waarbij een meldcentrale het alarm aanneemt en uw eigen contacten of thuiszorg inschakelt."
+ },
+ {
+  "id": "alerta-vaste-alarmering",
+  "soort": "personenalarmering",
+  "merk": "Alerta",
+  "model": "Vaste alarmering (ZINhome)",
+  "naam": "Alerta personenalarmering, vaste alarmering",
+  "type": "alarmering-met-zorgcentrale",
+  "type_label": "Alarmering met zorgcentrale",
+  "apparaat": "hals- of polszender met een knop plus een alarmapparaat in huis dat via het mobiele netwerk verbinding maakt; de zender hoeft niet opgeladen te worden",
+  "opvolging": "Eerst uw eigen contactpersonen; wordt de oproep niet beantwoord, dan de zorgcentrale van Alerta (dag en nacht), die bij levensgevaar de hulpdiensten belt. Zonder sociaal netwerk kan opvolging door een professionele zorgverlener worden geregeld, na toestemming van die zorgorganisatie.",
+  "aansluitkosten": "eenmalig 139,36 euro (tarief per 1 januari 2027); bij spoedaansluiting binnen 24 uur eenmalig 235,99 euro",
+  "valdetectie": "onbekend",
+  "buitenshuis": false,
+  "spreek_luister": true,
+  "opzegtermijn": "ten minste een maand; het abonnement loopt door tot de apparatuur terug is bij Alerta",
+  "prijs": {
+   "advies": null,
+   "laagste": 25.95,
+   "winkel": "Alerta",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "alerta",
+    "naam": "Alerta",
+    "url": "https://www.alerta.nl/Diensten-voor-u/Personenalarmering",
+    "prijs": 25.95
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "alerta.nl (maandtarief, aansluitkosten, spoedkosten, tweede zender, inleveren apparatuur)",
+    "url": "https://www.alerta.nl/Tarieven"
+   },
+   {
+    "label": "alerta.nl (opvolging door contactpersonen, zorgcentrale en zorgverlener)",
+    "url": "https://www.alerta.nl/Diensten-voor-u/Personenalarmering/Opvolging"
+   },
+   {
+    "label": "alerta.nl (vast of mobiel, in en om het huis, zender niet opladen)",
+    "url": "https://www.alerta.nl/Diensten-voor-u/Personenalarmering/Apparaatkeuze"
+   },
+   {
+    "label": "alerta.nl (handleiding vaste alarmering: hals- of polszender, spreken met centralist via alarmapparaat, spatwaterdicht)",
+    "url": "https://www.alerta.nl/Portals/0/A5%20Instructiefolder%20vaste%20alarmering%20-%20ZINhome%202026.pdf"
+   },
+   {
+    "label": "alerta.nl (voorwaarden consumenten: opzegtermijn, bruikleen, storingskosten, indexering)",
+    "url": "https://www.alerta.nl/Portals/0/20251024%20B2C%20voorwaarden%20Alerta%20v1_0.pdf"
+   }
+  ],
+  "foto_url": "https://www.alerta.nl/portals/0/Zinhome(z).png",
+  "foto_bron": "https://www.alerta.nl/Diensten-voor-u/Personenalarmering/Apparaatkeuze",
+  "kort": "Klassieke alarmering voor in en om het huis met een hals- of polsknop, waarbij eerst uw eigen contacten en daarna een zorgcentrale de oproep opvangen.",
+  "voor_wie": "Voor wie vooral thuis is en een knop wil die niet opgeladen hoeft te worden, met een zorgcentrale als vangnet achter de eigen contacten.",
+  "niet_voor": "Minder geschikt als iemand veel alleen buiten de deur is; daarvoor heeft Alerta een aparte mobiele variant.",
+  "sterk": [
+   "Zender hoeft niet opgeladen te worden",
+   "Zorgcentrale is dag en nacht bereikbaar als contacten niet opnemen",
+   "Storingen en onderhoud zijn voor rekening van Alerta, behalve bij eigen schuld",
+   "U spreekt via het alarmapparaat direct met de centralist"
+  ],
+  "zwak": [
+   "Hoge eenmalige aansluitkosten van ongeveer 139 euro",
+   "Werkt alleen in en om het huis",
+   "Valdetectie wordt nergens genoemd"
+  ],
+  "onzeker": [
+   "De tarievenpagina toont alleen de tarieven per 1 januari 2027; het tarief voor december 2026 is iets lager maar staat niet meer online.",
+   "Of de mobiele variant hetzelfde maandtarief heeft, staat niet expliciet op de site; er wordt een abonnementsprijs genoemd.",
+   "Valdetectie komt op geen enkele Alerta-pagina of in de handleidingen voor.",
+   "De site noemt niet of de prijzen inclusief btw zijn.",
+   "Een aparte garantie staat niet in de voorwaarden; de apparatuur is in bruikleen."
+  ],
+  "garantie": "onbekend; apparatuur is in bruikleen en storingen zijn tijdens het abonnement voor rekening van Alerta, behalve bij eigen schuld",
+  "product_url": "https://www.alerta.nl/Diensten-voor-u/Personenalarmering",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Abonnement op personenalarmering van Alerta uit Hengelo met een draagbare zender en een alarmapparaat in huis, opgevolgd door eigen contacten en een WDTM-gecertificeerde zorgcentrale."
+ },
+ {
+  "id": "laurens-persoonsalarmering",
+  "soort": "personenalarmering",
+  "merk": "Laurens",
+  "model": "Persoonsalarmering met professionele opvolging (basispakket)",
+  "naam": "Laurens Persoonsalarmering basispakket",
+  "type": "alarmering-met-zorgcentrale",
+  "type_label": "Alarmering met zorgcentrale",
+  "apparaat": "alarmzender om de hals, aan de kleding of om de pols, plus een alarmkastje in huis en een digitaal slot of digitale sleutelkluis op de voordeur",
+  "opvolging": "thuiszorg/zorgverlener: de meldkamer van Eurocross beoordeelt de melding; overdag komt een medewerker van het wijkteam van Laurens, 's avonds, 's nachts en in het weekend een verpleegkundige van Spoedzorg Rotterdam",
+  "aansluitkosten": "eenmalig 122,50 euro (afsluitkosten bij opzeggen eenmalig 84 euro)",
+  "valdetectie": false,
+  "buitenshuis": "onbekend",
+  "spreek_luister": "onbekend",
+  "opzegtermijn": "één maand",
+  "prijs": {
+   "advies": null,
+   "laagste": 67.42,
+   "winkel": "Laurens",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "laurens",
+    "naam": "Laurens",
+    "url": "https://laurens.nl/hulp-thuis/persoonsalarmering/",
+    "prijs": 67.42
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "laurens.nl (prijs, aansluitkosten, afsluitkosten, valdetectie-optie, gsm-optie)",
+    "url": "https://laurens.nl/wp-content/uploads/2026/01/Prijslijst-2026.pdf"
+   },
+   {
+    "label": "laurens.nl (opvolging, meldkamer, aanrijtijd, digitaal slot, opzegtermijn, eigendom apparatuur)",
+    "url": "https://laurens.nl/wp-content/uploads/2025/10/Laurens_Voorwaarden_Persoonsalarmering_2025_v2.pdf"
+   },
+   {
+    "label": "laurens.nl (apparaat, wie er komt, aanrijtijd, BuurtPas-korting, vergoeding)",
+    "url": "https://laurens.nl/hulp-thuis/persoonsalarmering/"
+   },
+   {
+    "label": "laurens.nl (aanvraag, keuze valdetectie)",
+    "url": "https://laurens.nl/wp-content/uploads/2025/10/Formulier-persoonsalarmering-2025.pdf"
+   }
+  ],
+  "kort": "Alarmknop voor thuis waarbij een zorgmedewerker van Laurens of Spoedzorg Rotterdam langskomt na een melding.",
+  "voor_wie": "Voor wie in het werkgebied van Laurens in Rotterdam woont, geen mantelzorger dichtbij heeft en wil dat er bij een alarm een zorgverlener komt.",
+  "niet_voor": "Minder geschikt als u vooral buitenshuis een alarmknop wilt, als u geen digitaal slot of sleutelkluis op de deur wilt, of als familie de opvolging kan doen.",
+  "sterk": [
+   "Een zorgmedewerker komt langs, ook 's nachts en in het weekend",
+   "Meldkamer is dag en nacht bereikbaar",
+   "Laurens streeft naar maximaal 30 minuten aanrijtijd",
+   "Maandelijks op te zeggen"
+  ],
+  "zwak": [
+   "Hoge maandprijs omdat het digitale slot in het basispakket zit",
+   "Valdetectie kost 10,59 euro per maand extra",
+   "Eenmalig 122,50 euro bij aansluiten en 84 euro bij opzeggen",
+   "De voorwaarden beschrijven alleen hulp bij de woning, niet buitenshuis"
+  ],
+  "onzeker": [
+   "Het precieze werkgebied (welke wijken of gemeenten) staat niet op de pagina; de opvolging 's nachts loopt via Spoedzorg Rotterdam.",
+   "Of het alarmkastje een spreek-luisterverbinding heeft, staat niet in de geraadpleegde bronnen; de site zegt alleen dat u de meldkamer vertelt wat er is.",
+   "Valdetectie is een optie van 10,59 euro per maand, niet inbegrepen in het basispakket.",
+   "Zonder werkende internetaansluiting is het flexibelpakket nodig (gsm-aansluiting, 71,99 euro per maand).",
+   "Garantie is niet genoemd; de apparatuur blijft eigendom van CSI Persoonsalarmering.",
+   "Een eigen productfoto van het apparaat is niet gevonden; de site toont alleen een sfeerbeeld.",
+   "De voorwaarden zijn versie 2025; een versie 2026 is niet gevonden."
+  ],
+  "garantie": "onbekend",
+  "product_url": "https://laurens.nl/hulp-thuis/persoonsalarmering/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Abonnement van thuiszorgorganisatie Laurens met alarmknop, alarmkastje en digitale toegang tot de woning, waarbij de meldkamer van Eurocross een zorgmedewerker van Laurens of Spoedzorg Rotterdam inschakelt."
+ },
+ {
+  "id": "csi-personenalarm-zonder-grenzen",
+  "soort": "personenalarmering",
+  "merk": "CSI",
+  "model": "Personenalarm Zonder Grenzen (pakket 3)",
+  "naam": "CSI Personenalarm Zonder Grenzen",
+  "type": "mobiele-alarmknop",
+  "type_label": "Mobiele alarmknop",
+  "apparaat": "Mobiel alarmkastje met GPS en 4G-simkaart (47 gram) aan een halskoord of in de broekzak, met een oplaadstation voor thuis",
+  "opvolging": "Sociaal abonnement (deze prijs): uw eigen contactpersonen krijgen de melding in de i-care plus app, zien uw locatie en kunnen met u praten; er is geen meldcentrale bij betrokken. Het professionele abonnement (26,89 euro per maand) voegt een 24/7 meldcentrale toe die contacten, thuiszorg of 112 inschakelt.",
+  "aansluitkosten": "eenmalig 84 euro opstartkosten",
+  "valdetectie": true,
+  "buitenshuis": true,
+  "spreek_luister": true,
+  "opzegtermijn": "één maand, abonnement voor onbepaalde tijd en maandelijks opzegbaar",
+  "prijs": {
+   "advies": 18.85,
+   "laagste": 18.85,
+   "winkel": "CSI Persoonsalarmering",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "csi",
+    "naam": "CSI Persoonsalarmering",
+    "url": "https://csipersoonsalarmering.nl/product/pakket-3-personenalarm-zonder-grenzen/",
+    "prijs": 18.85
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "csipersoonsalarmering.nl (prijs sociaal en professioneel, opstartkosten, apparaat, opvolging, GPS, valdetectie, geofence, spreek-luister, accuduur, opzegtermijn, garantie, geen vergoeding)",
+    "url": "https://csipersoonsalarmering.nl/product/pakket-3-personenalarm-zonder-grenzen/"
+   },
+   {
+    "label": "csipersoonsalarmering.nl (vergelijking pakketten: 18,85 sociaal, 26,89 professioneel, opstartkosten 84 euro, opladen regelmatig nodig, spreek-luister 'goed')",
+    "url": "https://csipersoonsalarmering.nl/pakketten-vergelijken/"
+   }
+  ],
+  "foto_url": "https://csipersoonsalarmering.nl/wp-content/uploads/2024/06/Abby_display_strap_charger-scaled.jpg",
+  "foto_bron": "https://csipersoonsalarmering.nl/product/pakket-3-personenalarm-zonder-grenzen/",
+  "kort": "Mobiel alarmkastje met GPS en valdetectie dat thuis en onderweg werkt en uw contactpersonen via een app waarschuwt.",
+  "voor_wie": "Voor wie nog veel buiten de deur komt, bijvoorbeeld fietst of wandelt, en familie heeft die met een smartphone-app kan reageren.",
+  "niet_voor": "Minder geschikt als u vergoeding via de zorgverzekering wilt, of als u het lastig vindt om een apparaat elke paar dagen op te laden.",
+  "sterk": [
+   "Werkt thuis en onderweg in Nederland en andere EU-landen, met locatie via GPS",
+   "Ingebouwde valdetectie die bij een harde val zelf alarm slaat",
+   "Laagste maandprijs van de drie CSI-pakketten, maandelijks opzegbaar",
+   "Geofence: melding als de drager een ingesteld gebied verlaat"
+  ],
+  "zwak": [
+   "Moet regelmatig aan de lader; bij intensief gebruik gaat de accu 4 tot 5 dagen mee",
+   "In het sociale abonnement geen meldcentrale; alles hangt af van contactpersonen die op de app reageren",
+   "Geen vergoeding via de zorgverzekering mogelijk",
+   "Praten en luisteren werkt het best op armlengte afstand"
+  ],
+  "onzeker": [
+   "Professionele variant met 24/7 meldcentrale kost 26,89 euro per maand, ook met 84 euro opstartkosten.",
+   "CSI noemt de naam van het apparaat niet in de tekst; de bestandsnaam van de foto ('Abby') en het logo wijzen op een Careium-toestel.",
+   "Hoe vaak opladen nodig is bij normaal (niet intensief) gebruik staat niet op de pagina; alleen 4 tot 5 dagen bij intensief gebruik.",
+   "Hoe goed de valdetectie werkt is niet getest; CSI spreekt van alarm bij een 'flinke' of 'harde' val.",
+   "Een extra zender voor pols of hals is mogelijk, maar de prijs daarvan voor dit pakket staat niet op de productpagina."
+  ],
+  "garantie": "Werkend apparaat gegarandeerd zolang het abonnement loopt; reparatie of vervanging bij normaal gebruik",
+  "product_url": "https://csipersoonsalarmering.nl/product/pakket-3-personenalarm-zonder-grenzen/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Abonnement op een draagbaar 4G-alarm met GPS, valdetectie en geofence, waarbij contactpersonen alarm en locatie in een app krijgen en een meldcentrale optioneel is."
+ },
+ {
+  "id": "persafe-polsband",
+  "soort": "personenalarmering",
+  "merk": "Persafe",
+  "model": "Polsband met zender",
+  "naam": "Persafe polsband met zender",
+  "type": "mobiele-alarmknop",
+  "type_label": "Mobiele alarmknop",
+  "apparaat": "waterdichte polsband met alarmknop die via de Persafe-app verbonden is met je eigen smartphone of tablet",
+  "opvolging": "Abonnement 1: eerst tot drie eigen contactpersonen, neemt niemand op dan de 24/7 meldkamer van Persafe. Abonnement 2: de oproep gaat direct naar de meldkamer, die bij levensgevaar 112-hulp stuurt en anders uw contacten inschakelt.",
+  "aansluitkosten": "eenmalig 15 euro voor aansluiten en verzenden, plus eenmalig 110 euro voor de polsband",
+  "valdetectie": true,
+  "buitenshuis": true,
+  "spreek_luister": true,
+  "opzegtermijn": "maandelijks opzegbaar, uiterlijk 10 dagen voor het einde van de maand",
+  "prijs": {
+   "advies": null,
+   "laagste": 10.95,
+   "winkel": "Persafe",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "persafe",
+    "naam": "Persafe",
+    "url": "https://persafe.eu/polsband-met-zender/",
+    "prijs": 10.95
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "persafe.eu (apparaat, aanschafprijs, valdetectie, waterdicht, batterij, app op smartphone)",
+    "url": "https://persafe.eu/polsband-met-zender/"
+   },
+   {
+    "label": "persafe.eu (abonnementsprijzen, opvolging, spreek-luister, GPS, maandelijks opzegbaar)",
+    "url": "https://persafe.eu/abonnementen/"
+   },
+   {
+    "label": "persafe.eu (aansluit- en verzendkosten 15 euro, overzicht producten)",
+    "url": "https://persafe.eu/"
+   },
+   {
+    "label": "persafe.eu (opzegtermijn 10 dagen voor einde maand, garantie 12 maanden, bedenktijd)",
+    "url": "https://persafe.eu/algemene-voorwaarden/"
+   }
+  ],
+  "foto_url": "https://persafe.eu/wp-content/uploads/polsband-1.jpg",
+  "foto_bron": "https://persafe.eu/polsband-met-zender/",
+  "kort": "Waterdichte alarmknop om de pols die via uw smartphone alarm slaat, thuis en onderweg, met keuze uit opvolging door eigen contacten of een meldkamer.",
+  "voor_wie": "Voor wie een smartphone bij zich heeft en een lichte polsknop wil die ook buiten de deur werkt, met lage maandkosten.",
+  "niet_voor": "Minder geschikt als iemand geen smartphone gebruikt of de telefoon vaak thuis laat liggen, want de knop werkt via de app op de telefoon.",
+  "sterk": [
+   "Lage maandprijs vanaf 10,95 euro",
+   "Polsband is waterdicht, u kunt ermee douchen",
+   "Batterij gaat ongeveer twee jaar mee, niet opladen",
+   "Maandelijks opzegbaar, geen vaste looptijd"
+  ],
+  "zwak": [
+   "Werkt via de app op uw smartphone of tablet, dus de telefoon moet in de buurt zijn",
+   "Eenmalig 125 euro voor polsband en aansluiten voordat u begint",
+   "Hoe de valdetectie werkt staat niet uitgelegd"
+  ],
+  "onzeker": [
+   "De productpagina noemt valdetectie, maar legt niet uit of de polsband of de telefoon de val herkent; de app heeft eigen valdetectie.",
+   "Of spreken en luisteren via de polsband of via de telefoon gaat, staat niet op de site.",
+   "De site verwijst naar een aparte pagina voor ouderen zonder smartphone; of de polsband dan zonder telefoon werkt, kon ik niet vaststellen.",
+   "Persafe.nl stuurt door naar persafe.eu; er is geen andere Nederlandse winkel met deze polsband gevonden."
+  ],
+  "garantie": "12 maanden verkopersgarantie na aankoop",
+  "product_url": "https://persafe.eu/polsband-met-zender/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Polsband met alarmknop die via de Persafe-app op uw smartphone een alarm met GPS-locatie doorgeeft aan eigen contacten of een 24/7 meldkamer."
+ },
+ {
+  "id": "personalclick-sos-alarmhorloge",
+  "soort": "personenalarmering",
+  "merk": "PersonalClick",
+  "model": "SOS Alarmhorloge Leder Zwart",
+  "naam": "PersonalClick SOS Alarmhorloge Leder Zwart",
+  "type": "alarmhorloge",
+  "type_label": "Alarmhorloge",
+  "apparaat": "horloge met SOS-knop, simkaart en GPS, zonder basisstation",
+  "opvolging": "eigen contacten/mantelzorgers: het horloge belt tot drie zelf ingestelde nummers na elkaar; er is geen alarmcentrale",
+  "aansluitkosten": "geen",
+  "valdetectie": true,
+  "buitenshuis": true,
+  "spreek_luister": true,
+  "opzegtermijn": "geen abonnement",
+  "prijs": {
+   "advies": null,
+   "laagste": 219,
+   "winkel": "bol (verkoper Noodhulpknop.nl)",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "bol",
+    "naam": "bol (verkoper Noodhulpknop.nl)",
+    "url": "https://www.bol.com/nl/nl/p/personalclick-sos-alarm-horloge-ouderen-ledere-band-valdetectie-waterdicht-live-gps-medicatie-alarm-alarmknop-voor-ouderen-persoonlijk-alarmknop-voor-senioren-personenalarmering-alarmknop-voor-ouderen/9300000223066889/",
+    "prijs": 219
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "bol.com (prijs, verkoper, leverbaar, valdetectie, GPS, bellen en gebeld worden, simkaart, IP67, standby, garantie)",
+    "url": "https://www.bol.com/nl/nl/p/personalclick-sos-alarm-horloge-ouderen-ledere-band-valdetectie-waterdicht-live-gps-medicatie-alarm-alarmknop-voor-ouderen-persoonlijk-alarmknop-voor-senioren-personenalarmering-alarmknop-voor-ouderen/9300000223066889/"
+   },
+   {
+    "label": "volgensconsument.nl (test, drie noodnummers, annuleren bij loos alarm, GPS 15 meter, datakosten, garantie)",
+    "url": "https://www.volgensconsument.nl/beste-alarmhorloge-ouderen/"
+   },
+   {
+    "label": "personalclick.nl (zelfde horloge met siliconen band, geen abonnement, werkt binnen en buiten, 24 maanden garantie)",
+    "url": "https://www.personalclick.nl/products/alarm-horloge-ouderen-4g-deluxe-zwart-pc24"
+   }
+  ],
+  "foto_url": "https://media.s-bol.com/xJyAQqxWx4Ll/575Vy9Y/550x550.jpg",
+  "foto_bron": "https://www.bol.com/nl/nl/p/personalclick-sos-alarm-horloge-ouderen-ledere-band-valdetectie-waterdicht-live-gps-medicatie-alarm-alarmknop-voor-ouderen-persoonlijk-alarmknop-voor-senioren-personenalarmering-alarmknop-voor-ouderen/9300000223066889/",
+  "kort": "Alarmhorloge met valdetectie en GPS dat bij een alarm tot drie eigen contacten belt, zonder abonnement.",
+  "voor_wie": "Voor wie zelfstandig naar buiten gaat en wil dat familie of mantelzorgers bij een val of SOS gebeld worden en de locatie zien.",
+  "niet_voor": "Minder geschikt als niemand in de buurt de oproep kan opvolgen, of als u een professionele centrale wilt die hulp stuurt.",
+  "sterk": [
+   "Geen maandabonnement, alleen beltegoed en data",
+   "Valdetectie belt zelf de ingestelde nummers",
+   "Familie ziet de locatie in een Nederlandstalige app",
+   "Waterdicht (IP67) en 24 maanden garantie"
+  ],
+  "zwak": [
+   "Geen alarmcentrale: opvolging hangt af van uw eigen contacten",
+   "Zonder beltegoed kan het horloge niet bellen",
+   "Om de 3 tot 5 dagen opladen"
+  ],
+  "onzeker": [
+   "Spreek-luister afgeleid uit 'bellen en gebeld worden'; de bronnen zeggen niet letterlijk dat de drager bij een SOS-oproep via het horloge praat.",
+   "Bol noemt geen modelnummer; de horlogekast lijkt gelijk aan de PC24 op personalclick.nl, maar dat staat nergens bevestigd.",
+   "Personalclick.nl was op 15 december 2026 tijdelijk niet bereikbaar (te veel verzoeken); productgegevens daarvan zijn via de webshopdata gelezen.",
+   "Maandelijkse kosten voor bellen en data hangen af van gebruik; Volgens Consument noemt circa 1 euro per maand voor GPS-data."
+  ],
+  "garantie": "24 maanden",
+  "product_url": "https://www.bol.com/nl/nl/p/personalclick-sos-alarm-horloge-ouderen-ledere-band-valdetectie-waterdicht-live-gps-medicatie-alarm-alarmknop-voor-ouderen-persoonlijk-alarmknop-voor-senioren-personenalarmering-alarmknop-voor-ouderen/9300000223066889/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Horloge met leren band, SOS-knop, valdetectie, GPS en een prepaid simkaart dat bij een alarm tot drie zelf gekozen telefoonnummers na elkaar belt."
+ },
+ {
+  "id": "wuzzi-alert-pebbles",
+  "soort": "personenalarmering",
+  "merk": "Wuzzi Alert",
+  "model": "Pebbles",
+  "naam": "Wuzzi Alert Pebbles",
+  "type": "gps-tracker",
+  "type_label": "GPS-tracker",
+  "apparaat": "klein GPS-alarm van 40 gram aan nekkoord of karabijnhaak met sleutelring, plus oplaadstation",
+  "opvolging": "familie en mantelzorgers: zij zien de locatie in de app Mijn Wuzzi en krijgen een bericht als de drager een veilige zone verlaat; bij een druk op de knop worden de contacten op volgorde gebeld (bij het Sociaal-abonnement)",
+  "aansluitkosten": "eenmalig 130 euro voor het apparaat plus 25 euro activatie- en verzendkosten",
+  "valdetectie": "onbekend",
+  "buitenshuis": true,
+  "spreek_luister": true,
+  "opzegtermijn": "maandelijks opzegbaar; het abonnement stopt aan het eind van de maand na de maand waarin u opzegt",
+  "prijs": {
+   "advies": null,
+   "laagste": 9.95,
+   "winkel": "Wuzzi Alert",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "wuzzialert",
+    "naam": "Wuzzi Alert",
+    "url": "https://wuzzialert.com/product/alarm/pebbles-zwart/",
+    "prijs": 9.95
+   },
+   {
+    "partner": "dementie-winkel",
+    "naam": "Dementie-winkel",
+    "url": "https://www.dementie-winkel.nl/wuzzi-alert-mobiel-alarm-voor-binnen-en-buiten",
+    "prijs": 9.95
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "wuzzialert.com (aankoopprijs, aansluitkosten, gewicht, batterij, draagopties, 4G, douchebestendig)",
+    "url": "https://wuzzialert.com/product/alarm/pebbles-zwart/"
+   },
+   {
+    "label": "wuzzialert.com (abonnementen Sociaal en Professioneel, maandprijs)",
+    "url": "https://wuzzialert.com/abonnement/"
+   },
+   {
+    "label": "wuzzialert.com (opzegtermijn)",
+    "url": "https://wuzzialert.com/vragen/verhuizen/opzeggen/"
+   },
+   {
+    "label": "wuzzialert.com (veilige zone in de app, melding aan contactpersoon)",
+    "url": "https://wuzzialert.com/vragen/vindbaarheid/veilige-zone/"
+   },
+   {
+    "label": "wuzzialert.com (garantie)",
+    "url": "https://wuzzialert.com/vragen/bestellen/garantie-en-reparatie/"
+   },
+   {
+    "label": "dementie-winkel.nl (prijs, belkosten per minuut, spreker en microfoon, locatie in app voor contacten, nauwkeurigheid, 2G en 4G, levertijd)",
+    "url": "https://www.dementie-winkel.nl/wuzzi-alert-mobiel-alarm-voor-binnen-en-buiten"
+   }
+  ],
+  "foto_url": "https://wuzzialert.com/wp-content/uploads/2023/07/Wuzzi-Alert-persoonsalarm-knop-mobiel-Pebbles-zwart30.jpg",
+  "foto_bron": "https://wuzzialert.com/product/alarm/pebbles-zwart/",
+  "kort": "Klein GPS-alarm met knop, waarbij familie in een app ziet waar de drager is en een melding krijgt bij het verlaten van een ingestelde zone.",
+  "voor_wie": "Voor wie een naaste met beginnende dementie heeft die nog zelf naar buiten gaat, en wil kunnen zien waar die is.",
+  "niet_voor": "Minder geschikt als de drager het kastje niet meeneemt of het niet elke 2 tot 3 dagen kan opladen.",
+  "sterk": [
+   "Familie ziet de locatie in de app Mijn Wuzzi",
+   "Melding aan een contactpersoon als de drager een zelf getekende zone verlaat",
+   "Alarmknop met spreek-luisterverbinding, ook buitenshuis",
+   "Maandelijks opzegbaar, later over te stappen naar een zorgcentrale (14,95 euro per maand)"
+  ],
+  "zwak": [
+   "Batterij gaat 2 tot 3 dagen mee, dus vaak opladen",
+   "Locatie is volgens de winkel 100 tot 200 meter nauwkeurig",
+   "Naast de maandprijs betaalt u 0,10 euro per minuut voor alarmgesprekken",
+   "Het werkt alleen als de drager het apparaat bij zich heeft"
+  ],
+  "onzeker": [
+   "Nergens vermeld of de Pebbles valdetectie heeft",
+   "Er is alleen aankoop plus abonnement; de prijs hierboven is het abonnement per maand, de aankoop van 130 euro staat bij aansluitkosten",
+   "Dementie-winkel noemt ook huur voor 10 euro per maand met 50 euro borg; dat staat niet op de site van Wuzzi Alert",
+   "Hoe vaak de locatie in de app wordt ververst, staat niet op de site",
+   "Geen IP-waarde genoemd, alleen dat douchen kan"
+  ],
+  "garantie": "24 maanden op het apparaat, 3 maanden op batterij en accessoires",
+  "product_url": "https://wuzzialert.com/product/alarm/pebbles-zwart/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Draagbaar alarm met GPS en een simkaart van Wuzzi Alert, waarbij contactpersonen de locatie in een app zien, meldingen krijgen bij het verlaten van een zone en bij een druk op de knop worden gebeld."
+ },
+ {
+  "id": "mijnsos-sos-knop-4g",
+  "soort": "personenalarmering",
+  "merk": "mijnSOS",
+  "model": "SOS-knop 4G (EV-07BX-E)",
+  "naam": "mijnSOS SOS-knop 4G",
+  "type": "alarmknop-zonder-abonnement",
+  "type_label": "Alarmknop zonder abonnement",
+  "apparaat": "losse alarmknop met eigen simkaartslot, te dragen aan een nekkoord, met magnetisch oplaadsnoer",
+  "opvolging": "eigen contacten: de knop stuurt een sms met locatielink en belt tot 10 ingestelde nummers na elkaar",
+  "aansluitkosten": "geen",
+  "valdetectie": true,
+  "buitenshuis": true,
+  "spreek_luister": true,
+  "opzegtermijn": "geen abonnement nodig bij een eigen simkaart; een servicepakket van mijnSOS is optioneel",
+  "prijs": {
+   "advies": 169,
+   "laagste": 169,
+   "winkel": "mijnSOS",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "mijnsos",
+    "naam": "mijnSOS",
+    "url": "https://mijnsos.nl/sos-knop-4g-zwart",
+    "prijs": 169
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "mijnsos.nl (prijs, servicepakketten, eigen simkaart, 10 nummers, belvolgorde, valalarm, GPS, spreek-luister, 4G, douche, garantie, voorraad, batterijduur)",
+    "url": "https://mijnsos.nl/sos-knop-4g-zwart"
+   },
+   {
+    "label": "mijnsos.nl handleiding (prepaid of abonnement-sim, pincode verwijderen, instellen via sms-commando's, valalarm uitschakelen)",
+    "url": "https://mijnsos.nl/media/solwin/productattachment/attachment/file/i/n/instructie_sos-knop_4g_ev-07_3.pdf"
+   },
+   {
+    "label": "welingelichtekringen.nl (2G-uitfasering, KPN stopt 2G uiterlijk 1 december 2027)",
+    "url": "https://www.welingelichtekringen.nl/samenleving/alarmknop-van-je-vader-of-moeder-met-een-4g-label-toch-kan-hij-straks-tekortschieten-zo-controleer-je-het"
+   }
+  ],
+  "foto_url": "https://mijnsos.nl/media/mf_webp/png/media/catalog/product/cache/a68cd95282f629852e6b9e296b7a5618/s/o/sos-knop_4g_zwart_1_.webp",
+  "foto_bron": "https://mijnsos.nl/sos-knop-4g-zwart",
+  "kort": "Losse 4G-alarmknop met eigen simkaart die bij een druk op de knop zelf uw contacten belt.",
+  "voor_wie": "Voor wie een vaste groep familie of buren heeft die de telefoon opneemt en geen maandbedrag wil betalen.",
+  "niet_voor": "Minder geschikt als niemand in de buurt snel kan komen, of als niemand de simkaart en het beltegoed wil bijhouden.",
+  "sterk": [
+   "Geen maandkosten als u zelf een prepaid-simkaart plaatst",
+   "Belt tot 10 nummers na elkaar en stuurt eerst een sms met de locatie",
+   "Werkt op 4G en ook buitenshuis via GPS",
+   "Valalarm ingebouwd, gevoeligheid in te stellen"
+  ],
+  "zwak": [
+   "U heeft een eigen simkaart met beltegoed nodig; is het tegoed op, dan belt de knop niet",
+   "Instellen gaat zonder servicepakket via sms-commando's, dat vraagt wat handigheid",
+   "Er komt geen zorgcentrale: alles hangt af van of uw contacten opnemen",
+   "Garantie is 12 maanden"
+  ],
+  "onzeker": [
+   "Batterijduur staat alleen in een fotobijschrift op de productpagina (3 tot 5 dagen), niet in de specificaties",
+   "Geen IP-waarde genoemd; de winkel zegt alleen dat douchen kan en zwemmen niet",
+   "Het product is niet gevonden bij Coolblue, bol of MediaMarkt; alleen bij mijnSOS zelf",
+   "De prijs van 139 euro geldt alleen met een betaald servicepakket (vanaf 8,50 euro per maand) en loopt tot 31 december 2026; zonder pakket is het 169 euro",
+   "De pagina noemt alleen 4G; of de knop terugvalt op 2G staat er niet"
+  ],
+  "garantie": "12 maanden",
+  "product_url": "https://mijnsos.nl/sos-knop-4g-zwart",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Draagbare 4G-alarmknop met simkaartslot, GPS en valalarm die bij een alarm een sms met locatie stuurt en daarna tot 10 contacten op volgorde belt."
  }
 ]
