@@ -10,6 +10,9 @@ primary_kw: "telefoon met noodknop"
 secondary_kws: ["telefoon met sos knop", "seniorentelefoon met noodknop", "mobiele telefoon met alarmknop", "telefoon met alarmknop voor ouderen"]
 products: ["doro-leva-l20", "doro-leva-l30", "gigaset-e720", "emporia-simplicity-lte", "emporia-simplicityglam-4g", "emporia-smart-8", "doro-aurora-a30", "doro-aurora-a20", "doro-aurora-a10", "doro-leva-x10", "senifone-s1", "emporia-joy-lte"]
 picks:
+  - situatie: "Voor wie wil dat de knop familie belt en dat familie ook de plek in een app ziet"
+    product: "senifone-s1"
+    reden: "Na de aftelling belt de S1 zelf elk noodcontact met een groen belicoon; dat is een gewone oproep, zonder app. Daarnaast ziet familie de melding en de plek in de Companion App, die Senifone nog een bètaversie noemt, voor één toestel per account. De knop zit op het scherm, niet op de behuizing."
   - situatie: "Voor wie alleen naar buiten gaat"
     product: "doro-leva-l20"
     reden: "De L20 belt uw helpers om de beurt. Wilt u hun eerst een sms met de plek sturen, zet dan Positie SMS aan en zorg dat de telefoon mobiele data kan gebruiken. Lukt de plaatsbepaling niet, dan gaat de laatst bekende plek mee."
@@ -61,6 +64,8 @@ sources:
     url: "https://emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
   - label: "Senifone, handleiding SOS"
     url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Senifone, Companion App (bètafase, één toestel per account)"
+    url: "https://senifone.nl/pages/companion-app"
   - label: "Samsung Galaxy A15/A16/A17, Nederlandse gebruikershandleiding (SOS noodgeval, Delen in noodgeval)"
     url: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
   - label: "Samsung Galaxy A18 (SM-A185F), Nederlandse gebruikershandleiding (SOS noodgeval, Delen in noodgeval)"
@@ -74,13 +79,15 @@ sources:
   - label: "Rijksoverheid: wanneer krijg ik personenalarmering voor thuis vergoed?"
     url: "https://www.rijksoverheid.nl/onderwerpen/zorg-en-ondersteuning-thuis/vraag-en-antwoord/wanneer-krijg-ik-personenalarmering-voor-thuis-vergoed"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 18 van de 25 mobiele telefoons met een aparte noodknop, bij 8 kan de plek mee. 5 hebben een noodfunctie zonder aparte knop, ook de drie Samsungs. De TT970 bij de alternatieven."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie wil dat de knop familie belt en dat familie ook de plek in de Companion App ziet. Uit de lijst met alternatieven gehaald; Automatisch bellen en dat de handleiding geen belvolgorde noemt, staan nu bij zijn eigen oordeel."
 vergeleken_met:
   - url: "https://www.bcc.nl/koopgids/mobiele-telefoon-voor-senioren"
     gelezen: 2026-11-30
@@ -112,9 +119,13 @@ informatiewinst:
     soort: situatie-oordeel
     sectie: "Is een noodknop op de telefoon genoeg?"
     bron: "https://www.rijksoverheid.nl/onderwerpen/zorg-en-ondersteuning-thuis/vraag-en-antwoord/wanneer-krijg-ik-personenalarmering-voor-thuis-vergoed"
-  - wat: "De handleiding van de HMD 2660 Flip legt niet uit wat de noodtoets doet. De Senifone-handleiding noemt de belvolgorde niet en ook niet wat er gebeurt als niemand opneemt."
+  - wat: "De handleiding van de HMD 2660 Flip legt niet uit wat de noodtoets doet."
     soort: onbekend-benoemd
     sectie: "Ook goed, maar niet onze keuze"
+    bron: "products.json"
+  - wat: "De Senifone S1 belt bij SOS zelf de noodcontacten met een groen belicoon en kan met Automatisch bellen hulpdiensten bellen; de handleiding noemt de belvolgorde niet en ook niet wat er gebeurt als niemand opneemt."
+    soort: handleiding
+    sectie: "Senifone S1: voor wie wil dat de knop belt en de familie de plek ziet"
     bron: "https://manual.senifone.com/nl/docs/sos/"
 ---
 
@@ -125,7 +136,7 @@ Wat er gebeurt als uw vader of moeder op de noodknop drukt, verschilt per merk. 
 - **112.** Bij de SIMPLICITY-LTE, glam en JOY-LTE kiest de ingeschakelde noodknop 112 als het beltegoed op is, geen noodcontact is ingesteld of het toestel geen ontvangst heeft. Op de SMART.8 en SMART.7lite geldt dit in de eenvoudige emporia-stand met de knop op Noodoproep. In de Android-stand start die knop de noodfunctie van Google. Bij de Senifone kunt u instellen dat hij hulpdiensten belt.
 - **Een beveiligingsbedrijf.** Bij de Doro Leva zet u hun nummer in de lijst, als het bedrijf zulke automatische oproepen aanneemt.
 
-Het korte antwoord: gaat uw vader of moeder alleen naar buiten, dan kan de Doro Leva L20 de plek per sms meesturen. Zet daarvoor Positie SMS aan en zorg dat het toestel mobiele data kan gebruiken. Is hij of zij vooral thuis met een vaste telefoon, dan werkt de SOS-toets van de Gigaset E720 het zorgvuldigst.
+Het korte antwoord: gaat uw vader of moeder alleen naar buiten, dan kan de Doro Leva L20 de plek per sms meesturen. Zet daarvoor Positie SMS aan en zorg dat het toestel mobiele data kan gebruiken. Is hij of zij vooral thuis met een vaste telefoon, dan werkt de SOS-toets van de Gigaset E720 het zorgvuldigst. Wilt u een smartphone die zelf familie belt en de plek in een app toont, kies dan de Senifone S1, met de knop op het scherm.
 
 ## Is een noodknop op de telefoon genoeg?
 
@@ -144,7 +155,7 @@ In ons overzicht staan 25 mobiele telefoons en 3 huistelefoons. Een aparte noodk
 - **Onbekend: 2.** Bij de SeniorenTab is niet bekend of het een echte knop is, en HMD noemt bij de 3210 geen noodknop.
 - **Huistelefoon met SOS-toets: 1 van de 3.** Alleen de Gigaset E720. De Fysic FX-9000 heeft volgens Fysic geen noodknop, en Alecto noemt er geen bij de CW30.
 
-Wie er gewaarschuwd wordt, verschilt ook. De Doro Leva's, de Gigaset E720 en de eenvoudige Emporia-telefoons bellen de ingestelde nummers. Op de SMART.8 en SMART.7lite werkt dat in de eenvoudige emporia-stand als de knop op Noodoproep staat. De Aurora's sturen een melding naar een app. Na het noodgesprek stuurt de iPhone een bericht naar uw ingestelde noodcontacten, tenzij u dat annuleert. Uw locatie gaat mee als die beschikbaar is. Bij de Senifone hangt het af van de instellingen.
+Wie er gewaarschuwd wordt, verschilt ook. De Doro Leva's, de Gigaset E720 en de eenvoudige Emporia-telefoons bellen de ingestelde nummers. Op de SMART.8 en SMART.7lite werkt dat in de eenvoudige emporia-stand als de knop op Noodoproep staat. De Aurora's sturen een melding naar een app. De Senifone S1 doet allebei. Hij belt de noodcontacten met een groen belicoon en kan hun een sms sturen, en een helper met de Companion App krijgt ook een melding. Na het noodgesprek stuurt de iPhone een bericht naar uw ingestelde noodcontacten, tenzij u dat annuleert. Uw locatie gaat mee als die beschikbaar is.
 
 Bij 8 van de 18 toestellen met een aparte knop bevestigt de fabrikant dat de plek mee kan gaan. Bij de vier Leva's (L10, L20, L30 en X10) kan de plek mee als Positie SMS aanstaat en de telefoon mobiele data kan gebruiken. De drie Aurora's sturen de plek via de app. De TT970 kan de plek in een tweede sms sturen. De simkaart moet bij mobiel bereik kunnen sms'en. Voor de plek is ook wifi of mobiele data nodig. Ook de Senifone en de iPhone kunnen de plek sturen.
 
@@ -203,6 +214,16 @@ Voor een noodknop tellen deze vier punten het meest:
 - **Voelt u de knop zonder te kijken?** Een knop op de achterkant vindt u blind. Een knop op het scherm niet.
 - **Kan hij per ongeluk afgaan?** Loopt de aftelling nog, volg dan de aanwijzing van uw toestel om te annuleren. Is 112 al gebeld, blijf dan aan de lijn en zeg dat u per ongeluk hebt gebeld.
 
+## Senifone S1: voor wie wil dat de knop belt en de familie de plek ziet
+
+<div data-product="senifone-s1"></div>
+
+Houdt uw vader of moeder de rode SOS-knop op het startscherm vast, dan telt de S1 af. Daarna belt hij zelf de noodcontacten die in de SOS-instellingen een groen belicoon hebben. Dat is een gewone oproep, dus een buurvrouw met een vaste telefoon kan ook helper zijn. Volgens de handleiding kan er ook een sms naar de noodcontacten gaan, met de plek als Locatie delen aanstaat.
+
+Wie de Companion App heeft, krijgt daarnaast een SOS-melding en ziet op een kaart waar de telefoon is. De app is nog niet af: Senifone spreekt van een bètafase, waarin u één toestel per account koppelt. Zet u Automatisch bellen aan, dan belt de S1 volgens de handleiding hulpdiensten. In welke volgorde hij de helpers belt en wat hij doet als niemand opneemt, staat er niet in.
+
+**Voor wie wel:** een ouder met een smartphone, met helpers die bellen en familie die ook de plek wil zien. **Voor wie niet:** wie de knop zonder kijken moet kunnen vinden, bijvoorbeeld na een val. Zit het scherm op slot, dan is vijf keer de aan/uit-knop de route. Kies anders een Doro Leva of een Emporia met een knop op de behuizing.
+
 ## Doro Leva L20: voor wie alleen naar buiten gaat
 
 <div data-product="doro-leva-l20,doro-leva-l30"></div>
@@ -259,7 +280,6 @@ Dat vraagt meer dan bij een gewone noodknop. Uw vader of moeder heeft internet o
 
 - **Doro Leva X10:** de X10 kan de plek meesturen als Positie SMS aanstaat en mobiele data beschikbaar zijn. Familie kan de plek ook per sms opvragen. Bedoeld voor geheugenproblemen; meer op [telefoon voor dementie](/telefoon-voor-dementie/).
 - **Emporia JOY-LTE:** de JOY-LTE belt de ingestelde helpers op dezelfde manier als de SIMPLICITY-LTE. Volgens de handleiding werkt de knop ook als de telefoon dichtgeklapt is.
-- **Senifone S1:** een SOS-knop op het scherm, of vijf keer de aan/uit-knop, ook als het scherm op slot zit. De plek kan mee, en met Automatisch bellen belt hij hulpdiensten. In welke volgorde hij contacten belt en wat er gebeurt als niemand opneemt, staat niet in de handleiding.
 - **Samsung Galaxy A18:** geen aparte knop. De zijknop kan het vooraf ingestelde noodnummer bellen. Met Delen in noodgeval kan de telefoon uw plek een tijdlang naar uw noodcontacten sturen.
 - **HMD 2660 Flip 4G:** heeft een noodtoets, maar de handleiding legt niet uit wat die doet.
 - **[TTfone TT970](/producten/ttfone-tt970/):** een klapmodel met WhatsApp en een knop op de achterkant die familie eerst aanzet. Hij sms't tot vijf nummers en belt ze daarna om de beurt; ook hier stopt een voicemail de reeks. Daarvoor zijn een actieve simkaart, mobiel bereik en zo nodig beltegoed nodig. Over 112 zegt de handleiding niets. Meer op [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
@@ -271,10 +291,11 @@ Dat vraagt meer dan bij een gewone noodknop. Uw vader of moeder heeft internet o
 
 ## Kies zo
 
+- Een smartphone die bij nood zelf familie belt, terwijl familie ook de plek in een app ziet, en mag de knop op het scherm staan? Kies de **Senifone S1**.
 - Gaat uw vader of moeder alleen naar buiten? Kies de **Doro Leva L20** of **L30**.
 - Vooral thuis, met een vaste lijn? Kies de **Gigaset E720**.
 - Kies de **Emporia SIMPLICITY-LTE** als u wilt dat de telefoon uw ingestelde helpers om de beurt belt. De handleiding noemt geen oproep naar 112 als niemand opneemt. De ingeschakelde noodknop kiest 112 als er geen noodcontact is ingesteld, het beltegoed op is of het toestel geen ontvangst heeft.
 - Een smartphone, en de helpers hebben er geen? Kies de **Emporia SMART.8** in de emporia-stand.
-- Een smartphone, en iedereen in de familie gebruikt een app? Kies de **Doro Aurora A30**.
+- Een smartphone met een echte knop, en iedereen in de familie gebruikt een app? Kies de **Doro Aurora A30**.
 
 Moet er bij nood altijd iemand opnemen, ook 's nachts? Vraag dan naar personenalarmering met een meldkamer. Hoe u noodcontacten invult, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Alle Doro-reeksen naast elkaar vindt u bij [Doro telefoon](/doro-telefoon/). Meer over eenvoudige toestellen staat op [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/). Alle soorten naast elkaar vindt u in onze [gids over seniorentelefoons](/seniorentelefoons/).

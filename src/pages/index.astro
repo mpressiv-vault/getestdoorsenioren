@@ -5,7 +5,7 @@ import ArticleCards from '../components/ArticleCards.astro';
 import ProductImg from '../components/ProductImg.astro';
 import { getCollection } from 'astro:content';
 import home from '../data/home.json';
-import { allProducts, byId, datum, euro, iso, artikelBeeld, actieveHubs, hubUrl, hubVan, typeLabel, beeldVoor, kortType } from '../lib';
+import { allProducts, eerst, byId, datum, euro, iso, artikelBeeld, actieveHubs, hubUrl, hubVan, typeLabel, beeldVoor, kortType, prijsTekst } from '../lib';
 const all = (await getCollection('artikelen', (e) => !e.data.draft));
 const opDatum = [...all].sort((a, b) => +b.data.published - +a.data.published || +b.data.updated - +a.data.updated || a.data.order - b.data.order);
 // Hoofdverhaal: vast in home.json (seizoensstuk), anders het nieuwste koopadvies of de nieuwste gids uit het grootste onderwerp.
@@ -30,7 +30,7 @@ for (const e of all) {
   e.data.picks.forEach((pk: any) => telling.set(pk.product, (telling.get(pk.product) ?? 0) + 3));
   e.data.products.forEach((id: string) => telling.set(id, (telling.get(id) ?? 0) + 1));
 }
-const uitgelicht = [...allProducts].sort((a, b) => (telling.get(b.id) ?? 0) - (telling.get(a.id) ?? 0)).slice(0, 8);
+const uitgelicht = eerst([...allProducts].sort((a, b) => (telling.get(b.id) ?? 0) - (telling.get(a.id) ?? 0)), (p) => p.id).slice(0, 8);
 // Directe ingangen op het eerste scherm: elk onderwerp plus alle toestellen.
 const telArt = (n: number) => `${n} ${n === 1 ? 'artikel' : 'artikelen'}`;
 const ingangen = [
@@ -116,7 +116,7 @@ const leadBeeld = artikelBeeld(lead);
             <div class="pickcard-img"><ProductImg id={x.p.id} sizes="(max-width: 700px) 40vw, 220px" alt="" /></div>
             <p class="pickcard-sit">{x.situatie}</p>
             <h3 class="pickcard-naam"><a href={`/producten/${x.p.id}/`}>{x.p.naam}</a></h3>
-            <p class="pickcard-prijs"><span class="muted-s">vanaf</span> {euro(x.p.prijs?.laagste ?? x.p.prijs?.advies)}</p>
+            <p class="pickcard-prijs"><span class="muted-s">vanaf</span> {prijsTekst(x.p, x.p.prijs?.laagste ?? x.p.prijs?.advies)}</p>
           </li>
         ))}
       </ul>
@@ -140,7 +140,7 @@ const leadBeeld = artikelBeeld(lead);
             <div class="prodcard-img"><ProductImg id={p.id} sizes="(max-width: 700px) 45vw, 240px" alt="" /></div>
             <p class="kicker">{kortType(p)}</p>
             <h3 class="prodcard-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
-            <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+            <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {prijsTekst(p, p.prijs?.laagste ?? p.prijs?.advies)}</p>
           </li>
         ))}
       </ul>

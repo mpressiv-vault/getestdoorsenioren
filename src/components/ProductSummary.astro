@@ -1,9 +1,9 @@
 ---
-import { euro } from '../lib';
+import { euro, prijsTekst } from '../lib';
 import BuyButtons from './BuyButtons.astro';
 import PhoneIcon from './PhoneIcon.astro';
 import ProductImg from './ProductImg.astro';
-import { heeftBeeld } from '../lib';
+import { heeftBeeld, soortVan } from '../lib';
 interface Props { product: any; heading?: 'h2' | 'h3'; foto?: boolean }
 const { product: p, heading = 'h3', foto = true } = Astro.props;
 const H = heading;
@@ -11,10 +11,10 @@ const S = heading === 'h2' ? 'h3' : 'h4';
 ---
 <article class="psum" id={p.id}>
   <div class="psum-head">
-    {!foto ? null : heeftBeeld('studio', p.id) ? <ProductImg id={p.id} sizes="96px" alt="" /> : <PhoneIcon type={p.type} />}
+    {!foto ? null : heeftBeeld('studio', p.id) ? <ProductImg id={p.id} sizes="96px" alt="" /> : soortVan(p) ? null : <PhoneIcon type={p.type} />}
     <div>
       <H><a href={`/producten/${p.id}/`}>{p.naam}</a></H>
-      <p class="psum-meta">{p.type_label ?? p.type} · vanaf {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+      <p class="psum-meta">{p.type_label ?? p.type} · vanaf {prijsTekst(p, p.prijs?.laagste ?? p.prijs?.advies)}</p>
     </div>
   </div>
   {p.kort && <p>{p.kort}</p>}

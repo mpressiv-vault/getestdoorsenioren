@@ -1,7 +1,7 @@
 ---
 title: "Telefoon voor slechthorenden: luid, versterkt en geschikt voor een hoortoestel"
-seo_title: "Telefoon voor slechthorenden (2026): 8 toestellen vergeleken"
-description: "Een telefoon voor slechthorenden kiezen: vast of mobiel, gespreksversterking, M/T-waarde en Bluetooth naar het hoortoestel. Acht toestellen naast elkaar."
+seo_title: "Telefoon voor slechthorenden (2026): 9 toestellen vergeleken"
+description: "Een telefoon voor slechthorenden kiezen: vast of mobiel, gespreksversterking, M/T-waarde en Bluetooth naar het hoortoestel. Negen toestellen naast elkaar."
 type: vergelijking
 hub: telefoons
 primary_kw: "telefoon voor slechthorenden"
@@ -12,8 +12,11 @@ secondary_kws:
   - "telefoon met versterker"
   - "telefoon voor slechthorende ouderen"
   - "mobiele telefoon voor slechthorende ouderen"
-products: ["alecto-cw30", "gigaset-e720", "doro-leva-e22", "doro-leva-l20", "emporia-smart-8", "doro-aurora-a30", "apple-iphone-17e", "samsung-galaxy-a18"]
+products: ["alecto-cw30", "gigaset-e720", "doro-leva-e22", "doro-leva-l20", "emporia-smart-8", "doro-aurora-a30", "apple-iphone-17e", "samsung-galaxy-a18", "senifone-s1"]
 picks:
+  - situatie: "Voor familie die het volume op afstand hoger wil zetten"
+    product: "senifone-s1"
+    reden: "Een helper zet het volume van de S1 vanaf de eigen telefoon hoger in de Companion App, zonder langs te komen. Hoe luid hij kan, noemt Senifone niet, en ook geen hoortoestelklasse: wie met een hoortoestel belt, neemt beter een toestel met M4/T4."
   - situatie: "Vaste telefoon voor wie een versterkt gesprek wil"
     product: "alecto-cw30"
     reden: "Snoertelefoon met +24 dB gespreksversterking volgens Alecto, toonregeling en een knipperend bellampje."
@@ -38,6 +41,8 @@ faq:
   - q: "Wordt een telefoon voor slechthorenden vergoed?"
     a: "Mogelijk. Volgens Vilans kunt u een vergoeding aanvragen bij de gemeente via de Participatiewet, of bij het UWV via de WIA. Of uw vader of moeder er recht op heeft, beoordelen de gemeente of het UWV. Koop pas iets als zij toestemming geven, schrijft Vilans."
 sources:
+  - label: "Senifone, Companion App (locatie, batterijmelding, bètafase)"
+    url: "https://senifone.nl/pages/companion-app"
   - label: "Alecto CW30 productpagina (alectohome.nl)"
     url: "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
   - label: "Gigaset E720 productpagina (gigaset.com)"
@@ -77,7 +82,7 @@ sources:
   - label: "Vilans Hulpmiddelenwijzer: mobiele telefoon bij slechthorendheid"
     url: "https://www.hulpmiddelenwijzer.nl/hulpmiddelen/mobiele-telefoons-bij-slechthorendheid"
 published: 2026-11-04
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 order: 26
 changelog:
@@ -89,6 +94,8 @@ changelog:
     wat: "Hoortoestelwaarden nagekeken in de handleidingen van Doro: de Leva E10 en L10 hebben M3/T3, bij de L20 en L30 noemt de handleiding M3/T4. Daarom is de keuze voor een mobiel met toetsen nu de Doro Leva E22, waar ook de handleiding M4/T4 zegt. Antwoord over vergoeding volgt nu Vilans, en de handleidingen staan bij de bronnen. De handleiding van de Emporia SMART.7lite met Android 16 noemt M4/T4: nu negen toestellen met M4/T4, waarvan drie smartphones, en zes zonder waarde. Interne links naar nieuwe artikelen."
   - datum: 2026-12-01
     wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 25 mobiele telefoons, 10 met M4/T4, waarvan 4 smartphones. Bij vier Leva's geeft de productpagina een hogere klasse dan de handleiding."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor familie die het volume op afstand hoger wil zetten via de Companion App. Bij de S1 staat dat Senifone geen hoortoestelklasse en geen volume in dB noemt; voor bellen met een hoortoestel blijven de toestellen met M4/T4 de keuze. Telling in de beschrijving bijgewerkt naar negen toestellen."
 vergeleken_met:
   - url: "https://www.hulpmiddelenwijzer.nl/hulpmiddelen/mobiele-telefoons-bij-slechthorendheid"
     gelezen: 2026-11-23
@@ -110,7 +117,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Hoort uw vader of moeder de telefoon slecht? Dan zijn drie dingen belangrijk: hoe hard het gesprek klinkt, of de telefoon samenwerkt met het hoortoestel, en of een oproep ook te zien is. Voor thuis geeft de Alecto CW30 een flinke gespreksversterking. Voor onderweg passen de Doro Leva E22 en de Emporia SMART.8, allebei met hoortoestelwaarde M4/T4, ook volgens de handleiding.
+Hoort uw vader of moeder de telefoon slecht? Dan zijn drie dingen belangrijk: hoe hard het gesprek klinkt, of de telefoon samenwerkt met het hoortoestel, en of een oproep ook te zien is. Voor thuis geeft de Alecto CW30 een flinke gespreksversterking. Voor onderweg passen de Doro Leva E22 en de Emporia SMART.8, allebei met hoortoestelwaarde M4/T4, ook volgens de handleiding. Wilt u het volume op afstand kunnen bijstellen, kijk dan naar de Senifone S1; wie met een hoortoestel belt, neemt beter een toestel met M4/T4.
 
 Hieronder leest u waar u op let en per toestel voor wie het past. Een breder overzicht staat bij [alle seniorentelefoons](/seniorentelefoons/).
 
@@ -152,6 +159,16 @@ Draagt uw vader of moeder een hoortoestel en wilt u zekerheid? Kies dan een toes
 Een vaste telefoon geeft vaak het meeste geluid. De hoorn zit dicht op het oor en de toestellen zijn gemaakt om luid te zijn. Belt uw vader of moeder vooral thuis, dan is dat de eerste keuze.
 
 Een mobiele telefoon is handig buiten de deur. Kies dan een toestel met M4/T4, of met streaming naar het hoortoestel. Meer vaste toestellen vindt u op onze pagina over een [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
+
+## Senifone S1: voor familie die het volume op afstand bijstelt
+
+<div data-product="senifone-s1"></div>
+
+Staat het geluid te zacht, dan hoeft u niet langs te gaan. In de Companion App zet een helper het volume van de S1 hoger vanaf de eigen telefoon. Dat lost het horen niet op als het toestel zelf niet luid genoeg kan, en hoe luid dat is, noemt Senifone niet. De app is volgens Senifone nog in bèta, met één toestel per account.
+
+Voor het gesprek zelf is de S1 niet de zekere keus. Senifone noemt geen hoortoestelklasse en geen volume in dB; op de eigen site staat alleen dat veel hoortoestellen via Bluetooth koppelen. Wie met een hoortoestel belt, neemt daarom beter de Doro Leva E22 of de Emporia SMART.8, allebei met M4/T4.
+
+**Voor wie wel:** wie redelijk hoort zonder hoortoestel, met familie die het volume op afstand bijstelt. **Voor wie niet:** wie met een hoortoestel belt en zeker wil weten dat het samengaat.
 
 ## Alecto CW30: vaste telefoon met versterkt gesprek
 
@@ -218,10 +235,6 @@ De [Samsung Galaxy A18](/producten/samsung-galaxy-a18/) ondersteunt ASHA-streami
 **Past bij:** wie al een iPhone of Samsung gewend is en een hoortoestel met Bluetooth heeft.
 
 **Past minder bij:** wie een speciaal toestel met grote knoppen zoekt.
-
-## En de Senifone S1?
-
-De [Senifone S1](/senifone-s1/) noemen we hier niet als keuze. Senifone geeft geen hoortoestelwaarde en geen geluidsniveau. Op de site staat alleen dat veel hoortoestellen via Bluetooth koppelen. Dat is te weinig om hem aan te raden voor wie slecht hoort.
 
 ## Kan het ook met de telefoon die uw vader of moeder al heeft?
 

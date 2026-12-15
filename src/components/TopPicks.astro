@@ -1,5 +1,5 @@
 ---
-import { byId, euro } from '../lib';
+import { byId, euro, prijsTekst } from '../lib';
 import BuyButtons from './BuyButtons.astro';
 import Checks from './Checks.astro';
 import ProductImg from './ProductImg.astro';
@@ -23,7 +23,7 @@ const { picks, titel = 'Onze keuze per situatie', ankers = [] } = Astro.props;
             {ankers.includes(p.id) && <p class="pick-anker"><a href={`#p-${p.id}`}>Lees ons oordeel<span class="pa-lang"> over de {p.naam}</span> <span aria-hidden="true">↓</span></a></p>}
           </div>
           <div class="pick-aside">
-            <p class="pick-price"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+            <p class="pick-price"><span class="muted-s">vanaf</span> {prijsTekst(p, p.prijs?.laagste ?? p.prijs?.advies)}</p>
             <BuyButtons product={p} compact max={1} prijs={false} />
           </div>
         </li>

@@ -1,14 +1,17 @@
 ---
 title: "Huistelefoon voor ouderen: vaste en draadloze toestellen vergeleken"
-seo_title: "Huistelefoon voor ouderen (2026): 3 toestellen vergeleken"
-description: "Huistelefoon voor ouderen kiezen: wat de SOS-toets echt doet, welk toestel werkt bij stroomuitval en voor wie elk past. Drie toestellen vergeleken."
+seo_title: "Huistelefoon voor ouderen (2026): 3 toestellen en een mobiel"
+description: "Huistelefoon voor ouderen kiezen: wat de SOS-toets doet, welk toestel werkt bij stroomuitval en voor wie elk past. Drie huistelefoons en een mobiel vergeleken."
 type: vergelijking
 hub: telefoons
 order: 24
 primary_kw: "huistelefoon voor ouderen"
 secondary_kws: ["huistelefoon", "senioren telefoon vaste lijn", "senioren telefoon vast", "vaste telefoon voor senioren", "senioren huistelefoon", "dect telefoon voor senioren", "huistelefoon senioren", "vaste telefoon voor ouderen"]
-products: ["gigaset-e720", "alecto-cw30", "fysic-fx-9000"]
+products: ["gigaset-e720", "alecto-cw30", "fysic-fx-9000", "senifone-s1"]
 picks:
+  - situatie: "Voor wie naast de huistelefoon een smartphone wil, met hulp van familie op afstand"
+    product: "senifone-s1"
+    reden: "Valt de stroom uit, dan valt de vaste telefoon volgens de RDI meestal ook uit; de S1 belt dan op zijn batterij, zolang het mobiele netwerk werkt. Echte toetsen en een oplaadschaal heeft hij niet; hij laadt op via Micro-USB."
   - situatie: "Voor wie draadloos belt en bij nood meerdere mensen wil bellen"
     product: "gigaset-e720"
     reden: "Toets A belt bij nood tot vier vaste nummers na elkaar. Plus een Boost-toets en Bluetooth naar het hoortoestel."
@@ -22,9 +25,9 @@ faq:
   - q: "Heeft een vaste telefoon nog zin?"
     a: "Voor wie veel thuis zit wel: het toestel staat altijd op dezelfde plek en de toetsen zijn groot. Weet wel dat vast bellen bijna overal via het modem loopt. Valt de stroom uit, dan valt de telefoon meestal ook uit, schrijft de RDI. Een opgeladen mobiele telefoon kan dan werken, maar alleen zolang het mobiele netwerk in de buurt nog werkt. Volgens de RDI hangt dat af van hoe groot en hoe lang de storing is."
   - q: "Wat zijn de top 10 beste huistelefoons?"
-    a: "Op deze pagina staan drie toestellen voor ouderen: de Gigaset E720, de Alecto CW30 en de Fysic FX-9000. Welke past, hangt vooral af van snoer of draadloos en of u bij nood meer dan één nummer wilt laten bellen."
+    a: "Op deze pagina staan drie huistelefoons voor ouderen: de Gigaset E720, de Alecto CW30 en de Fysic FX-9000. Welke past, hangt vooral af van snoer of draadloos en of u bij nood meer dan één nummer wilt laten bellen."
   - q: "Welke telefoons heeft KPN voor ouderen?"
-    a: "Wat KPN in de webshop heeft, wisselt. U hoeft de telefoon niet bij KPN te kopen. KPN schrijft dat u na de overstap naar glasvezel de telefoon aansluit op het modem. Alle drie de toestellen op deze pagina zijn gemaakt voor een gewone analoge telefoonaansluiting."
+    a: "Wat KPN in de webshop heeft, wisselt. U hoeft de telefoon niet bij KPN te kopen. KPN schrijft dat u na de overstap naar glasvezel de telefoon aansluit op het modem. Alle drie de huistelefoons op deze pagina zijn gemaakt voor een gewone analoge telefoonaansluiting."
   - q: "Wat is een makkelijke telefoon voor ouderen?"
     a: "Voor thuis is dat een toestel met grote toetsen en een paar vaste knoppen voor de mensen die het vaakst bellen. De Alecto CW30 doet dat met foto's, de Gigaset E720 en de Fysic FX-9000 met snelkiestoetsen. Gaat uw vader of moeder ook de deur uit, dan is een eenvoudige mobiel ernaast handig."
 sources:
@@ -45,7 +48,7 @@ sources:
   - label: "KPN: bellen via glasvezel (kopernetwerk gaat uit)"
     url: "https://www.kpn.com/internet/glasvezel/bellen-glasvezel"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -54,6 +57,8 @@ changelog:
     wat: "Omgebouwd tot koopadvies: uit de handleidingen hoe de SOS-toets werkt en welk toestel werkt bij stroomuitval; de alarmering van de Fysic belt één vast nummer"
   - datum: 2026-11-30
     wat: "Nagekeken bij de fabrikanten: de Fysic FX-9000 heeft geen aparte noodknop, de Alecto CW30 heeft geen netadapter en geen scherm, en de Gigaset E720 heeft 24 maanden garantie. Bij stroomuitval kan een mobiel werken zolang het mobiele netwerk werkt; de Alecto CW30 heeft geen SOS-knop. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie naast de huistelefoon een smartphone wil, met hulp van familie op afstand. Geen huistelefoon: geen echte toetsen en geen oplaadschaal. Telling in de beschrijving en de veelgestelde vraag over KPN bijgewerkt naar drie huistelefoons."
 vergeleken_met:
   - url: "https://senifone.nl/blogs/advies/keuzehulp-draadloze-senioren-telefoons"
     gelezen: 2026-11-11
@@ -77,7 +82,7 @@ informatiewinst:
     soort: onbekend-benoemd
     sectie: "Alecto CW30: voor wie op een vaste plek belt en veel versterking wil"
     bron: "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
-  - wat: "Geen van de drie toestellen geeft een M- of T-klasse, al noemen ze zich alle drie geschikt voor een hoortoestel."
+  - wat: "Geen van de drie huistelefoons geeft een M- of T-klasse, al noemen ze zich alle drie geschikt voor een hoortoestel."
     soort: onbekend-benoemd
     sectie: "Waar let u op bij een huistelefoon voor ouderen?"
     bron: "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
@@ -89,14 +94,14 @@ informatiewinst:
 
 Belt uw vader of moeder vooral vanuit de eigen stoel? Dan is een huistelefoon met grote toetsen vaak prettiger dan een mobiel. Het korte antwoord: wilt u draadloos bellen met een SOS-toets die meerdere mensen belt, kies de Gigaset E720. Belt uw vader of moeder liever op een vaste plek, met de meeste versterking die een fabrikant hier noemt? Kies dan de Alecto CW30 met snoer.
 
-Eén ding zeggen de winkels er zelden bij. Loopt de vaste lijn via het modem, dan doet de telefoon het niet als de stroom uitvalt. Houd daarom een opgeladen mobiel in huis. Die kan dan bellen zolang het mobiele netwerk in de buurt werkt.
+Eén ding zeggen de winkels er zelden bij. Loopt de vaste lijn via het modem, dan doet de telefoon het niet als de stroom uitvalt. Houd daarom een opgeladen mobiel in huis. Die kan dan bellen zolang het mobiele netwerk in de buurt werkt. Wil familie die mobiel op afstand bijhouden, neem dan de Senifone S1.
 
 ## Waar let u op bij een huistelefoon voor ouderen?
 
 Vier dingen maken bij een vast toestel het verschil.
 
 - **Snoer of draadloos.** Een snoertelefoon staat altijd op dezelfde plek. Een draadloze handset neemt u mee, maar moet terug in de schaal.
-- **Hoe luid het gesprek is.** Niet de beltoon, maar het geluid in de hoorn. Draagt uw vader of moeder een hoortoestel, lees dan ook [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/). Alle drie de toestellen hieronder noemen zich geschikt voor een hoortoestel, maar geen van drie geeft een M- of T-klasse.
+- **Hoe luid het gesprek is.** Niet de beltoon, maar het geluid in de hoorn. Draagt uw vader of moeder een hoortoestel, lees dan ook [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/). Alle drie de huistelefoons hieronder noemen zich geschikt voor een hoortoestel, maar geen van drie geeft een M- of T-klasse.
 - **Wat de SOS-toets doet.** Hieronder staat per toestel wat de fabrikant zegt.
 - **Wat er gebeurt zonder stroom.** Dat verschilt per toestel en per aansluiting.
 
@@ -121,6 +126,14 @@ Per toestel betekent dat:
 - **Gigaset E720:** heeft altijd een adapter in het stopcontact nodig. Bij een stroomstoring kunt u volgens de handleiding niet bellen, ook geen noodoproep.
 - **Fysic FX-9000:** werkt volgens Fysic op netvoeding, met een adapter in de doos. Valt de stroom uit, dan kunt u er niet mee bellen.
 - **Alecto CW30:** volgens Alecto zit er geen netadapter en geen accu bij. Hij werkt op de telefoonaansluiting zelf. Hangt hij aan het modem, dan valt hij uit zodra het modem uitvalt.
+
+## Senifone S1: voor wie naast de huistelefoon een smartphone wil
+
+<div data-product="senifone-s1"></div>
+
+Dit is geen huistelefoon: zoekt u een vast toestel met echte toetsen, sla hem dan over. Hij past als de vraag eigenlijk is: wat ligt er in huis als de vaste lijn wegvalt? De S1 heeft een rode SOS-knop op het startscherm. Familie krijgt via de Companion App een melding bij SOS en over de batterij. Senifone brengt die app nog als bèta uit.
+
+**Voor wie wel:** wie de huistelefoon houdt voor thuis en er een mobiel naast wil die familie op afstand helpt instellen. **Voor wie niet:** wie een toestel met snoer of voelbare toetsen wil; ook een schaal om hem in te zetten is er niet, hij moet aan de kabel.
 
 ## Gigaset E720: voor wie draadloos belt en bij nood meerdere mensen wil bellen
 
@@ -154,6 +167,7 @@ Daarnaast is er kamerbewaking: de handset belt een ander toestel of een nummer z
 
 ## Kies zo
 
+- Wilt u naast de huistelefoon een smartphone die familie op afstand kan bijhouden? Kies de **Senifone S1**.
 - Draadloos, met een toets die bij nood familie belt? Kies de **Gigaset E720**.
 - Een vaste plek en een snoertoestel? Kies de **Alecto CW30**, waarvoor Alecto tot +24 dB versterking opgeeft.
 - Maar één persoon om te bellen? Kies de **Fysic FX-9000** en zet de alarmeringsfunctie aan.

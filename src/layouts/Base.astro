@@ -3,7 +3,7 @@ import Head from '../components/Head.astro';
 import Logo from '../components/Logo.astro';
 import site from '../data/site.json';
 import { getCollection } from 'astro:content';
-import { actieveHubs, hubUrl, allProducts } from '../lib';
+import { actieveHubs, hubUrl, allProducts, telefoons } from '../lib';
 import '@fontsource/atkinson-hyperlegible-next/400.css';
 import '@fontsource/atkinson-hyperlegible-next/700.css';
 import '@fontsource-variable/source-serif-4/wght.css';
@@ -24,7 +24,7 @@ const subnav = huidig ? (huidig.menu?.filter((m) => bestaat(m.href)) ?? [{ label
 // Navigatielabels zeggen wat je er doet: kiezen (koopadvies) of een toestel opzoeken (productoverzicht).
 const vast = [
   { label: 'Alle artikelen', href: '/artikelen/' },
-  { label: `Alle ${allProducts.length} toestellen`, href: '/producten/' },
+  { label: `Alle ${telefoons.length} toestellen`, href: '/producten/' },
 ];
 const over = [
   { label: 'Over ons', href: '/over-ons/' },

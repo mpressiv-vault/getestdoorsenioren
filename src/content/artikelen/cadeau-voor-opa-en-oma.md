@@ -10,12 +10,12 @@ primary_kw: "cadeau voor opa en oma"
 secondary_kws: ["kerstcadeau opa en oma", "cadeau oma", "cadeau opa", "cadeau voor oma 80 jaar", "sinterklaascadeau opa en oma", "telefoon cadeau opa", "telefoon cadeau oma"]
 products: ["emporia-smart-8", "senifone-s1", "doro-leva-e22", "gigaset-e720", "doro-aurora-a30", "emporia-simplicityglam-4g"]
 picks:
-  - situatie: "Voor wie wil videobellen met de kleinkinderen"
-    product: "emporia-smart-8"
-    reden: "De hoogste opgegeven voorcamera van onze seniorensmartphones, een groot scherm en hoortoestelklasse M4/T4. De stekker zit niet in de doos: kijk of een lader in huis past."
   - situatie: "Voor wie al een smartphone heeft, maar die te ingewikkeld vindt"
     product: "senifone-s1"
     reden: "Een vast startscherm met grote knoppen. Na het geven kan familie via de Companion App contacten en instellingen op afstand regelen."
+  - situatie: "Voor wie wil videobellen met de kleinkinderen"
+    product: "emporia-smart-8"
+    reden: "De hoogste opgegeven voorcamera van onze seniorensmartphones, een groot scherm en hoortoestelklasse M4/T4. De stekker zit niet in de doos: kijk of een lader in huis past."
   - situatie: "Voor wie alleen wil bellen"
     product: "doro-leva-e22"
     reden: "Een klaptelefoon met oplaadschaal in de doos en klasse M4/T4. Contacten van de oude simkaart zet u er via het menu op."
@@ -67,13 +67,15 @@ sources:
   - label: "Emporia SIMPLICITYglam.4G, productpagina Emporia"
     url: "https://www.emporia.eu/nl-nl/products/simplicityglam-4g"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 25 mobiele telefoons, bij 12 een oplaadschaal in de doos (de oude telling van 10 klopte niet meer), bij 1 een bevestigde stekker voor het stopcontact. Bij de Emporia SMART.7lite gaat het om de handleiding van de huidige versie."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor wie al een smartphone heeft maar die te ingewikkeld vindt. Kort antwoord, volgorde van de toestellen en de beslisboom daarop aangepast."
 vergeleken_met:
   - url: "https://www.oudersvannu.nl/producten/speelgoed/15x-cadeaus-om-opa-en-oma-te-bedanken-voor-alles-wat-ze-doen"
     gelezen: 2026-11-30
@@ -105,7 +107,7 @@ informatiewinst:
 
 Wilt u iets persoonlijks geven? Schrijf een kaartje met een herinnering, neem iets zelfgebakkens mee of spreek een middag af om samen naar de markt te gaan. In het Ouderenpanel van het Nationaal Ouderenfonds noemen 55-plussers een kaartje, af en toe bellen, een appje met een foto en samen koffie drinken. Dat staat in het Verbindingsboekje van het Ouderenfonds uit 2024.
 
-Op deze pagina gaat het verder over één soort cadeau: een telefoon. Die past als hij iets oplost wat nu niet lukt. Wil uw vader of moeder de kleinkinderen zien, kies dan de Emporia SMART.8. Wil hij of zij alleen bellen, dan is de Doro Leva E22 genoeg.
+Op deze pagina gaat het verder over één soort cadeau: een telefoon. Die past als hij iets oplost wat nu niet lukt. Raakt uw vader of moeder de weg kwijt op de huidige smartphone, kies dan de Senifone S1, en help daarna op afstand. Wil hij of zij vooral de kleinkinderen zien, kies dan de Emporia SMART.8. Wil hij of zij alleen bellen, dan is de Doro Leva E22 genoeg.
 
 ## Welk cadeau past bij opa en oma?
 
@@ -143,16 +145,6 @@ Wat er bij de 25 mobiele telefoons in ons overzicht in de doos zit, verschilt op
 
 Ontbreekt de stekker, kijk dan eerst of een lader die al in huis is past. Past die niet, koop dan een losse. De SMART.8 vraagt volgens de handleiding een USB-C-stekker van minimaal 15 watt.
 
-## Emporia SMART.8: voor wie wil videobellen met de kleinkinderen
-
-<div data-product="emporia-smart-8"></div>
-
-Wonen de kleinkinderen ver weg, dan telt de camera aan de voorkant. Daarmee ziet oma de kinderen, en zij haar. Emporia geeft de SMART.8 een voorcamera van 32 MP, de hoogste waarde in ons overzicht van seniorensmartphones. Het scherm is groot genoeg om een gezicht goed te zien.
-
-Draagt opa een hoortoestel, dan helpt de klasse M4/T4. Dat is de hoogste klasse voor gebruik met een hoortoestel. Ondersteunt het hoortoestel ASHA, een techniek van Android, dan gaat het geluid er ook rechtstreeks naartoe. Vraag de audicien of dat zo is. Let op bij het geven: de stekker zit niet in de doos, en draadloos opladen werkt alleen met een los laadstation.
-
-**Voor wie wel:** wie de familie wil zien en een hoortoestel draagt. **Voor wie niet:** wie wil dat familie nu al op afstand meekijkt. Emporia kondigt daarvoor de app Xplora Senior aan, vanaf 4 december 2026.
-
 ## Senifone S1: voor wie al een smartphone heeft, maar die te ingewikkeld vindt
 
 <div data-product="senifone-s1"></div>
@@ -162,6 +154,16 @@ Heeft uw moeder een gewone smartphone en raakt ze de weg kwijt in menu's? Dan lo
 Het echte cadeau zit in wat erna komt. Met de Companion App regelt u vanaf uw eigen telefoon contacten en instellingen. Komt er in januari een nieuw nummer bij, dan hoeft u niet langs te gaan. De app toont ook live waar de telefoon is. Spreek samen af of dat gewenst is.
 
 **Voor wie wel:** familie die verder weg woont en wil blijven helpen. **Voor wie niet:** wie een hoortoestel draagt; Senifone noemt geen hoortoestelklasse.
+
+## Emporia SMART.8: voor wie wil videobellen met de kleinkinderen
+
+<div data-product="emporia-smart-8"></div>
+
+Wonen de kleinkinderen ver weg, dan telt de camera aan de voorkant. Daarmee ziet oma de kinderen, en zij haar. Emporia geeft de SMART.8 een voorcamera van 32 MP, de hoogste waarde in ons overzicht van seniorensmartphones. Het scherm is groot genoeg om een gezicht goed te zien.
+
+Draagt opa een hoortoestel, dan helpt de klasse M4/T4. Dat is de hoogste klasse voor gebruik met een hoortoestel. Ondersteunt het hoortoestel ASHA, een techniek van Android, dan gaat het geluid er ook rechtstreeks naartoe. Vraag de audicien of dat zo is. Let op bij het geven: de stekker zit niet in de doos, en draadloos opladen werkt alleen met een los laadstation.
+
+**Voor wie wel:** wie de familie wil zien en een hoortoestel draagt. **Voor wie niet:** wie wil dat familie nu al op afstand meekijkt. Emporia kondigt daarvoor de app Xplora Senior aan, vanaf 4 december 2026.
 
 ## Doro Leva E22: voor wie alleen wil bellen
 
@@ -221,8 +223,8 @@ Valt de 14e dag in een weekend of op een feestdag? Dan loopt de bedenktijd volge
 
 ## Kies zo
 
-- Wil opa of oma de kleinkinderen zien? Kies de **Emporia SMART.8**.
 - Raakt uw vader of moeder de weg kwijt op de huidige smartphone? Kies de **Senifone S1**, en help daarna op afstand.
+- Wil opa of oma de kleinkinderen zien? Kies de **Emporia SMART.8**.
 - Wil opa of oma alleen bellen? Kies de **Doro Leva E22**.
 - Bellen opa en oma vooral samen thuis via de vaste lijn, en hoort een van beiden slecht? Kies de **Gigaset E720**.
 - Werkt de oude telefoon prima? Geef dan geen nieuwe, maar tijd: een middag samen, of samen de telefoon instellen.

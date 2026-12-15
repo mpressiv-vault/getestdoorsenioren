@@ -1,13 +1,14 @@
 ---
 // Koopadvies-blok per product: beeld, oordeel, kerngegevens, winkels. Alles uit products.json.
-import { byId, euro, yesNo, heeftBeeld, beheer } from '../lib';
+import { byId, euro, yesNo, heeftBeeld, beheer, prijsTekst, soortVan, veldWaarde } from '../lib';
 import ProductImg from './ProductImg.astro';
 import BuyButtons from './BuyButtons.astro';
 interface Props { ids: string[]; situatie?: string; nr?: number }
 const { ids, situatie, nr } = Astro.props;
 const [hoofd, ...rest] = ids.map(byId).filter(Boolean) as any[];
 const o = { plus: hoofd?.sterk, min: hoofd?.zwak };
-const specs: [string, string][] = hoofd ? [
+const soort = soortVan(hoofd);
+const specs: [string, string][] = soort ? soort.velden.slice(0, 6).map((v) => [v.label, veldWaarde(hoofd, v)]) : hoofd ? [
   ['Scherm', hoofd.scherm_inch ? `${String(hoofd.scherm_inch).replace('.', ',')} inch` : 'Onbekend'],
   ['Accu', hoofd.batterij_mah ? `${hoofd.batterij_mah} mAh` : 'Onbekend'],
   ['SOS-knop', yesNo(hoofd.sos_knop)],
@@ -27,7 +28,7 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
         {situatie && <p class="pick-sit">{nr && <span class="pick-nr" aria-hidden="true">{nr}</span>}{situatie}</p>}
         <p class="pblok-naam">{hoofd.naam}</p>
         <p class="pblok-type">{hoofd.type_label ?? hoofd.type}</p>
-        <p class="pblok-prijs"><span class="muted-s">vanaf</span> {euro(hoofd.prijs?.laagste ?? hoofd.prijs?.advies)}</p>
+        <p class="pblok-prijs"><span class="muted-s">vanaf</span> {prijsTekst(hoofd, hoofd.prijs?.laagste ?? hoofd.prijs?.advies)}</p>
         <BuyButtons product={hoofd} max={1} prijs={false} compact />
       </div>
     </div>
@@ -47,7 +48,7 @@ const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee
       <div class="pblok-serie">
         <p class="sub">Ook in deze serie</p>
         <ul>{rest.map((p) => (
-          <li><a href={`/producten/${p.id}/`}><ProductImg id={p.id} sizes="80px" alt="" /><span class="ps-naam">{p.naam}</span><span class="ps-prijs">vanaf {euro(p.prijs?.laagste ?? p.prijs?.advies)}</span></a></li>
+          <li><a href={`/producten/${p.id}/`}><ProductImg id={p.id} sizes="80px" alt="" /><span class="ps-naam">{p.naam}</span><span class="ps-prijs">vanaf {prijsTekst(p, p.prijs?.laagste ?? p.prijs?.advies)}</span></a></li>
         ))}</ul>
       </div>
     )}

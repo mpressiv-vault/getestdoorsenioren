@@ -8,8 +8,11 @@ order: 24
 hero: "emporia-simplicity-lte"
 primary_kw: "telefoons met grote toetsen"
 secondary_kws: ["telefoon met grote toetsen", "mobiele telefoon met grote toetsen", "huistelefoon met grote toetsen", "seniorentelefoon grote toetsen"]
-products: ["emporia-simplicity-lte", "emporia-simplicityglam-4g", "doro-leva-e10", "gigaset-e720", "alecto-cw30", "fysic-fx-9000", "doro-leva-x10", "doro-aurora-a20"]
+products: ["emporia-simplicity-lte", "emporia-simplicityglam-4g", "doro-leva-e10", "gigaset-e720", "alecto-cw30", "fysic-fx-9000", "doro-leva-x10", "doro-aurora-a20", "senifone-s1"]
 picks:
+  - situatie: "Voor wie liever op een gezicht tikt dan een nummer intoetst, met familie die de contacten op afstand bijhoudt"
+    product: "senifone-s1"
+    reden: "Voelbare toetsen heeft de S1 niet: u tikt op de foto van een contact op het startscherm. Die contacten zet familie op afstand klaar in de Companion App, die volgens Senifone nog een bèta is."
   - situatie: "Mobiel, voor wie de toetsen wil zien en voelen"
     product: "emporia-simplicity-lte"
     reden: "Volgens Emporia extra groot, verhoogd en verlicht, met drie snelkeuzetoetsen. Het scherm is wel klein."
@@ -59,13 +62,15 @@ sources:
   - label: "MediaMarkt: beste seniorensmartphone en -gsm (Doro Leva L10)"
     url: "https://www.mediamarkt.nl/nl/content/telefonie-wearables/smartphones/beste-seniorensmartphone-gsm"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "De TTfone TT970 toegevoegd: na de Doro Aurora A20 de tweede smartphone met een cijferblok met echte toetsen. Nu 6 toestellen met verlichte toetsen."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie liever op een gezicht tikt dan een nummer intoetst, met familie die de contacten op afstand bijhoudt. Hij heeft geen fysieke toetsen, wel contactfoto's op het startscherm. Bij wat we niet aanraden staat nu alleen de Samsung Galaxy A18."
 vergeleken_met:
   - url: "https://www.belsimpel.nl/info/dossiers/senioren-telefoons"
     gelezen: 2026-11-30
@@ -95,7 +100,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Een telefoon met grote toetsen is er mobiel en vast. Mobiel kiest u voor wie ook buiten de deur belt: Emporia beschrijft de toetsen van de SIMPLICITY-LTE als extra groot, verhoogd en verlicht. Thuis is de Gigaset E720 de makkelijkste voor wie slecht ziet, want hij leest de cijfers voor. Wie liever helemaal geen nummer intoetst, kiest de Alecto CW30 met fototoetsen.
+Een telefoon met grote toetsen is er mobiel en vast. Mobiel kiest u voor wie ook buiten de deur belt: Emporia beschrijft de toetsen van de SIMPLICITY-LTE als extra groot, verhoogd en verlicht. Thuis is de Gigaset E720 de makkelijkste voor wie slecht ziet, want hij leest de cijfers voor. Wie liever helemaal geen nummer intoetst, kiest de Alecto CW30 met fototoetsen. Tikt uw vader of moeder liever op een foto dan op een cijfer? De Senifone S1 heeft grote knoppen op het scherm in plaats van toetsen.
 
 ## Wat zeggen de fabrikanten over hun toetsen?
 
@@ -131,6 +136,14 @@ Dit staat in de handleidingen.
 - **Doro Leva E10, L10, E22 en L30.** Kies bij de toetstoon voor Pratende toetsen. De telefoon bevestigt dan elke toets met een stem. De Leva X10 heeft die stand volgens zijn handleiding niet.
 - **Gigaset E720.** Onder Toegankelijkheid zet u "Gesproken toets." aan; dan leest hij de cijfers voor bij het intoetsen. Voor namen moet familie eerst werk doen: bij elk contact spreekt u via Opties, Frase de naam in. Met nummerweergave en Beller voorlezen hoort u de naam die u voor die beller hebt ingesproken. Zonder opname hoort u het meegestuurde nummer. Met Contacten oplezen hoort hij de ingesproken namen bij het bladeren door het telefoonboek.
 - **Emporia.** De handleidingen van de SIMPLICITY-LTE en de glam noemen alleen gewone toetstonen.
+
+## Senifone S1: voor wie liever een smartphone wil dan een telefoon met toetsen
+
+<div data-product="senifone-s1"></div>
+
+Zoekt u een toets die u voelt, dan heeft de S1 die niet. Hij past wel als het intoetsen zelf het probleem is. Op het startscherm staan contacten met een foto: u tikt op een gezicht om te bellen. Familie kan die contacten op afstand beheren via de Companion App.
+
+**Voor wie wel:** wie geen nummers meer intoetst, een paar vaste mensen belt en ook WhatsApp wil. **Voor wie niet:** wie met stramme vingers of in het donker een echte toets wil vinden; kies dan de Emporia SIMPLICITY-LTE of een Doro Leva.
 
 ## Emporia SIMPLICITY-LTE: mobiel, voor wie de toetsen wil zien en voelen
 
@@ -181,11 +194,12 @@ Het is een telefoon met snoer, dus zonder accu die leeg raakt. Verlichte toetsen
 
 ## Wat we niet aanraden voor grote toetsen
 
-- **Smartphones zonder klep, zoals de Senifone S1 of de Samsung Galaxy A18.** De toetsen staan op het scherm. U kunt ze groter zetten, maar u voelt ze niet.
+- **Gewone smartphones zonder klep, zoals de Samsung Galaxy A18.** De toetsen staan op het scherm, en een vast startscherm met contactfoto's ontbreekt.
 - **HMD 3210 4G:** een compacte telefoon zonder seniorenfuncties; een noodknop of hoortoestelklasse noemt HMD niet.
 
 ## Kies zo
 
+- Liever een smartphone, en mogen de knoppen op het scherm staan? Kies de **Senifone S1**.
 - Belt uw vader of moeder ook buiten de deur en wil hij of zij de toetsen voelen? Kies de **Emporia SIMPLICITY-LTE**, of de **glam** als klapmodel.
 - Mobiel, en is het schermpje het probleem? Kies de **Doro Leva E10** en zet Pratende toetsen aan.
 - Thuis, en ziet hij of zij slecht? Kies de **Gigaset E720**.

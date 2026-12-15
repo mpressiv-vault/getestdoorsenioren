@@ -12,7 +12,7 @@ secondary_kws:
   - "beste seniorentelefoon consumentenbond"
   - "seniorentelefoon vergelijken"
 hero: "samsung-galaxy-a17-5g"
-products: ["samsung-galaxy-a17-5g", "apple-iphone-17e", "doro-leva-l30", "doro-aurora-a30"]
+products: ["samsung-galaxy-a17-5g", "apple-iphone-17e", "doro-leva-l30", "doro-aurora-a30", "senifone-s1"]
 faq:
   - q: "Heeft de Consumentenbond seniorentelefoons getest?"
     a: "Niet als aparte groep. De oude keuzehulp voor senioren stuurt u op 30 november 2026 door naar de algemene smartphonepagina. Daar staan vooral de grote merken. Doro, Emporia en Senifone staan op die datum niet in de vergelijker."
@@ -48,13 +48,15 @@ sources:
   - label: "Doro Aurora A30, handleiding (Doro Secure Button)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_aurora_a30_nl_v12_r23900_ua.pdf"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Aantal toestellen bijgewerkt naar 28 na de toevoeging van de TTfone TT970; die hebben we niet bij de Consumentenbond opgezocht."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd aan de vergelijkingstabel"
 vergeleken_met:
   - url: "https://www.consumentenbond.nl/smartphone/beste"
     gelezen: 2026-11-30

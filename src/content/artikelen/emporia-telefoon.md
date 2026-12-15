@@ -8,8 +8,11 @@ order: 31
 hero: "emporia-joy-lte"
 primary_kw: "emporia telefoon"
 secondary_kws: ["emporia seniorentelefoon", "emporia smartphone", "emporia klaptelefoon"]
-products: ["emporia-smart-8", "emporia-smart-7lite", "emporia-simplicityglam-4g", "emporia-joy-lte", "emporia-simplicity-lte"]
+products: ["emporia-smart-8", "emporia-smart-7lite", "emporia-simplicityglam-4g", "emporia-joy-lte", "emporia-simplicity-lte", "senifone-s1"]
 picks:
+  - situatie: "Voor wie geen Emporia hoeft en familie contacten en volume op afstand laat aanpassen"
+    product: "senifone-s1"
+    reden: "Familie past vanaf de eigen telefoon contacten en volume aan in de Companion App, een app die Senifone nog bèta noemt. Senifone noemt geen hoortoestelklasse, terwijl alle vijf Emporia's M4/T4 hebben."
   - situatie: "Voor wie wil appen en een hoortoestel draagt"
     product: "emporia-smart-8"
     reden: "Groot OLED-scherm, klasse M4/T4 volgens de handleiding en ASHA: het geluid gaat rechtstreeks naar een geschikt hoortoestel."
@@ -32,7 +35,7 @@ faq:
   - q: "Hoe lang is de garantie op een Emporia?"
     a: "Twee jaar op het toestel, maar zes maanden op de accu. Bij de SMART.8 zit er volgens de gegevens twaalf maanden displaygarantie bij."
   - q: "Kan familie een Emporia op afstand instellen?"
-    a: "Op 30 november 2026 nog niet. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan, vanaf 4 december 2026. Daarmee ziet familie het scherm van uw ouder en helpt mee, en kan uw ouder de plek delen. Of familie er ook zelf instellingen mee kan wijzigen, zegt Emporia niet. Voor de andere vier noemt Emporia geen app. Wilt u nu al op afstand helpen, dan is een Doro Aurora of de Senifone S1 een betere keus."
+    a: "De handleidingen van Emporia beschrijven het niet. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan, vanaf 4 december 2026. Daarmee ziet familie het scherm van uw ouder en helpt mee, en kan uw ouder de plek delen. Of familie er ook zelf instellingen mee kan wijzigen, zegt Emporia niet. Voor de andere vier noemt Emporia geen app. Senifone beschrijft bij de S1 dat familie contacten en volume op afstand aanpast; Doro noemt bij de Aurora's basisinstellingen via Response by Doro."
 sources:
   - label: "Emporia SMART.8, handleiding NL (noodoproepfunctie, inhoud verpakking, HAC, ASHA)"
     url: "https://www.emporiamobile.com/cdn/shop/files/E8.5G.v1_BDA-V1_11803-NED_WEB.pdf"
@@ -50,16 +53,20 @@ sources:
     url: "https://www.emporiamobile.com/cdn/shop/files/V27.LTE.v3_BDA-V7_55816-NED.pdf"
   - label: "Emporia, uitleg noodoproepfunctie (coördinaten als het toestel dat technisch kan)"
     url: "https://www.emporiamobile.com/nl-nl/pages/emporia-noodoproep"
+  - label: "Senifone, Companion App (contacten en volume op afstand, bètafase)"
+    url: "https://senifone.nl/pages/companion-app"
   - label: "Emporia, Xplora Senior voor de SMART.8 (aangekondigd vanaf 4 december 2026)"
     url: "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
   - label: "MediaMarkt, beste seniorensmartphone en -gsm (claim over openklappen en opnemen)"
     url: "https://www.mediamarkt.nl/nl/content/telefonie-wearables/smartphones/beste-seniorensmartphone-gsm"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie geen Emporia hoeft en familie contacten en volume op afstand laat aanpassen, met de ontbrekende hoortoestelklasse als nadeel. Ook in het korte antwoord en in Kies zo. Xplora Senior voor de SMART.8 beschreven zoals Emporia hem aankondigt."
 vergeleken_met:
   - url: "https://www.nieuwemobiel.nl/telefoons/emporia"
     gelezen: 2026-11-30
@@ -91,7 +98,7 @@ informatiewinst:
 
 Emporia is een Oostenrijks merk met vijf telefoons in ons overzicht: twee smartphones en drie toestellen met toetsen. Het korte antwoord: wil uw vader of moeder appen en draagt hij of zij een hoortoestel, kies dan de SMART.8. Wil uw ouder alleen bellen, dan is de SIMPLICITYglam.4G het klapmodel met de duidelijkste toetsen.
 
-Een app waarmee familie op afstand helpt, heeft Emporia op 30 november 2026 nog niet. Voor de SMART.8 is die aangekondigd vanaf 4 december.
+Hulp op afstand staat in geen van de Emporia-handleidingen. Voor de SMART.8 kondigt Emporia de app Xplora Senior aan vanaf 4 december 2026, maar of familie daarmee instellingen kan wijzigen, zegt Emporia niet. Wil de familie zelf contacten en volume op afstand aanpassen, dan is de Senifone S1 de keuze.
 
 ## Wat hebben de vijf Emporia's wel en niet?
 
@@ -134,6 +141,14 @@ Bij Emporia tellen vier punten het zwaarst:
 - **Hoe laadt hij op?** Volgens de handleidingen zit bij vier van de vijf een tafellader of oplaadstation in de doos. Bij de SMART.8 zit geen station. U laadt hem op met een kabel of een losse draadloze lader.
 - **Hoe lang gaat hij mee?** De accu kunt u wisselen, en de SMART.7lite krijgt volgens Emporia vijf grote Android-updates.
 
+## Senifone S1: voor wie geen Emporia hoeft en familie instellingen op afstand laat regelen
+
+<div data-product="senifone-s1"></div>
+
+Volgens de handleidingen stelt de familie een Emporia in op het toestel zelf, bij uw ouder thuis. Bij de S1 kan dat ook vanaf de eigen telefoon, met de Companion App: een contact erbij, het volume hoger of een veilige zone instellen. Senifone zegt dat die app nog in de bètafase zit; u koppelt er voorlopig één S1 aan. Wat u daarvoor inlevert, is juist het sterke punt van Emporia. Elke Emporia noemt M4/T4 voor het hoortoestel; voor de S1 noemt Senifone geen klasse.
+
+**Voor wie wel:** wie WhatsApp wil, goed hoort en familie heeft die op afstand wil bijsturen. **Voor wie niet:** wie met een hoortoestel belt; dan is de SMART.8 zekerder. Ook niet voor wie de telefoon 's avonds in een station wil zetten: de S1 laadt met een Micro-USB-kabel.
+
 ## Emporia SMART.8: voor wie wil appen en een hoortoestel draagt
 
 <div data-product="emporia-smart-8"></div>
@@ -142,7 +157,7 @@ De SMART.8 is de Emporia voor de ouder die al meedoet in de familie-app, maar sl
 
 In de doos zit een beschermhoes, de smartcover. Een tafellader niet: hij laadt met een kabel of op een losse draadloze lader.
 
-**Voor wie wel:** wie WhatsApp gebruikt en met een hoortoestel belt. **Voor wie niet:** wie wil dat familie nu al op afstand helpt. Emporia kondigt voor dit toestel schermhulp aan vanaf 4 december 2026. Of familie daarmee ook instellingen kan wijzigen, is niet bekend.
+**Voor wie wel:** wie WhatsApp gebruikt en met een hoortoestel belt. **Voor wie niet:** wie wil dat familie op afstand instellingen wijzigt. Emporia kondigt voor dit toestel schermhulp aan vanaf 4 december 2026, maar zegt niet of familie daarmee ook instellingen kan wijzigen.
 
 ## Emporia SMART.7lite: voor wie een kleinere smartphone wil
 
@@ -187,10 +202,11 @@ Let op waar u hem koopt: op 4 november 2026 was hij bij Emporia zelf te koop, en
 ## Wanneer past een ander merk beter?
 
 - **Als u bij nood een sms met de plek wilt.** Bij Emporia is dat per model niet beschreven. Bij de Doro Leva L20 en L30 kan dat als Positie SMS aanstaat en mobiele data beschikbaar zijn. Soms bevat de sms de laatst bekende plek. Kijk dan bij [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/) naar een Doro Leva L.
-- **Als familie nu al op afstand moet kunnen helpen.** Bij Emporia kan dat op 30 november 2026 nog niet. Een [Doro Aurora](/doro-telefoon/) of de Senifone S1 kan het wel.
+- **Als familie op afstand instellingen moet kunnen wijzigen.** De handleidingen van Emporia beschrijven dat niet, en bij de aangekondigde Xplora Senior zegt Emporia het niet. Bij een [Doro Aurora](/doro-telefoon/) of de Senifone S1 staat het er wel bij.
 
 ## Kies zo
 
+- Moet familie op afstand contacten en volume kunnen aanpassen, en draagt uw ouder geen hoortoestel? **Senifone S1.**
 - Appen en gesprekken rechtstreeks horen via een hoortoestel met ASHA? **SMART.8.** Appen met een kleiner toestel en een oplaadstation? **SMART.7lite.**
 - Alleen bellen, slecht zien of voelen? **SIMPLICITYglam.4G.**
 - Wil zien wie er belt, of af en toe een foto? **JOY-LTE.**

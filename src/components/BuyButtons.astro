@@ -1,5 +1,5 @@
 ---
-import { koopLinks, koopLinksOpPrijs, euro } from '../lib';
+import { koopLinks, koopLinksOpPrijs, euro, prijsTekst } from '../lib';
 interface Props { product: any; compact?: boolean; max?: number; prijs?: boolean; opPrijs?: boolean; mobielMax?: number }
 // mobielMax: op smalle schermen alleen zoveel knoppen, de rest als één regel "Ook bij" (minder herhaling in lange gidsen).
 const { product, compact = false, max, prijs = true, opPrijs = false, mobielMax } = Astro.props;
@@ -14,17 +14,17 @@ const gelijk = (l: any) => l.prijs != null && links[0]?.prijs != null && l.prijs
   <div class:list={['buy', { compact }]}>
     {links.map((l, i) => (
       <a class:list={['btn-buy', { 'btn-buy-2': i > 0 && !(gelijk(l)), 'alleen-breed': mobielMax != null && i >= mobielMax }]} href={l.url} rel="sponsored nofollow noopener" target="_blank">
-        <span class="buy-l">Bekijk bij {l.label}</span>{prijs && l.prijs != null && <span class="buy-p">{euro(l.prijs)}</span>}<span class="sr-only"> (opent een andere website)</span><span class="buy-arrow" aria-hidden="true">→</span>
+        <span class="buy-l">Bekijk bij {l.label}</span>{prijs && l.prijs != null && <span class="buy-p">{prijsTekst(product, l.prijs)}</span>}<span class="sr-only"> (opent een andere website)</span><span class="buy-arrow" aria-hidden="true">→</span>
       </a>
     ))}
     {mobielOverig.length > 0 && (
       <p class="buy-more alleen-smal">Ook bij {mobielOverig.map((l, i) => (
-        <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{prijs && l.prijs != null && ` (${euro(l.prijs)})`}<span class="sr-only"> (opent een andere website)</span></a>{i < mobielOverig.length - 2 ? ', ' : i === mobielOverig.length - 2 ? ' en ' : ''}</>
+        <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{prijs && l.prijs != null && ` (${prijsTekst(product, l.prijs)})`}<span class="sr-only"> (opent een andere website)</span></a>{i < mobielOverig.length - 2 ? ', ' : i === mobielOverig.length - 2 ? ' en ' : ''}</>
       ))}</p>
     )}
     {overig.length > 0 && (
       <p class="buy-more">Ook bij {overig.map((l, i) => (
-        <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{l.prijs != null && ` (${euro(l.prijs)})`}</a>{i < overig.length - 2 ? ', ' : i === overig.length - 2 ? ' en ' : ''}</>
+        <><a href={l.url} rel="sponsored nofollow noopener" target="_blank">{l.label}{l.prijs != null && ` (${prijsTekst(product, l.prijs)})`}</a>{i < overig.length - 2 ? ', ' : i === overig.length - 2 ? ' en ' : ''}</>
       ))}</p>
     )}
     {!compact && product.prijs?.datum && <p class="price-note">Prijs gecontroleerd op {product.prijs.datum}. Prijzen kunnen veranderen.</p>}

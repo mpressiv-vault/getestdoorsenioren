@@ -8,7 +8,7 @@ order: 63
 hero: "doro-leva-e30"
 primary_kw: "huistelefoon met simkaart"
 secondary_kws: ["vaste telefoon met simkaart", "gsm huistelefoon", "huistelefoon zonder vaste lijn", "tafeltelefoon met simkaart", "bureautelefoon met simkaart"]
-products: ["doro-leva-e30", "doro-leva-e10", "emporia-smart-7lite", "gigaset-e720", "alecto-cw30", "fysic-fx-9000"]
+products: ["doro-leva-e30", "doro-leva-e10", "emporia-smart-7lite", "gigaset-e720", "alecto-cw30", "fysic-fx-9000", "senifone-s1"]
 faq:
   - q: "Heb ik internet nodig voor een huistelefoon met simkaart?"
     a: "Nee. Het toestel belt over het mobiele netwerk, net als een gewone mobiel. Er is geen modem en geen vaste aansluiting nodig. Wel moet er binnen, op de plek van het toestel, goed bereik zijn."
@@ -50,13 +50,15 @@ sources:
   - label: "Emporia SMART.7lite, productpagina (VoLTE, VoWiFi, nano-simkaart)"
     url: "https://www.emporia.eu/nl-nl/products/smart-7lite"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: bij 12 van de 25 mobiele toestellen een schaal in de doos. De SMART.7lite is niet meer de enige smartphone met een oplaadstation in de doos."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd aan de vergelijkingstabel"
 vergeleken_met:
   - url: "https://mybestsim.com/nl/vaste-telefoon-met-simkaart-koopgids-2026/"
     gelezen: 2026-11-30

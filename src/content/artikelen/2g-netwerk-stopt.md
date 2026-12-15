@@ -8,7 +8,7 @@ order: 60
 hero: "doro-leva-e10"
 primary_kw: "kpn 2g"
 secondary_kws: ["2g netwerk stopt", "2g uitfaseren", "werkt mijn oude telefoon nog", "2g netwerk nederland", "kpn 2g stopt", "2g stopt"]
-products: ["doro-leva-e10", "doro-leva-l20", "doro-leva-x10", "doro-aurora-a30", "emporia-simplicityglam-4g", "emporia-smart-7lite", "emporia-joy-lte", "emporia-smart-8", "hmd-2660-flip-4g"]
+products: ["doro-leva-e10", "doro-leva-l20", "doro-leva-x10", "doro-aurora-a30", "emporia-simplicityglam-4g", "emporia-smart-7lite", "emporia-joy-lte", "emporia-smart-8", "hmd-2660-flip-4g", "senifone-s1"]
 faq:
   - q: "Wanneer stopt KPN met 2G?"
     a: "Op 1 december 2027, schrijft KPN. Sinds maart 2026 zet KPN 2G al uit voor klanten die het niet meer gebruiken. Belt uw vader of moeder nog met een toestel dat alleen 2G kan, dan blijft dat tot die datum werken."
@@ -62,13 +62,15 @@ sources:
   - label: "Bright: herken een 2G-telefoon aan de netwerkbalkjes"
     url: "https://www.bright.nl/plusplus/2098913/kan-jouw-oma-straks-nog-wel-bellen-2g-gaat-eruit-dus-check-deze-alternatieven.html"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Telling bijgewerkt na de toevoeging van de TTfone TT970: 25 mobiele toestellen. Bij de TT970 noemt TTfone bellen via 4G niet."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd aan de vergelijkingstabel"
 vergeleken_met:
   - url: "https://www.kpn.com/2g"
     gelezen: 2026-11-30

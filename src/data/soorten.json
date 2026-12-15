@@ -1,0 +1,73 @@
+{
+  "_uitleg": "Productsoorten naast telefoons. Een product met 'soort' krijgt kenmerken, vinkjes en tabelrijen uit deze lijst; producten zonder 'soort' zijn telefoons. 'hub' is het onderwerp op de site, 'cluster' de naam in de wachtrij van de agents. De aanvuller vult per product elk veld: een waarde met bron, of 'onbekend'.",
+  "scootmobiel": {
+    "enkel": "scootmobiel",
+    "meervoud": "scootmobielen",
+    "groep": "Scootmobielen",
+    "hub": "mobiliteit",
+    "cluster": "scootmobiel",
+    "velden": [
+      { "veld": "uitvoering", "label": "Uitvoering", "soort": "tekst" },
+      { "veld": "snelheid_kmh", "label": "Topsnelheid", "eenheid": "km/u", "soort": "getal" },
+      { "veld": "actieradius_km", "label": "Actieradius", "eenheid": "km", "soort": "getal" },
+      { "veld": "max_gebruiker_kg", "label": "Maximaal gewicht gebruiker", "eenheid": "kg", "soort": "getal" },
+      { "veld": "gewicht_kg", "label": "Gewicht scootmobiel", "eenheid": "kg", "soort": "getal" },
+      { "veld": "wielen", "label": "Aantal wielen", "soort": "getal" },
+      { "veld": "opvouwbaar", "label": "Opvouwbaar of uit elkaar te halen", "soort": "ja-nee" },
+      { "veld": "vering", "label": "Vering", "soort": "ja-nee" },
+      { "veld": "overkapping", "label": "Overkapping of cabine", "soort": "ja-nee" },
+      { "veld": "garantie", "label": "Garantie", "soort": "tekst" }
+    ],
+    "checks": [
+      { "veld": "opvouwbaar", "label": "Opvouwbaar", "nee": "Niet opvouwbaar" },
+      { "veld": "vering", "label": "Vering", "nee": "Geen vering" },
+      { "veld": "overkapping", "label": "Overkapping", "nee": "Geen overkapping" }
+    ]
+  },
+  "sta-op-stoel": {
+    "enkel": "sta-op-stoel",
+    "meervoud": "sta-op-stoelen",
+    "groep": "Sta-op-stoelen",
+    "hub": "wonen",
+    "cluster": "sta-op-stoel",
+    "velden": [
+      { "veld": "motoren", "label": "Aantal motoren", "soort": "getal" },
+      { "veld": "max_gebruiker_kg", "label": "Maximaal gewicht gebruiker", "eenheid": "kg", "soort": "getal" },
+      { "veld": "zithoogte_cm", "label": "Zithoogte", "eenheid": "cm", "soort": "getal" },
+      { "veld": "zitbreedte_cm", "label": "Zitbreedte", "eenheid": "cm", "soort": "getal" },
+      { "veld": "op_maat", "label": "In meerdere maten", "soort": "ja-nee" },
+      { "veld": "maten", "label": "Maten", "soort": "tekst" },
+      { "veld": "ligstand", "label": "Ligstand", "soort": "ja-nee" },
+      { "veld": "noodaccu", "label": "Accu bij stroomuitval", "soort": "ja-nee" },
+      { "veld": "bekleding", "label": "Bekleding", "soort": "tekst" },
+      { "veld": "garantie", "label": "Garantie", "soort": "tekst" }
+    ],
+    "checks": [
+      { "veld": "ligstand", "label": "Ligstand", "nee": "Geen ligstand" },
+      { "veld": "noodaccu", "label": "Noodaccu", "nee": "Geen noodaccu" },
+      { "veld": "op_maat", "label": "In meerdere maten", "nee": "Eén maat" }
+    ]
+  },
+  "personenalarmering": {
+    "enkel": "alarmdienst",
+    "meervoud": "alarmdiensten",
+    "groep": "Personenalarmering",
+    "hub": "wonen",
+    "cluster": "personenalarmering",
+    "prijs_per": "maand",
+    "velden": [
+      { "veld": "apparaat", "label": "Wat u draagt", "soort": "tekst" },
+      { "veld": "opvolging", "label": "Wie komt er bij een alarm", "soort": "tekst" },
+      { "veld": "aansluitkosten", "label": "Eenmalige kosten", "soort": "tekst" },
+      { "veld": "valdetectie", "label": "Valdetectie", "soort": "ja-nee" },
+      { "veld": "buitenshuis", "label": "Werkt ook buitenshuis", "soort": "ja-nee" },
+      { "veld": "spreek_luister", "label": "Spreken en luisteren via het apparaat", "soort": "ja-nee" },
+      { "veld": "opzegtermijn", "label": "Opzegtermijn", "soort": "tekst" }
+    ],
+    "checks": [
+      { "veld": "valdetectie", "label": "Valdetectie", "nee": "Geen valdetectie" },
+      { "veld": "buitenshuis", "label": "Ook buitenshuis", "nee": "Alleen thuis" },
+      { "veld": "spreek_luister", "label": "Spreken via het apparaat", "nee": "Geen spreekverbinding" }
+    ]
+  }
+}

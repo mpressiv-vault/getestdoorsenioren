@@ -8,8 +8,11 @@ order: 40
 hero: "emporia-smart-7lite"
 primary_kw: "doro vs emporia"
 secondary_kws: ["doro of emporia", "emporia of doro"]
-products: ["doro-aurora-a30", "emporia-smart-8", "doro-aurora-a20", "emporia-smart-7lite", "doro-leva-l30", "doro-leva-l20", "emporia-simplicityglam-4g", "emporia-joy-lte"]
+products: ["doro-aurora-a30", "emporia-smart-8", "doro-aurora-a20", "emporia-smart-7lite", "doro-leva-l30", "doro-leva-l20", "emporia-simplicityglam-4g", "emporia-joy-lte", "senifone-s1"]
 picks:
+  - situatie: "Voor wie niet vastzit aan Doro of Emporia en een noodknop wil die zelf belt, met hulp op afstand erbij"
+    product: "senifone-s1"
+    reden: "Bij de smartphones op deze pagina is het verdeeld; de S1 doet beide: de SOS-knop belt zelf de noodcontacten, zonder app, en familie regelt contacten en volume in de gratis Companion App. Senifone noemt geen hoortoestelklasse; de A30 en SMART.8 noemen allebei M4/T4."
   - situatie: "Smartphone, en de familie helpt op afstand"
     product: "doro-aurora-a30"
     reden: "Helpers passen via de app Response by Doro geluid en weergave aan, en kijken via QuickSupport mee. De noodknop stuurt een alarm naar die app. De eerste helper die het bevestigt, ziet de laatst bekende plek en kan uw ouder bellen."
@@ -18,7 +21,7 @@ picks:
     reden: "Het gesprek gaat via ASHA draadloos naar het hoortoestel, als dat ASHA ondersteunt. In de eenvoudige modus belt de noodknop de opgeslagen nummers op volgorde, zonder app bij de helper."
   - situatie: "Klaptelefoon met WhatsApp"
     product: "doro-aurora-a20"
-    reden: "Van de acht toestellen op deze pagina de enige klaptelefoon met WhatsApp. Opnemen door open te klappen is in te stellen. De noodknop werkt via de app van de helper, net als bij de A30."
+    reden: "Van de toestellen op deze pagina de enige klaptelefoon met WhatsApp. Opnemen door open te klappen is in te stellen. De noodknop werkt via de app van de helper, net als bij de A30."
   - situatie: "Klaptelefoon voor wie vaak alleen buiten is"
     product: "doro-leva-l30"
     reden: "De noodknop belt de helpers zelf. Met Positie SMS en mobiele data aan gaat er een sms met de plek mee. Op het buitenscherm ziet uw ouder wie er belt."
@@ -33,7 +36,7 @@ faq:
   - q: "Geeft de noodknop door waar uw vader of moeder is?"
     a: "Bij de Leva L20 en L30 kan er een sms met de plek mee, als de familie Positie SMS aanzet en de telefoon mobiele data heeft. Lukt het bepalen niet, dan staat de laatst bekende plek in de sms. De Aurora's tonen de laatst bekende plek in de app van de helper. De Emporia-handleidingen noemen geen plek bij de noodoproep. Op de eigen site schrijft Emporia dat coördinaten meegaan als het toestel dat technisch kan, zonder modellen te noemen."
   - q: "Kan de familie op afstand helpen?"
-    a: "Bij de Aurora A20 en A30 wel: via Response by Doro passen helpers geluid en weergave aan, en via QuickSupport kijken ze mee. Emporia kondigt voor de SMART.8 de app Xplora Senior aan, vanaf 4 december 2026. Volgens de aankondiging kan de familie daarmee meekijken. Of ze ook instellingen kan wijzigen, zegt Emporia nog niet. Bij de SMART.7lite, de JOY-LTE en de SIMPLICITYglam.4G stelt u alles op het toestel zelf in."
+    a: "Bij de Aurora A20 en A30 wel: via Response by Doro passen helpers geluid en weergave aan, en via QuickSupport kijken ze mee. Emporia kondigt voor de SMART.8 de app Xplora Senior aan, vanaf 4 december 2026. Volgens de aankondiging kan de familie daarmee meekijken. Of ze ook instellingen kan wijzigen, zegt Emporia niet. Bij de SMART.7lite, de JOY-LTE en de SIMPLICITYglam.4G stelt u alles op het toestel zelf in. Buiten deze twee merken kan het met de Companion App van de Senifone S1."
   - q: "Welke van deze toestellen heeft een oplaadschaal in de doos?"
     a: "De Leva L20 en L30, de JOY-LTE, de SIMPLICITYglam.4G en de SMART.7lite. De Aurora A20 en A30 niet: die laden met een kabel of op een draadloze standaard die u los koopt. De SMART.8 laadt met een kabel of draadloos. Bij de Emporia's zit geen netadapter in de doos."
 sources:
@@ -61,6 +64,10 @@ sources:
     url: "https://www.emporiamobile.com/cdn/shop/files/V27.LTE.v3_BDA-V7_55816-NED.pdf"
   - label: "Emporia, uitleg noodoproepfunctie (coördinaten als het toestel dat technisch kan)"
     url: "https://www.emporiamobile.com/nl-nl/pages/emporia-noodoproep"
+  - label: "Senifone, handleiding SOS (noodcontacten met groen belicoon)"
+    url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Senifone, Companion App (contacten en volume op afstand, bètafase)"
+    url: "https://senifone.nl/pages/companion-app"
   - label: "Emporia, Xplora Senior voor de SMART.8 (aangekondigd vanaf 4 december 2026)"
     url: "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
   - label: "Kopersreviews Doro Aurora A30, Amazon.de (behulpzaamste reacties, vier uitvoeringen samen)"
@@ -112,13 +119,15 @@ sources:
   - label: "Kopersreviews Emporia JOY-LTE, Coolblue"
     url: "https://www.coolblue.nl/product/925517/emporia-joy-senioren-telefoon-zwart.html"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Herschreven per modellenpaar: de handelingen bij de noodknop per serie, en per toestel wat kopers prijzen en waarover ze klagen. Rechte toestellen ingekort tot één verwijzing."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie niet vastzit aan Doro of Emporia en een noodknop wil die zelf belt, met hulp op afstand via de Companion App, met de ontbrekende hoortoestelklasse als nadeel. Ook in het korte antwoord, de veelgestelde vraag over hulp op afstand en de beslisboom. Xplora Senior voor de SMART.8 beschreven zoals Emporia hem aankondigt."
 vergeleken_met:
   - url: "https://www.test-aankoop.be/hightech/gsms-en-smartphones/dossier/beste-smartphones-voor-senioren"
     gelezen: 2026-11-30
@@ -162,7 +171,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Wil de familie op afstand het belvolume of de letters aanpassen, kies dan de **Doro Aurora A30**. Wil uw vader of moeder gesprekken rechtstreeks in het hoortoestel horen, kies dan de **Emporia SMART.8**. Vraag de audicien wel eerst of het hoortoestel dat kan; de techniek heet ASHA. Belt uw ouder alleen en gaat die vaak alleen de deur uit, dan is het de **Doro Leva L30**. Moeten de toetsen vooral goed te zien zijn, dan de **Emporia SIMPLICITYglam.4G**.
+Wil de familie op afstand het belvolume of de letters aanpassen, kies dan de **Doro Aurora A30**. Wil uw vader of moeder gesprekken rechtstreeks in het hoortoestel horen, kies dan de **Emporia SMART.8**. Vraag de audicien wel eerst of het hoortoestel dat kan; de techniek heet ASHA. Belt uw ouder alleen en gaat die vaak alleen de deur uit, dan is het de **Doro Leva L30**. Moeten de toetsen vooral goed te zien zijn, dan de **Emporia SIMPLICITYglam.4G**. Staat het merk nog open en wilt u een noodknop die zelf belt, terwijl familie op afstand contacten en volume regelt? Dan is de **Senifone S1** de keuze.
 
 ## Smartphone: Doro Aurora A30 of Emporia SMART.8?
 
@@ -199,6 +208,18 @@ Een koper van de SIMPLICITYglam.4G schrijft bij Coolblue dat terugbellen geen ge
 
 Controleer vóór die proef of het juiste nummer van de helper is opgeslagen en of de telefoon bereik en beltegoed heeft. Zonder opgeslagen noodcontact belt de ingeschakelde knop van een Emporia volgens de handleiding 112, bij de SIMPLICITYglam.4G ook zonder bereik of tegoed. Spreek met de helper af wanneer u de knop probeert.
 
+## Senifone S1: voor wie een noodknop wil die belt, plus hulp op afstand
+
+<div data-product="senifone-s1"></div>
+
+Bij de smartphones van Doro en Emporia kiest u hier tussen twee dingen. De Leva L20 en L30 kunnen het allebei, maar hulp op afstand gaat daar via het betaalde Xplora Senior. De Aurora A30 laat familie op afstand helpen, maar zijn noodknop stuurt alleen een alarm naar een app, en dat vraagt internet. De SMART.8 belt bij nood zelf, maar hulp op afstand staat niet in de handleiding. De S1 doet allebei.
+
+Na de aftelling belt hij de noodcontacten die een groen belicoon hebben. Dat is een gewone oproep, dus een helper met een vaste telefoon kan ook. In de Companion App zet familie daarnaast contacten klaar en regelt ze het volume. Senifone zit met die app nog in de bètafase, en u koppelt er één toestel per account aan.
+
+**Voor wie wel:** wie WhatsApp wil op een groot scherm, met familie die vanaf thuis de contacten bijhoudt.
+
+**Voor wie niet:** wie met een hoortoestel belt; Senifone noemt geen klasse, de A30 en SMART.8 noemen M4/T4. Ook niet voor wie een klep of echte toetsen wil: kies dan een van de klaptelefoons hieronder.
+
 ## Doro Aurora A30: voor wie de familie op afstand laat helpen
 
 <div data-product="doro-aurora-a30"></div>
@@ -217,13 +238,13 @@ In twaalf van de 26 reviews krijgt de bediening lof. Eén koper vond hem juist i
 
 <div data-product="emporia-smart-8,emporia-smart-7lite"></div>
 
-Van deze acht stuurt alleen de SMART.8 het gesprek via ASHA rechtstreeks naar het hoortoestel. Dat werkt alleen met een hoortoestel dat ASHA ondersteunt. Vraag dat na bij de audicien voordat u hem koopt.
+Van de Doro's en Emporia's hier stuurt alleen de SMART.8 het gesprek via ASHA rechtstreeks naar het hoortoestel. Dat werkt alleen met een hoortoestel dat ASHA ondersteunt. Vraag dat na bij de audicien voordat u hem koopt.
 
 Kies bij het instellen de eenvoudige modus van Emporia. Dan belt de noodknop de familie, en de helpers hebben alleen een gewone telefoon nodig. In de Android-modus start de knop de noodfunctie van Google.
 
 Over het instellen zijn kopers verdeeld. Eén koper kreeg de gegevens van een oudere Emporia niet overgezet.
 
-Op afstand helpen kan nog niet. Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Volgens de aankondiging kan de familie straks meekijken; of zij ook instellingen kan wijzigen, zegt Emporia nog niet.
+Hulp op afstand noemt de handleiding niet. Emporia kondigt de app Xplora Senior aan vanaf 4 december 2026. Volgens de aankondiging kan de familie daarmee meekijken; of zij ook instellingen kan wijzigen, zegt Emporia niet.
 
 Lukt het insteken van een kabel lastig? Bij de **SMART.7lite** met Android 16 zit een oplaadstation in de doos. Uw ouder zet de telefoon 's avonds neer en hij laadt. De noodknop werkt hetzelfde als op de SMART.8.
 
@@ -233,7 +254,7 @@ Over de letters zijn kopers van de 7lite het niet eens. Eén koper vindt sommige
 
 **Voor wie wel:** wie belt met een hoortoestel dat ASHA ondersteunt, of een noodknop wil die familie belt zonder app.
 
-**Voor wie niet:** wie nu al hulp op afstand nodig heeft. Wilt u een laadstation in de doos, kies dan de SMART.7lite.
+**Voor wie niet:** wie zeker wil weten dat familie op afstand instellingen kan wijzigen. Wilt u een laadstation in de doos, kies dan de SMART.7lite.
 
 ## Doro Aurora A20: voor wie een klapmodel met WhatsApp wil
 
@@ -289,6 +310,7 @@ Op de **JOY-LTE** ziet uw ouder het nummer van de beller terwijl de klep nog dic
 
 ## Welk toestel past bij uw vader of moeder?
 
+- **Merk maakt niet uit, en u wilt een noodknop die zelf belt plus hulp op afstand:** Senifone S1. Met een hoortoestel liever de A30 of SMART.8.
 - **Familie wil op afstand helpen, uw ouder wil WhatsApp:** Doro Aurora A30.
 - **Klapmodel, maar wel WhatsApp:** Doro Aurora A20.
 - **Smartphone met een hoortoestel dat het gesprek rechtstreeks ontvangt (ASHA), of een noodknop die familie belt zonder app:** Emporia SMART.8. Liever neerzetten dan een kabel insteken: SMART.7lite.

@@ -9,6 +9,9 @@ primary_kw: "dementie telefoon"
 secondary_kws: ["fototelefoon", "telefoon met fotos", "telefoon met fototoetsen", "dementie telefoon mobiel", "telefoon voor mensen met dementie", "telefoon voor ouderen met dementie", "telefoon voor dementerende ouderen", "telefoon voor dementie", "dementie mobiele telefoon", "telefoon voor dementerende", "mobiele telefoon dementie", "dementie telefoon simkaart", "beste dementie telefoon", "mobiele telefoon voor ouderen met dementie", "mobiele telefoon voor dementerende ouderen"]
 products: ["doro-leva-x10", "alecto-cw30", "gigaset-e720", "senifone-s1", "emporia-simplicity-lte", "fysic-fx-9000"]
 picks:
+  - situatie: "Beginnende dementie, als de smartphone nog lukt"
+    product: "senifone-s1"
+    reden: "Via de Companion App houdt familie onbekende bellers tegen, ziet waar de telefoon is en zet contacten erbij; die app zit nog in de bètafase. Het blijft wel een touchscreen met meldingen."
   - situatie: "Mobiel, als een touchscreen niet meer lukt"
     product: "doro-leva-x10"
     reden: "Vier snelkiestoetsen, een witte lijst die alleen contacten uit het telefoonboek doorlaat, en een beheermenu dat achter een verborgen knopdruk zit."
@@ -18,9 +21,6 @@ picks:
   - situatie: "Thuis, draadloos en met een bellerfilter"
     product: "gigaset-e720"
     reden: "Vier snelkiestoetsen, een stand waarin alleen bekende bellers overgaan, en een toetsenbord dat cijfers hardop uitspreekt."
-  - situatie: "Beginnende dementie, als de smartphone nog lukt"
-    product: "senifone-s1"
-    reden: "Familie kan via de Companion App op afstand onbekende nummers blokkeren en de plek van de telefoon zien. De app is in bèta."
 faq:
   - q: "Wat is een fototelefoon?"
     a: "Een telefoon met grote toetsen waar u een pasfoto achter schuift. Wie op de foto van de dochter drukt, belt de dochter. Een nummer lezen of onthouden hoeft dan niet. In ons overzicht is de Alecto CW30 zo'n toestel, met zes fototoetsen op een vaste telefoon met snoer."
@@ -55,9 +55,9 @@ sources:
     url: "https://www.gigaset.com/nl_nl/gigaset-e720/"
   - label: "Gigaset E720, handleiding (Alleen vrienden, direct doorkiezen bij noodsituatie)"
     url: "https://gse.gigaset.com/fileadmin/gigaset/images/CustomerCare/Manuals/E72x/E720-E720A/A31008-M2903-M201-1-3F19_nl_BE-NL.pdf"
-  - label: "Senifone Companion App"
+  - label: "Senifone Companion App (onbekende nummers blokkeren op afstand, bètafase)"
     url: "https://senifone.nl/pages/companion-app"
-  - label: "Senifone handleiding, Companion App"
+  - label: "Senifone handleiding, Companion App (Onbekende oproepen blokkeren: inkomend, uitgaand of beide)"
     url: "https://manual.senifone.com/nl/docs/companion/"
   - label: "Doro Leva L10, handleiding (Positie SMS)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v40_r23786_ua.pdf"
@@ -74,7 +74,7 @@ sources:
   - label: "NOS: de Wonderfoon voor dementerende ouderen"
     url: "https://nos.nl/video/2299835-de-wonderfoon-voor-dementerende-ouderen"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -83,6 +83,8 @@ changelog:
     wat: "Omgebouwd van gids naar koopadvies: oordeel per toestel bij dementie, uit de handleidingen hoe het bellerfilter en het beheermenu werken, en wat we niet konden vinden"
   - datum: 2026-11-30
     wat: "Toegevoegd: welke toets- en klaptelefoons de plek meesturen bij nood, en vragen over vanzelf opnemen en de Wonderfoon. De Fysic FX-9000 heeft volgens Fysic geen aparte noodknop. Uit de handleiding van de Gigaset E720: de stand Alleen vrienden en vanzelf opnemen bij nood. Weer toegevoegd: samen oefenen, en wat er kan als telefoneren niet meer lukt. Ook de Doro Leva L10 toont volgens de handleiding de laatst bekende plek in Xplora Senior. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor beginnende dementie als de smartphone nog lukt. Voor wie een touchscreen niet meer lukt, blijft de Doro Leva X10 het advies."
 vergeleken_met:
   - url: "https://nursepoint.nl/beste-telefoon-senioren"
     gelezen: 2026-11-11
@@ -118,7 +120,7 @@ informatiewinst:
 
 Een telefoon voor iemand met dementie moet weinig kunnen en weinig laten veranderen. Het korte antwoord: lukt een touchscreen niet meer, kies dan de Doro Leva X10. Die laat alleen bekende bellers door. Is uw vader of moeder vooral thuis, dan is een vaste telefoon met fototoetsen zoals de Alecto CW30 het rustigst.
 
-Lukt de eigen smartphone nog? Dan is een nieuw toestel vaak niet de eerste stap. Dementie.nl raadt aan zo min mogelijk nieuwe apparaten te kopen, tenzij ze makkelijker te bedienen zijn.
+Lukt de eigen smartphone nog? Dan is een nieuw toestel vaak niet de eerste stap. Dementie.nl raadt aan zo min mogelijk nieuwe apparaten te kopen, tenzij ze makkelijker te bedienen zijn. Lukt een touchscreen nog, dan regelt familie bij de Senifone S1 op afstand bellers, contacten en de plek.
 
 ## Waar let u op bij een telefoon voor dementie?
 
@@ -136,7 +138,7 @@ De Hulpmiddelenwijzer van Vilans noemt dat iemand bij vergevorderde dementie een
 Dit verschilt sterk tussen de toestellen op deze pagina. Volgens de handleidingen en fabrikanten:
 
 - **Doro Leva X10:** een witte lijst. Staat die aan, dan komen alleen contacten uit het telefoonboek door. Let op: is het telefoonboek leeg, dan komt er niemand door, schrijft Doro. Wat een geweigerde beller hoort, in gesprek of de voicemail, noemt de handleiding niet.
-- **Senifone S1:** familie blokkeert onbekende nummers op afstand, via de Companion App.
+- **Senifone S1:** familie zet op afstand, via de Companion App, de instelling Onbekende oproepen blokkeren aan. Volgens de handleiding kiest u daarbij inkomende oproepen, uitgaande oproepen of beide. Nummers die niet in de contacten staan, komen dan niet door of worden niet gebeld.
 - **Gigaset E720:** heeft een blokkeerlijst, en de stand Alleen vrienden. Dan gaan alleen bellers over die in de contacten staan. Volgens de handleiding moet u daarvoor eerst de systeem-pincode veranderen; die staat bij levering op 0000. Verandert een contact van nummer, pas het dan ook in de telefoon aan, anders komt die persoon niet meer door.
 - **Emporia SIMPLICITY-LTE:** blokkeert alleen losse nummers, maximaal tien. Alle onbekende bellers tegenhouden kan niet.
 - **Alecto CW30:** noemt geen blokkering en heeft geen nummerweergave.
@@ -148,6 +150,16 @@ Bij de **Doro Leva X10** zit alles wat familie instelt in een apart beheermenu. 
 Bij de **Emporia SIMPLICITY-LTE** zet u een veiligheidsmodus aan. Instellingen wijzigen kan dan alleen nog met de code 0000. Dat houdt een zoekende vinger tegen, geen helper die de code kent.
 
 Bij de **vaste telefoons** is er weinig te verstellen. De Alecto heeft geen scherm en geen menu.
+
+## Senifone S1: voor beginnende dementie, als de smartphone nog lukt
+
+<div data-product="senifone-s1"></div>
+
+Een smartphone met een vast startscherm kan een stap terug zijn zonder alles op te geven. Dat past als uw vader of moeder nog appt, maar soms de weg kwijtraakt in de telefoon. Bij dementie zit de waarde vooral in wat de familie op afstand doet. Zij blokkeren onbekende nummers, zetten contacten erbij en zien waar de telefoon is.
+
+Het blijft een touchscreen met meldingen en een Play Store. Dat wordt later in het verloop lastiger. Houd er rekening mee dat Senifone de app nog bèta noemt, en dat er één toestel per account aan kan.
+
+**Voor wie wel:** wie al jaren een smartphone gebruikt en familie heeft die meekijkt. **Voor wie niet:** wie de groene knop op een scherm nu al niet meer vindt.
 
 ## Doro Leva X10: voor wie een touchscreen niet meer lukt
 
@@ -182,16 +194,6 @@ Lukt opnemen niet meer goed, dan kan de E720 bij nood vanzelf opnemen. U zet tot
 De handset moet terug in de schaal, anders is hij leeg. Bij dementie is dat een echte vraag: lukt dat terugleggen nog elke avond? Zo niet, dan is een snoertelefoon zekerder. Meer vaste toestellen staan op [huistelefoon voor ouderen](/huistelefoon-voor-ouderen/).
 
 **Voor wie wel:** wie thuis belt en last heeft van onbekende bellers. **Voor wie niet:** wie de handset vaak ergens laat liggen.
-
-## Senifone S1: voor beginnende dementie, als de smartphone nog lukt
-
-<div data-product="senifone-s1"></div>
-
-Een smartphone met een vast startscherm kan een stap terug zijn zonder alles op te geven. Dat past als uw vader of moeder nog appt, maar soms de weg kwijtraakt in de telefoon. Bij dementie zit de waarde vooral in wat de familie op afstand doet. Zij blokkeren onbekende nummers, zetten contacten erbij en zien waar de telefoon is.
-
-Het blijft een touchscreen met meldingen en een Play Store. Dat wordt later in het verloop lastiger. De Companion App is volgens Senifone nog in bèta, en per account koppelt u één toestel.
-
-**Voor wie wel:** wie al jaren een smartphone gebruikt en familie heeft die meekijkt. **Voor wie niet:** wie de groene knop op een scherm nu al niet meer vindt.
 
 ## Welke telefoon laat zien waar uw vader of moeder is?
 

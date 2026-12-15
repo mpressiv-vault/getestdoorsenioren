@@ -8,7 +8,7 @@ import Checks from '../../components/Checks.astro';
 import ArticleCards from '../../components/ArticleCards.astro';
 import StickyBuy from '../../components/StickyBuy.astro';
 import PhoneIcon from '../../components/PhoneIcon.astro';
-import { heeftBeeld, beeldEigenaars, allProducts, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs, aanzichten, bronLabel } from '../../lib';
+import { heeftBeeld, beeldEigenaars, allProducts, soortVan, veldWaarde, euro, yesNo, hubVan, hubUrl, beeld, beheer, koopLinksOpPrijs, aanzichten, bronLabel, prijsTekst } from '../../lib';
 import { getCollection } from 'astro:content';
 import site from '../../data/site.json';
 export function getStaticPaths() {
@@ -19,11 +19,13 @@ const mentions = (await getCollection('artikelen', (e) => !e.data.draft && e.dat
 const gekozen = mentions.flatMap((e) => e.data.picks.filter((pk: any) => pk.product === p.id).map((pk: any) => ({ situatie: pk.situatie, e })));
 const gekozenIds = new Set(gekozen.map((g: any) => g.e.id));
 const ookIn = mentions.filter((e) => !gekozenIds.has(e.id));
-const hub = hubVan('telefoons');
+const soort = soortVan(p);
+const hub = hubVan(soort?.hub ?? 'telefoons');
+const woord = soort ? soort.meervoud : 'toestellen';
 const hulp = beheer(p);
-const specs: [string, string, string?][] = [
+const telefoonSpecs: [string, string, string?][] = [
   ['Soort', p.type_label ?? p.type],
-  ['Adviesprijs', euro(p.prijs?.advies)],
+  ['Adviesprijs', prijsTekst(p, p.prijs?.advies)],
   ['Scherm', p.scherm_inch ? `${String(p.scherm_inch).replace('.', ',')} inch` : 'Onbekend'],
   ['Besturingssysteem', p.os ?? 'Onbekend'],
   ['WhatsApp', yesNo(p.whatsapp)],
@@ -37,8 +39,11 @@ const specs: [string, string, string?][] = [
   ['Batterij', p.batterij_mah ? `${p.batterij_mah} mAh` : 'Onbekend'],
   ['Garantie', p.garantie ?? 'Onbekend'],
 ];
+const specs: [string, string, string?][] = soort
+  ? [['Soort', p.type_label ?? p.type], ['Adviesprijs', prijsTekst(p, p.prijs?.advies)], ...soort.velden.map((v): [string, string] => [v.label, veldWaarde(p, v)])]
+  : telefoonSpecs;
 const cls = (v: string) => (v === 'Ja' || /^ja\b/i.test(v) ? 'v-ja' : v === 'Nee' ? 'v-nee' : undefined);
-const alternatieven = allProducts.filter((x: any) => x.type === p.type && x.id !== p.id).slice(0, 4);
+const alternatieven = allProducts.filter((x: any) => (soort ? soortVan(x) === soort : x.type === p.type) && x.id !== p.id).slice(0, 4);
 const title = `${p.naam}: kenmerken, prijs en voor wie hij past`;
 const description = `${p.naam} op een rij: ${p.kort ?? ''}`.slice(0, 155);
 const studio = heeftBeeld('studio', p.id);
@@ -58,10 +63,10 @@ const pastBij = zin(p.voor_wie, /^Voor\s+(?=wie\b)/i, 'Past bij');
 const nietVoor = zin(p.niet_voor, /^Minder geschikt als\s+/i, 'Minder geschikt als');
 const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${site.url}/producten/${p.id}/`, inLanguage: 'nl-NL', primaryImageOfPage: new URL(beeld('studio', p.id).src.replace('-400', '-800'), site.url).href }] : [];
 ---
-<Base title={title} description={description} jsonld={jsonld} hub="telefoons">
+<Base title={title} description={description} jsonld={jsonld} hub={soort?.hub ?? 'telefoons'}>
   <section class="prod-hero">
     <div class="wrap">
-      <Breadcrumbs items={[{ label: hub.titel, href: hubUrl(hub) }, { label: 'Alle toestellen', href: '/producten/' }, { label: p.naam }]} />
+      <Breadcrumbs items={[{ label: hub.titel, href: hubUrl(hub) }, { label: soort ? 'Alle producten' : 'Alle toestellen', href: '/producten/' }, { label: p.naam }]} />
       <div class:list={['prod-hero-grid', `gal-n${fotos.length}`]}>
         <div class="prod-kop">
           <p class="kicker">{p.merk} · {p.type_label ?? p.type}</p>
@@ -77,7 +82,7 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
         )}
         <div class:list={['galerij', `gal-n${fotos.length}`]} aria-label={`Foto's van de ${p.naam}`} role="group">
           {fotos.length === 0 && (
-            <figure class="gfoto gi-1 gfoto-leeg"><div class="gvak" aria-hidden="true"><PhoneIcon type={p.type} size={96} /></div><figcaption>Nog geen foto van dit toestel.</figcaption></figure>
+            <figure class="gfoto gi-1 gfoto-leeg"><div class="gvak" aria-hidden="true">{!soort && <PhoneIcon type={p.type} size={96} />}</div><figcaption>{soort ? 'Nog geen foto.' : 'Nog geen foto van dit toestel.'}</figcaption></figure>
           )}
           {fotos.map((f, i) => (
             <figure class:list={['gfoto', `gi-${i + 1}`, `gv-${f.vorm}`]}>
@@ -90,7 +95,7 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
         <div class="prod-koopkol">
           <Checks product={p} />
           <div class="prod-koop" id="prijzen">
-            <p class="prod-prijs"><span class="pk-label">Laagste prijs</span> {euro(laagste)}</p>
+            <p class="prod-prijs"><span class="pk-label">Laagste prijs</span> {prijsTekst(p, laagste)}</p>
             {winkels.length > 0 && <p class="pk-n">Bij {winkels.length} {winkels.length === 1 ? 'winkel' : 'winkels'}, laagste eerst</p>}
             <BuyButtons product={p} max={3} opPrijs />
           </div>
@@ -132,7 +137,7 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
     <aside class="prod-side" aria-label={`Prijs van de ${p.naam}`}>
       <div class="side-pick">
         <p class="side-pick-h">Laagste prijs</p>
-        <p class="side-prijs">{euro(laagste)}</p>
+        <p class="side-prijs">{prijsTekst(p, laagste)}</p>
         {winkels[0] && <a class="btn-buy btn-block" href={winkels[0].url} rel="sponsored nofollow noopener" target="_blank">Bekijk bij {winkels[0].label}<span class="sr-only"> (opent een andere website)</span> <span aria-hidden="true">→</span></a>}
         {winkels.length > 1 && <p class="side-meer"><a href="#prijzen">Alle {winkels.length} winkels</a></p>}
       </div>
@@ -148,14 +153,14 @@ const jsonld = studio ? [{ '@context': 'https://schema.org', '@type': 'WebPage',
   )}
   {alternatieven.length > 0 && (
     <section class="wrap alt-sec" aria-labelledby="alt-title">
-      <div class="sec-head"><h2 id="alt-title" class="sec-h">Vergelijkbare toestellen</h2><p class="more"><a href="/producten/">Alle toestellen <span aria-hidden="true">→</span></a></p></div>
+      <div class="sec-head"><h2 id="alt-title" class="sec-h">Vergelijkbare {woord}</h2><p class="more"><a href="/producten/">Alle {soort ? 'producten' : 'toestellen'} <span aria-hidden="true">→</span></a></p></div>
       <ul class="prodrail">
         {alternatieven.map((x: any) => (
           <li class="prodcard">
             <div class="prodcard-img"><ProductImg id={x.id} sizes="(max-width: 700px) 45vw, 240px" alt="" /></div>
             <p class="kicker">{x.merk}</p>
             <h3 class="prodcard-naam"><a href={`/producten/${x.id}/`}>{x.naam}</a></h3>
-            <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {euro(x.prijs?.laagste ?? x.prijs?.advies)}</p>
+            <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {prijsTekst(x, x.prijs?.laagste ?? x.prijs?.advies)}</p>
           </li>
         ))}
       </ul>

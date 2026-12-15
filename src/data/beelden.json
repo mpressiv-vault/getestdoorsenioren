@@ -1,6 +1,11 @@
 {
   "_uitleg": "Elk sfeer- of themabeeld hoort bij precies één pagina; de build stopt bij een dubbel (beeldEigenaars in src/lib.ts). artikel: slug -> thema-id (public/img/thema/<id>-800.webp) of product-id, gaat voor hero. Zonder regel hier: hero, dan eerste keuze of toestel. Geen terugval op het beeld van het onderwerp. pagina: vaste pagina's. vs-<slug>: fabrieksfoto's van beide toestellen naast elkaar (scripts/vs_beelden.py).",
   "artikel": {
+    "beste-smartphone-voor-senioren": "doro-aurora-a30",
+    "samsung-telefoon-voor-ouderen": "samsung-galaxy-a18",
+    "simpele-telefoon-voor-ouderen": "doro-leva-e10",
+    "telefoon-voor-dementie": "doro-leva-x10",
+    "telefoon-voor-slechthorenden": "alecto-cw30",
     "2g-netwerk-stopt": "thema-simkaart",
     "huistelefoon-met-simkaart": "thema-huistelefoon",
     "telefoon-instellen-voor-ouderen": "thema-telefoon-instellen",

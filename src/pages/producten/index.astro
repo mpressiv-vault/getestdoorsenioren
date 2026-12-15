@@ -4,8 +4,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ProductImg from '../../components/ProductImg.astro';
 import Checks from '../../components/Checks.astro';
 import site from '../../data/site.json';
-import { allProducts, euro } from '../../lib';
-const soorten = [
+import { allProducts, euro, prijsTekst, soortVan, soorten, telefoons } from '../../lib';
+const telefoonSoorten = [
   { label: 'Seniorensmartphones', f: (p: any) => p.type === 'seniorensmartphone' },
   { label: 'Gewone smartphones', f: (p: any) => p.type === 'smartphone' },
   { label: 'Klaptelefoons', f: (p: any) => /klap/.test(p.type) },
@@ -13,19 +13,23 @@ const soorten = [
   { label: 'Huistelefoons', f: (p: any) => /huis|vast|dect/.test(p.type) },
 ];
 const ingedeeld = new Set<string>();
-const groepen = soorten.map((s) => { const items = allProducts.filter((p) => !ingedeeld.has(p.id) && s.f(p)); items.forEach((p) => ingedeeld.add(p.id)); return { ...s, items }; });
+const alleSoorten = [...telefoonSoorten.map((s) => ({ ...s, f: (p: any) => !soortVan(p) && s.f(p) })), ...Object.values(soorten).map((z) => ({ label: z.groep, f: (p: any) => soortVan(p) === z }))];
+const groepen = alleSoorten.map((s) => { const items = allProducts.filter((p) => !ingedeeld.has(p.id) && s.f(p)); items.forEach((p) => ingedeeld.add(p.id)); return { ...s, items }; });
 const rest = allProducts.filter((p) => !ingedeeld.has(p.id));
 if (rest.length) groepen.push({ label: 'Overig', f: () => true, items: rest });
 const zicht = groepen.filter((g) => g.items.length);
-const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Alle toestellen', url: `${site.url}/producten/`, inLanguage: 'nl-NL',
+// Zolang er alleen telefoons zijn, blijft de pagina over telefoons gaan; daarna heet hij Alle producten.
+const alleenTel = telefoons.length === allProducts.length;
+const kop = alleenTel ? 'Alle toestellen' : 'Alle producten';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: kop, url: `${site.url}/producten/`, inLanguage: 'nl-NL',
   mainEntity: { '@type': 'ItemList', itemListElement: allProducts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${site.url}/producten/${p.id}/`, name: p.naam })) } }];
 ---
-<Base title="Alle toestellen die wij vergelijken" description={`Alle ${allProducts.length} telefoons voor senioren die wij vergelijken: seniorensmartphones, klaptelefoons, toetsentelefoons en huistelefoons, met kenmerken en prijs.`} jsonld={jsonld} hub="telefoons">
+<Base title={`${kop} die wij vergelijken`} description={alleenTel ? `Alle ${allProducts.length} telefoons voor senioren die wij vergelijken: seniorensmartphones, klaptelefoons, toetsentelefoons en huistelefoons, met kenmerken en prijs.` : `Alle ${allProducts.length} producten voor senioren die wij vergelijken: ${zicht.map((g) => g.label.toLowerCase()).join(', ')}, met kenmerken en prijs.`} jsonld={jsonld} hub="telefoons">
   <section class="page-top">
     <div class="wrap">
-      <Breadcrumbs items={[{ label: 'Alle toestellen' }]} />
-      <h1>Alle toestellen</h1>
-      <p class="lede">{allProducts.length} telefoons voor senioren, per soort. Klik op een toestel voor alle kenmerken en de winkels.</p>
+      <Breadcrumbs items={[{ label: kop }]} />
+      <h1>{kop}</h1>
+      <p class="lede">{alleenTel ? `${allProducts.length} telefoons voor senioren, per soort. Klik op een toestel voor alle kenmerken en de winkels.` : `${allProducts.length} producten voor senioren, per soort. Klik op een product voor alle kenmerken en de winkels.`}</p>
       <ul class="jumplist">{zicht.map((g, i) => <li><a href={`#s-${i}`}>{g.label} <span class="muted-s">({g.items.length})</span></a></li>)}</ul>
     </div>
   </section>
@@ -40,7 +44,7 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', n
               <p class="kicker">{p.merk}</p>
               <h3 class="prodcard-naam"><a href={`/producten/${p.id}/`}>{p.naam}</a></h3>
               <Checks product={p} />
-              <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {euro(p.prijs?.laagste ?? p.prijs?.advies)}</p>
+              <p class="prodcard-prijs"><span class="muted-s">vanaf</span> {prijsTekst(p, p.prijs?.laagste ?? p.prijs?.advies)}</p>
             </li>
           ))}
         </ul>

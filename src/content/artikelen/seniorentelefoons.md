@@ -10,15 +10,15 @@ primary_kw: "senioren telefoon"
 secondary_kws: ["mobiele telefoon voor senioren", "telefoon voor ouderen", "mobiele telefoon voor ouderen", "seniorentelefoon", "mobiel voor senioren", "mobieltje voor senioren", "gsm voor senioren", "ouderen mobiel telefoon", "beste mobiele telefoon voor senioren", "telefoon voor ouderen mensen", "mobiele senioren telefoon", "mobiele telefoon ouderen", "senioren mobiele telefoon simlock vrij", "ouderen telefoon gsm", "senioren telefoon kopen", "beste telefoon voor ouderen", "beste mobiele telefoon voor ouderen", "beste seniorentelefoon", "seniorentelefoon vergelijken"]
 products: ["doro-leva-e10", "doro-leva-l30", "emporia-simplicityglam-4g", "doro-leva-x10", "doro-aurora-a30", "senifone-s1", "emporia-smart-8", "samsung-galaxy-a18", "gigaset-e720", "alecto-cw30"]
 picks:
+  - situatie: "Voor wie veel hulp van familie op afstand krijgt"
+    product: "senifone-s1"
+    reden: "De Companion App laat familie de plek zien en contacten en volume regelen. Die app is volgens Senifone nog in bèta, met één toestel per account. Senifone noemt geen hoortoestelklasse."
   - situatie: "Voor wie alleen wil bellen"
     product: "doro-leva-l30"
     reden: "Klaptelefoon met buitenscherm en een assistentieknop die een sms met de plek kan sturen, als Positie SMS en mobiele data aanstaan. De oplaadschaal zit in de doos."
   - situatie: "Voor wie WhatsApp wil en een echte SOS-knop"
     product: "doro-aurora-a30"
     reden: "Smartphone met een SOS-knop op de achterkant, de hoogste hoortoestelklasse en een scherm van 6,1 inch. WhatsApp zet u er zelf op."
-  - situatie: "Voor wie veel hulp van familie op afstand krijgt"
-    product: "senifone-s1"
-    reden: "De Companion App laat familie de plek zien en contacten en volume regelen. Die app is volgens Senifone nog in bèta, met één toestel per account. Senifone noemt geen hoortoestelklasse."
   - situatie: "Voor wie vooral thuis belt"
     product: "gigaset-e720"
     reden: "Draadloze huistelefoon met een SOS-toets, een Boost-toets voor harder geluid en Bluetooth naar hoortoestellen."
@@ -77,7 +77,7 @@ sources:
   - label: "Consumentenbond, keuzehulp mobiele telefoon voor senioren"
     url: "https://www.consumentenbond.nl/smartphone/keuzehulp-mobiele-telefoon-voor-senioren"
 published: 2026-11-04
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -90,6 +90,8 @@ changelog:
     wat: "Hoortoestelklasse van de Doro Leva E10 en L10 (M3/T3) en L20 en L30 (M3/T4) volgens de handleiding; de tellingen zijn daarop aangepast. Hulp op afstand bij de SeniorenTab is een servicedesk. De Emporia SIMPLICITY-LTE belt 112 als er geen noodcontact in staat. Een algemene Samsung-instructie voor de SOS is weggehaald. Tellingen bijgewerkt: de Emporia SMART.7lite heeft volgens de handleiding M4/T4 (nu drie smartphones, acht toestellen zonder M- of T-cijfer) en de Emporia JOY-LTE een tafellader in de doos (zes klaptelefoons met schaal). Hulp op afstand via Xplora Senior staat in de handleidingen van zeven Doro Leva's; voor de Emporia SMART.8 kondigt Emporia die hulp aan vanaf 4 december 2026. Bij de plek in de noodsms staan de voorwaarden erbij. Interne links naar nieuwe artikelen."
   - datum: 2026-12-01
     wat: "Tellingen bijgewerkt na de toevoeging van de TTfone TT970: 28 toestellen, 25 mobiel, 8 seniorensmartphones en 12 smartphones. Korte uitleg over de TT970 bij de seniorensmartphones."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor wie veel hulp van familie op afstand krijgt. Kort antwoord en beslisboom daarop aangepast."
 vergeleken_met:
   - url: "https://id.nl/huis-en-entertainment/mobiel/smartphone-en-tablet/dit-zijn-de-beste-mobiele-telefoons-voor-senioren"
     gelezen: 2026-11-11
@@ -125,7 +127,7 @@ informatiewinst:
 
 Een senioren telefoon kiest u op wat uw vader of moeder ermee wil doen. De grootte van de knoppen komt daarna. Wie alleen belt, heeft genoeg aan toetsen; wie met de familie wil appen, heeft een smartphone nodig.
 
-Het korte antwoord: voor alleen bellen past de Doro Leva L30. De noodknop van die klaptelefoon kan de plek doorsturen, als Positie SMS en mobiele data aanstaan. Voor WhatsApp past de Doro Aurora A30, met een echte SOS-knop en de hoogste hoortoestelklasse. Regelt de familie graag veel op afstand, dan heeft de Senifone S1 de uitgebreidste app.
+Het korte antwoord: regelt de familie graag veel op afstand, kies dan de Senifone S1: familie ziet de plek en regelt contacten en volume op afstand. Voor alleen bellen past de Doro Leva L30. De noodknop van die klaptelefoon kan de plek doorsturen, als Positie SMS en mobiele data aanstaan. Voor WhatsApp met een echte SOS-knop en de hoogste hoortoestelklasse past de Doro Aurora A30.
 
 ## Welke situatie past bij uw vader of moeder?
 
@@ -189,10 +191,10 @@ Bij de eerste keuze tellen vier punten.
 
 ## Kies zo
 
+- Appen, en de familie wil veel op afstand regelen? Kies een **Senifone S1**.
 - Wil uw vader of moeder alleen bellen en gaat hij of zij vaak alleen op pad? Kies een **Doro Leva L30**.
 - Alleen bellen, liever een recht toestel? Kies een **Doro Leva E10**.
 - Appen en een hoortoestel? Kies een **Doro Aurora A30** of een **Emporia SMART.8**.
-- Appen, en de familie wil veel op afstand regelen? Kies een **Senifone S1**.
 - Vooral thuis? Kies een **Gigaset E720**, en houd een eenvoudige mobiel als reserve.
 
 ## Waar vindt u de losse toestellen en vergelijkingen?

@@ -1,9 +1,16 @@
 ---
+import { soortVan } from '../lib';
 interface Props { product: any }
 const p = Astro.props.product;
+const soort = soortVan(p);
 const items: [string, any][] = [['WhatsApp', p.whatsapp], ['SOS-knop', p.sos_knop], ['Oplaadschaal', p.oplaadschaal], ['Hoortoestel', p.hac]];
 const label = (v: any) => (v === true || (typeof v === 'string' && /^(ja|m\d|t\d)/i.test(v)) ? 'ja' : v === false || v === 'nee' ? 'nee' : null);
 ---
+{soort ? (
+<ul class="checks">
+  {soort.checks.map(({ veld, label: k, nee }) => { const v = p[veld]; return v === true ? <li class="ja">{k}</li> : v === false ? <li class="nee">{nee ?? `Geen ${k.toLowerCase()}`}</li> : null; })}
+</ul>
+) : (
 <ul class="checks">
   {items.map(([k, v]) => {
     const l = label(v);
@@ -12,3 +19,4 @@ const label = (v: any) => (v === true || (typeof v === 'string' && /^(ja|m\d|t\d
     return l ? <li class={l}>{l === 'ja' ? k : `Geen ${k === "Oplaadschaal" || k === "Hoortoestel" ? k.toLowerCase() : k}`}</li> : null;
   })}
 </ul>
+)}

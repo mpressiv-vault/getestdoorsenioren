@@ -10,15 +10,15 @@ primary_kw: "klaptelefoon met whatsapp"
 secondary_kws: ["dumbphone met whatsapp", "simpele telefoon met whatsapp", "toetsentelefoon met whatsapp"]
 products: ["doro-aurora-a20", "ttfone-tt970", "doro-aurora-a10", "senifone-s1", "apple-iphone-17e", "seniorentab-s616", "emporia-smart-7lite", "samsung-galaxy-a18"]
 picks:
+  - situatie: "Voor wie de klep kan missen en vooral wil appen"
+    product: "senifone-s1"
+    reden: "De S1 ruilt de klep en de echte toetsen in voor grote knoppen en contactfoto's op een groot scherm. Familie helpt op afstand via de Companion App."
   - situatie: "Voor wie de klep en echte toetsen wil houden"
     product: "doro-aurora-a20"
     reden: "Klapt dicht en kan WhatsApp, met Google en de Play Store. Bellen gaat met echte toetsen; een bericht typt u op het scherm of spreekt u in."
   - situatie: "Voor wie letters met de cijfertoetsen wil typen"
     product: "ttfone-tt970"
     reden: "Klapmodel met cijfertoetsen en woordvoorspelling, en WhatsApp staat er al op. Hij draait Android 8.1 zonder Google; hoe lang WhatsApp die versie blijft steunen, is niet bekend."
-  - situatie: "Voor wie de klep kan missen en vooral wil appen"
-    product: "senifone-s1"
-    reden: "Een groot scherm met grote knoppen en contactfoto's. Familie kan via de Companion App op afstand helpen."
 faq:
   - q: "Welke dumbphone heeft WhatsApp?"
     a: "Geen van de dertien gewone klap- en toetsentelefoons in ons overzicht. Twee klapmodellen met toetsen uit onze vergelijking die in Nederland te koop zijn, kunnen het wel: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep. Ook de Emporia TOUCHsmart.3 kan WhatsApp volgens zijn handleiding. Op 1 december 2026 stond hij niet meer in de Nederlandse webshop van Emporia, en Belsimpel en NieuweMobiel.nl melden hem als niet meer leverbaar."
@@ -70,13 +70,15 @@ sources:
   - label: "Androidplanet: dumbphones met WhatsApp"
     url: "https://www.androidplanet.nl/koopadvies/dumbphones-met-whatsapp/"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "TTfone TT970 toegevoegd. Voor de Emporia TOUCHsmart.3 vonden we bij de gecontroleerde winkels geen nieuw exemplaar."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor wie de klep kan missen en vooral wil appen. De twee klapmodellen met WhatsApp blijven het antwoord voor wie de klep wil houden."
 vergeleken_met:
   - url: "https://www.androidplanet.nl/koopadvies/dumbphones-met-whatsapp/"
     gelezen: 2026-11-30
@@ -116,7 +118,7 @@ informatiewinst:
 
 Er zijn nog klaptelefoons met echte toetsen waarop WhatsApp werkt, maar het zijn er weinig. In onze vergelijking zijn het er twee: de Doro Aurora A20 en de TTfone TT970. Allebei zijn het smartphones met een klep en een cijferblok. Op de dertien gewone klap- en toetsentelefoons in ons overzicht komt WhatsApp niet.
 
-Het korte antwoord: wil uw vader of moeder typen op het schermpje of een bericht inspreken, kies dan de Doro Aurora A20. Wil hij of zij letters met de cijfertoetsen typen, zoals vroeger een sms, dan past de TTfone TT970 beter. Die werkt wel zonder Google, en hoe lang WhatsApp erop blijft werken, is minder zeker. Hoeft de klep niet, dan is een eenvoudige smartphone vaak makkelijker. Ook die vindt u hieronder.
+Het korte antwoord: wil uw vader of moeder typen op het schermpje of een bericht inspreken, kies dan de Doro Aurora A20. Wil hij of zij letters met de cijfertoetsen typen, zoals vroeger een sms, dan past de TTfone TT970 beter. Die werkt wel zonder Google, en hoe lang WhatsApp erop blijft werken, is minder zeker. Hoeft de klep niet, dan is een eenvoudige smartphone vaak makkelijker. Dan is de Senifone S1 de keuze, met grote knoppen op het scherm en hulp van familie op afstand.
 
 ## Welke klaptelefoons met toetsen kunnen WhatsApp?
 
@@ -174,13 +176,23 @@ De klep met toetsen maakt de A20 vertrouwd. Maar de handleiding laat zien dat di
 
 Twee dingen regelt familie het best op de eerste dag. Opnemen door de klep te openen staat niet vanzelf aan. U zet het aan bij Instellingen, Geavanceerde instellingen, Slimme toetsen. En wie WhatsApp via de Play Store installeert, heeft een Google-account nodig. Bij het eerste opstarten helpt de telefoon er een aan te maken.
 
+## Senifone S1: voor wie de klep kan missen en vooral wil appen
+
+<div data-product="senifone-s1"></div>
+
+Gaat het vooral om bellen en appen met een paar vaste mensen? Dan helpt een groot scherm met weinig keuzes meer dan echte toetsen. De S1 toont grote knoppen en de foto's van contacten. Typen gaat op een breder toetsenbord dan op de kleine Doro's.
+
+De stap van een klaptelefoon is wel groot. Er is geen klep en geen enkele echte cijfertoets. Plan dus een paar oefenmomenten in. Via de Companion App kan familie op afstand bijsturen. Reken er wel op dat Senifone die app nog in de testfase (bèta) houdt.
+
+**Voor wie wel:** wie WhatsApp de hoofdzaak vindt en een groot scherm wil. **Voor wie niet:** wie de klep en echte toetsen wil houden; kies dan de A20 of de TT970 hieronder. Ook niet voor wie vooraf zeker wil weten dat de telefoon met het eigen hoortoestel werkt; Senifone noemt geen hoortoestelklasse.
+
 ## Doro Aurora A20: voor wie de klep en echte toetsen wil houden
 
 <div data-product="doro-aurora-a20"></div>
 
 Wil uw moeder blijven bellen met toetsen en liever een bericht inspreken dan typen? Op de A20 kan allebei. Het nieuwe zit binnenin: een klein touchscreen voor WhatsApp en foto's van de kleinkinderen. Zo leert zij één ding tegelijk.
 
-De A20 staat bovenaan omdat hij op een gewone, nieuwere Android draait, met de Play Store en een Google-account. Daarmee lopen updates van WhatsApp en een back-up van de chats via de bekende weg. Het scherm is wel klein voor lange berichten. Wie letters liever met de toetsen typt, kijkt naar de TT970 hieronder. De SOS-knop op de achterkant stuurt een melding naar familie die de app Response by Doro heeft.
+Van de twee klapmodellen is de A20 de zekerste keuze voor WhatsApp op lange termijn. Hij draait op een gewone, nieuwere Android, met de Play Store en een Google-account. Daarmee lopen updates van WhatsApp en een back-up van de chats via de bekende weg. Het scherm is wel klein voor lange berichten. Wie letters liever met de toetsen typt, kijkt naar de TT970 hieronder. De SOS-knop op de achterkant stuurt een melding naar familie die de app Response by Doro heeft.
 
 **Voor wie wel:** wie het klapgevoel wil houden en vooral korte berichten, spraakberichten en foto's wil. **Voor wie niet:** wie lange berichten typt of slecht ziet.
 
@@ -200,16 +212,6 @@ De noodknop zit op de achterkant. Zet de knop eerst aan en sla één tot vijf nu
 
 **Voor wie wel:** wie de klep en het cijferblok wil houden, letters met de toetsen wil typen en WhatsApp vooral voor korte berichten en bellen gebruikt. Ook met een hoortoestel, want de handleiding noemt M4/T4. **Voor wie niet:** wie zeker wil zijn dat WhatsApp over een paar jaar nog werkt, of de chats wil kunnen terugzetten. Ook niet als familie op afstand moet helpen. Kies dan de A20.
 
-## Senifone S1: voor wie de klep kan missen en vooral wil appen
-
-<div data-product="senifone-s1"></div>
-
-Gaat het vooral om bellen en appen met een paar vaste mensen? Dan helpt een groot scherm met weinig keuzes meer dan echte toetsen. De S1 toont grote knoppen en de foto's van contacten. Typen gaat op een breder toetsenbord dan op de kleine Doro's.
-
-De stap van een klaptelefoon is wel groot. Er is geen klep en geen enkele echte cijfertoets. Plan dus een paar oefenmomenten in. Via de Companion App kan familie op afstand bijsturen. Volgens Senifone is die app nog in bèta.
-
-**Voor wie wel:** wie WhatsApp de hoofdzaak vindt en een groot scherm wil. **Voor wie niet:** wie vooraf zeker wil weten dat de telefoon met het eigen hoortoestel werkt; Senifone noemt geen hoortoestelklasse.
-
 ## Ook goed, maar niet onze keuze
 
 - **Doro Aurora A10:** de A20 zonder klep en zonder echte toetsen, met hetzelfde kleine scherm.
@@ -224,9 +226,9 @@ Alle dertien klap- en toetsentelefoons in ons overzicht. Ze zijn goed voor belle
 
 ## Kies zo
 
+- Mag de klep weg, en is appen de hoofdzaak? Kies de **Senifone S1**.
 - Moet de klep blijven, en mag typen op het scherm of met de stem? Kies de **Doro Aurora A20**.
 - Moet de klep blijven, en wil uw vader of moeder letters met de cijfertoetsen typen? Kies de **TTfone TT970**. Reken op een toestel zonder Google en zonder hulp op afstand.
-- Mag de klep weg, en is appen de hoofdzaak? Kies de **Senifone S1**.
 - Liever een kleine Doro zonder klep? Kies de **Doro Aurora A10**.
 - Is WhatsApp eigenlijk niet nodig? Houd dan een klaptelefoon; die is eenvoudiger.
 

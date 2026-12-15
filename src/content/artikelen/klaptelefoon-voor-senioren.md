@@ -7,8 +7,11 @@ hub: telefoons
 order: 22
 primary_kw: "klaptelefoon"
 secondary_kws: ["nokia 2660 flip", "nokia klaptelefoon", "nokia senioren telefoon", "senioren klaptelefoon", "klaptelefoon senioren"]
-products: ["doro-leva-l30", "doro-leva-l20", "emporia-simplicityglam-4g", "doro-leva-e30", "emporia-joy-lte", "doro-leva-e22", "doro-leva-e20", "hmd-2660-flip-4g", "doro-aurora-a20"]
+products: ["doro-leva-l30", "doro-leva-l20", "emporia-simplicityglam-4g", "doro-leva-e30", "emporia-joy-lte", "doro-leva-e22", "doro-leva-e20", "hmd-2660-flip-4g", "doro-aurora-a20", "senifone-s1"]
 picks:
+  - situatie: "Voor wie liever toch een smartphone wil, met hulp van familie op afstand"
+    product: "senifone-s1"
+    reden: "Wie de klep en de echte toetsen loslaat, krijgt WhatsApp en een Companion App waarmee familie contacten en volume op afstand regelt. Senifone noemt geen hoortoestelklasse, en er hoort geen oplaadschaal bij."
   - situatie: "Voor wie vaak alleen op pad gaat"
     product: "doro-leva-l30"
     reden: "De assistentieknop kan een sms met de locatie sturen als Positie SMS en mobiele data aanstaan. Het buitenscherm toont wie belt en de oplaadschaal zit in de doos."
@@ -73,7 +76,7 @@ sources:
   - label: "WhatsApp: ondersteunde apparaten"
     url: "https://faq.whatsapp.com/1150261202542208/"
 published: 2026-11-05
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-05
@@ -82,6 +85,8 @@ changelog:
     wat: "Hoortoestelklasse van de Doro Leva L20 en L30 volgens de handleiding (M3/T4); de telling van de klaptelefoons met M4/T4 gaat van zeven naar vijf. De handleidingen van de Emporia JOY-LTE gevonden: er zit een tafellader in de doos (nu zes van de acht met schaal), en de noodknop belt tot vijf nummers en moet eerst aan. Bij de plek in de noodsms van de L30 staan de voorwaarden erbij. Interne links naar nieuwe artikelen."
   - datum: 2026-12-01
     wat: "De Doro Aurora A20 is niet meer de enige smartphone met klep en WhatsApp in ons overzicht: de TTfone TT970 kwam erbij."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie liever toch een smartphone wil, met hulp van familie op afstand. Erbij staat dat hij geen klapmodel is, geen echte toetsen heeft en geen hoortoestelklasse noemt. Ook in het korte antwoord en in Kies zo."
 vergeleken_met:
   - url: "https://mijnzorgwinkel.nl/klaptelefoon-of-smartphone-senioren/"
     gelezen: 2026-11-05
@@ -117,7 +122,7 @@ informatiewinst:
 
 Een klaptelefoon is voor veel ouderen het vertrouwde model: dichtklappen en er wordt niets per ongeluk ingedrukt. Het korte antwoord: gaat uw vader of moeder vaak alleen de deur uit, kies dan de Doro Leva L30, want die kan bij nood de locatie meesturen. Wie vooral de toetsen goed wil zien, heeft meer aan de Emporia SIMPLICITYglam.4G.
 
-Geen van deze klaptelefoons kan WhatsApp. Moet dat wel, lees dan het stuk over de Doro Aurora A20 verderop. Meer over appen op een klapmodel leest u bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
+Geen van deze klaptelefoons kan WhatsApp. Moet dat wel, lees dan het stuk over de Doro Aurora A20 verderop. Mag de klep weg, dan helpt familie op afstand mee op een Senifone S1. Meer over appen op een klapmodel leest u bij [klaptelefoon met WhatsApp](/klaptelefoon-met-whatsapp/).
 
 ## Wat hebben de acht klaptelefoons wel en niet?
 
@@ -155,6 +160,14 @@ Bij de Leva L20 en L30 kan er een sms met de plek mee. Die functie heet Positie 
 **Bij Emporia (JOY-LTE).** Ook hier zit de knop op de achterkant en werkt hij als de telefoon dicht is. Hij belt tot vijf nummers na elkaar en stuurt een sms. Net als bij de glam moet de helper ophangen en terugbellen. Sla eerst de noodcontacten op en zet daarna de noodknop aan. Zonder opgeslagen noodcontact, bij opgebruikt beltegoed of zonder bereik op het eigen netwerk probeert de ingeschakelde knop 112 te bellen. Volgens de handleiding van de V228i-LTE staat de knop bij levering uit.
 
 **Bij HMD (2660 Flip).** De handleiding noemt de noodoproeptoets op de tekening, maar legt niet uit wat hij doet. Op de seniorenpagina van HMD staat dat zo'n knop tot vijf contacten kan bereiken.
+
+## Senifone S1: voor wie de klep wil inruilen voor hulp van familie op afstand
+
+<div data-product="senifone-s1"></div>
+
+De S1 is geen klaptelefoon. Er is geen klep die de toetsen afdekt en geen toets die u voelt; alles gaat via het scherm. Hij past hier alleen als het klapmodel vooral een gewoonte is, en de familie liever op afstand bijstuurt. Via de Companion App zet zij een contact erbij of het volume hoger, vanaf de eigen telefoon.
+
+**Voor wie wel:** wie een touchscreen aandurft en wil appen. **Voor wie niet:** wie de telefoon dichtklapt zodat er in de tas niets per ongeluk gebeurt; dan blijft een Leva of de glam beter. Ook niet met een hoortoestel: Senifone noemt geen klasse, terwijl vijf klapmodellen hier M4/T4 hebben.
 
 ## Doro Leva L30: voor wie vaak alleen op pad gaat
 
@@ -221,6 +234,7 @@ Reken wel op meer instellen dan bij de acht klapmodellen hierboven. Een lader zi
 
 ## Kies zo
 
+- Mag de klep weg, voor WhatsApp en hulp van familie op afstand? Kies de **Senifone S1**.
 - Vaak alleen buiten de deur? Kies de **Doro Leva L30**, of de L20 als het buitenscherm niet hoeft.
 - Moeite met zien of voelen van de toetsen? Kies de **Emporia SIMPLICITYglam.4G**.
 - Vooral thuis en wil zien wie belt? Kies de **Doro Leva E30**. Hoeft dat niet, dan de **Leva E22**.

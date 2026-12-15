@@ -11,7 +11,7 @@ import ProductImg from '../components/ProductImg.astro';
 import Img from '../components/Img.astro';
 import StickyBuy from '../components/StickyBuy.astro';
 import site from '../data/site.json';
-import { datum, datumKort, byId, euro, hubVan, hubUrl, artikelBeeld, typeLabel, leestijd, iso, koopLinks } from '../lib';
+import { datum, datumKort, eerst, meervoud, byId, euro, hubVan, hubUrl, artikelBeeld, typeLabel, leestijd, iso, koopLinks, prijsTekst } from '../lib';
 import { getCollection } from 'astro:content';
 interface Props { entry: any }
 const { entry } = Astro.props;
@@ -32,7 +32,7 @@ const jsonld: object[] = [{
   publisher: { '@id': `${site.url}/#org` },
 }];
 if (d.products.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'ItemList', name: d.title,
-  itemListElement: d.products.map((id: string, i: number) => ({ '@type': 'ListItem', position: i + 1, name: byId(id)?.naam ?? id, url: `${site.url}/producten/${id}/` })) });
+  itemListElement: eerst(d.products).map((id: string, i: number) => ({ '@type': 'ListItem', position: i + 1, name: byId(id)?.naam ?? id, url: `${site.url}/producten/${id}/` })) });
 
 // Verwante artikelen: zelfde hub, eerst de pillar, dan op volgorde. Bij de pillar: alle artikelen van de hub.
 const hubArt = (await getCollection('artikelen', (e) => !e.data.draft && e.data.hub === d.hub && e.id !== entry.id)).sort((a, b) => a.data.order - b.data.order);
@@ -53,7 +53,7 @@ const keuze = d.picks[0] ? byId(d.picks[0].product) : (d.type === 'product' && d
 const keuzeLink = keuze ? koopLinks(keuze)[0] : null;
 const extraToc = [
   ...(d.picks.length ? [{ slug: 'picks-title', text: 'Onze keuze per situatie' }] : []),
-  ...(d.products.length > 1 ? [{ slug: 'compare-title', text: 'Alle toestellen naast elkaar' }] : []),
+  ...(d.products.length > 1 ? [{ slug: 'compare-title', text: `Alle ${meervoud(d.products.map(byId))} naast elkaar` }] : []),
 ];
 const eindToc = [
   ...(d.faq.length ? [{ slug: 'faq-title', text: 'Veelgestelde vragen' }] : []),
@@ -99,7 +99,7 @@ const tocAll = [...extraToc, ...toc, ...eindToc];
         {keuze && (
           <div class="side-pick">
             <p class="side-pick-h">{d.picks[0] ? `Onze keuze ${d.picks[0].situatie.charAt(0).toLowerCase()}${d.picks[0].situatie.slice(1)}` : 'Dit toestel'}</p>
-            <a class="side-pick-prod" href={`/producten/${keuze.id}/`}><ProductImg id={keuze.id} sizes="96px" alt="" /><span><strong>{keuze.naam}</strong><span class="muted-s">vanaf {euro(keuze.prijs?.laagste ?? keuze.prijs?.advies)}</span></span></a>
+            <a class="side-pick-prod" href={`/producten/${keuze.id}/`}><ProductImg id={keuze.id} sizes="96px" alt="" /><span><strong>{keuze.naam}</strong><span class="muted-s">vanaf {prijsTekst(keuze, keuze.prijs?.laagste ?? keuze.prijs?.advies)}</span></span></a>
             {keuzeLink && <a class="btn-buy btn-block" href={keuzeLink.url} rel="sponsored nofollow noopener" target="_blank">Bekijk bij {keuzeLink.label} <span aria-hidden="true">→</span></a>}
           </div>
         )}

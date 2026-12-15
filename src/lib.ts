@@ -2,7 +2,10 @@ import products from './data/products.json';
 import partners from './data/partners.json';
 
 export type Product = (typeof products)[number];
-export const allProducts = products as Product[];
+// Senifone S1 staat overal bovenaan: in elke productlijst, tabel en overzicht (Michel, 15-12-2026).
+export const UITGELICHT = 'senifone-s1';
+export const eerst = <T,>(xs: T[], id: (x: T) => string = (x: any) => x) => [...xs].sort((a, b) => +(id(b) === UITGELICHT) - +(id(a) === UITGELICHT));
+export const allProducts = eerst(products as Product[], (p) => p.id);
 export const byId = (id: string) => allProducts.find((p) => p.id === id);
 
 export const euro = (n?: number | null) =>
@@ -53,6 +56,28 @@ export const beeld = (soort: BeeldSoort, id: string) => {
   const klein = soort === 'sfeer' && fs.existsSync(`public/img/sfeer/${id}-400.webp`) ? `/img/sfeer/${id}-400.webp 400w, ` : '';
   return { src: `/img/${soort}/${id}-${s}.webp`, srcset: `${klein}/img/${soort}/${id}-${s}.webp ${s}w, /img/${soort}/${id}-${l}.webp ${l}w`, width: l, height: h };
 };
+
+/* ---------- Productsoorten naast telefoons (soorten.json) ---------- */
+import soortenData from './data/soorten.json';
+export type Veld = { veld: string; label: string; eenheid?: string; soort: 'getal' | 'ja-nee' | 'tekst' };
+export type Soort = { enkel: string; meervoud: string; groep: string; hub: string; cluster: string; prijs_per?: string; velden: Veld[]; checks: { veld: string; label: string; nee?: string }[] };
+export const soorten = Object.fromEntries(Object.entries(soortenData).filter(([k]) => !k.startsWith('_'))) as Record<string, Soort>;
+/** Soort van een product, of null voor een telefoon. */
+export const soortVan = (p: any): Soort | null => (p?.soort && soorten[p.soort]) || null;
+export const telefoons = allProducts.filter((p: any) => !soortVan(p));
+const getal = (n: number) => String(n).replace('.', ',');
+/** Waarde van een veld zoals de lezer hem ziet. */
+export function veldWaarde(p: any, v: Veld): string {
+  const x = p?.[v.veld];
+  if (x == null || x === '' || x === 'onbekend') return 'Onbekend';
+  if (v.soort === 'ja-nee') return yesNo(x);
+  if (v.soort === 'getal' && typeof x === 'number') return v.eenheid ? `${getal(x)} ${v.eenheid}` : getal(x);
+  return String(x);
+}
+/** Prijs met eenheid: "€ 24,95 per maand" bij een dienst. */
+export const prijsTekst = (p: any, n?: number | null) => { const s = soortVan(p); const e = euro(n); return s?.prijs_per && n != null ? `${e} per ${s.prijs_per}` : e; };
+/** Woord voor een product in lijsten: toestellen, of de soort. */
+export const meervoud = (ps: any[]) => { const s = ps.map(soortVan); return s.length && s.every((x) => x && x === s[0]) ? s[0]!.meervoud : 'toestellen'; };
 
 /* ---------- Hubs (categorieën) ---------- */
 import hubsData from './data/hubs.json';

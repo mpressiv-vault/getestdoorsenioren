@@ -9,12 +9,12 @@ primary_kw: "smartphone voor senioren"
 secondary_kws: ["smartphone voor ouderen", "beste senioren smartphone", "smartphone senioren", "eenvoudige smartphone", "beste smartphone voor senioren", "beste smartphone voor ouderen"]
 products: ["doro-aurora-a30", "senifone-s1", "emporia-smart-8", "emporia-smart-7lite", "doro-aurora-a20", "doro-aurora-a10", "seniorentab-s616", "samsung-galaxy-a18", "apple-iphone-17e"]
 picks:
-  - situatie: "Voor wie de noodknop op de tast wil vinden"
-    product: "doro-aurora-a30"
-    reden: "Eén aparte knop achterop, ook met het scherm uit. Heeft de telefoon internet, dan krijgt een helper met de app Response by Doro een alarm met de plek en kan terugbellen."
   - situatie: "Voor wie wil dat de telefoon bij nood zelf iemand belt"
     product: "senifone-s1"
     reden: "Vijf keer drukken op de aan/uit-knop, en na het aftellen belt de S1 de noodcontacten met een groen belicoon. Die hebben geen app nodig."
+  - situatie: "Voor wie de noodknop op de tast wil vinden"
+    product: "doro-aurora-a30"
+    reden: "Eén aparte knop achterop, ook met het scherm uit. Heeft de telefoon internet, dan krijgt een helper met de app Response by Doro een alarm met de plek en kan terugbellen."
   - situatie: "Voor wie een hoortoestel draagt"
     product: "emporia-smart-8"
     reden: "Hoortoestelklasse M4/T4 volgens de handleiding. Ondersteunt het hoortoestel ASHA, dan gaat het gesprek er rechtstreeks heen."
@@ -26,7 +26,7 @@ picks:
     reden: "Hulpbedieningstoegang toont alleen de apps die een helper klaarzet. Een toegestane oproep neemt u met één tik aan."
 faq:
   - q: "Wat is de beste smartphone voor senioren?"
-    a: "Dat hangt af van wat er bij nood moet gebeuren. Moet de noodknop achterop zitten, en gebruikt een helper de app Response by Doro, kies dan de Doro Aurora A30. Moet de telefoon na het aftellen zelf een noodcontact bellen, kies dan de Senifone S1. Belt uw vader of moeder met een hoortoestel dat ASHA ondersteunt, dan past de Emporia SMART.8 het best."
+    a: "Dat hangt af van wat er bij nood moet gebeuren. Moet de telefoon na het aftellen zelf een noodcontact bellen, kies dan de Senifone S1. Moet de noodknop achterop zitten, en gebruikt een helper de app Response by Doro, kies dan de Doro Aurora A30. Belt uw vader of moeder met een hoortoestel dat ASHA ondersteunt, dan past de Emporia SMART.8 het best."
   - q: "Wat is de makkelijkste senioren telefoon?"
     a: "Van de smartphones hier lijkt de Senifone S1 het meest op een simpele telefoon. Op het startscherm staan grote knoppen en foto's van de mensen die uw ouder belt. Wil uw vader of moeder echte toetsen, dan heeft de Doro Aurora A20 een klapmodel met een fysiek toetsenbord. Wil uw ouder alleen bellen, dan is een toetsentelefoon nog makkelijker dan elke smartphone."
   - q: "Wat is de beste simpele smartphone?"
@@ -95,7 +95,7 @@ sources:
   - label: "Apple: Assistive Access instellen"
     url: "https://support.apple.com/guide/assistive-access-iphone/set-up-assistive-access-devcd5016d31/ios"
 published: 2026-11-04
-updated: 2026-12-02
+updated: 2026-12-15
 panel_tested: false
 vergeleken_met:
   - url: "https://seniorenveiligwonen.nl/5-beste-senioren-smartphones/"
@@ -137,11 +137,13 @@ changelog:
     wat: "Herschreven rond de keuze tussen de Doro Aurora A30 en de Senifone S1. Nieuw: per smartphone wat er bij een noodoproep gebeurt volgens de handleiding, en wat kopers schrijven over de A30, SMART.8 en SMART.7lite. De sectie over een gewone smartphone eenvoudiger maken staat nu in de vragen."
   - datum: 2026-12-02
     wat: "Nieuwe vragen: de makkelijkste seniorentelefoon, de beste simpele smartphone en welke Android-telefoons passen, beantwoord vanuit wat er bij nood gebeurt."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor wie wil dat de telefoon bij nood zelf familie belt. Kort antwoord, volgorde van de toestellen en de beslisboom daarop aangepast."
 ---
 
-Moet bij nood één knop achterop genoeg zijn, en krijgt de familie het alarm in een app, kies dan de Doro Aurora A30. Wilt u dat de telefoon na het aftellen zelf een noodcontact opbelt, kies dan de Senifone S1. Draagt uw vader of moeder een hoortoestel, begin dan bij de Emporia SMART.8.
+Wilt u dat de telefoon na het aftellen zelf een noodcontact opbelt, kies dan de Senifone S1. Moet bij nood één knop achterop genoeg zijn, en krijgt de familie het alarm in een app, kies dan de Doro Aurora A30. Draagt uw vader of moeder een hoortoestel, begin dan bij de Emporia SMART.8.
 
-Het verschil zit in wie het gesprek begint. De A30 belt niemand: een helper bevestigt het alarm in de app Response by Doro, ziet de plek en kan terugbellen. Dat vraagt internet op de A30. De S1 belt zelf de noodcontacten met een groen belicoon, ook als die geen app hebben.
+Het verschil zit in wie het gesprek begint. De S1 belt zelf de noodcontacten met een groen belicoon, ook als die geen app hebben. De A30 belt niemand: een helper bevestigt het alarm in de app Response by Doro, ziet de plek en kan terugbellen. Dat vraagt internet op de A30.
 
 ## Wie krijgt de noodoproep?
 
@@ -166,6 +168,20 @@ Het verschil zit in wie het gesprek begint. De A30 belt niemand: een helper beve
 
 Meer over de keuze tussen een smartphone en een simpele telefoon leest u in de [gids over seniorentelefoons](/seniorentelefoons/).
 
+## Senifone S1: voor wie wil dat de telefoon bij nood zelf belt
+
+<div data-product="senifone-s1"></div>
+
+Op het startscherm van de [Senifone S1](/senifone-s1/) staan grote knoppen en foto's van de mensen die uw vader of moeder belt.
+
+Stel de noodroute samen in: zet bij elk noodcontact het belicoon op groen, en de sms met de plek als u die wilt. De optie Automatisch bellen belt volgens de handleiding de hulpdiensten: zet die alleen aan als u dat wilt. Zet Automatisch bellen uit en probeer de noodknop daarna samen één keer, en zeg de noodcontacten vooraf dat het een proef is.
+
+Familie kan met de gratis Companion App ook zonder alarm de plek zien, en contacten en volume op afstand regelen. Volgens Senifone is die app nog in bèta, en per account koppelt u één S1.
+
+Senifone noemt geen hoortoestelklasse. Eén koper schrijft dat het hoortoestel wel koppelde, maar dat het geluid "niet naar het gehoorapparaat gestreamd" werd. Senifone antwoordde dat Widex die combinatie compatibel noemt. Draagt uw vader of moeder een hoortoestel, probeer de S1 dan eerst met dat hoortoestel.
+
+**Voor wie wel:** wie wil dat de telefoon bij nood zelf familie opbelt, ook familie zonder app. **Voor wie niet:** wie met een hoortoestel belt en zekerheid wil over de klasse. Kies dan de A30 of de SMART.8.
+
 ## Doro Aurora A30: voor wie de noodknop op de tast wil vinden
 
 <div data-product="doro-aurora-a30,doro-aurora-a20"></div>
@@ -181,20 +197,6 @@ De [Aurora A20](/producten/doro-aurora-a20/) is dezelfde Doro in klapvorm, met e
 Snelkiezen onder een cijfertoets beschrijft de handleiding niet. Een koper op Fnac miste die sneltoets en vond bellen via favorieten omslachtig: "davantage de manipulations" (meer handelingen). Wilt u een contact onder een cijfertoets, kijk dan naar een Doro Leva bij [klaptelefoon voor senioren](/klaptelefoon-voor-senioren/).
 
 **Voor wie wel:** wie de noodknop op de tast wil vinden, met een helper die de Response-app gebruikt. **Voor wie niet:** wie wil dat de noodknop zelf iemand opbelt. De A30 stuurt een alarm, geen gesprek.
-
-## Senifone S1: voor wie wil dat de telefoon bij nood zelf belt
-
-<div data-product="senifone-s1"></div>
-
-Op het startscherm van de [Senifone S1](/senifone-s1/) staan grote knoppen en foto's van de mensen die uw vader of moeder belt.
-
-Stel de noodroute samen in: zet bij elk noodcontact het belicoon op groen, en de sms met de plek als u die wilt. De optie Automatisch bellen belt volgens de handleiding de hulpdiensten: zet die alleen aan als u dat wilt. Probeer de noodknop daarna samen één keer met die optie uit, en zeg de noodcontacten vooraf dat het een proef is.
-
-Familie kan met de gratis Companion App ook zonder alarm de plek zien, en contacten en volume op afstand regelen. Volgens Senifone is die app nog in bèta, en per account koppelt u één S1.
-
-Senifone noemt geen hoortoestelklasse. Eén koper schrijft dat het hoortoestel wel koppelde, maar dat het geluid "niet naar het gehoorapparaat gestreamd" werd. Senifone antwoordde dat Widex die combinatie compatibel noemt. Draagt uw vader of moeder een hoortoestel, probeer de S1 dan eerst met dat hoortoestel.
-
-**Voor wie wel:** wie wil dat de telefoon bij nood zelf familie opbelt, ook familie zonder app. **Voor wie niet:** wie met een hoortoestel belt en zekerheid wil over de klasse. Kies dan de A30 of de SMART.8.
 
 ## Emporia SMART.8 en SMART.7lite: voor wie een hoortoestel draagt
 
@@ -251,7 +253,7 @@ Familie kan via FaceTime meekijken. Het scherm op afstand bedienen kan volgens A
 
 ## Kies zo
 
-- Moet de noodknop achterop zitten, en gebruikt een helper de Response-app? Neem de Doro Aurora A30. Moet de telefoon na het aftellen zelf een noodcontact bellen, ook iemand zonder app? Neem de Senifone S1.
+- Moet de telefoon na het aftellen zelf een noodcontact bellen, ook iemand zonder app? Neem de Senifone S1. Moet de noodknop achterop zitten, en gebruikt een helper de Response-app? Neem de Doro Aurora A30.
 - Ontvangt het hoortoestel gesprekken via ASHA? Neem de Emporia SMART.8. Weegt makkelijk opladen zwaarder, neem dan de SMART.7lite.
 - Kan uw vader of moeder al met een smartphone overweg? Neem de Samsung Galaxy A18, of de iPhone 17e als de familie iPhones heeft.
 - Wil uw vader of moeder eigenlijk alleen bellen? Dan is een smartphone te veel. Lees [simpele telefoon voor ouderen](/simpele-telefoon-voor-ouderen/).

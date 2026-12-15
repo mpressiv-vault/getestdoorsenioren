@@ -7,8 +7,11 @@ hub: telefoons
 order: 20
 primary_kw: "simpele mobiele telefoon voor ouderen"
 secondary_kws: ["ouderwetse telefoon", "simpele telefoon", "telefoon zonder internet", "simpele mobiele telefoon", "telefoon alleen bellen", "eenvoudige mobiele telefoon", "mobiele telefoon zonder internet", "eenvoudige telefoon", "simpele telefoon voor ouderen", "makkelijke telefoon voor ouderen", "eenvoudige telefoon voor ouderen", "eenvoudige mobiele telefoon voor ouderen", "makkelijke mobiele telefoon voor ouderen"]
-products: ["doro-leva-e10", "doro-leva-l10", "emporia-simplicity-lte", "doro-leva-x10", "doro-leva-l30", "emporia-simplicityglam-4g", "hmd-3210-4g", "doro-leva-e22", "hmd-2660-flip-4g", "emporia-joy-lte"]
+products: ["doro-leva-e10", "doro-leva-l10", "emporia-simplicity-lte", "doro-leva-x10", "doro-leva-l30", "emporia-simplicityglam-4g", "hmd-3210-4g", "doro-leva-e22", "hmd-2660-flip-4g", "emporia-joy-lte", "senifone-s1"]
 picks:
+  - situatie: "Voor wie meer wil dan bellen en de familie op afstand laat helpen"
+    product: "senifone-s1"
+    reden: "Een smartphone, dus geen toestel voor alleen bellen: wel WhatsApp, een SOS-knop op het scherm en contacten die familie via de Companion App regelt. Echte toetsen en een laadhouder heeft hij niet; hij laadt via Micro-USB."
   - situatie: "Voor wie alleen wil bellen, met een recht toestel"
     product: "doro-leva-e10"
     reden: "Toetsen ver uit elkaar, een noodknop op de achterkant en een laadhouder in de doos. De handleiding noemt geen browser en geen appwinkel."
@@ -25,9 +28,9 @@ faq:
   - q: "Wat is een makkelijke telefoon voor ouderen?"
     a: "Voor wie vooral belt en sms't, is een toestel met een noodknop en een oplaadhouder handig. De Doro Leva E10 en de Emporia SIMPLICITY-LTE zijn zulke rechte toestellen. Liever dichtklappen? Dan past de Doro Leva L30."
   - q: "Welke simpele telefoon kan ik alleen WhatsApp gebruiken?"
-    a: "Geen van de toestellen op deze pagina kan WhatsApp. WhatsApp werkt volgens WhatsApp zelf op Android en op de iPhone, en deze tien toestellen hebben een eigen systeem. Moet WhatsApp erop, dan wordt het een smartphone. Die richt u zo in dat alleen bellen en WhatsApp op het startscherm staan."
+    a: "Geen van de tien simpele toestellen op deze pagina kan WhatsApp. WhatsApp werkt volgens WhatsApp zelf op Android en op de iPhone, en deze toestellen hebben een eigen systeem. Moet WhatsApp erop, dan wordt het een smartphone, zoals de Senifone S1 bovenaan."
   - q: "Wat is de beste simpele smartphone?"
-    a: "Een smartphone is nooit zo simpel als de toestellen hier, want er komen meldingen en updates binnen. Wie alleen een beetje wil appen, kan een smartphone in klapvorm nemen, zoals de Doro Aurora A20. Die voelt het meest als een gewone simpele telefoon."
+    a: "Een smartphone is nooit zo simpel als de toestellen hier, want er komen meldingen en updates binnen. Wie alleen een beetje wil appen, kan een smartphone in klapvorm nemen, zoals de Doro Aurora A20. Die voelt het meest als een gewone simpele telefoon. Wil de familie op afstand contacten en volume regelen, dan past de Senifone S1."
   - q: "Heeft een simpele telefoon internet nodig?"
     a: "Om te bellen niet. Wel gaan software-updates via mobiele data, volgens de handleidingen van de Doro Leva E10, L10 en X10 en de Emporia SIMPLICITY-LTE. Bij de L10, X10 en L30 gebruikt ook de plek in de noodsms data."
   - q: "Werkt een oude Nokia of Doro nog?"
@@ -66,7 +69,7 @@ sources:
   - label: "WhatsApp: ondersteunde apparaten"
     url: "https://faq.whatsapp.com/1150261202542208/"
 published: 2026-11-04
-updated: 2026-11-30
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-04
@@ -75,6 +78,8 @@ changelog:
     wat: "Omgebouwd tot koopadvies: oordeel per toestel voor alleen bellen, uit de handleidingen wat deze toestellen aan internet doen, het stoppen van 2G, en een tegenstrijdige hoortoestelklasse bij Doro"
   - datum: 2026-11-30
     wat: "Nagekeken in de handleidingen: welke toestellen data gebruiken, de plek in de noodsms van de L30, het stoppen van 3G en de hoortoestelklasse van de Leva E10 en L10. Emporia JOY-LTE en HMD 2660 Flip opnieuw ingedeeld. Wat er na het stoppen van 2G met 112 gebeurt, en wat de handleidingen over een browser zeggen, preciezer beschreven. De Emporia JOY-LTE heeft volgens beide handleidingen een tafellader in de doos; de zin dat de laadkom los te koop is en er geen handleiding was, is vervangen. Interne links naar nieuwe artikelen."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie meer wil dan bellen en de familie op afstand laat helpen. Erbij staat dat hij een smartphone is, zonder echte toetsen en laadhouder. Het korte antwoord, de vragen over WhatsApp en de beslisboom zijn daarop aangepast."
 vergeleken_met:
   - url: "https://langerthuisinhuis.nl/senioren-smartphone/"
     gelezen: 2026-11-11
@@ -104,9 +109,9 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Wie vooral wil bellen en sms'en, kan toe met een simpele mobiele telefoon. Er zijn weinig menu's om in te verdwalen, en negen van de tien toestellen op deze pagina hebben een noodknop. Het korte antwoord: kies voor een recht toestel de Doro Leva E10, en bij slechte ogen de Emporia SIMPLICITY-LTE met verlichte toetsen. Liever dichtklappen? Dan de Doro Leva L30.
+Wie vooral wil bellen en sms'en, kan toe met een simpele mobiele telefoon. Er zijn weinig menu's om in te verdwalen, en negen van de tien simpele toestellen hier hebben een noodknop. Het korte antwoord: kies voor een recht toestel de Doro Leva E10, en bij slechte ogen de Emporia SIMPLICITY-LTE met verlichte toetsen. Liever dichtklappen? Dan de Doro Leva L30.
 
-Moet er WhatsApp op, dan is geen van deze toestellen geschikt. Kijk dan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
+Moet er WhatsApp op, dan valt elk simpel toestel af. Wil uw ouder toch meer dan bellen, dan past de Senifone S1, waarop familie op afstand helpt. Meer smartphones met WhatsApp staan op [seniorentelefoon met WhatsApp](/seniorentelefoon-met-whatsapp/).
 
 ## Waar let u op bij een simpele telefoon?
 
@@ -130,6 +135,14 @@ Data uitzetten kan in het menu. Bij Doro staat in de handleiding dat dit datakos
 Dat hangt af van de netwerken die het toestel kan gebruiken. 3G is bij KPN en VodafoneZiggo al uit, schrijft de ACM. Odido zette het 2G-netwerk in juni 2023 uit. KPN stopt er volgens de eigen site op 1 december 2027 mee. VodafoneZiggo liet de ACM eind 2024 weten 2G niet voor eind 2026 uit te zetten; een einddatum noemt de ACM niet. Volgens de ACM krijgen vooral oudere toestellen die alleen bellen en sms'en hier last van.
 
 Werkt het toestel alleen op 2G of 3G, dan kan het vanaf 1 december 2027 niet meer op het netwerk van KPN. Of uw vader of moeder dan nog 112 kan bellen, hangt af van een ander netwerk in de buurt dat het toestel nog ondersteunt. Reken daar niet op. KPN noemt nog een valkuil: een toestel dat wel 4G-internet heeft, maar niet via 4G belt, kan dan ook niet meer bellen via KPN. Alle toestellen op deze pagina werken op 4G. Let bij een Doro wel op het menu Type netwerk. Kiest u "Alleen 2G" of "3G/2G", dan kunt u zonder dat netwerk niet bellen, ook geen noodoproep. Laat de stand op "4G/3G/2G (Auto)". Hoe u nagaat of een toestel via 4G belt, leest u bij [KPN stopt met 2G](/2g-netwerk-stopt/).
+
+## Senifone S1: voor wie meer wil dan bellen en de familie laat meehelpen
+
+<div data-product="senifone-s1"></div>
+
+De S1 is het tegendeel van een simpele telefoon: een smartphone met de Play Store, meldingen en updates. Hij past als uw vader of moeder vooral belt, maar ook de foto's van de kleinkinderen in WhatsApp wil zien. Het startscherm is vereenvoudigd, en familie regelt contacten en volume via de Companion App. Wie nu een toestel met echte toetsen en een laadhouder heeft, moet wel opnieuw leren.
+
+**Voor wie wel:** wie naast bellen wil appen, met familie die op afstand bijstuurt. **Voor wie niet:** wie echt alleen wil bellen, zonder meldingen en updates; dan is de Leva E10 eenvoudiger. Ook niet met een hoortoestel, want Senifone noemt geen klasse.
 
 ## Doro Leva E10: voor wie alleen wil bellen, met een recht toestel
 
@@ -203,6 +216,7 @@ Wat ontbreekt, is wat de andere toestellen hier juist hebben. HMD noemt geen noo
 
 ## Kies zo
 
+- Toch WhatsApp, met familie die op afstand helpt? Kies de **Senifone S1**.
 - Recht toestel, alleen bellen? Kies de **Doro Leva E10**.
 - Slecht zicht of een hoortoestel? Kies de **Emporia SIMPLICITY-LTE**.
 - Maar vier vaste mensen om te bellen? Kies de **Doro Leva X10**.

@@ -10,6 +10,9 @@ primary_kw: "telefoon voor slechtzienden"
 secondary_kws: ["mobiele telefoon voor slechtzienden", "telefoon voor blinden en slechtzienden", "smartphone voor slechtzienden", "sprekende telefoon"]
 products: ["samsung-galaxy-a17", "samsung-galaxy-a17-5g", "samsung-galaxy-a18", "apple-iphone-17e", "gigaset-e720", "doro-leva-l10", "doro-leva-e10", "emporia-simplicity-lte", "emporia-simplicityglam-4g", "emporia-smart-8", "emporia-smart-7lite", "doro-aurora-a30", "senifone-s1"]
 picks:
+  - situatie: "Voor wie nog leest als de letters maar groot genoeg zijn, met hulp van familie op afstand"
+    product: "senifone-s1"
+    reden: "De tekst op het startscherm gaat tot Extra groot of een eigen maat, en de app-tegels kunnen op Groot. Een schermlezer noemt de handleiding niet: lukt lezen niet meer, dan past hij minder."
   - situatie: "Voor wie nu nog leest, maar later voorlezen nodig kan hebben"
     product: "samsung-galaxy-a17"
     reden: "Scherm van 6,7 inch. In de Nederlandse handleiding staat TalkBack direct onder Toegankelijkheid, en voorlezen en een vergrootglas onder Zichtverbeteringen."
@@ -90,13 +93,15 @@ sources:
   - label: "Expert-zorg, telefoons voor blinden en slechtzienden (aanbod BlindShell)"
     url: "https://expert-zorg.nl/blinden-slechtzienden/telefoons-blinden-slechtzienden/"
 published: 2026-11-30
-updated: 2026-12-01
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
   - datum: 2026-12-01
     wat: "Aantal toestellen bijgewerkt naar 28 na de toevoeging van de TTfone TT970; de telling over de handleidingen blijft over dezelfde 21 toestellen."
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie nog leest als de letters maar groot genoeg zijn. De Samsung Galaxy A17 blijft de keuze voor wie later voorlezen nodig kan hebben."
 vergeleken_met:
   - url: "https://expert-zorg.nl/blinden-slechtzienden/telefoons-blinden-slechtzienden/"
     gelezen: 2026-11-30
@@ -132,7 +137,7 @@ informatiewinst:
 
 Ziet uw vader of moeder slecht, dan telt meer dan een groot scherm. Grote letters helpen zolang iemand nog kan lezen. Lukt dat niet meer, dan heeft u een telefoon nodig die praat.
 
-Het korte antwoord: voor een smartphone kiest u de Samsung Galaxy A17. Die heeft een groot scherm en een volledig menu om te vergroten en voor te laten lezen. Voor thuis is de Gigaset E720 de huistelefoon die zegt wie er belt. Wie alleen wil bellen, heeft het meest aan een Doro Leva met pratende toetsen.
+Het korte antwoord: leest uw vader of moeder nog, als de letters maar groot zijn, kies dan de Senifone S1. Moet de telefoon later ook kunnen voorlezen, dan kiest u de Samsung Galaxy A17. Die heeft een volledig menu om te vergroten en voor te laten lezen. Voor thuis is de Gigaset E720 de huistelefoon die zegt wie er belt. Wie alleen wil bellen, heeft het meest aan een Doro Leva met pratende toetsen.
 
 ## Waar let u op bij slecht zien?
 
@@ -181,6 +186,14 @@ Google en Apple beschrijven deze functies voor Android en de iPhone. Ze staan in
 **Zoomen (iPhone).** Zet Zoomen aan bij Toegankelijkheid. Tik daarna met drie vingers twee keer op het scherm om in te zoomen. Letters groter zetten en andere instellingen staan stap voor stap bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/).
 
 Zet een schermlezer aan terwijl u naast uw vader of moeder zit. Wie hem per ongeluk aanzet, krijgt de telefoon vaak niet meer bediend. Google heeft daar een aparte uitleg voor: hoe u TalkBack weer uitzet.
+
+## Senifone S1: voor wie nog leest, als de letters maar groot genoeg zijn
+
+<div data-product="senifone-s1"></div>
+
+Zolang uw vader of moeder nog leest, telt vooral hoe groot de letters worden. Op het startscherm van de S1 zet u de tekst op Extra groot of een eigen maat, en de app-tegels op Groot. Anders dan bij de Galaxy A17 krijgt u een eenvoudig startscherm met contactfoto's. Lukt het instellen niet, dan kijkt de klantenservice van Senifone met een supportcode op afstand mee. Een voorleesfunctie noemt de handleiding niet; voor wie het scherm niet meer kan lezen, is dit dus niet het toestel.
+
+**Voor wie wel:** wie nog leest, maar alleen met grote letters, en WhatsApp wil gebruiken. **Voor wie niet:** wie het scherm niet meer leest; kies dan de iPhone 17e met VoiceOver.
 
 ## Samsung Galaxy A17: voor wie een groot scherm wil dat ook kan voorlezen
 
@@ -236,12 +249,12 @@ Wilt u dezelfde soort toetsen in een klapmodel, kijk dan naar de SIMPLICITYglam.
 
 - **[Emporia SMART.8](/producten/emporia-smart-8/) en [SMART.7lite](/producten/emporia-smart-7lite/):** de handleidingen noemen TalkBack, Selecteer om voor te lezen en een vergrootglas-app. Let op: de lettergrootte die u bij het instellen kiest, geldt volgens Emporia voor Android, maar niet voor de emporia-app, het eenvoudige startscherm.
 - **[Doro Aurora A30](/producten/doro-aurora-a30/):** leest het nummer van de beller voor en heeft een vergrootglas dat het voorwerp met de flitser verlicht. Een schermlezer noemt de handleiding niet.
-- **[Senifone S1](/producten/senifone-s1/):** de tekst op het startscherm gaat tot Extra groot of een eigen maat, en de tegels kunnen naar vier per scherm. Een voorleesfunctie noemt de handleiding niet.
 - **[Alecto CW30](/producten/alecto-cw30/):** zes fototoetsen helpen wie gezichten nog herkent. Er is geen scherm, dus wie er belt hoort u pas na het opnemen.
 
 ## Kies zo
 
-- Leest uw vader of moeder nog, maar met moeite? Kies de **Samsung Galaxy A17** en zet de letters groter. TalkBack staat klaar voor later. Moet de telefoon lang mee, neem de A18.
+- Leest uw vader of moeder nog, als de letters maar groot zijn? Kies de **Senifone S1**.
+- Moet de telefoon later ook kunnen voorlezen? Kies de **Samsung Galaxy A17** en zet de letters groter. TalkBack staat klaar voor later. Moet de telefoon lang mee, neem de A18.
 - Leest hij of zij het scherm niet meer? Kies de **iPhone 17e** met VoiceOver, zeker als de familie ook iPhones heeft.
 - Vooral thuis bellen? Kies de **Gigaset E720** en zet Beller voorlezen aan.
 - Alleen bellen, ook onderweg? Kies de **Doro Leva L10** met pratende toetsen.

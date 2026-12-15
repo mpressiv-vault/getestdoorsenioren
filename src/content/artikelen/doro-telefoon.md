@@ -8,8 +8,11 @@ order: 30
 hero: "doro-aurora-a20"
 primary_kw: "doro telefoon"
 secondary_kws: ["doro seniorentelefoon", "doro mobiele telefoon", "doro smartphone", "doro klaptelefoon"]
-products: ["doro-aurora-a30", "doro-aurora-a20", "doro-aurora-a10", "doro-leva-l30", "doro-leva-l20", "doro-leva-x10", "doro-leva-e10", "doro-leva-l10", "doro-leva-e30", "doro-leva-e22", "doro-leva-e20"]
+products: ["doro-aurora-a30", "doro-aurora-a20", "doro-aurora-a10", "doro-leva-l30", "doro-leva-l20", "doro-leva-x10", "doro-leva-e10", "doro-leva-l10", "doro-leva-e30", "doro-leva-e22", "doro-leva-e20", "senifone-s1"]
 picks:
+  - situatie: "Voor wie geen Doro hoeft en een noodknop wil die zelf belt, met gratis hulp op afstand"
+    product: "senifone-s1"
+    reden: "Anders dan bij een Aurora belt de SOS-knop van de S1 zelf de noodcontacten, en anders dan bij een Leva E of L is de app voor hulp op afstand gratis. Senifone noemt geen hoortoestelklasse, waar Doro dat per toestel wel doet."
   - situatie: "Voor wie wil appen en een groot scherm nodig heeft"
     product: "doro-aurora-a30"
     reden: "De enige Aurora met een scherm van 6,1 inch en klasse T4/M4 in zowel de handleiding als op de site. WhatsApp zet u er zelf op."
@@ -34,6 +37,10 @@ faq:
   - q: "Zit er een lader bij een Doro Aurora?"
     a: "Nee, volgens de gegevens van Doro zit er bij de Aurora A10, A20 en A30 geen lader in de doos. Ze laden via USB-C, of draadloos op een losse laadstandaard."
 sources:
+  - label: "Senifone, handleiding SOS (noodcontacten met groen belicoon)"
+    url: "https://manual.senifone.com/nl/docs/sos/"
+  - label: "Senifone, Companion App (gratis, bètafase)"
+    url: "https://senifone.nl/pages/companion-app"
   - label: "Doro Aurora A10, productpagina Doro"
     url: "https://www.doro.com/nl-nl/shop/mobile-devices/smart-phones/doro-aurora-a10-827c4b20/"
   - label: "Doro Aurora A20, productpagina Doro"
@@ -75,11 +82,13 @@ sources:
   - label: "Doro Leva X10, handleiding (gebruikersmodi, menu Beheer, positie opvragen)"
     url: "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_x10_nl_v12_r23986_ua.pdf"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-15
 panel_tested: false
 changelog:
   - datum: 2026-11-30
     wat: "Eerste versie"
+  - datum: 2026-12-15
+    wat: "Senifone S1 toegevoegd als eerste keuze voor wie geen Doro hoeft en een noodknop wil die zelf belt, met gratis hulp op afstand via de Companion App, met de hoortoestelklasse als nadeel. Ook in het korte antwoord en in Kies zo."
 vergeleken_met:
   - url: "https://www.nieuwemobiel.nl/telefoons/doro"
     gelezen: 2026-11-30
@@ -111,7 +120,7 @@ informatiewinst:
 
 Op deze pagina staan elf mobiele telefoons van Doro die nu te koop zijn, verdeeld over vier reeksen. Het korte antwoord: wil uw vader of moeder WhatsApp, dan wordt het een Aurora, en de A30 heeft daarvan het grootste scherm. Wil uw ouder alleen bellen en gaat hij of zij vaak alleen de deur uit, kies dan de Leva L30. Zet de familie daarop Positie SMS aan, dan gaat er bij nood een sms met de plek mee. Lukt het niet om de plek te bepalen, dan staat de laatst bekende plek erin.
 
-Speelt er geheugenverlies, kijk dan eerst naar de Leva X10.
+Speelt er geheugenverlies, kijk dan eerst naar de Leva X10. Ligt het merk nog niet vast en wilt u een noodknop die zelf familie belt, plus gratis hulp op afstand? Dan is de Senifone S1 de keuze. Een Aurora stuurt bij nood alleen een alarm naar een app, en bij de Leva E en L vraagt hulp op afstand een betaald abonnement.
 
 ## Wat is het verschil tussen Aurora, Leva E, Leva L en Leva X?
 
@@ -173,6 +182,16 @@ Binnen één merk tellen vier punten:
 - **Wie vangt de noodknop op?** Een Aurora heeft helpers met een smartphone en de app nodig. Een Leva niet.
 - **Goed te horen?** Kijk naar de lijst hierboven, niet alleen naar de site.
 - **Zorgeloos opladen?** Met een schaal zet uw ouder de telefoon neer. Bij een Aurora gaat het met een snoer of een losse laadstandaard.
+
+## Senifone S1: voor wie geen Doro hoeft en een noodknop wil die zelf belt
+
+<div data-product="senifone-s1"></div>
+
+Bij de Aurora's helpt de familie via Response by Doro, maar hun noodknop belt niet zelf: hij stuurt een alarm naar de app. De S1 belt bij SOS de noodcontacten die een groen belicoon hebben, ook als die geen app hebben. Hulp op afstand gaat met de gratis Companion App: een contact erbij zetten, het volume regelen en een melding krijgen als de batterij bijna leeg is. Bij de Leva E en L kan dat alleen met het betaalde Xplora Senior; bij de X10 stelt u alles op het toestel zelf in.
+
+Die app is nog bèta, schrijft Senifone, en hij werkt met één toestel per account. De SOS-knop is rood en staat op het startscherm, niet op de achterkant. Het zwakke punt naast Doro is het gehoor: Doro noemt bij elk toestel een hoortoestelklasse, Senifone bij de S1 niet.
+
+**Voor wie wel:** wie geen merkvoorkeur heeft, goed hoort en familie heeft die graag vanaf thuis bijspringt. **Voor wie niet:** wie met een hoortoestel belt; dan zijn de Aurora A30 en de Leva E20, E22 en E30 met M4/T4 zekerder. Ook niet voor wie toetsen wil voelen, want de S1 heeft alleen een touchscreen.
 
 ## Doro Aurora A30: voor wie wil appen en een groot scherm nodig heeft
 
@@ -254,6 +273,7 @@ De E20 is hetzelfde toestel zonder schaal. Doro verkoopt de bureaulader voor de 
 
 ## Kies zo
 
+- Geen merkvoorkeur, goed gehoor, en een noodknop die zelf belt met gratis hulp op afstand? **Senifone S1.**
 - Wil uw ouder WhatsApp en ziet hij of zij slecht? **Aurora A30.** Klapmodel gewend? **Aurora A20.**
 - Alleen bellen en vaak alleen buiten? **Leva L30**, of de **L20** zonder buitenscherm.
 - Geheugenproblemen? **Leva X10.**

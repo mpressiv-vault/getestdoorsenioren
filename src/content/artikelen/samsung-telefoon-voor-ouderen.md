@@ -16,15 +16,15 @@ secondary_kws:
   - "eenvoudige modus android"
 products: ["samsung-galaxy-a18", "samsung-galaxy-a17-5g", "samsung-galaxy-a17", "seniorentab-s616", "senifone-s1", "doro-aurora-a30"]
 picks:
+  - situatie: "Voor wie geen Samsung hoeft en wil dat de noodknop zelf familie belt"
+    product: "senifone-s1"
+    reden: "Een rode noodknop op het startscherm belt na de aftelling elk noodcontact met een groen belicoon. Daar staat tegenover dat uw ouder een ander startscherm leert dan dat van Samsung."
   - situatie: "Voor wie de eigen Samsung wil vervangen door een nieuwe"
     product: "samsung-galaxy-a18"
     reden: "Dezelfde menu's als de A17 en A17 5G, met de instelling voor hoortoestellen en beveiligingsupdates tot eind oktober 2032."
   - situatie: "Voor wie een Samsung wil met een startscherm dat niet verandert"
     product: "seniorentab-s616"
     reden: "Een Galaxy A16 met vaste tegels en een servicedesk. Bij de Knox-uitvoeringen hoort na het eerste jaar een abonnement."
-  - situatie: "Voor wie wil dat de noodknop zelf familie belt"
-    product: "senifone-s1"
-    reden: "Rode noodknop op het startscherm. Na de aftelling belt de S1 elk noodcontact met een groen belicoon, waar een Samsung één vooraf ingesteld nummer belt."
   - situatie: "Voor wie een noodknop wil die u voelt"
     product: "doro-aurora-a30"
     reden: "Aparte knop achterop. Helpers met de app Response by Doro krijgen een alarm met de laatst bekende plek en bellen terug."
@@ -59,7 +59,7 @@ sources:
   - label: "SeniorenTab S616 bij MediaMarkt"
     url: "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-128-gb-zwart-156983192.html"
 published: 2026-11-04
-updated: 2026-12-02
+updated: 2026-12-15
 panel_tested: false
 order: 28
 changelog:
@@ -69,6 +69,8 @@ changelog:
     wat: "Menupad van de Eenvoudige stand gecorrigeerd naar Instellingen > Display; noodfuncties (SOS noodgeval, Delen in noodgeval, Noodoproep) herschreven volgens de Nederlandse handleidingen; interne links naar nieuwe artikelen"
   - datum: 2026-12-02
     wat: "Productblokken per toestel met een oordeel voor wie van een Samsung komt. Nieuw: hoeveel tikken elke instelling kost volgens de Nederlandse handleidingen, en dat de handleiding Compatibiliteit gehoorapparaat noemt voor de A17 5G en de A18, niet voor de A17."
+  - datum: 2026-12-15
+    wat: "Senifone S1 staat nu als eerste keuze bovenaan, voor wie geen Samsung hoeft en wil dat de noodknop zelf familie belt. Voor wie bij Samsung blijft, blijft de Galaxy A18 het advies."
 vergeleken_met:
   - url: "https://deprijsvergelijker.com/blogs/advies/smartphone-voor-senioren"
     gelezen: 2026-12-02
@@ -171,6 +173,20 @@ De eenvoudige modus maakt alles groter, maar niet minder.
 
 Voor wie al jaren een smartphone gebruikt, is dat geen probleem. Voor wie net begint of geheugenklachten heeft, wel. Kijk dan ook bij een [telefoon bij dementie](/telefoon-voor-dementie/).
 
+## Senifone S1: voor wie wil dat de noodknop zelf familie belt
+
+<div data-product="senifone-s1"></div>
+
+Bij SOS noodgeval belt een Samsung één vooraf ingesteld nummer. De S1 belt elk noodcontact bij wie het belicoon groen staat, en de rode knop staat zichtbaar op het startscherm. Uw ouder hoeft dus niet te onthouden hoe vaak de zijknop moet.
+
+De S1 is ook Android, maar met een eigen startscherm van grote knoppen en contactfoto's. Wie van een Samsung komt, moet dat scherm opnieuw leren.
+
+Reden om hem te laten liggen: gebruikt uw ouder een bankapp, controleer dan of die werkt. Eén koper op Trustpilot schrijft dat de "Raboapp niet werkt".
+
+**Voor wie wel:** wie bij nood familie aan de lijn wil zonder zijknop-trucje, en familie die met de Companion App wil meekijken. Die app staat bij Senifone nog als bèta te boek.
+
+**Voor wie niet:** wie de telefoon jaren wil gebruiken en zeker wil zijn van updates. Dan is de A18 de veiligere keuze.
+
 ## Samsung Galaxy A18: voor wie de eigen Samsung wil vervangen
 
 <div data-product="samsung-galaxy-a18,samsung-galaxy-a17-5g,samsung-galaxy-a17"></div>
@@ -200,20 +216,6 @@ Reden om hem te laten liggen: bij de Knox-uitvoeringen betaalt u na het eerste j
 **Voor wie wel:** wie een Samsung wil, maar zonder menu's die kunnen verschuiven, en liever een helpdesk belt dan zelf uitlegt.
 
 **Voor wie niet:** wie geen vaste kosten per maand wil, of op een noodknop rekent.
-
-## Senifone S1: voor wie wil dat de noodknop zelf familie belt
-
-<div data-product="senifone-s1"></div>
-
-Bij SOS noodgeval belt een Samsung één vooraf ingesteld nummer. De S1 belt elk noodcontact bij wie het belicoon groen staat, en de rode knop staat zichtbaar op het startscherm. Uw ouder hoeft dus niet te onthouden hoe vaak de zijknop moet.
-
-De S1 is ook Android, maar met een eigen startscherm van grote knoppen en contactfoto's. Wie van een Samsung komt, moet dat scherm opnieuw leren.
-
-Reden om hem te laten liggen: gebruikt uw ouder een bankapp, controleer dan of die werkt. Eén koper op Trustpilot schrijft dat de "Raboapp niet werkt".
-
-**Voor wie wel:** wie bij nood familie aan de lijn wil zonder zijknop-trucje, en familie die met de Companion App wil meekijken; die app is nog in bèta.
-
-**Voor wie niet:** wie de telefoon jaren wil gebruiken en zeker wil zijn van updates. Dan is de A18 de veiligere keuze.
 
 ## Doro Aurora A30: voor wie een noodknop wil die u voelt
 
