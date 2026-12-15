@@ -3495,7 +3495,8 @@
    "advies": 31.99,
    "laagste": 31.99,
    "winkel": "CSI Persoonsalarmering",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -3576,7 +3577,8 @@
    "advies": null,
    "laagste": 25.95,
    "winkel": "Alerta",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -3656,7 +3658,8 @@
    "advies": null,
    "laagste": 67.42,
    "winkel": "Laurens",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -3733,7 +3736,8 @@
    "advies": 18.85,
    "laagste": 18.85,
    "winkel": "CSI Persoonsalarmering",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -3802,7 +3806,8 @@
    "advies": null,
    "laagste": 10.95,
    "winkel": "Persafe",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -3877,7 +3882,8 @@
    "advies": null,
    "laagste": 219,
    "winkel": "bol (verkoper Noodhulpknop.nl)",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "eenmalig"
   },
   "koop": [
    {
@@ -3948,7 +3954,8 @@
    "advies": null,
    "laagste": 9.95,
    "winkel": "Wuzzi Alert",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "maand"
   },
   "koop": [
    {
@@ -4039,7 +4046,8 @@
    "advies": 169,
    "laagste": 169,
    "winkel": "mijnSOS",
-   "datum": "15 december 2026"
+   "datum": "15 december 2026",
+   "per": "eenmalig"
   },
   "koop": [
    {

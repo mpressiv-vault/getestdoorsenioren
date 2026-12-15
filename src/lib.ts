@@ -75,7 +75,7 @@ export function veldWaarde(p: any, v: Veld): string {
   return String(x);
 }
 /** Prijs met eenheid: "€ 24,95 per maand" bij een dienst. */
-export const prijsTekst = (p: any, n?: number | null) => { const s = soortVan(p); const e = euro(n); return s?.prijs_per && n != null ? `${e} per ${s.prijs_per}` : e; };
+export const prijsTekst = (p: any, n?: number | null) => { const per = p?.prijs?.per ?? soortVan(p)?.prijs_per; const e = euro(n); return per && per !== 'eenmalig' && n != null ? `${e} per ${per}` : e; };
 /** Woord voor een product in lijsten: toestellen, of de soort. */
 export const meervoud = (ps: any[]) => { const s = ps.map(soortVan); return s.length && s.every((x) => x && x === s[0]) ? s[0]!.meervoud : 'toestellen'; };
 
