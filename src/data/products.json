@@ -4100,5 +4100,519 @@
   "leverbaar": true,
   "opgehaald_op": "15 december 2026",
   "omschrijving": "Draagbare 4G-alarmknop met simkaartslot, GPS en valalarm die bij een alarm een sms met locatie stuurt en daarna tot 10 contacten op volgorde belt."
+ },
+ {
+  "id": "moving-life-atto",
+  "soort": "scootmobiel",
+  "merk": "Moving Life",
+  "model": "ATTO",
+  "naam": "Moving Life ATTO",
+  "type": "opvouwbare-scootmobiel",
+  "type_label": "Opvouwbare scootmobiel",
+  "uitvoering": "opvouwbaar tot trolley en deelbaar in 2 delen, 3 wielen",
+  "snelheid_kmh": 6.4,
+  "actieradius_km": 16,
+  "max_gebruiker_kg": 120,
+  "gewicht_kg": 31,
+  "wielen": 3,
+  "opvouwbaar": true,
+  "demontabel": true,
+  "vering": null,
+  "overkapping": false,
+  "garantie": "2 jaar op de scootmobiel, 1 jaar op de accu",
+  "prijs": {
+   "advies": null,
+   "laagste": 3195,
+   "winkel": "Motion Mobility",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "motionmobility.nl",
+    "naam": "Motion Mobility",
+    "url": "https://www.motionmobility.nl/atto-opvouwbare-scootmobiel.html",
+    "prijs": 3195
+   },
+   {
+    "partner": "scootplaza.nl",
+    "naam": "Scootplaza",
+    "url": "https://www.scootplaza.nl/moving-life-atto-scootmobiel.html",
+    "prijs": 3195
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "us.movinglife.com (snelheid, actieradius, max gebruikersgewicht, gewicht zonder accu, gewicht voorste deel)",
+    "url": "https://us.movinglife.com/pages/faq"
+   },
+   {
+    "label": "cdn.shopify.com, handleiding ATTO (3 wielen, gewicht per deel, accugewicht, PU-banden, garantie 2 jaar en accu 1 jaar, afmetingen trolleystand)",
+    "url": "https://cdn.shopify.com/s/files/1/1732/6501/files/RG-012-ATTO_1_Owners_Manual_ENG_Ver_2.8.pdf"
+   },
+   {
+    "label": "cdn.shopify.com, brochure ATTO (vouwen en splitsen in seconden, gewicht per deel in lbs)",
+    "url": "https://cdn.shopify.com/s/files/1/0067/8871/0470/files/Brochure_one_side_English.pdf"
+   },
+   {
+    "label": "motionmobility.nl (prijs, accu-opties 20 en 40 km, vering, garantie, gewicht 29 kg in delen van 17 en 12 kg)",
+    "url": "https://www.motionmobility.nl/atto-opvouwbare-scootmobiel.html"
+   },
+   {
+    "label": "scootplaza.nl (prijs, op voorraad, 15-20 km, gewicht delen 16 en 14 kg)",
+    "url": "https://www.scootplaza.nl/moving-life-atto-scootmobiel.html"
+   }
+  ],
+  "foto_url": "https://cdn.webshopapp.com/shops/349519/files/460428749/image.jpg",
+  "foto_bron": "https://www.motionmobility.nl/atto-opvouwbare-scootmobiel.html",
+  "product_url": "https://us.movinglife.com/pages/faq",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Driewielige scootmobiel die inklapt tot een trolley op wieltjes en daarna in een voor- en achterdeel uit elkaar gaat.",
+  "kort": "Klapt in tot een rolkoffer en gaat in twee lichte delen de kofferbak in.",
+  "voor_wie": "Voor wie vaak met de auto of de trein op pad gaat en de scootmobiel zelf wil kunnen inladen.",
+  "niet_voor": "Minder geschikt als u lange ritten maakt, veel op gras of onverharde paden rijdt of meer dan 120 kg weegt.",
+  "sterk": [
+   "Inklappen tot trolley gaat snel en zonder gereedschap",
+   "Te splitsen in twee delen, het zwaarste deel weegt 17 kg",
+   "Accu is los te nemen en apart op te laden",
+   "Ingeklapt trekt u hem als een rolkoffer achter u aan"
+  ],
+  "zwak": [
+   "Korte actieradius met de standaardaccu",
+   "Lage topsnelheid van ruim 6 km/u",
+   "Volle kleine banden, minder fijn op ruwe ondergrond"
+  ],
+  "onzeker": [
+   "Actieradius: fabrikant (FAQ en handleiding) zegt tot 16 km; Motion Mobility zegt 20 km en Scootplaza 15-20 km met de standaardaccu. Veld = fabrikantwaarde 16 km. Met de XL-accu noemen winkels 35-40 of 40 km.",
+   "Gewicht_kg 31 is inclusief accu: 29 kg zonder accu (fabrikant) plus de accu van 1,85 kg volgens de handleiding, op een andere plek in dezelfde handleiding 2 kg.",
+   "Gewicht per deel verschilt: fabrikant 12 kg (voor) en 17 kg (achter), Motion Mobility 17 en 12 kg, Scootplaza 16 en 14 kg.",
+   "Max gebruikersgewicht: FAQ van de fabrikant en winkels zeggen 120 kg, de oudere handleiding (versie 2.8) en de Engelse brochure 100 kg / 220 lbs. Veld = 120 kg uit de actuele FAQ.",
+   "Vering: Motion Mobility noemt vering en geveerde wielen, de handleiding noemt alleen volle PU-banden en Scootplaza laat het veld leeg. Daarom staat vering op null.",
+   "De officiële productpagina op movinglife.com gaf bij elke poging 'te veel verzoeken' (429); daarom is de FAQ-pagina van de fabrikant als product_url gebruikt.",
+   "Motion Mobility toont het product als op voorraad, maar elders op de site als pre-order."
+  ]
+ },
+ {
+  "id": "luggie-elite-plus-3",
+  "soort": "scootmobiel",
+  "merk": "Luggie",
+  "model": "Elite Plus 3-wiel",
+  "naam": "Luggie Elite Plus 3-wiel",
+  "type": "opvouwbare-scootmobiel",
+  "type_label": "Opvouwbare scootmobiel",
+  "uitvoering": "opvouwbaar, 3 wielen",
+  "snelheid_kmh": 8,
+  "actieradius_km": 36,
+  "max_gebruiker_kg": 145,
+  "gewicht_kg": "onbekend",
+  "wielen": 3,
+  "opvouwbaar": true,
+  "demontabel": false,
+  "vering": true,
+  "overkapping": false,
+  "garantie": "onbekend",
+  "prijs": {
+   "advies": null,
+   "laagste": 3495,
+   "winkel": "Comfort & More",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "comfortenmore.nl",
+    "naam": "Comfort & More",
+    "url": "https://comfortenmore.nl/product/scootmobiel-luggie-elite-plus-3-wiel/",
+    "prijs": 3495
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "freerider-europe.eu (snelheid, actieradius, max gebruikersgewicht, voorvering, luchtbanden achter, accu 10,5 of 16,6 Ah, uitneembare accu)",
+    "url": "https://freerider-europe.eu/products/luggie-elite-plus/"
+   },
+   {
+    "label": "comfortenmore.nl (prijs, 3 wielen, gewicht 27,5 kg, max belasting 145 kg, 18 km, 7 km/u)",
+    "url": "https://comfortenmore.nl/product/scootmobiel-luggie-elite-plus-3-wiel/"
+   },
+   {
+    "label": "1800wheelchair.com, Luggie Plus brochure van FreeRider (gewicht 58 lbs zonder accu, vering, plat opvouwbaar)",
+    "url": "https://www.1800wheelchair.com/media/manuals/Luggie%20Plus%20Intro_20190704.pdf"
+   },
+   {
+    "label": "for-motion.nl (Luggie in Benelux via FreeRider Europe, 3 wielen, 8 km/u, 36 km, 145 kg)",
+    "url": "https://www.for-motion.nl/luggie-scootmobiel/"
+   }
+  ],
+  "foto_url": "https://freerider-europe.eu/wp-content/uploads/2018/07/Luggie-Elite-Plus-3w-1.jpg",
+  "foto_bron": "https://freerider-europe.eu/products/luggie-elite-plus/",
+  "product_url": "https://freerider-europe.eu/products/luggie-elite-plus/",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Opvouwbare driewieler van FreeRider met vering aan de voorkant, luchtbanden achter en een losse lithium-accu in twee maten.",
+  "kort": "Een vouwscootmobiel die verder komt en meer gewicht draagt dan de lichtste modellen.",
+  "voor_wie": "Voor wie een scootmobiel zoekt die in de kofferbak past, maar ook langere ritjes buiten wil maken.",
+  "niet_voor": "Minder geschikt als u de scootmobiel in delen wilt tillen: hij klapt in één stuk in en u tilt hem helemaal.",
+  "sterk": [
+   "Groot bereik voor een vouwmodel, volgens de fabrikant",
+   "Draagt gebruikers tot 145 kg",
+   "Vering voor en luchtbanden achter rijden rustiger",
+   "Accu is makkelijk uit te nemen"
+  ],
+  "zwak": [
+   "Klapt in één stuk in, u tilt hem helemaal",
+   "Garantietermijn is niet bekend",
+   "Opgegeven bereik en snelheid lopen per bron uiteen"
+  ],
+  "onzeker": [
+   "Actieradius: FreeRider Europe zegt 36 km, Comfort & More 18 km. Veld = fabrikantwaarde 36 km; vermoedelijk hangt het af van de accu (10,5 of 16,6 Ah), maar dat staat er niet bij.",
+   "Snelheid: FreeRider Europe zegt 8 km/u, Comfort & More 7 km/u, de Amerikaanse brochure 4 mph. Veld = 8 km/u van FreeRider Europe.",
+   "Gewicht onbekend: Comfort & More noemt 27,5 kg zonder te melden of de accu erbij zit; de Amerikaanse FreeRider-brochure noemt 58 lbs zonder accu en FreeRider Europe geeft geen gewicht.",
+   "Comfort & More noemt op dezelfde pagina zowel 3 als 4 wielen; titel, omschrijving en fabrikant zeggen 3 wielen.",
+   "Garantie niet gevonden: FreeRider Europe en Comfort & More noemen geen garantietermijn.",
+   "Mango Mobility verkoopt dit model ook, maar blokkeerde (403); die prijs is niet gebruikt. Zoeksnippets noemden ook 3.395 euro bij Comfort & More, op de pagina stond 3.495 euro."
+  ]
+ },
+ {
+  "id": "sterling-s425",
+  "soort": "scootmobiel",
+  "merk": "Sterling",
+  "model": "S425",
+  "naam": "Sterling S425",
+  "type": "vierwiel-scootmobiel",
+  "type_label": "Vierwiel-scootmobiel",
+  "uitvoering": "4 wielen, middenklasse, geveerd",
+  "snelheid_kmh": 12,
+  "actieradius_km": 25,
+  "max_gebruiker_kg": 150,
+  "gewicht_kg": 117,
+  "wielen": 4,
+  "opvouwbaar": false,
+  "demontabel": false,
+  "vering": true,
+  "overkapping": false,
+  "garantie": "2 jaar op frame en stoelbevestiging, 1 jaar op elektronica en aandrijving, 6 maanden op de accu (volgens Scootmobiel Comfortabel)",
+  "prijs": {
+   "advies": 2948,
+   "laagste": 2750,
+   "winkel": "De Graaf Mobiliteit",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "degraafmobiliteit.nl",
+    "naam": "De Graaf Mobiliteit",
+    "url": "https://www.degraafmobiliteit.nl/sterling-s425-scootmobiel-nieuw/",
+    "prijs": 2750
+   },
+   {
+    "partner": "scootmobiel-comfortabel.nl",
+    "naam": "Scootmobiel Comfortabel",
+    "url": "https://www.scootmobiel-comfortabel.nl/sterling-s425.html",
+    "prijs": 2795
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "sunrisemedical.nl (snelheid, actieradius, max gebruikersgewicht, gewicht, wielen, vering, accu, verlichting en richtingaanwijzers)",
+    "url": "https://www.sunrisemedical.nl/sterling/s425"
+   },
+   {
+    "label": "sunrisedice.com (adviesprijs 2026, 4-wiel uitvoering, instelbare voor- en achtervering)",
+    "url": "https://www.sunrisedice.com/asset-bank/assetfile/28944.pdf"
+   },
+   {
+    "label": "degraafmobiliteit.nl (prijs, nieuw, op voorraad, totaalgewicht 117 kg)",
+    "url": "https://www.degraafmobiliteit.nl/sterling-s425-scootmobiel-nieuw/"
+   },
+   {
+    "label": "scootmobiel-comfortabel.nl (prijs, garantie, levertijd)",
+    "url": "https://www.scootmobiel-comfortabel.nl/sterling-s425.html"
+   }
+  ],
+  "foto_url": "https://www.sunrisemedical.nl/getmedia/be5dff6d-bfe2-4c83-89b0-4b49a0eb6d1c/sterling-s425-mobility-scooters.jpg?width=765",
+  "foto_bron": "https://www.sunrisemedical.nl/sterling/s425",
+  "product_url": "https://www.sunrisemedical.nl/sterling/s425",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "De Sterling S425 is een vierwiel-scootmobiel van Sunrise Medical met vering voor en achter, een draaibare stoel en een maximumsnelheid van 12 km per uur.",
+  "kort": "Een stevige vierwieler zonder poespas voor ritjes naar de winkel, de huisarts of familie in de buurt.",
+  "voor_wie": "Voor wie dagelijks korte afstanden rijdt in en rond het dorp en de rust van vier wielen wil.",
+  "niet_voor": "Minder geschikt als u lange tochten wilt maken of de scootmobiel vaak in de auto wilt meenemen.",
+  "sterk": [
+   "Vier wielen geven een rustig en stabiel gevoel",
+   "Vering voor en achter, en die is in te stellen",
+   "Stoel draait rond, zodat in- en uitstappen makkelijker gaat",
+   "Verlichting en richtingaanwijzers zitten erop"
+  ],
+  "zwak": [
+   "Volgens de fabrikant komt u ongeveer 25 km ver, dat is niet veel",
+   "Met 117 kg is hij te zwaar om mee te nemen in de auto",
+   "Rijdt maximaal 12 km per uur"
+  ],
+  "onzeker": [
+   "Actieradius: fabrikant zegt 25 km (ISO 7176-4), Scootmobiel Comfortabel zegt 35 km en De Graaf Mobiliteit 40 km; veld is de fabrikantwaarde.",
+   "Gewicht: fabrikant zegt 'vanaf 117 kg' zonder te melden of de accu's erbij zitten; De Graaf Mobiliteit noemt 117 kg als totaalgewicht. Veld = 117 kg als totaalgewicht incl. accu's volgens De Graaf.",
+   "Garantie staat niet op de fabrikantpagina; de waarde komt van Scootmobiel Comfortabel.",
+   "Opvouwbaar en demontabel staan op false: met 117 kg is het een vaste vierwieler en geen bron noemt vouwen of uit elkaar halen voor vervoer.",
+   "Adviesprijs is de basisprijs 'vanaf' uit de Sunrise-prijslijst geldig vanaf 1-1-2026; opties kosten extra."
+  ]
+ },
+ {
+  "id": "sterling-s700",
+  "soort": "scootmobiel",
+  "merk": "Sterling",
+  "model": "S700",
+  "naam": "Sterling S700",
+  "type": "vierwiel-scootmobiel",
+  "type_label": "Vierwiel-scootmobiel",
+  "uitvoering": "4 wielen, groot, geveerd, lange actieradius",
+  "snelheid_kmh": 15,
+  "actieradius_km": 45,
+  "max_gebruiker_kg": 160,
+  "gewicht_kg": 146,
+  "wielen": 4,
+  "opvouwbaar": false,
+  "demontabel": false,
+  "vering": true,
+  "overkapping": false,
+  "garantie": "2 jaar op frame en stoelbevestiging, 1 jaar op elektronica en aandrijving, 6 maanden op de accu (volgens Scootmobiel Comfortabel)",
+  "prijs": {
+   "advies": null,
+   "laagste": 3295,
+   "winkel": "Groenen Mobiliteit",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "groenenmobiliteit.nl",
+    "naam": "Groenen Mobiliteit",
+    "url": "https://groenenmobiliteit.nl/product/sterling-scootmobiel-s-700/",
+    "prijs": 3295
+   },
+   {
+    "partner": "descootmobielwinkel.nl",
+    "naam": "De Scootmobielwinkel",
+    "url": "https://descootmobielwinkel.nl/assortiment/scootmobiel/sterling-s700/",
+    "prijs": 3295
+   },
+   {
+    "partner": "scootmobiel-comfortabel.nl",
+    "naam": "Scootmobiel Comfortabel",
+    "url": "https://www.scootmobiel-comfortabel.nl/scootmobiel-sterling-s700.html",
+    "prijs": 3695
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "sunrisemedical.nl (snelheid 12 of 15 km/u, actieradius, max gebruikersgewicht, gewicht, wielen 33 cm, vering, accu, drempel 10 cm, draaicirkel 220 cm, lengte 150 cm, breedte 67 cm)",
+    "url": "https://www.sunrisemedical.nl/sterling/s700"
+   },
+   {
+    "label": "sunrisedice.com (adviesprijs 2026, snelheid- en kleurversies, instelbare voor- en achtervering)",
+    "url": "https://www.sunrisedice.com/asset-bank/assetfile/28943.pdf"
+   },
+   {
+    "label": "groenenmobiliteit.nl (prijs, nieuw, grijs, 15 km/u, op voorraad)",
+    "url": "https://groenenmobiliteit.nl/product/sterling-scootmobiel-s-700/"
+   },
+   {
+    "label": "scootmobiel-comfortabel.nl (prijs, gewicht incl. accu's 146 kg, garantie)",
+    "url": "https://www.scootmobiel-comfortabel.nl/scootmobiel-sterling-s700.html"
+   },
+   {
+    "label": "descootmobielwinkel.nl (prijs, garantie 2 jaar scootmobiel en 1 jaar accu's)",
+    "url": "https://descootmobielwinkel.nl/assortiment/scootmobiel/sterling-s700/"
+   }
+  ],
+  "foto_url": "https://www.sunrisemedical.nl/getmedia/23e8212c-0585-440b-be83-fd502c461a0e/sterling-s700-mobility-scooters.jpg?width=765",
+  "foto_bron": "https://www.sunrisemedical.nl/sterling/s700",
+  "product_url": "https://www.sunrisemedical.nl/sterling/s700",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "De Sterling S700 is een grote vierwiel-scootmobiel van Sunrise Medical met vering, grote luchtbanden en accu's van 75 Ah voor langere ritten.",
+  "kort": "Een ruime, geveerde vierwieler voor wie graag verder weg wil, ook over minder vlakke paden.",
+  "voor_wie": "Voor wie lange tochten maakt, wat zwaarder is of comfort belangrijk vindt op wegen met hobbels en stoepranden.",
+  "niet_voor": "Minder geschikt als u weinig ruimte heeft om te stallen of de scootmobiel in de auto wilt meenemen.",
+  "sterk": [
+   "Volgens de fabrikant ongeveer 45 km op een volle accu",
+   "Geschikt voor gebruikers tot 160 kg",
+   "Grote wielen en vering voor en achter, dat rijdt rustiger op hobbels",
+   "Kan volgens de fabrikant drempels tot 10 cm nemen"
+  ],
+  "zwak": [
+   "Met 146 kg is hij zwaar en groot, u heeft een ruime stalling nodig",
+   "Draaicirkel van 220 cm, in smalle winkels of liften is dat krap",
+   "Met 150 cm lengte en 67 cm breedte neemt hij veel plek in"
+  ],
+  "onzeker": [
+   "Snelheid: fabrikant noemt een uitvoering van 12 km/u (zwart) en 15 km/u (grijs); het veld is 15 km/u omdat de goedkoopste winkel die uitvoering verkoopt. De Scootmobielwinkel noemt 16 km/u.",
+   "Adviesprijs leeg: de Sunrise-prijslijst noemt 3732 euro incl. btw voor de 12 km/u-uitvoering en 4.142,21 euro exclusief btw voor de 15 km/u-uitvoering; geen prijs incl. btw voor de 15 km/u-uitvoering gevonden.",
+   "Actieradius: fabrikant zegt 45 km (ISO 7176-4); Groenen Mobiliteit zegt 50 km, De Scootmobielwinkel 40-45 km, Scootmobielspecialist 35 km in de tabel en ongeveer 40 km in de tekst.",
+   "Gewicht: fabrikant zegt 'vanaf 146 kg' zonder te melden of de accu's erbij zitten; Scootmobiel Comfortabel noemt 146 kg inclusief accu's. Veld = 146 kg incl. accu's.",
+   "Scootmobielspecialist vraagt 3.250 euro, maar de pagina zegt niet of het een nieuw exemplaar is en noemt zowel 'direct beschikbaar' als 3-4 weken levertijd; daarom niet als laagste prijs gebruikt.",
+   "De productfoto toont de zwarte 12 km/u-uitvoering.",
+   "Garantie op de accu's: Scootmobiel Comfortabel noemt 6 maanden, De Scootmobielwinkel 1 jaar. Het veld volgt Scootmobiel Comfortabel.",
+   "Groenen Mobiliteit verkoopt voor 3.295 euro de grijze uitvoering, bouwjaar nieuw, 15 km/u (gecontroleerd 15 december 2026)."
+  ]
+ },
+ {
+  "id": "pride-go-go-elite-traveller-2-3-wiel",
+  "soort": "scootmobiel",
+  "merk": "Pride",
+  "model": "Go-Go Elite Traveller 2 (3-wiel)",
+  "naam": "Pride Go-Go Elite Traveller 2 (3-wiel)",
+  "type": "compacte-scootmobiel",
+  "type_label": "Compacte scootmobiel",
+  "uitvoering": "3 wielen, in 5 delen uit elkaar te halen",
+  "snelheid_kmh": 6.8,
+  "actieradius_km": 14.5,
+  "max_gebruiker_kg": 136,
+  "gewicht_kg": 48.7,
+  "wielen": 3,
+  "opvouwbaar": "Uit elkaar te halen, niet te vouwen",
+  "demontabel": true,
+  "vering": false,
+  "overkapping": false,
+  "garantie": "24 maanden volgens Zorgtotaalwinkel; fabrieksgarantie van Pride voor Nederland niet gevonden",
+  "prijs": {
+   "advies": null,
+   "laagste": 1595,
+   "winkel": "Mobility & You",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "mobility-you.nl",
+    "naam": "Mobility & You",
+    "url": "https://www.mobility-you.nl/nl/pride-gogo-elite-traveller-2-3-wiel-scootmobiel/",
+    "prijs": 1595
+   },
+   {
+    "partner": "zorgtotaalwinkel.nl",
+    "naam": "Zorgtotaalwinkel",
+    "url": "https://www.zorgtotaalwinkel.nl/scootmobielen/opvouwbare-scootmobiel-pride-gogo-elite-traveller-2-3-wiel",
+    "prijs": 1699
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "Pride specificatieblad Go-Go Elite Traveller 2, gehost door zorgtotaalwinkel (modelnummer SC402E, snelheid, actieradius, max gebruiker, gewicht zonder accu, accugewicht, zwaarste deel, draaicirkel, lengte, breedte, banden)",
+    "url": "https://shared.s3.exonet.io/12117-zorgtotaal/file/5619_5e3179d_Specificatieblad_scootmobiel_Pride_GoGo_Elite_Traveller_2.pdf"
+   },
+   {
+    "label": "mobility-you.nl (prijs, op voorraad, 18Ah-accu standaard, 5 delen, foto)",
+    "url": "https://www.mobility-you.nl/nl/pride-gogo-elite-traveller-2-3-wiel-scootmobiel/"
+   },
+   {
+    "label": "zorgtotaalwinkel.nl (prijs, op voorraad, geen vering, garantie 24 maanden, totaalgewicht 44,1 kg, 12Ah-basisaccu)",
+    "url": "https://www.zorgtotaalwinkel.nl/scootmobielen/opvouwbare-scootmobiel-pride-gogo-elite-traveller-2-3-wiel"
+   }
+  ],
+  "foto_url": "https://www.mobility-you.nl/wp-content/uploads/2025/06/pride-pride-gogo-elite-traveller-2-zwart2.jpeg",
+  "foto_bron": "https://www.mobility-you.nl/nl/pride-gogo-elite-traveller-2-3-wiel-scootmobiel/",
+  "product_url": "https://shared.s3.exonet.io/12117-zorgtotaal/file/5619_5e3179d_Specificatieblad_scootmobiel_Pride_GoGo_Elite_Traveller_2.pdf",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Kleine driewieler van Pride die zonder gereedschap in vijf delen uit elkaar gaat om in de auto te leggen.",
+  "kort": "Gaat in vijf delen uit elkaar; het zwaarste deel weegt 13,6 kg.",
+  "voor_wie": "Voor wie korte ritjes maakt naar de winkel of in de buurt en de scootmobiel in losse delen zelf in de auto wil tillen.",
+  "niet_voor": "Minder geschikt als u lange afstanden rijdt, vaak over hobbelige paden gaat of meer dan 136 kg weegt.",
+  "sterk": [
+   "Zonder gereedschap in vijf delen uit elkaar",
+   "Het zwaarste deel weegt 13,6 kg, volgens het fabrieksblad",
+   "Draagt gebruikers tot 136 kg"
+  ],
+  "zwak": [
+   "Korte actieradius, bedoeld voor korte ritjes",
+   "Geen vering en kleine, massieve banden: u voelt hobbels goed",
+   "Op drie wielen minder stabiel dan een vierwieler in bochten en op schuine stoepen",
+   "Met de 18Ah-accu weegt hij in totaal 48,7 kg"
+  ],
+  "onzeker": [
+   "Geen officiële productpagina van Pride voor deze driewieler bereikbaar: pridemobility.eu blokkeert (403) en de Amerikaanse en Canadese Pride-sites tonen alleen de 4-wiel Elite Traveller 2. Product_url is daarom het Pride-specificatieblad dat Zorgtotaalwinkel host.",
+   "Gewicht_kg 48,7 is inclusief de 18Ah-accu die Mobility & You standaard levert: 35,3 kg zonder accu volgens het Pride-specificatieblad plus 13,4 kg accu. Met de 12Ah-accu (8,75 kg) is het 44,05 kg; Zorgtotaalwinkel noemt 44,1 kg totaal.",
+   "Actieradius: Pride noemt met 18Ah tot 14,5 km (tot 18,3 km bij een gebruiker van 99,79 kg) en met 12Ah tot 8,85 km. Mobility & You noemt tot 22 km, Zorgtotaalwinkel 12 km standaard en 30 km met een optionele lithiumaccu. Veld = fabriekswaarde voor 18Ah, omdat Mobility & You 18Ah standaard levert.",
+   "Snelheid: Pride 6,8 km/u; Mobility & You 7 km/u; Zorgtotaalwinkel noemt 6, 7 en 6-9 km/u door elkaar.",
+   "Zwaarste deel: Pride 13,6 kg voor de driewieler; Mobility & You noemt 15,9 kg (dat is de Pride-waarde voor de vierwieler) en Zorgtotaalwinkel 16 kg. Lengte: Pride 961 mm, Mobility & You 104 cm, Zorgtotaalwinkel 96 cm.",
+   "Welke accu bij welke prijs hoort, verschilt per winkel: Mobility & You levert 18Ah standaard voor 1.595 euro, Zorgtotaalwinkel 12Ah voor 1.699 euro.",
+   "Draaicirkel: het Nederlandse Pride-blad noemt draaicirkel 790 mm, de Engelse kolom noemt dat turning radius; Zorgtotaalwinkel geeft 80 cm straal en 160 cm diameter. Mogelijk is 79 cm dus de straal. Daarom noemt de tekst geen draaicirkel."
+  ]
+ },
+ {
+  "id": "vermeiren-one",
+  "soort": "scootmobiel",
+  "merk": "Vermeiren",
+  "model": "One",
+  "naam": "Vermeiren One",
+  "type": "demontabele-scootmobiel",
+  "type_label": "Demontabele scootmobiel",
+  "uitvoering": "4 wielen, zonder gereedschap uit elkaar te halen",
+  "snelheid_kmh": 8,
+  "actieradius_km": 16,
+  "max_gebruiker_kg": 136,
+  "gewicht_kg": 44.9,
+  "wielen": 4,
+  "opvouwbaar": "Uit elkaar te halen, niet te vouwen",
+  "demontabel": true,
+  "vering": false,
+  "overkapping": false,
+  "garantie": "onbekend",
+  "prijs": {
+   "advies": null,
+   "laagste": 1399,
+   "winkel": "De Zorgshop",
+   "datum": "15 december 2026"
+  },
+  "koop": [
+   {
+    "partner": "dezorgshop.nl",
+    "naam": "De Zorgshop",
+    "url": "https://dezorgshop.nl/vermeiren-one/",
+    "prijs": 1399
+   }
+  ],
+  "bronnen": [
+   {
+    "label": "vermeiren.co.nl, One booklet 2025 (snelheid, actieradius per versie, max gebruiker, totaalgewicht, accugewicht, geen schokdempers bij 15Ah, volle PU-banden, draaicirkel, maten, demonteerbaar, past in kleine auto)",
+    "url": "https://www.vermeiren.co.nl/product/brochure.nsf/O/9E7CB825815F9790C1258CC700225D60/%24FILE/One%20-%20booklet%202025%20-%20NL.pdf"
+   },
+   {
+    "label": "dezorgshop.nl (prijs vanaf 1.399 euro, op voorraad, 15Ah-accu, foto)",
+    "url": "https://dezorgshop.nl/vermeiren-one/"
+   },
+   {
+    "label": "scootmobielpolanen.nl (prijs 1.499 euro, voorraad onvoldoende)",
+    "url": "https://www.scootmobielpolanen.nl/vermeiren-one-scootmobiel"
+   }
+  ],
+  "foto_url": "https://dezorgshop.nl/wp-content/uploads/2024/06/One-Green-3Q-view-225-degree.jpg",
+  "foto_bron": "https://dezorgshop.nl/vermeiren-one/",
+  "product_url": "https://www.vermeiren.co.nl/product/brochure.nsf/O/9E7CB825815F9790C1258CC700225D60/%24FILE/One%20-%20booklet%202025%20-%20NL.pdf",
+  "leverbaar": true,
+  "opgehaald_op": "15 december 2026",
+  "omschrijving": "Vierwielige scootmobiel van het Belgische Vermeiren die zonder gereedschap uit elkaar gaat, met een draaicirkel van 115 cm en vier wisselbare kleurpanelen.",
+  "kort": "De instapversie van de Vermeiren One: vier wielen, uit elkaar te halen en klein genoeg voor een kleine auto.",
+  "voor_wie": "Voor wie een stabiele vierwieler zoekt voor boodschappen en uitjes, en hem af en toe in de kofferbak wil meenemen.",
+  "niet_voor": "Minder geschikt als u verder dan zo'n 7 km heen en terug rijdt, vaak over slechte wegen gaat of de delen niet zelf kunt tillen.",
+  "sterk": [
+   "Vier wielen geven een rustig en stabiel gevoel",
+   "Uit elkaar te halen zonder gereedschap, past in een kleine auto",
+   "Draaibare stoel en opklapbare armleuning voor makkelijk instappen",
+   "Smal en kort, ook binnen goed te gebruiken"
+  ],
+  "zwak": [
+   "Korte actieradius in deze uitvoering",
+   "Geen vering en massieve banden, dus minder comfortabel op klinkers",
+   "De gel-accu weegt zelf 9 kg"
+  ],
+  "onzeker": [
+   "Gegevens gelden voor de basisversie met 15Ah gel-accu. Vermeiren levert ook versies met 25Ah gel (tot 30 km, 50 kg, luchtbanden) en 20Ah lithium met vering (One Air+ Spring, tot 26 km, 42,35 kg, bij Scootmobiel Comfortabel 1.995 euro).",
+   "De Zorgshop vermeldt bij dit product model 'One Air+', 50 kg en massieve banden; 50 kg hoort volgens Vermeiren bij de 25Ah-versie. Veld gewicht_kg = Vermeiren-waarde voor 15Ah (44,9 kg, incl. accu volgens de tabel 'Totaal gewicht').",
+   "De Zorgshop noemt 'vanaf 1.399 euro'; welke accuversie bij die prijs hoort, staat er niet expliciet bij (de specificaties noemen 2x12V 15Ah).",
+   "Garantie: geen fabrieksgarantie gevonden. De Scootmobiel Winkel noemt voor de One Air 2 jaar op de scootmobiel en 1 jaar op de accu's; dat is een winkelvoorwaarde.",
+   "Vermeiren noemt de One in de kop van het boekje 'opvouwbaar', maar hij wordt uit elkaar gehaald, niet gevouwen.",
+   "Zwaarste los onderdeel staat niet in het Vermeiren-boekje.",
+   "Gewicht_kg is overal het gewicht inclusief accu, zodat de tabel eerlijk vergelijkt."
+  ]
  }
 ]
