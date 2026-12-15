@@ -10,7 +10,7 @@
    "advies": 249.99,
    "laagste": 249.99,
    "winkel": "MediaMarkt",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 4.5,
   "scherm": "4,5 inch (IPS, touchscreen)",
@@ -77,7 +77,7 @@
     "url": "https://www.doro.com/nl-nl/producten/accessoires/oplader/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Compacte Android-smartphone met een vereenvoudigd scherm en een SOS-knop op de achterkant. Het scherm is 4,5 inch.",
@@ -106,9 +106,9 @@
   "type_label": "Seniorensmartphone",
   "prijs": {
    "advies": 269.99,
-   "laagste": 269.99,
-   "winkel": "MediaMarkt",
-   "datum": "1 december 2026"
+   "laagste": 254.57,
+   "winkel": "MediaMarkt (marketplace: Art & Craft Nederland)",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 4.5,
   "scherm": "4,5 inch (IPS, touchscreen)",
@@ -150,7 +150,7 @@
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-aurora-a20-senior-64-gb-graphite-64-gb-grijs-1892301.html",
-    "prijs": 269.99
+    "prijs": 254.57
    }
   ],
   "bronnen": [
@@ -175,7 +175,7 @@
     "url": "https://www.doro.com/nl-nl/producten/accessoires/oplader/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Android-smartphone in klapvorm met een touchscreen en een verlicht toetsenbord. Op de achterkant zit een SOS-knop.",
@@ -206,7 +206,7 @@
    "advies": 319.99,
    "laagste": 299.0,
    "winkel": "Belsimpel",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.1,
   "scherm": "6,1 inch (IPS, touchscreen)",
@@ -235,16 +235,15 @@
    "Response by Doro vereist een account voor gebruiker en helpers en een internetverbinding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "Laagste prijs 299 euro gezien bij zowel MediaMarkt (graphite; MediaMarkt toont 319,99 als meest toegepaste prijs van de laatste 30 dagen) als Belsimpel (zwart); witte uitvoering kost bij MediaMarkt 319,99.",
    "Opslag 128 GB volgens MediaMarkt-producttitel; niet uit de Doro-specs gehaald.",
-   "1-12-2026: MediaMarkt vraagt nu 319 euro; Belsimpel nog 299 euro."
+   "15-12-2026: Belsimpel 299 euro (zwart); MediaMarkt (graphite) en de Doro webshop 319,99 euro."
   ],
   "koop": [
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-aurora-a30-senior-128-gb-graphite-128-gb-grijs-1892303.html",
-    "prijs": 319.0
+    "prijs": 319.99
    },
    {
     "partner": "belsimpel",
@@ -273,11 +272,11 @@
     "url": "https://www.doro.com/nl-nl/support/"
    },
    {
-    "label": "mediamarkt.nl (laagste_prijs, prijzen_gezien)",
+    "label": "mediamarkt.nl (prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-aurora-a30-senior-128-gb-graphite-128-gb-grijs-1892303.html"
    },
    {
-    "label": "belsimpel.nl (prijzen_gezien)",
+    "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
     "url": "https://www.belsimpel.nl/doro-aurora-a30-4g/zwart"
    },
    {
@@ -285,7 +284,7 @@
     "url": "https://www.doro.com/nl-nl/producten/accessoires/oplader/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "De grootste Aurora: een Android-smartphone met een 6,1 inch scherm en een vereenvoudigd menu. Op de achterkant zit een SOS-knop.",
@@ -313,8 +312,8 @@
   "type_label": "Seniorensmartphone",
   "prijs": {
    "advies": 299.99,
-   "laagste": 149.0,
-   "winkel": "Belsimpel",
+   "laagste": 299.99,
+   "winkel": "emporia.eu",
    "datum": "1 december 2026"
   },
   "scherm_inch": 5.45,
@@ -342,14 +341,14 @@
    "Op 30-11-2026 bijgewerkt: de handleiding van de huidige versie met Android 16 (E7LT_BDA-V2, de versie die de productpagina linkt) noemt in de verpakking een oplaadstation TL-E6-LT en in de technische gegevens M4/T4, net als de handleiding van de vorige versie met Android 15. De oude handleidinglink op reseller.emporia.at (V1) gaf een 404.",
    "Belsimpel noemt 249,99 euro als adviesprijs Emporia, emporia.eu vraagt 299,99 euro; onduidelijk of Belsimpel de 2026-versie levert",
    "Garantie op productpagina staat als '2 Jahre' (Duitse tekst)",
-   "Controle 04-11 door integrator: Belsimpel-pagina (149 euro) vermeldt Android 15, dus vermoedelijk de 2025-versie, niet de 2026-versie met Android 16. Laagste prijs geldt dan niet voor dit model."
+   "15-12-2026: de Belsimpel-pagina (199 euro) vermeldt nog Android 15, dus de vorige versie. Die prijs geldt niet als laagste voor de versie met Android 16; laagste prijs is de emporia.eu-prijs van 1 december 2026 (emporia.eu gaf op 15 december HTTP 429)."
   ],
   "koop": [
    {
     "partner": "belsimpel",
-    "naam": "Belsimpel",
+    "naam": "Belsimpel (vorige versie, Android 15)",
     "url": "https://www.belsimpel.nl/emporia-smart7lite/128gb-zwart",
-    "prijs": 149.0
+    "prijs": 199.0
    },
    {
     "partner": "emporia.eu",
@@ -360,7 +359,7 @@
   ],
   "bronnen": [
    {
-    "label": "emporia.eu (adviesprijs_eur, schermgrootte, os, max_volume_db)",
+    "label": "emporia.eu (adviesprijs_eur, laagste_prijs, schermgrootte, os, max_volume_db)",
     "url": "https://www.emporia.eu/nl-nl/products/smart-7lite"
    },
    {
@@ -372,11 +371,11 @@
     "url": "https://www.emporiamobile.com/cdn/shop/files/E7Lite_BDA-V1_18006-001-NL.pdf"
    },
    {
-    "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
+    "label": "belsimpel.nl (prijzen_gezien, vorige versie met Android 15)",
     "url": "https://www.belsimpel.nl/emporia-smart7lite/128gb-zwart"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Compacte 4G-seniorensmartphone met een 5,45 inch scherm, Android 16 en een noodknop op de achterkant.",
@@ -434,7 +433,8 @@
    "Bumpers (30-11-2026): de paklijst in de handleiding (V1 en V2) noemt smartphone, smartcover, simkaartpinnetje, USB-kabel en gebruiksaanwijzing. De productpagina beschrijft de bumpers als rubberen randbescherming op de hoeken van het toestel, dus geen los onderdeel in de doos.",
    "Handleidinglink: de V1-link op reseller.emporia.at gaf op 30-11-2026 een 404. De productpagina linkt nu V2; V1 staat op emporiamobile.com.",
    "Coolblue, bol en MediaMarkt verkochten dit model op 04-11-2026 niet (bol-zoekresultaat toonde alleen accessoires; MediaMarkt-zoekresultaat had geen SMART.8)",
-   "1-12-2026: emporia.eu toont 439 euro met 499,99 euro doorgestreept (actieprijs); adviesprijs blijft 499,99."
+   "1-12-2026: emporia.eu toont 439 euro met 499,99 euro doorgestreept (actieprijs); adviesprijs blijft 499,99.",
+   "15-12-2026: emporia.eu niet opnieuw te controleren (HTTP 429); laagste prijs 439 euro en datum blijven van 1 december 2026. Belsimpel vraagt op 15 december 449 euro (Android 16, op voorraad)."
   ],
   "koop": [
    {
@@ -452,7 +452,7 @@
   ],
   "bronnen": [
    {
-    "label": "emporia.eu (adviesprijs_eur, schermgrootte, os, sos_knop)",
+    "label": "emporia.eu (adviesprijs_eur, laagste_prijs, schermgrootte, os, sos_knop)",
     "url": "https://www.emporia.eu/nl-nl/products/smart-8"
    },
    {
@@ -472,11 +472,11 @@
     "url": "https://www.emporiamobile.com/nl-nl/pages/xplora-senior"
    },
    {
-    "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
+    "label": "belsimpel.nl (prijzen_gezien)",
     "url": "https://www.belsimpel.nl/emporia-smart.8/128gb-zwart"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "5G-seniorensmartphone met een 6,36 inch OLED-scherm, Android 16 en de eenvoudige emporia-bediening. Op de achterkant zit een noodknop.",
@@ -506,7 +506,7 @@
    "advies": 199.95,
    "laagste": 199.95,
    "winkel": "senifone.nl",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.53,
   "scherm": "6,53 inch (IPS LCD, 1600 x 720, 400 nits)",
@@ -606,7 +606,7 @@
     "url": "https://www.coolblue.nl/zoeken?query=senifone"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Android-smartphone met een eenvoudige schil, grote knoppen en contactfoto's op het startscherm. Apps als WhatsApp haalt u uit de Play Store.",
@@ -636,7 +636,7 @@
    "advies": null,
    "laagste": 359.0,
    "winkel": "MediaMarkt (marketplace: SeniorenTAB Official)",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.7,
   "scherm": "6,7 inch (Super AMOLED, touchscreen)",
@@ -670,14 +670,20 @@
   "koop": [
    {
     "partner": "mediamarkt",
-    "naam": "MediaMarkt",
+    "naam": "MediaMarkt (S616)",
+    "url": "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-128-gb-zwart-156983192.html",
+    "prijs": 359.0
+   },
+   {
+    "partner": "mediamarkt",
+    "naam": "MediaMarkt (S616 Knox, met verplicht abonnement)",
     "url": "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-knox-128-gb-zwart-156983168.html",
     "prijs": 349.0
    }
   ],
   "bronnen": [
    {
-    "label": "mediamarkt.nl (schermgrootte, os, sos_knop, hac)",
+    "label": "mediamarkt.nl (schermgrootte, os, sos_knop, hac, laagste_prijs)",
     "url": "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-128-gb-zwart-156983192.html"
    },
    {
@@ -689,7 +695,7 @@
     "url": "https://www.mediamarkt.nl/nl/product/_seniorentab-s616-knox-voordeelpakket-128-gb-zwart-156983040.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Samsung Galaxy A16 met vaste, grote tegels van SeniorenTAB en een 6,7 inch scherm. Een servicedesk helpt op afstand.",
@@ -719,7 +725,7 @@
    "advies": 119.99,
    "laagste": 119.99,
    "winkel": "Amazon.nl",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch (TFT, touchscreen, 240 x 320), plus een klein buitenscherm op de klep",
@@ -791,7 +797,7 @@
     "url": "https://faq.whatsapp.com/1150261202542208/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Klaptelefoon met grote toetsen en een klein touchscreen, met WhatsApp dat er al op staat. Een laadschaal en een noodknop op de achterkant horen erbij.",
@@ -821,9 +827,9 @@
   "type_label": "Gewone smartphone (eenvoudige stand)",
   "prijs": {
    "advies": 869.0,
-   "laagste": 779.0,
-   "winkel": "bol (verkoper Clevertronic, kleur lichtroze)",
-   "datum": "4 november 2026"
+   "laagste": 847.0,
+   "winkel": "Belsimpel",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.1,
   "scherm": "6,1 inch (OLED)",
@@ -847,32 +853,30 @@
   "product_url": "https://www.apple.com/nl/iphone-17e/",
   "omschrijving": "De goedkoopste nieuwe iPhone bij Apple Nederland, met 6,1-inch scherm, Ongelukdetectie en de vereenvoudigde stand Hulpbedieningstoegang. Geschikt voor senioren die in een iPhone-gezin willen meedoen en een helper hebben om de eenvoudige modus in te richten.",
   "onzeker": [
-   "Laagste prijs is een bol-partneraanbod (Clevertronic) op de pagina van het nieuwe product; Apple, Coolblue en MediaMarkt vragen 869 euro",
    "Valdetectie niet genoemd; Apple noemt alleen Ongelukdetectie (ernstig auto-ongeluk)",
    "HAC-tabel van Apple betreft model A3575 (VS-registratie, FCC ID BCG-E9145A)",
    "Batterijcapaciteit in mAh staat niet op de specs-pagina (alleen tot 26 uur video afspelen)",
    "iPhone 16e staat niet meer op apple.com/nl; iPhone 17e is de opvolger",
-   "1-12-2026: bol-prijs niet gecontroleerd (HTTP 403); de bol-prijs in koop is van 4 november 2026.",
-   "1-12-2026: laagste prijs (bol, 779 euro) niet opnieuw te controleren; prijs en datum van 4 november 2026 blijven staan. Coolblue toont 829 euro maar niet op voorraad; Belsimpel 849 euro op voorraad."
+   "15-12-2026: Belsimpel 847 euro, Coolblue 849 euro, bol 875 euro (lichtroze); Apple-adviesprijs 869 euro."
   ],
   "koop": [
    {
     "partner": "bol",
     "naam": "bol",
-    "url": "https://www.bol.com/nl/nl/p/apple-iphone-17e-256-gb-lichtroze/9300000266256322/",
-    "prijs": 779.0
+    "url": "https://www.bol.com/nl/nl/p/apple-iphone-17e-256-gb-lichtroze/9300000445759449/",
+    "prijs": 875.0
    },
    {
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/apple-iphone-17e/256gb-zwart",
-    "prijs": 849.0
+    "prijs": 847.0
    },
    {
     "partner": "coolblue",
     "naam": "Coolblue",
     "url": "https://www.coolblue.nl/product/976729/apple-iphone-17e-zwart-256gb.html",
-    "prijs": 829.0
+    "prijs": 849.0
    }
   ],
   "bronnen": [
@@ -909,15 +913,15 @@
     "url": "https://faq.whatsapp.com/1150261202542208/"
    },
    {
-    "label": "bol.com (laagste_prijs)",
-    "url": "https://www.bol.com/nl/nl/p/apple-iphone-17e-256-gb-lichtroze/9300000266256322/"
+    "label": "bol.com (prijzen_gezien)",
+    "url": "https://www.bol.com/nl/nl/p/apple-iphone-17e-256-gb-lichtroze/9300000445759449/"
    },
    {
     "label": "bol.com (prijzen_gezien)",
     "url": "https://www.bol.com/nl/nl/p/apple-iphone-17e-5g-256gb-zwart/9300000266256313/"
    },
    {
-    "label": "belsimpel.nl (prijzen_gezien)",
+    "label": "belsimpel.nl (laagste_prijs, prijzen_gezien)",
     "url": "https://www.belsimpel.nl/apple-iphone-17e/256gb-zwart"
    },
    {
@@ -929,7 +933,7 @@
     "url": "https://www.mediamarkt.nl/nl/product/_apple-iphone-17e-5g-256-gb-black-1897229.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Nieuwe iPhone met een 6,1 inch OLED-scherm en een eenvoudige stand: Assistive Access. Geen speciale seniorenhardware.",
@@ -957,9 +961,9 @@
   "type_label": "Gewone smartphone (eenvoudige stand)",
   "prijs": {
    "advies": 249.0,
-   "laagste": 175.0,
-   "winkel": "Belsimpel",
-   "datum": "1 december 2026"
+   "laagste": 178.0,
+   "winkel": "MediaMarkt",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.7,
   "scherm": "6,7 inch (Super AMOLED, 90 Hz)",
@@ -988,7 +992,6 @@
    "Adviesprijs = prijs op samsung.com/nl vandaag; Belsimpel noemt een lagere 'adviesprijs Samsung'",
    "OS bij introductie: Samsung NL noemt Android 16.0, bol noemt Android 15",
    "De Nederlandse handleiding (p. 103) noemt de instelling Compatibiliteit gehoorapparaat alleen voor de A16 4G en de A16 5G en A17 5G, niet voor dit model (SM-A175F).",
-   "1-12-2026: bol-prijs niet gecontroleerd (HTTP 403); de bol-prijs in koop is van 4 november 2026.",
    "1-12-2026: samsung.com toont geen prijs en meldt 'niet op voorraad' voor de A17 LTE; adviesprijs 249 euro niet opnieuw bevestigd. Belsimpel en MediaMarkt verkopen hem wel."
   ],
   "koop": [
@@ -996,19 +999,19 @@
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/samsung-galaxy-a17/128gb-zwart",
-    "prijs": 175.0
+    "prijs": 189.0
    },
    {
     "partner": "bol",
     "naam": "bol",
     "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a17-4g-128gb-black/9300000244479600/",
-    "prijs": 195.42
+    "prijs": 194.9
    },
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_samsung-galaxy-a17-4g-128-gb-gray-1890034.html",
-    "prijs": 223.0
+    "prijs": 178.0
    }
   ],
   "bronnen": [
@@ -1025,7 +1028,7 @@
     "url": "https://faq.whatsapp.com/1150261202542208/"
    },
    {
-    "label": "belsimpel.nl (laagste_prijs)",
+    "label": "belsimpel.nl (prijzen_gezien)",
     "url": "https://www.belsimpel.nl/samsung-galaxy-a17/128gb-zwart"
    },
    {
@@ -1033,7 +1036,7 @@
     "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a17-4g-128gb-black/9300000244479600/"
    },
    {
-    "label": "mediamarkt.nl (prijzen_gezien)",
+    "label": "mediamarkt.nl (laagste_prijs, prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_samsung-galaxy-a17-4g-128-gb-gray-1890034.html"
    },
    {
@@ -1041,7 +1044,7 @@
     "url": "https://www.coolblue.nl/product/967616/samsung-galaxy-a17-128gb-grijs-4g.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Gewone Android-smartphone met een 6,7 inch scherm en lange software-ondersteuning. Er zit een Eenvoudige modus in de instellingen.",
@@ -1069,9 +1072,9 @@
   "type_label": "Gewone smartphone (eenvoudige stand)",
   "prijs": {
    "advies": 299.0,
-   "laagste": 198.0,
-   "winkel": "Belsimpel",
-   "datum": "1 december 2026"
+   "laagste": 194.0,
+   "winkel": "bol",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.7,
   "scherm": "6,7 inch (Super AMOLED, 90 Hz)",
@@ -1106,19 +1109,19 @@
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/samsung-galaxy-a17-5g/128gb-zwart",
-    "prijs": 198.0
+    "prijs": 199.0
    },
    {
     "partner": "bol",
     "naam": "bol",
     "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a17-5g-128gb-black/9300000236944098/",
-    "prijs": 219.0
+    "prijs": 194.0
    },
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_samsung-galaxy-a17-5g-128gb-black-128-gb-zwart-1888625.html",
-    "prijs": 249.0
+    "prijs": 209.0
    }
   ],
   "bronnen": [
@@ -1139,11 +1142,11 @@
     "url": "https://faq.whatsapp.com/1150261202542208/"
    },
    {
-    "label": "belsimpel.nl (laagste_prijs)",
+    "label": "belsimpel.nl (prijzen_gezien)",
     "url": "https://www.belsimpel.nl/samsung-galaxy-a17-5g/128gb-zwart"
    },
    {
-    "label": "bol.com (prijzen_gezien)",
+    "label": "bol.com (laagste_prijs, prijzen_gezien)",
     "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a17-5g-128gb-black/9300000236944098/"
    },
    {
@@ -1155,7 +1158,7 @@
     "url": "https://www.coolblue.nl/product/967620/samsung-galaxy-a17-128gb-zwart-5g.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "De 5G-versie van de Galaxy A17: een gewone Android-smartphone met een 6,7 inch scherm. Het geluid kan naar Bluetooth-hoortoestellen.",
@@ -1183,9 +1186,9 @@
   "type_label": "Gewone smartphone (eenvoudige stand)",
   "prijs": {
    "advies": 269.0,
-   "laagste": 198.0,
+   "laagste": 199.0,
    "winkel": "Belsimpel",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 6.7,
   "scherm": "6,7 inch (Super AMOLED)",
@@ -1212,27 +1215,26 @@
    "HAC: Samsung publiceert voor het EU-model geen M/T-rating die ik vond; HAC-lijsten van Amerikaanse providers gaan over VS-modellen (SM-A17xU)",
    "30-11-2026: Eenvoudige modus en SOS komen nu uit de Nederlandse gebruikershandleiding van oktober 2026 in plaats van Samsung-supportpagina's van Australie en het VK. In het Nederlandse menu heet de modus Eenvoudige stand (Instellingen, Display) en de SOS-functie SOS noodgeval (Instellingen, Veiligheid en noodsituaties). Dat het SOS-bericht ook foto's en een geluidsopname meestuurt, staat alleen op de buitenlandse supportpagina en niet in de Nederlandse handleiding.",
    "Adviesprijs = prijs op samsung.com/nl vandaag; Belsimpel noemt een lagere 'adviesprijs Samsung'",
-   "Garantie: de uitspraak '2 jaar standaard fabrieksgarantie' staat op de Samsung NL-pagina van de Galaxy A17 (4G), niet op deze pagina",
-   "1-12-2026: bol-prijs niet gecontroleerd (HTTP 403); de bol-prijs in koop is van 4 november 2026."
+   "Garantie: de uitspraak '2 jaar standaard fabrieksgarantie' staat op de Samsung NL-pagina van de Galaxy A17 (4G), niet op deze pagina"
   ],
   "koop": [
    {
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/samsung-galaxy-a18/128gb-zwart",
-    "prijs": 198.0
+    "prijs": 199.0
    },
    {
     "partner": "bol",
     "naam": "bol",
     "url": "https://www.bol.com/nl/nl/p/samsung-galaxy-a18-4g-smartphone-128gb-black/9300000378317623/",
-    "prijs": 225.0
+    "prijs": 208.99
    },
    {
     "partner": "coolblue",
     "naam": "Coolblue",
     "url": "https://www.coolblue.nl/product/985765/samsung-galaxy-a18-128gb-zwart-4g.html",
-    "prijs": 239.0
+    "prijs": 249.0
    }
   ],
   "bronnen": [
@@ -1273,7 +1275,7 @@
     "url": "https://www.samsung.com/nl/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185flbdeub/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Het nieuwste 4G-model in Samsungs goedkoopste A-lijn, met een 6,7 inch scherm. Samsung geeft updates tot eind 2032.",
@@ -1303,7 +1305,7 @@
    "advies": 84.99,
    "laagste": 84.99,
    "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch (TFT)",
@@ -1364,7 +1366,7 @@
     "url": "https://www.doro.com/nl-nl/producten/accessoires/oplader/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Eenvoudige klaptelefoon met grote toetsen, HD Voice en een assistentieknop. Bedoeld voor bellen en sms'en.",
@@ -1394,7 +1396,7 @@
    "advies": 89.99,
    "laagste": 89.99,
    "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch (TFT)",
@@ -1451,7 +1453,7 @@
     "url": "https://www.doro.com/nl-nl/support/"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Dezelfde klaptelefoon als de Leva E20, maar met een oplaadschaal in de doos. Grote toetsen, HD Voice en een assistentieknop.",
@@ -1478,9 +1480,9 @@
   "type_label": "Klaptelefoon",
   "prijs": {
    "advies": 99.99,
-   "laagste": 99.99,
-   "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "laagste": 117.0,
+   "winkel": "Belsimpel",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch binnen + 1,77 inch buiten (TFT)",
@@ -1509,15 +1511,10 @@
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "MediaMarkt toont de E30 voor 109,99 euro, maar online niet leverbaar (alleen winkelvoorraad); daarom niet als prijs opgenomen: https://www.mediamarkt.nl/nl/product/_doro-1892297.html"
+   "MediaMarkt toont de E30 voor 109,99 euro, maar online niet leverbaar (alleen winkelvoorraad); daarom niet als prijs opgenomen: https://www.mediamarkt.nl/nl/product/_doro-1892297.html",
+   "15-12-2026: de Doro webshop vraagt 99,99 euro (adviesprijs) maar toont het toestel als uitverkocht; daarom geen koopregel naar Doro. MediaMarkt toont 109,99 euro alleen als winkelvoorraad; Belsimpel 117 euro is de laagste prijs online, dus boven de adviesprijs."
   ],
   "koop": [
-   {
-    "partner": "doro",
-    "naam": "Doro webshop",
-    "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e30/",
-    "prijs": 99.99
-   },
    {
     "partner": "belsimpel",
     "naam": "Belsimpel",
@@ -1547,7 +1544,7 @@
     "url": "https://www.belsimpel.nl/doro-leva-e30/rood"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Klaptelefoon met een buitenscherm dat laat zien wie er belt. Opnemen doet u door open te klappen.",
@@ -1574,9 +1571,9 @@
   "type_label": "Klaptelefoon",
   "prijs": {
    "advies": 114.99,
-   "laagste": 114.99,
-   "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "laagste": 109.0,
+   "winkel": "Belsimpel",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch (TFT)",
@@ -1626,7 +1623,7 @@
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/doro-leva-l20/zwart",
-    "prijs": 119.0
+    "prijs": 109.0
    }
   ],
   "bronnen": [
@@ -1659,7 +1656,7 @@
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l20_nl_v40_r23786_ua.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Klaptelefoon met contrastrijke toetsen en een assistentieknop die de plek kan meesturen. Bedoeld voor bellen en sms'en.",
@@ -1689,7 +1686,7 @@
    "advies": 124.99,
    "laagste": 124.99,
    "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch binnen + 1,4 inch buiten (TFT)",
@@ -1718,15 +1715,15 @@
    "Valdetectie niet genoemd in specs of handleiding.",
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
-   "Laagste prijs geldt voor de rode uitvoering (116 euro); zwart kost bij MediaMarkt 117 euro.",
-   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T4-niveau'; de productpagina van Doro noemt T4/M4 (handleiding gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T4-niveau'; de productpagina van Doro noemt T4/M4 (handleiding gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave.",
+   "15-12-2026: laagste prijs is de Doro webshop (124,99 euro, op voorraad); Belsimpel vraagt 129 euro, MediaMarkt 130,56 euro voor de rode uitvoering."
   ],
   "koop": [
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-l30-4g-senior-flip-phone-met-sos-button-17-mb-rood-1884466.html",
-    "prijs": 129.99
+    "prijs": 130.56
    },
    {
     "partner": "doro",
@@ -1743,7 +1740,7 @@
   ],
   "bronnen": [
    {
-    "label": "doro.com (schermgrootte, os, sos_knop, hac)",
+    "label": "doro.com (schermgrootte, os, sos_knop, hac, laagste_prijs)",
     "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-l30-e845f699/"
    },
    {
@@ -1759,7 +1756,7 @@
     "url": "https://www.doro.com/nl-nl/support/"
    },
    {
-    "label": "mediamarkt.nl (laagste_prijs)",
+    "label": "mediamarkt.nl (prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-l30-4g-senior-flip-phone-met-sos-button-17-mb-rood-1884466.html"
    },
    {
@@ -1775,7 +1772,7 @@
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l30_nl_v40_r23786_ua.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Klaptelefoon met een buitenscherm, grote toetsen en een assistentieknop die de plek kan meesturen.",
@@ -1804,7 +1801,7 @@
    "advies": 99.99,
    "laagste": 89.0,
    "winkel": "Belsimpel",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch binnen + 1,1 inch buiten",
@@ -1892,7 +1889,7 @@
     "url": "https://www.coolblue.nl/product/925517/emporia-joy-senioren-telefoon-zwart.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "4G-klaptelefoon met grote toetsen, drie snelkeuzetoetsen en een noodoproepknop. Een buitenscherm laat zien wie belt.",
@@ -1923,7 +1920,7 @@
    "advies": 79.99,
    "laagste": 79.99,
    "winkel": "MediaMarkt",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch",
@@ -1965,12 +1962,6 @@
     "naam": "emporia.eu",
     "url": "https://www.emporia.eu/nl-nl/products/simplicityglam-4g",
     "prijs": 79.99
-   },
-   {
-    "partner": "coolblue",
-    "naam": "Coolblue",
-    "url": "https://www.coolblue.nl/product/925510/emporia-simplicity-glam-senioren-telefoon-wit.html",
-    "prijs": 80.0
    }
   ],
   "bronnen": [
@@ -2003,7 +1994,7 @@
     "url": "https://www.coolblue.nl/product/925510/emporia-simplicity-glam-senioren-telefoon-wit.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Witte 4G-klaptelefoon met extra grote, verlichte toetsen en een noodknop op de achterkant. Er zit een oplaadschaal in de doos.",
@@ -2033,7 +2024,7 @@
    "advies": 79.99,
    "laagste": 64.99,
    "winkel": "HMD-webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.8,
   "scherm": "2,8 inch binnen + 1,77 inch buiten",
@@ -2061,7 +2052,6 @@
    "WhatsApp 'nee' op basis van HMD's tekst 'Geen apps voor social media' en het S30+-besturingssysteem",
    "Bereik van tot vijf contacten via noodknop staat op HMD's seniorenpagina als algemene uitspraak over HMD-telefoons met noodknop",
    "Garantie niet gevonden op hmd.com",
-   "1-12-2026: bol-prijs niet gecontroleerd (HTTP 403); de bol-prijs in koop is van 4 november 2026.",
    "1-12-2026: HMD-webshop toont 64,99 euro met 79,99 euro doorgestreept (actieprijs); adviesprijs blijft 79,99."
   ],
   "koop": [
@@ -2069,7 +2059,7 @@
     "partner": "bol",
     "naam": "bol",
     "url": "https://www.bol.com/nl/nl/p/hmd-2660-flip-black/9300000223875208/",
-    "prijs": 76.79
+    "prijs": 79.0
    },
    {
     "partner": "mediamarkt",
@@ -2106,7 +2096,7 @@
     "url": "https://nl.shop.hmd.com/hmd-2660-flip-charging-cradle"
    },
    {
-    "label": "nl.shop.hmd.com (adviesprijs_eur, prijzen_gezien)",
+    "label": "nl.shop.hmd.com (adviesprijs_eur, laagste_prijs, prijzen_gezien)",
     "url": "https://nl.shop.hmd.com/hmd-2660-flip-4g"
    },
    {
@@ -2114,7 +2104,7 @@
     "url": "https://www.hmd.com/nl_nl/nokia-2660-flip"
    },
    {
-    "label": "bol.com (laagste_prijs)",
+    "label": "bol.com (prijzen_gezien)",
     "url": "https://www.bol.com/nl/nl/p/hmd-2660-flip-black/9300000223875208/"
    },
    {
@@ -2130,7 +2120,7 @@
     "url": "https://www.coolblue.nl/product/976141/hmd-2660-flip-128mb-zwart.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "4G-klaptelefoon met een 2,8 inch scherm, buitenscherm, grote toetsen en een aparte noodoproeptoets. Opvolger van de Nokia 2660 Flip.",
@@ -2158,9 +2148,9 @@
   "type_label": "Toetsentelefoon",
   "prijs": {
    "advies": 74.99,
-   "laagste": 74.99,
-   "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "laagste": 83.99,
+   "winkel": "MediaMarkt",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.4,
   "scherm": "2,4 inch (TFT, liggend)",
@@ -2190,15 +2180,10 @@
    "bol.com niet gecontroleerd: productpagina's gaven HTTP 403 (curl, WebFetch en DataForSEO); bol-prijzen uit zoeksnippets niet overgenomen.",
    "Coolblue toont op 04-11-2026 geen Doro-toestellen (\"We hebben geen resultaten gevonden\" op coolblue.nl/mobiele-telefoons/doro).",
    "MediaMarkt rode uitvoering (79,99 euro) is online niet leverbaar (alleen winkelvoorraad) en is daarom niet als prijs opgenomen.",
-   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T3-niveau'; de productpagina van Doro noemt onder Toegankelijkheid M4/T4 (beide gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave."
+   "Hoortoestelklasse: de NL-handleiding (hoofdstuk over hoortoestellen) zegt 'Uw apparaat voldoet aan de norm voor M3/T3-niveau'; de productpagina van Doro noemt onder Toegankelijkheid M4/T4 (beide gelezen 30-11-2026). Wij volgen de handleiding, de lagere en specifiekere opgave.",
+   "15-12-2026: de Doro webshop vraagt 74,99 euro (adviesprijs) maar toont het toestel als uitverkocht; daarom geen koopregel naar Doro. MediaMarkt 83,99 euro is de laagste prijs online, dus boven de adviesprijs."
   ],
   "koop": [
-   {
-    "partner": "doro",
-    "naam": "Doro webshop",
-    "url": "https://www.doro.com/nl-nl/shop/mobile-devices/easy-phones/doro-leva-e10/",
-    "prijs": 74.99
-   },
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
@@ -2242,7 +2227,7 @@
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_e10_nl_v30_r23786_ua.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Eenvoudige toetsentelefoon met een breed, liggend scherm en ver uit elkaar geplaatste toetsen. Met een assistentieknop.",
@@ -2270,9 +2255,9 @@
   "type_label": "Toetsentelefoon",
   "prijs": {
    "advies": 104.99,
-   "laagste": 100.0,
+   "laagste": 102.0,
    "winkel": "MediaMarkt",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.4,
   "scherm": "2,4 inch (TFT, liggend)",
@@ -2309,7 +2294,7 @@
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-l10-4g-senior-barphone-met-sos-button-17-mb-zwart-1884461.html",
-    "prijs": 100.0
+    "prijs": 102.0
    },
    {
     "partner": "doro",
@@ -2344,7 +2329,7 @@
     "url": "https://www.doro.com/globalassets/inriver/resources/manual_doro_leva_l10_nl_v40_r23786_ua.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Eenvoudige toetsentelefoon met een breed scherm, camera en een assistentieknop die de plek kan meesturen.",
@@ -2373,7 +2358,7 @@
    "advies": 159.99,
    "laagste": 159.99,
    "winkel": "Doro webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.4,
   "scherm": "2,4 inch (TFT)",
@@ -2414,13 +2399,13 @@
     "partner": "belsimpel",
     "naam": "Belsimpel",
     "url": "https://www.belsimpel.nl/doro-leva-x10/wit",
-    "prijs": 171.0
+    "prijs": 169.0
    },
    {
     "partner": "mediamarkt",
     "naam": "MediaMarkt",
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-x10-4g-seniorphone-met-sos-button-gps-17-mb-wit-1884467.html",
-    "prijs": 173.0
+    "prijs": 168.0
    }
   ],
   "bronnen": [
@@ -2449,7 +2434,7 @@
     "url": "https://www.mediamarkt.nl/nl/product/_doro-leva-x10-4g-seniorphone-met-sos-button-gps-17-mb-wit-1884467.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Vereenvoudigde telefoon met vier snelkeuzetoetsen, een beller-filter en een assistentieknop die de locatie kan delen. Volgens Doro bedoeld voor mensen met cognitieve problemen zoals dementie.",
@@ -2479,7 +2464,7 @@
    "advies": 89.99,
    "laagste": 89.99,
    "winkel": "emporia.eu",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.0,
   "scherm": "2,0 inch",
@@ -2535,7 +2520,7 @@
     "url": "https://www.emporiamobile.com/cdn/shop/files/V27.LTE.v3_BDA-V7_55816-NED.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "4G-toetsentelefoon zonder camera, met extra grote verlichte toetsen en een noodknop op de achterkant. Er zit een oplaadschaal in de doos.",
@@ -2565,7 +2550,7 @@
    "advies": 79.99,
    "laagste": 74.99,
    "winkel": "HMD-webshop",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.4,
   "scherm": "2,4 inch",
@@ -2640,7 +2625,7 @@
     "url": "https://www.mediamarkt.nl/nl/product/_hmd-3210-grunge-black-128-mb-zwart-1910626.html"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Compacte 4G-toetsentelefoon zonder apps, met een 2,4 inch scherm. Opvolger van de Nokia 3210 4G.",
@@ -2669,7 +2654,7 @@
    "advies": 59.99,
    "laagste": 59.99,
    "winkel": "alectohome.nl (merkwebshop)",
-   "datum": "1 december 2026"
+   "datum": "15 december 2026"
   },
   "scherm_inch": null,
   "scherm": "geen (geen uitleesvenster en geen nummerweergave volgens Alecto)",
@@ -2716,7 +2701,7 @@
     "url": "https://alectohome.nl/products/alecto-cw30-senioren-telefoon-met-grote-fototoetsen-en-cijfers-voorzien-van-extra-luid-gespreksvolume-zwart"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Vaste snoertelefoon met extra grote toetsen en zes fototoetsen. Met één druk belt u een vast contact.",
@@ -2745,8 +2730,8 @@
   "prijs": {
    "advies": 79.99,
    "laagste": 79.99,
-   "winkel": "fysic.nl (merkwebshop)",
-   "datum": "1 december 2026"
+   "winkel": "MediaMarkt (marketplace: Commaxx Group NL)",
+   "datum": "15 december 2026"
   },
   "scherm_inch": null,
   "scherm": "onbekend (groot verlicht display)",
@@ -2793,11 +2778,11 @@
   ],
   "bronnen": [
    {
-    "label": "fysic.nl (adviesprijs_eur, laagste_prijs, sos_knop, hac)",
+    "label": "fysic.nl (adviesprijs_eur, sos_knop, hac)",
     "url": "https://www.fysic.nl/products/fysic-fx-9000-senioren-dect-telefoon-met-grote-toetsen-en-1-handset-wit"
    },
    {
-    "label": "mediamarkt.nl (prijzen_gezien)",
+    "label": "mediamarkt.nl (laagste_prijs, prijzen_gezien)",
     "url": "https://www.mediamarkt.nl/nl/product/_fysic-fx-9000-92882059.html"
    },
    {
@@ -2809,7 +2794,7 @@
     "url": "https://www.fysic.nl/products/fysic-fx-9000-senioren-dect-telefoon-met-grote-toetsen-en-1-handset-wit"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Draadloze DECT-huistelefoon met grote verlichte toetsen, een alarmeringsfunctie en kamerbewaking.",
@@ -2837,9 +2822,9 @@
   "type_label": "Huistelefoon",
   "prijs": {
    "advies": 109.99,
-   "laagste": 109.99,
-   "winkel": "gigaset.com",
-   "datum": "1 december 2026"
+   "laagste": 94.0,
+   "winkel": "Coolblue",
+   "datum": "15 december 2026"
   },
   "scherm_inch": 2.2,
   "scherm": "2,2 inch kleurendisplay (176 x 220 px)",
@@ -2875,7 +2860,7 @@
     "partner": "coolblue",
     "naam": "Coolblue",
     "url": "https://www.coolblue.nl/product/868664/gigaset-e720.html",
-    "prijs": 110.0
+    "prijs": 94.0
    },
    {
     "partner": "gigaset.com",
@@ -2898,7 +2883,7 @@
     "url": "https://gse.gigaset.com/fileadmin/gigaset/images/CustomerCare/Manuals/E72x/E720-E720A/A31008-M2903-M201-1-3F19_nl_BE-NL.pdf"
    }
   ],
-  "opgehaald_op": "1 december 2026",
+  "opgehaald_op": "15 december 2026",
   "leverbaar": true,
   "panel_test": null,
   "kort": "Draadloze DECT-huistelefoon met grote verlichte toetsen, een SOS-toets en Bluetooth naar hoortoestellen.",
