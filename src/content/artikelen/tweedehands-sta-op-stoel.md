@@ -11,7 +11,7 @@ secondary_kws: ["2e hands sta op stoel"]
 products: ["vidaxl-sta-op-stoel-3206763", "finlandic-f-102", "fitform-574-02-vario"]
 faq:
   - q: "Heeft u garantie op een tweedehands sta-op stoel van een particulier?"
-    a: "Nauwelijks. Volgens de Consumentenbond bent u bij een koop van een particulier geen consument in de zin van de wet. Loopt er nog een winkelgarantie op de stoel, dan kan die doorlopen. Vraag dus naar de aankoopbon en het garantiebewijs."
+    a: "Nauwelijks. Koopt u van een particulier, dan gelden volgens de Consumentenbond de regels voor consumentenkoop niet, omdat de verkoper geen bedrijf is. Loopt er nog een winkelgarantie op de stoel, dan kan die doorlopen. Vraag dus naar de aankoopbon en het garantiebewijs."
   - q: "Kan een gebruikte stoel op maat ook voor mij passen?"
     a: "Alleen als de vorige eigenaar ongeveer even groot was. Een stoel op maat is gebouwd op het lichaam van iemand anders. Meet uw eigen zithoogte en zitdiepte vooraf, en vraag de verkoper of de stoel nog bij te stellen is."
   - q: "Hoe maak ik een gebruikte stoel schoon?"
@@ -72,7 +72,7 @@ Het verschil tussen verkopers is groot. Drie voorbeelden:
 - **Nedal Trading** geeft alleen garantie op de motor, één tot drie maanden. Accu, handbediening en adapter vallen erbuiten. Een showroommodel kunt u niet terugsturen.
 - **De Zorgoutlet** noemt de garantie per product. Blijkt een klacht ongegrond, dan betaalt u onderzoekskosten.
 
-Koopt u van een particulier, bijvoorbeeld via Marktplaats, dan bent u volgens de Consumentenbond geen consument in de zin van de wet. U kunt dan niet terugvallen op de wettelijke garantie. Bij een winkel kan dat wel, al mag u van een gebruikte stoel minder verwachten dan van een nieuwe.
+Koopt u van een particulier, bijvoorbeeld via Marktplaats, dan gelden volgens de Consumentenbond de regels voor consumentenkoop niet, omdat de verkoper geen bedrijf is. U kunt dan niet terugvallen op de wettelijke garantie. Bij een winkel kan dat wel, al mag u van een gebruikte stoel minder verwachten dan van een nieuwe.
 
 ## Krijgt u de fabrieksgarantie nog?
 

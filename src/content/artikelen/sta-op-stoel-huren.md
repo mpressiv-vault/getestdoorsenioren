@@ -57,7 +57,7 @@ informatiewinst:
     bron: "https://zekerzit.nl/algemenevoorwaarden/"
 ---
 
-Huren is goedkoper dan kopen als u de stoel maar een paar maanden nodig heeft, bijvoorbeeld na een nieuwe heup. Voor langer hangt het af van de stoel die u anders zou kopen. Tegen een budgetstoel wint kopen al na een paar maanden; tegen een FITFORM op maat is lang huren bij Zeker Zit ongeveer 44 maanden goedkoper.
+Of huren goedkoper is, hangt af van de stoel die u anders zou kopen. Een budgetstoel als de vidaXL kost in 2026 volgens vidaXL € 304,99, minder dan drie maanden huren bij Zeker Zit (€ 445). Tegen een FITFORM op maat is lang huren bij Zeker Zit tot ongeveer 44 maanden goedkoper. Huren past dus vooral als u een goede stoel tijdelijk nodig heeft, bijvoorbeeld na een nieuwe heup.
 
 ## Wat rekenen verhuurders in 2026?
 
