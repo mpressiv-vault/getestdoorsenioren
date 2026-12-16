@@ -16,7 +16,7 @@ secondary_kws:
   - "eenvoudige modus android"
 products: ["samsung-galaxy-a18", "samsung-galaxy-a17-5g", "samsung-galaxy-a17", "seniorentab-s616", "senifone-s1", "doro-aurora-a30"]
 picks:
-  - situatie: "Voor wie geen Samsung hoeft en wil dat de noodknop zelf familie belt"
+  - situatie: "Voor wie geen Samsung hoeft en een noodknop in beeld wil die elk noodcontact belt"
     product: "senifone-s1"
     reden: "Een rode noodknop op het startscherm belt na de aftelling elk noodcontact met een groen belicoon. Daar staat tegenover dat uw ouder een ander startscherm leert dan dat van Samsung."
   - situatie: "Voor wie de eigen Samsung wil vervangen door een nieuwe"
@@ -31,7 +31,7 @@ picks:
 faq:
   - q: "Welke Android-telefoons zijn geschikt voor ouderen?"
     a: "Wie een Samsung gewend is, kan bij Samsung blijven: de Galaxy A18, A17 en A17 5G hebben dezelfde Eenvoudige stand. Wil uw vader of moeder een startscherm dat niet verschuift, kies dan een seniorensmartphone op Android. De SeniorenTab S616 is zelf een Samsung met vaste tegels. De Senifone S1 en de Doro Aurora A30 hebben een eigen schil en een noodknop."
-  - q: "Wat is de beste simpele smartphone?"
+  - q: "Is een Samsung een goede simpele smartphone?"
     a: "Voor wie al jaren een Samsung gebruikt, is dat vaak gewoon de volgende Samsung, met de Eenvoudige stand aan. Wordt uw vader of moeder onrustig van meldingen of een verschoven scherm, dan is een seniorensmartphone simpeler. Alle smartphones per situatie staan bij de beste smartphone voor senioren."
   - q: "Hoe zet ik de eenvoudige modus aan op een Samsung?"
     a: "Open Instellingen, kies Display en tik op Eenvoudige stand. Zet de schakelaar aan. Letters en pictogrammen worden dan groter. De naam van het menu kan per model en softwareversie iets verschillen."
@@ -92,7 +92,7 @@ informatiewinst:
     bron: "https://downloadcenter.samsung.com/content/UM/202610/20261028132958791/SM-A15X_A16X_A17X_UG_Open_17_Dut_Rev.1.0_261008.pdf"
   - wat: "Oordeel per toestel voor wie van een Samsung komt: wat blijft hetzelfde, wat moet opnieuw geleerd worden, en één reden om het toestel te laten liggen."
     soort: situatie-oordeel
-    sectie: "Senifone S1: voor wie wil dat de noodknop zelf familie belt"
+    sectie: "Senifone S1: voor wie een noodknop in beeld wil die elk noodcontact belt"
     bron: "https://manual.senifone.com/nl/docs/sos/"
   - wat: "Beslisboom: eigen Samsung houden, nieuwe Samsung, of een seniorensmartphone, per situatie met modelnamen."
     soort: beslisboom
@@ -100,7 +100,7 @@ informatiewinst:
     bron: "products.json"
 ---
 
-Kan uw vader of moeder al met de eigen Samsung overweg, zet dan de Eenvoudige stand aan en kies bij vervanging de **Galaxy A18**. Raakt die snel in de war van meldingen, dan past een seniorensmartphone beter. Neem de **Senifone S1** als de noodknop zelf familie moet bellen, en de **Doro Aurora A30** als hij op de tast te vinden moet zijn.
+Kan uw vader of moeder al met de eigen Samsung overweg, zet dan de Eenvoudige stand aan en kies bij vervanging de **Galaxy A18**. Raakt die snel in de war van meldingen, dan past een seniorensmartphone beter. Moet de noodknop in beeld staan en elk noodcontact bellen, neem dan de **Senifone S1**. Moet hij op de tast te vinden zijn, neem de **Doro Aurora A30**.
 
 De Eenvoudige stand maakt letters en pictogrammen groter. De telefoon blijft verder een gewone smartphone, met alle meldingen en menu's. Een overzicht van alle toestellen staat bij [alle seniorentelefoons](/seniorentelefoons/).
 
@@ -173,7 +173,7 @@ De eenvoudige modus maakt alles groter, maar niet minder.
 
 Voor wie al jaren een smartphone gebruikt, is dat geen probleem. Voor wie net begint of geheugenklachten heeft, wel. Kijk dan ook bij een [telefoon bij dementie](/telefoon-voor-dementie/).
 
-## Senifone S1: voor wie wil dat de noodknop zelf familie belt
+## Senifone S1: voor wie een noodknop in beeld wil die elk noodcontact belt
 
 <div data-product="senifone-s1"></div>
 
@@ -183,7 +183,7 @@ De S1 is ook Android, maar met een eigen startscherm van grote knoppen en contac
 
 Reden om hem te laten liggen: gebruikt uw ouder een bankapp, controleer dan of die werkt. Eén koper op Trustpilot schrijft dat de "Raboapp niet werkt".
 
-**Voor wie wel:** wie bij nood familie aan de lijn wil zonder zijknop-trucje, en familie die met de Companion App wil meekijken. Die app staat bij Senifone nog als bèta te boek.
+**Voor wie wel:** wie bij nood elk noodcontact wil laten bellen, met een knop die in beeld staat, en familie die met de Companion App wil meekijken. Die app staat bij Senifone nog als bèta te boek.
 
 **Voor wie niet:** wie de telefoon jaren wil gebruiken en zeker wil zijn van updates. Dan is de A18 de veiligere keuze.
 
@@ -193,7 +193,7 @@ Reden om hem te laten liggen: gebruikt uw ouder een bankapp, controleer dan of d
 
 Is de oude Samsung op, en belde uw vader of moeder er zonder hulp mee? Dan is de A18 de kleinste stap. De Eenvoudige stand, SOS noodgeval en de contacten voor noodgevallen staan op dezelfde plek als op de A17 en A17 5G, volgens de Nederlandse handleidingen. Gegevens zet u over met Smart Switch, dat volgens de handleiding op de telefoon staat.
 
-Van de drie gaan bij de A18 de beveiligingsupdates het langst door. Draagt uw ouder een hoortoestel, dan staat bij dit model de instelling Compatibiliteit gehoorapparaat in de handleiding, en het geluid kan via ASHA naar het hoortoestel.
+Van de drie gaan bij de A18 de beveiligingsupdates het langst door. Draagt uw ouder een hoortoestel, dan staat bij dit model de instelling Compatibiliteit gehoorapparaat in de handleiding, en het geluid kan via ASHA naar het hoortoestel. Een hoortoestelklasse noemt Samsung voor geen van de drie. Vraag dus eerst de audicien of het hoortoestel ASHA ondersteunt, en probeer na aankoop samen een gesprek.
 
 Kies de **A17 5G** als u 5G wilt; ook daar noemt de handleiding de hoortoestelinstelling. Neem de **A17** alleen als uw ouder geen hoortoestel draagt, want voor dat model noemt de handleiding die instelling niet.
 
@@ -235,7 +235,7 @@ Reden om hem te laten liggen: heeft geen van de helpers een smartphone, dan komt
 
 - **Belt uw ouder nu zonder hulp met de eigen Samsung?** Zet de Eenvoudige stand aan. Is hij aan vervanging toe: Galaxy A18.
 - **Raakt uw ouder in de war van meldingen of een verschoven scherm?** SeniorenTab S616, een Samsung met vaste tegels.
-- **Moet de telefoon bij nood zelf familie bellen?** Senifone S1.
+- **Moet de noodknop in beeld staan en elk noodcontact bellen?** Senifone S1.
 - **Moet de noodknop op de tast te vinden zijn?** Doro Aurora A30, als de helpers een smartphone hebben.
 
 Senifone en Doro naast elkaar staan bij [Senifone of Doro](/senifone-vs-doro/). Senifone tegenover een Samsung in de eenvoudige modus staat bij [Senifone of Samsung](/senifone-vs-samsung-eenvoudige-modus/). Alle smartphones per situatie staan bij de [beste smartphone voor senioren](/beste-smartphone-voor-senioren/). Wat u regelt voordat u de telefoon geeft, staat bij [telefoon instellen voor ouderen](/telefoon-instellen-voor-ouderen/). Hoort uw vader of moeder slecht, lees dan eerst [telefoon voor slechthorenden](/telefoon-voor-slechthorenden/).

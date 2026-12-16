@@ -111,11 +111,24 @@ informatiewinst:
     bron: "https://www.mediamarkt.nl/nl/product/_senifone-s1-32-gb-zwart-4g-lte-180770099.html"
   - wat: "Welke uitvoering u per winkel vindt en dat het MediaMarkt-webadres van de 64 GB-uitvoering 32 GB noemt"
     soort: onbekend-benoemd
-    sectie: "Waar is de Senifone S1 te koop, en welke uitvoering kiest u?"
+    sectie: "Welke uitvoering van de Senifone S1 koopt u, en waar?"
     bron: "products.json"
 ---
 
-De Senifone S1 past bij een ouder die wil appen, met een noodoproep die gewoon familie opbelt. Drukt uw vader of moeder vijf keer snel op de aan/uit-knop, dan belt de S1 volgens de handleiding de contacten met een groen belicoon. Wie zo gebeld wordt, heeft geen app nodig. Draagt uw ouder een hoortoestel of wil hij of zij met een echte knop opnemen, kijk dan eerst naar de Doro Aurora A30. U koopt de S1 bij senifone.nl, MediaMarkt en bol, met 32 of 64 GB: [welke uitvoering u waar vindt](#waar-is-de-senifone-s1-te-koop-en-welke-uitvoering-kiest-u).
+De Senifone S1 past bij een ouder die wil appen, met een noodoproep die gewoon familie opbelt. Drukt uw vader of moeder vijf keer snel op de aan/uit-knop, dan belt de S1 volgens de handleiding de contacten met een groen belicoon. Wie zo gebeld wordt, heeft geen app nodig. Draagt uw ouder een hoortoestel of wil hij of zij met een echte knop opnemen, kijk dan eerst naar de Doro Aurora A30. U koopt de S1 bij senifone.nl, MediaMarkt en bol, met 32 of 64 GB: [welke uitvoering u waar vindt](#welke-uitvoering-van-de-senifone-s1-koopt-u-en-waar).
+
+## Welke uitvoering van de Senifone S1 koopt u, en waar?
+
+| Uitvoering | 32 GB | 64 GB |
+|---|---|---|
+| Werkgeheugen | 2 GB. | 4 GB. |
+| Past bij | Vooral bellen en af en toe een bericht. | Veel WhatsApp-foto's en filmpjes. |
+
+Kies de ruimere uitvoering als uw ouder veel foto's en filmpjes bewaart; volgens Senifone is de kleinere ook trager. Een geheugenkaart geeft extra opslag, maar maakt de telefoon niet sneller.
+
+U vindt de S1 bij senifone.nl, MediaMarkt en bol. Wilt u bij MediaMarkt de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina; het webadres noemt de kleinere.
+
+Op de S1 zit twee jaar garantie op defecten die u niet zelf veroorzaakt. Hoe lang u hem mag terugsturen, staat in de voorwaarden van de winkel.
 
 ## Senifone S1 of Doro Aurora A30: wat geeft de doorslag?
 
@@ -191,18 +204,5 @@ Opladen gaat via Micro-USB, een oudere stekker die maar op één manier past. Se
 - **Uw ouder wil met de telefoon betalen.** De S1 heeft geen NFC, dus contactloos betalen kan niet. De A30 en de SMART.8 hebben het wel.
 - **U wilt met een nieuwere Android-versie beginnen.** De S1 draait Android 13; dan past de SMART.8 beter.
 - **U wilt twee ouders in één account volgen.** De Companion App koppelt nu één S1 per account.
-
-## Waar is de Senifone S1 te koop, en welke uitvoering kiest u?
-
-| Uitvoering | 32 GB | 64 GB |
-|---|---|---|
-| Werkgeheugen | 2 GB. | 4 GB. |
-| Past bij | Vooral bellen en af en toe een bericht. | Veel WhatsApp-foto's en filmpjes. |
-
-Kies de ruimere uitvoering als uw ouder veel foto's en filmpjes bewaart; volgens Senifone is de kleinere ook trager. Een geheugenkaart geeft extra opslag, maar maakt de telefoon niet sneller.
-
-Wilt u bij MediaMarkt de ruimere uitvoering, kijk dan naar de opslag in de titel van de pagina; het webadres noemt de kleinere.
-
-Op de S1 zit twee jaar garantie op defecten die u niet zelf veroorzaakt. Hoe lang u hem mag terugsturen, staat in de voorwaarden van de winkel.
 
 Twijfelt u vooral over hulp op afstand? Vergelijk dan [Senifone en Doro](/senifone-vs-doro/). Alle toestellen naast elkaar ziet u bij [seniorentelefoons vergelijken](/seniorentelefoons/).
