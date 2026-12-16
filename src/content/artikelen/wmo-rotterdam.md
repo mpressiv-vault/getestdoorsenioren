@@ -136,7 +136,7 @@ Rotterdam verwacht dat u eerst zelf een gewone oplossing zoekt, in een bouwmarkt
 De [beleidsregels](https://lokaleregelgeving.overheid.nl/CVDR739831/1) noemen meer spullen die de gemeente algemeen gebruikelijk vindt: gewone producten die iedereen kan kopen. Deze betaalt u meestal zelf:
 
 - Een verhoogd toilet.
-- Een sta-op stoel.
+- Een sta-op stoel. Waar u op let als u er zelf een koopt, staat bij [sta-op stoel](/sta-op-stoel/).
 - Een mengkraan met één hendel.
 - Een inductie- of keramische kookplaat en keukenapparatuur.
 - Een airco, of glad meubilair in plaats van stof.
