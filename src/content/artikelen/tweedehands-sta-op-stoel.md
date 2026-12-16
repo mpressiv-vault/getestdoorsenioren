@@ -56,7 +56,7 @@ informatiewinst:
     soort: onbekend-benoemd
     sectie: "Krijgt u de fabrieksgarantie nog?"
     bron: "https://www.fitform.nl/kwaliteit-en-garantie"
-  - wat: "Controlelijst voor het bekijken: elke motor apart, accu, handbediening, geluid, maat en bekleding. Geen van de drie concurrenten geeft er een."
+  - wat: "Controlelijst voor het bekijken: elke motor apart, geluid, handbediening, accu en de onderkant van de stoel. Geen van de drie concurrenten geeft er een."
     soort: beslisboom
     sectie: "Wat controleert u als u de stoel gaat bekijken?"
     bron: "https://www.fitform.nl/kwaliteit-en-garantie"

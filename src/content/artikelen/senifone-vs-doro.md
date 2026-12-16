@@ -100,10 +100,11 @@ Het grootste verschil zit dus in wat er na de noodknop gebeurt. De S1 belt. De A
 | Wat de noodknop doet | Belt na de aftelling de noodcontacten met een groen belicoon. | Stuurt via internet een alarm naar helpers met de app Response by Doro. | S1, als niet elke helper de app heeft. |
 | Waar de noodknop zit | Rode knop op het startscherm, of vijf keer de aan/uit-knop. | Aparte knop achterop. | A30, als u hem op de tast wilt vinden. |
 | Hoortoestel | Geen klasse genoemd. | T4/M4. | A30. |
-| Familie helpt op afstand | Companion App: plek, meldingen, contacten en volume. Nog in bèta. | Response by Doro: status, geluid en weergave. Plus QuickSupport om mee te kijken. | Gelijk; hangt af van wat u wilt regelen. |
+| Familie helpt op afstand | Companion App: plek, meldingen, contacten en volume. Nog in bèta. | Response by Doro: status, geluid en weergave. Plus QuickSupport om mee te kijken. | S1 om contacten en volume te regelen, A30 om op het scherm mee te kijken. |
 | Opladen | Micro-USB, lader in de doos. | USB-C en draadloos, lader niet in de doos. | A30. |
 | Contactloos betalen | Kan niet, geen NFC. | Kan, met NFC. | A30. |
 | Scherm | 6,53 inch. | 6,1 inch. | Nauwelijks verschil. |
+| Android | Android 13. | Android 14. | A30, de nieuwere versie. |
 
 *Bron: handleidingen en productpagina's van Senifone en Doro, gelezen op 2 december 2026.*
 
@@ -148,7 +149,7 @@ Reken wel op het instelwerk bij de helpers. Elk van hen maakt een account in Res
 
 Bij een alarm springt de A30 vanzelf op de luidspreker. Volgens de handleiding kan dat erg hard klinken: houd hem dan niet tegen het oor.
 
-De **[Aurora A10](/producten/doro-aurora-a10/)** heeft dezelfde knop en app in een kleiner toestel. Kies hem als de A30 niet prettig in de hand ligt. Voor het hoortoestel noemt Doro daar M3 in plaats van M4.
+De **[Aurora A10](/producten/doro-aurora-a10/)** heeft dezelfde knop en app in een kleiner toestel. Kies hem als de A30 niet prettig in de hand ligt. Voor het hoortoestel noemt Doro daar M3 in plaats van M4, en de accu is kleiner.
 
 **Voor wie wel:** wie met een hoortoestel belt en helpers heeft die een smartphone gebruiken.
 
@@ -160,7 +161,7 @@ De **[Aurora A10](/producten/doro-aurora-a10/)** heeft dezelfde knop en app in e
 
 Had uw vader of moeder jaren een klaptelefoon, dan voelt de A20 het meest vertrouwd. Klep open, cijfers op echte toetsen, en met de juiste instelling neemt hij op zodra de klep opengaat. Senifone heeft niets in die vorm.
 
-Daarvoor levert u schermruimte in. Voor foto's en videobellen is het scherm een stuk kleiner dan dat van de S1. Een koper bij Fnac stuurde hem terug omdat bellen via de favorieten meer handelingen vroeg dan op de oude telefoon.
+Daarvoor levert u schermruimte en accu in. Voor foto's en videobellen is het scherm een stuk kleiner dan dat van de S1, en de accu is kleiner dan die van de S1 en de A30. Een koper bij Fnac stuurde hem terug omdat bellen via de favorieten meer handelingen vroeg dan op de oude telefoon.
 
 De noodknop werkt net als bij de A30: alarm naar de app, de helper belt terug.
 
