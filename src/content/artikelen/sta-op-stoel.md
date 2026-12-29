@@ -109,7 +109,7 @@ Een sta-op stoel die te hoog is, laat de voeten bungelen. Is hij te laag, dan ko
 
 Voor de zitdiepte geldt hetzelfde. Zit uw rug tegen de rugleuning, dan past er een platte hand tussen de voorkant van de zitting en de knieholte. Meet dit thuis op een keukenstoel met een kussen of een boek eronder. Zo weet u welke zithoogte u zoekt voor u naar de winkel gaat.
 
-De twee stoelen in één maat hebben een vaste zithoogte van 42 en 43 cm. Bij de FITFORM 574-02 Vario loopt de zithoogte op maat van 40 tot 60 cm. Bent u lang of juist klein, dan is dat het verschil tussen een stoel die past en een die net niet past.
+De vidaXL en de Finlandic F-102 hebben één maat; hun zithoogte staat in het productblok. Bij de FITFORM 574-02 Vario loopt de zithoogte op maat van 40 tot 60 cm. Bent u lang of juist klein, dan is dat het verschil tussen een stoel die past en een die net niet past.
 
 ## Wat doen één, twee of drie motoren?
 
