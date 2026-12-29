@@ -15,7 +15,7 @@ picks:
     reden: "Op maat van XS tot XL, met verwarming, massage en accu als optie en ruim 200 stoffen en leersoorten. Motoren en draagvermogen staan niet online."
   - situatie: "Voor wie een leren Prominent zoekt"
     product: "prominent-hennessy"
-    reden: "In leer goedkoper dan de C-100 in stof. Het betaalde serviceplan dekt ook kleine schade aan het leer. Geen massage."
+    reden: "In leer goedkoper dan de C-100 in stof. Het betaalde serviceplan dekt ook kleine schade aan het leer. Prominent noemt bij dit model geen massage."
   - situatie: "Voor wie vooraf maten en het aantal motoren wil zien"
     product: "fitform-574-02-vario"
     reden: "Ook op maat, maar met maten en drie motoren op de site van FITFORM. Te koop bij meerdere winkels."
@@ -88,7 +88,7 @@ Kies de Prominent C-100 als u massage in de stoel wilt. Kies de Prominent Hennes
 
 De C-100 is het model met de meeste opties. Behalve een accu kunt u verwarming en massage laten inbouwen. Massage is het verschil: verwarming kan ook bij de Hennessy. Voetenklep en rugleuning stelt u elektrisch in. Met meer dan 200 stoffen en leersoorten past hij bij bijna elk interieur.
 
-Duur wordt hij door de opties, niet door de basis. Kies vooraf wat u echt gebruikt. Massage die na een maand uit blijft, betaalt u wel.
+Opties komen nog bovenop de vanaf-prijs. Kies vooraf wat u echt gebruikt. Massage die na een maand uit blijft, betaalt u wel.
 
 Het aantal motoren, het maximale gewicht en de afmetingen per maat zet Prominent bij de C-100 niet online. De site spreekt van een relaxstand, niet van een ligstand. Een accu is een optie, maar of die werkt als de stroom uitvalt, staat er niet. U vergelijkt dus pas in de winkel of bij de thuisdemo. Neem deze vragen mee en laat de antwoorden op de orderbevestiging zetten:
 
@@ -100,7 +100,7 @@ Het aantal motoren, het maximale gewicht en de afmetingen per maat zet Prominent
 **Voor wie wel:** wie lang in de stoel zit en massage prettig vindt.
 **Voor wie niet:** wie een stoel in leer zoekt voor een lagere prijs, want dan is de Hennessy logischer.
 
-## Prominent Hennessy: voor wie leer wil zonder extra's
+## Prominent Hennessy: voor wie leer wil zonder massage
 
 <div data-product="prominent-hennessy"></div>
 
