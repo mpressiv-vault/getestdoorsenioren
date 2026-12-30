@@ -89,6 +89,8 @@ Het korte antwoord: wilt u een stoel die precies op uw lengte en bouw is gemaakt
 - **U zoekt de beste stoel per situatie.** Elke stoel met een oordeel en een reden om hem te laten staan staat in [beste elektrische sta-op stoel](/beste-sta-op-stoel/).
 - **U heeft de stoel maar een paar maanden nodig.** Na een operatie of tijdens herstel kan huren goedkoper zijn. Het rekenvoorbeeld staat bij [sta-op stoel huren](/sta-op-stoel-huren/).
 - **U wilt geld besparen met een gebruikte stoel.** Waar u op let en welke garantie u nog krijgt, leest u bij [tweedehands sta-op stoel](/tweedehands-sta-op-stoel/).
+- **U twijfelt of een relaxstoel genoeg is.** De proef om dat te bepalen staat bij [relaxstoel of sta-op stoel](/relax-of-sta-op-stoel/).
+- **U wilt een stoel in leer.** Welke stoelen er in leer en kunstleer zijn, leest u bij [leren sta-op stoel](/leren-sta-op-stoel/).
 - **U denkt aan Prominent.** De twee modellen, de winkels en de outlet staan bij [Prominent sta-op stoel](/prominent-sta-op-stoel/).
 
 ## Wat hebben de zeven stoelen wel en niet?
@@ -135,7 +137,7 @@ Bijna nooit. Rotterdam zet de sta-op stoel in zijn [beleidsregels](https://lokal
 
 Dezelfde bijlage legt uit waarom de zorgverzekering ook niet betaalt: moeite met opstaan of rugpijn is geen reden meer. De basisverzekering vergoedt alleen een stoel die aan een beperking is aangepast. [Nationale-Nederlanden](https://www.nn.nl/Particulier/Zorg/Vergoedingen/Vergoeding-details/Aangepaste-stoel.htm) zegt het rechtstreeks: een sta-opstoel is geen aangepaste stoel.
 
-Ook de belasting helpt niet. De [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/aftrek_specifieke_zorgkosten) noemt de sta-op stoel letterlijk bij de kosten die u niet aftrekt. Lukt zelfstandig opstaan echt niet meer, ook niet uit een stoel op de goede hoogte? Vraag dan via de huisarts of ergotherapeut naar een aangepaste stoel. Hoe de Wmo verder werkt, staat bij [Wmo aanvragen](/wmo-aanvragen/).
+Ook de belasting helpt niet. De [Belastingdienst](https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/aftrek_specifieke_zorgkosten) noemt de sta-op stoel letterlijk bij de kosten die u niet aftrekt. Lukt zelfstandig opstaan echt niet meer, ook niet uit een stoel op de goede hoogte? Vraag dan via de huisarts of ergotherapeut naar een aangepaste stoel. Wanneer de verzekeraar die betaalt, staat bij [sta-op stoel vergoeding](/sta-op-stoel-vergoeding/). Hoe de Wmo verder werkt, staat bij [Wmo aanvragen](/wmo-aanvragen/).
 
 ## Kies zo
 

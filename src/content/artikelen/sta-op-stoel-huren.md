@@ -96,6 +96,6 @@ Regel daarom bij het huren wie de stoel afmeldt als uw vader of moeder er niet m
 
 ## Betaalt iemand mee aan de huur?
 
-Bijna nooit. Gemeenten rekenen een sta-op stoel tot de spullen die u zelf koopt, en de basisverzekering vergoedt alleen een aangepaste stoel. [Nationale-Nederlanden](https://www.nn.nl/Particulier/Zorg/Vergoedingen/Vergoeding-details/Aangepaste-stoel.htm) schrijft dat er voor een sta-opstoel geen vergoeding is, maar geeft wel korting bij Medipoint. Hoe dat bij de gemeente en de Belastingdienst zit, staat op de [overzichtspagina over de sta-op stoel](/sta-op-stoel/).
+Bijna nooit. Gemeenten rekenen een sta-op stoel tot de spullen die u zelf koopt, en de basisverzekering vergoedt alleen een aangepaste stoel. [Nationale-Nederlanden](https://www.nn.nl/Particulier/Zorg/Vergoedingen/Vergoeding-details/Aangepaste-stoel.htm) schrijft dat er voor een sta-opstoel geen vergoeding is, maar geeft wel korting bij Medipoint. Hoe dat bij de gemeente, de verzekeraar en de Belastingdienst zit, staat bij [sta-op stoel vergoeding](/sta-op-stoel-vergoeding/). Wat een sta-op stoel kan en hoe u de maat neemt, leest u op de [overzichtspagina](/sta-op-stoel/).
 
 Gaat u toch kopen, dan staan alle stoelen met een oordeel bij [beste elektrische sta-op stoel](/beste-sta-op-stoel/). Wilt u goedkoper kopen, lees dan [tweedehands sta-op stoel](/tweedehands-sta-op-stoel/).
